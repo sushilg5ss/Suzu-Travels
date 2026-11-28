@@ -562,5 +562,15 @@
   "added": "2026-11-26",
   "peak_id": "papsura",
   "commercial": true
+ },
+ "shitidhar-peak": {
+  "id": 26110,
+  "path": "/mountains-of-india/shitidhar-peak/",
+  "kind": "peak",
+  "label": "Shitidhar Peak",
+  "blurb": "5,290 m · a first snow summit above Beas Kund, Manali",
+  "added": "2026-11-28",
+  "peak_id": "shitidhar",
+  "commercial": true
  }
 }
