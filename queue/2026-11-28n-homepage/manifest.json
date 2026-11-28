@@ -1,0 +1,16 @@
+{
+ "id": "2026-11-28n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "+11 Explore links (26-28 Nov pages), a11y: nz-gr New badge contrast, nz-hk cards article->div",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "05455be396f2ee9660e9d07a39e44323c6b1f385de697f128463dc21208b6f12",
+   "base_sha256": "c351b1d8256a419ff8449dc028a37ee0c4f34d7c86990a01dc766775617dc59d",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 1078792
+  }
+ ]
+}
