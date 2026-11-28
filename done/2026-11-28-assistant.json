@@ -1,0 +1,22 @@
+{
+ "id": "2026-11-28-assistant",
+ "agent": "Suzu Assistant",
+ "summary": "Suzu v1.10: +4 city cab pages (Dalhousie/Haldwani/Katra/Leh), car-type chips + date capture into cab leads, trip pick overrides old cab in lead",
+ "files": [
+  {
+   "target": "suzu-assistant.js",
+   "sha256": "409b1f409913495cecfbfae7c920252506dcfeb6ab2a4e151321968d8b2b0685",
+   "base_sha256": "4711788c5ba4a0858fad96d2453c51dbae3347ca8dea7a6e193541b3ac2c5998",
+   "url": "https://suzutravels.com/suzu-assistant.js"
+  },
+  {
+   "target": "index.html",
+   "sha256": "c351b1d8256a419ff8449dc028a37ee0c4f34d7c86990a01dc766775617dc59d",
+   "base_sha256": "ce9b671881f437a98d4732e5776deb200ba790fdb10c7d944f1bb3a577525341",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-11-28T15:17:50Z",
+ "status": "deployed"
+}
