@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 40%, #163a5c 0%, #0b1f33 70%); }
+      .kicker { position: absolute; left: 90px; top: 70px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; white-space: nowrap; }
+      .title { position: absolute; left: 90px; top: 116px; color: #fff; font-weight: 800; font-size: 72px; letter-spacing: -0.02em; white-space: nowrap; }
+      .list { position: absolute; left: 90px; top: 270px; width: 860px; height: 640px; }
+      .item { position: absolute; left: 0; width: 860px; height: 130px; }
+      .ic { position: absolute; left: 0; top: 10px; width: 104px; height: 104px; border-radius: 26px; background: rgba(255,255,255,0.08); border: 3px solid rgba(212,162,76,0.6); }
+      .ic svg { position: absolute; left: 18px; top: 18px; width: 62px; height: 62px; }
+      .lab { position: absolute; left: 140px; top: 14px; color: #fff; font-weight: 800; font-size: 46px; white-space: nowrap; }
+      .sub { position: absolute; left: 140px; top: 74px; color: rgba(255,255,255,0.72); font-weight: 500; font-size: 28px; white-space: nowrap; }
+      .tick { position: absolute; left: 770px; top: 28px; width: 70px; height: 70px; border-radius: 35px; background: #d4a24c; }
+      .tick svg { position: absolute; left: 15px; top: 15px; width: 40px; height: 40px; }
+      svg.route { position: absolute; left: 1060px; top: 250px; width: 800px; height: 640px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .note { position: absolute; left: 90px; top: 1010px; color: rgba(255,255,255,0.6); font-weight: 500; font-size: 22px; white-space: nowrap; }
+      .quote { position: absolute; left: 1360px; top: 930px; height: 76px; padding: 0 34px; line-height: 76px; background: #d4a24c; color: #0b1f33; font-weight: 800; font-size: 36px; border-radius: 38px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kicker" id="kk">MONKEY POINT · KASAULI</div>
+        <div class="title" id="tt">Your gate checklist</div>
+        <div class="list">
+          <div class="item" id="it1" style="top:0">
+            <div class="ic"><svg viewBox="0 0 62 62"><rect x="4" y="12" width="54" height="38" rx="6" fill="none" stroke="#fff" stroke-width="4"/><circle cx="20" cy="29" r="7" fill="#d4a24c"/><rect x="32" y="24" width="20" height="4" fill="#fff"/><rect x="32" y="33" width="14" height="4" fill="#fff"/></svg></div>
+            <div class="lab">Original photo ID</div><div class="sub">every adult · shown at the Air Force gate</div>
+            <div class="tick" id="tk1"><svg viewBox="0 0 40 40"><path d="M 6 21 L 16 31 L 34 9" fill="none" stroke="#0b1f33" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          </div>
+          <div class="item" id="it2" style="top:160px">
+            <div class="ic"><svg viewBox="0 0 62 62"><rect x="8" y="4" width="26" height="46" rx="5" fill="none" stroke="#fff" stroke-width="4"/><path d="M 38 30 L 54 30 M 48 23 L 55 30 L 48 37" fill="none" stroke="#d4a24c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="36" y="42" width="22" height="16" rx="3" fill="#d4a24c"/></svg></div>
+            <div class="lab">Phone → locker</div><div class="sub">phones and bags stay at the gate</div>
+            <div class="tick" id="tk2"><svg viewBox="0 0 40 40"><path d="M 6 21 L 16 31 L 34 9" fill="none" stroke="#0b1f33" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          </div>
+          <div class="item" id="it3" style="top:320px">
+            <div class="ic"><svg viewBox="0 0 62 62"><rect x="6" y="18" width="50" height="34" rx="6" fill="none" stroke="#fff" stroke-width="4"/><circle cx="31" cy="35" r="9" fill="none" stroke="#fff" stroke-width="4"/><rect x="22" y="10" width="18" height="8" fill="#fff"/><path d="M 8 56 L 54 8" stroke="#e0703a" stroke-width="5" stroke-linecap="round"/></svg></div>
+            <div class="lab">No camera, no photos</div><div class="sub">it is a defence area</div>
+            <div class="tick" id="tk3"><svg viewBox="0 0 40 40"><path d="M 6 21 L 16 31 L 34 9" fill="none" stroke="#0b1f33" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          </div>
+          <div class="item" id="it4" style="top:480px">
+            <div class="ic"><svg viewBox="0 0 62 62"><circle cx="31" cy="31" r="25" fill="none" stroke="#fff" stroke-width="4"/><path d="M 31 15 L 31 31 L 42 38" fill="none" stroke="#d4a24c" stroke-width="5" stroke-linecap="round"/></svg></div>
+            <div class="lab">Reach by early afternoon</div><div class="sub">daytime entry only · check on the day</div>
+            <div class="tick" id="tk4"><svg viewBox="0 0 40 40"><path d="M 6 21 L 16 31 L 34 9" fill="none" stroke="#0b1f33" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          </div>
+        </div>
+        <svg class="route" viewBox="0 0 800 640">
+          <path id="rt" d="M 60 600 C 160 560, 220 480, 300 440 S 420 360, 460 300 L 520 220 L 600 90" fill="none" stroke="#d4a24c" stroke-width="8" stroke-linecap="round" stroke-dasharray="3 18" />
+          <path id="rtr" d="M 60 600 C 160 560, 220 480, 300 440 S 420 360, 460 300 L 520 220 L 600 90" fill="none" stroke="none" />
+          <path id="br" d="M 300 440 C 380 470, 520 500, 700 470" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="6" stroke-linecap="round" stroke-dasharray="3 14" />
+          <circle cx="60" cy="600" r="12" fill="#fff" />
+          <text x="84" y="610" style="font-size:26px">Kasauli bus stand</text>
+          <circle cx="300" cy="440" r="13" fill="#fff" />
+          <text x="40" y="420" style="font-size:26px">Lower Mall · IAF gate</text>
+          <text id="stp" x="500" y="300" style="font-size:24px;fill:#d4a24c">steps up</text>
+          <circle id="tp" cx="600" cy="90" r="18" fill="#e0703a" stroke="#fff" stroke-width="4" />
+          <text x="630" y="72" style="font-size:30px">Temple</text>
+          <text x="630" y="108" style="font-size:22px;fill:rgba(255,255,255,0.75)">~1,950 m</text>
+          <g id="gb"><text x="700" y="520" text-anchor="end" style="font-size:24px;fill:rgba(255,255,255,0.85)">Gilbert Trail · same morning</text></g>
+          <g id="walker"><circle r="15" fill="#fff" stroke="#d4a24c" stroke-width="5" /></g>
+        </svg>
+        <div class="quote" id="qq">Price: Get Quote</div>
+        <div class="note">Schematic, not to scale · entry can be stopped for security reasons — keep a plan B</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kk", "#tt"], { opacity: 0, y: 24, duration: 0.5, stagger: 0.12, ease: "power3.out" }, 0.1);
+      ["#it1", "#it2", "#it3", "#it4"].forEach((s, i) => {
+        tl.from(s, { opacity: 0, x: -40, duration: 0.45, ease: "power3.out" }, 0.6 + i * 1.1);
+        tl.from("#tk" + (i + 1), { scale: 0, transformOrigin: "50% 50%", duration: 0.4, ease: "back.out(2.2)" }, 1.1 + i * 1.1);
+      });
+      const rp = document.getElementById("rt"); const RL = rp.getTotalLength();
+      tl.from("#rt", { opacity: 0, duration: 0.5 }, 5.2);
+      const tr = document.getElementById("rtr"); const TL = tr.getTotalLength();
+      const w = document.getElementById("walker");
+      function put(t) { const a = tr.getPointAtLength(TL * t); w.setAttribute("transform", "translate(" + a.x.toFixed(2) + "," + a.y.toFixed(2) + ")"); }
+      put(0);
+      const st = { t: 0 };
+      tl.fromTo(st, { t: 0 }, { t: 1, duration: 3.6, ease: "sine.inOut", immediateRender: false, onUpdate: () => put(st.t) }, 5.4);
+      tl.from(["#br", "#gb"], { opacity: 0, duration: 0.5 }, 7.0);
+      tl.fromTo("#tp", { scale: 0.4, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 8.9);
+      tl.from("#qq", { opacity: 0, scale: 0.9, duration: 0.5, ease: "back.out(1.6)" }, 9.6);
+      tl.to("#qq", { opacity: 1, duration: 0.01 }, 11.98);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
