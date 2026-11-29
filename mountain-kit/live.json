@@ -572,5 +572,20 @@
   "added": "2026-11-28",
   "peak_id": "shitidhar",
   "commercial": true
+ },
+ "saser-kangri": {
+  "id": 26288,
+  "path": "/mountains-of-india/saser-kangri/",
+  "kind": "peak",
+  "label": "Saser Kangri",
+  "blurb": "7,672 m · the Yellow Snow Mountain of the East Karakoram",
+  "added": "2026-11-29",
+  "peak_id": "saser-kangri-i",
+  "peak_ids": [
+   "saser-kangri-ii-east",
+   "saser-kangri-iii",
+   "saser-kangri-iv"
+  ],
+  "commercial": false
  }
 }
