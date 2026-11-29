@@ -1,0 +1,14 @@
+[
+ {
+  "id": 11411,
+  "find": "var box=document.createElement('div');box.className='szj';",
+  "replace": "var MO={\"January\": [\"/india-tours/india-in-january/\", \"India in January\"], \"March\": [\"/india-tours/india-in-march/\", \"India in March\"], \"December\": [\"/india-tours/india-in-december/\", \"India in December\"], \"February\": [\"/india-tours/india-festivals-calendar/\", \"India festivals calendar 2027\"], \"April\": [\"/india-tours/india-festivals-calendar/\", \"India festivals calendar 2027\"], \"May\": [\"/india-tours/india-festivals-calendar/\", \"India festivals calendar 2027\"], \"June\": [\"/india-tours/india-festivals-calendar/\", \"India festivals calendar 2027\"], \"July\": [\"/india-tours/india-festivals-calendar/\", \"India festivals calendar 2027\"], \"August\": [\"/india-tours/india-festivals-calendar/\", \"India festivals calendar 2027\"], \"September\": [\"/india-tours/india-festivals-calendar/\", \"India festivals calendar 2027\"], \"October\": [\"/india-tours/india-festivals-calendar/\", \"India festivals calendar 2027\"], \"November\": [\"/india-tours/india-festivals-calendar/\", \"India festivals calendar 2027\"]};var box=document.createElement('div');box.className='szj';",
+  "expected_count": 1
+ },
+ {
+  "id": 11411,
+  "find": "l2.appendChild(a2);}box.appendChild(l2);}}f.addEventListener",
+  "replace": "l2.appendChild(a2);}box.appendChild(l2);}var ms=f.querySelector('select[name=m]');var mk=ms?String(ms.value).split(' ')[0]:'';var mg=MO[mk];if(mg){box.appendChild(el('b','t','For your month'));var l3=el('div','szj-l');var a3=el('a','gd','Read: '+mg[1]);a3.href=mg[0];l3.appendChild(a3);box.appendChild(l3);}}f.addEventListener",
+  "expected_count": 1
+ }
+]
