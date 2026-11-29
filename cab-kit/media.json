@@ -1010,5 +1010,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "haridwar-to-rishikesh-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@69ab818d85e767fae8913db45351fe9b5ed9a3c1/cab-kit/media/haridwar-to-rishikesh-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@69ab818d85e767fae8913db45351fe9b5ed9a3c1/cab-kit/media/haridwar-to-rishikesh-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@69ab818d85e767fae8913db45351fe9b5ed9a3c1/cab-kit/media/haridwar-to-rishikesh-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
