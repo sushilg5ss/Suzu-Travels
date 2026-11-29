@@ -223,6 +223,7 @@ VARIANTS = {
   "one-way-taxi-delhi": dict(routes=[("Delhi one-way",None)], kicker="PAY ONE SIDE ONLY · 18 ROUTES"),
   "haridwar-to-kedarnath-taxi": dict(routes=[("Haridwar","Kedarnath")], kicker="SONPRAYAG · KEDARNATH YATRA"),
   "haridwar-to-badrinath-taxi": dict(routes=[("Haridwar","Badrinath")], kicker="JYOTIRMATH · BADRINATH DHAM"),
+  "haridwar-to-rishikesh-taxi": dict(routes=[("Haridwar","Rishikesh")], kicker="HAR KI PAURI · RAM JHULA"),
   "chandigarh-to-amritsar-taxi": dict(routes=[("Chandigarh","Amritsar")], kicker="GOLDEN TEMPLE · WAGAH BORDER"),
   "chandigarh-to-kasauli-taxi": dict(routes=[("Chandigarh","Kasauli")], kicker="CHRIST CHURCH · MONKEY POINT"),
   "pathankot-taxi-service": dict(routes=[("Pathankot taxis",None)], kicker="DALHOUSIE · DHARAMSHALA · KATRA"),
