@@ -115,3 +115,10 @@ Same targets as audits #4–#5 (Srinagar public ≈ ₹10,800 → target ≈ 9,4
 | rajasthan | 5,400 → **6,200** (+14.8 %) | within 5 % of target → stop; re-measure next season |
 
 Effect (2 adults deluxe): Rajasthan Royal 10 Dec ₹54,000 → ₹58,600/adult, 10 May ₹48,200 → ₹51,900; Kashmir (gmpeak) 15 Jan ₹29,900 → ₹31,000, 15 Nov ₹30,100; Shimla–Manali unchanged (₹23,300 rjpeak.sm).
+
+# Rate audit #7 — 29 Nov 2026 (v3.4) — Srinagar final step (no new searches)
+| Class | Before → after | Status |
+|---|---|---|
+| kashmir (Srinagar) | 7,550 → **8,650** (+14.6 %) | within ~8 % of target 9,400 → stop; re-measure with live searches |
+
+Effect (2 adults deluxe): Kashmir (gmpeak) 15 Jan ₹31,000 → ₹32,300/adult, 15 Nov ₹30,100 → ₹31,300; Rajasthan/Shimla–Manali unchanged.
