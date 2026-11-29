@@ -154,7 +154,8 @@ def route_planner(p, r):
 # 28 Nov 2026 (ENHANCEMENTS #33): "from <town> to anywhere" planner on city / airport / vehicle pages - rolled out 4 pages per
 # Experience run (add slugs here; every other page builds byte-identical). kit.js is unchanged: free From/To inputs, chips use the
 # existing data-plan-route handler, unknown places go to Photon, known pairs use the engine km/f, straight-line fallback on no routing.
-CITY_PLAN = ["manali-taxi-service", "shimla-taxi-service", "chandigarh-taxi-service", "dharamshala-taxi-service"]
+CITY_PLAN = ["manali-taxi-service", "shimla-taxi-service", "chandigarh-taxi-service", "dharamshala-taxi-service",
+             "haridwar-taxi-service", "rishikesh-taxi-service", "srinagar-taxi-service", "jammu-taxi-service"]  # +4 on 29 Nov 2026
 CITY_PLAN_CSS = (".szc-pchips{grid-column:1/-1;display:flex;gap:8px;align-items:center;overflow-x:auto;white-space:nowrap;min-height:36px;scrollbar-width:none}"
                  ".szc-pchips b{font-size:13px;color:var(--mid)}"
                  ".szc-pchips button{flex:none;font-family:inherit;font-weight:600;font-size:13px;line-height:1;padding:9px 13px;border:1px solid var(--gold);border-radius:99px;background:#fffaf0;color:var(--em);cursor:pointer}"
