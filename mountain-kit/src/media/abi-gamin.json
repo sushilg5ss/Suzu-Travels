@@ -1,0 +1,37 @@
+{
+ "hero": {
+  "kicker": "ABI GAMIN · KAMET GROUP",
+  "scenes": [
+   {"img": "px-28409954.jpg", "kind": "land", "h": 1399, "t": [0, 4.0], "from": {"scale": 1.04, "x": 40, "y": -190}, "to": {"scale": 1.1, "x": -30, "y": -180}},
+   {"img": "px-15148510.jpg", "kind": "land", "h": 1408, "t": [3.4, 7.6], "from": {"scale": 1.02, "x": 30}, "to": {"scale": 1.1, "x": -40}},
+   {"img": "px-38468349.jpg", "kind": "land", "h": 1406, "t": [7.0, 10.8], "from": {"scale": 1.04, "x": 40}, "to": {"scale": 1.1, "x": -20}, "mirror": true},
+   {"img": "px-37358046.jpg", "kind": "tilt", "h": 2880, "t": [10.2, 14.0], "from": {"y": 900, "scale": 1.2, "x": -170}, "to": {"y": 1300, "scale": 1.22, "x": -180}}
+  ],
+  "steps": [
+   [5365, "BASE CAMP · 1950"],
+   [6400, "CAMP 3 · 1950"],
+   [7165, "CAMP 5 · 1950"],
+   [7355, "ABI GAMIN"]
+  ]
+ },
+ "profile": {
+  "title": "Abi Gamin, camp by camp (1950)",
+  "sub": "1950 first-ascent line · Himalayan Journal 17",
+  "camps": [
+   {"name": "Base camp", "m": 5365, "day": "Approx."},
+   {"name": "Camp 1", "m": 5580, "day": "Approx."},
+   {"name": "Camp 2", "m": 5800, "day": "Approx."},
+   {"name": "Camp 3", "m": 6400, "day": "Approx."},
+   {"name": "Camp 4", "m": 6705, "day": "Approx."},
+   {"name": "Camp 5", "m": 7165, "day": "Last camp · approx."},
+   {"name": "Summit", "m": 7355, "day": "22 Aug 1950"}
+  ]
+ },
+ "ladder": {
+  "kicker": "THE KAMET GROUP",
+  "title": "Abi Gamin and its neighbours, at true height",
+  "peaks": ["mukut-parbat", "abi-gamin", "kamet"],
+  "subs": {"mukut-parbat": "First climbed 1951", "abi-gamin": "First climbed 1950", "kamet": "First climbed 1931"},
+  "end": "Meade's Col links Abi Gamin and Kamet"
+ }
+}
