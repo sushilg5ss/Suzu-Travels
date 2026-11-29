@@ -1,0 +1,16 @@
+{
+ "id": "2026-11-29-planner",
+ "agent": "Trip Planner",
+ "summary": "v3.4 rate audit #7: kashmir 7,550 -> 8,650",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "0c97360b7adb8f6261ddd21a5fa53de55814b50dd27196d520da38a0d05da650",
+   "base_sha256": "585b84f98ec0ffb3bd678886067f4efcdb5556948eb75b0543cee1bd8d4e786f",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 412976
+  }
+ ]
+}
