@@ -10,5 +10,30 @@
    "Found again in the 1930s",
    "Open only from May to October"
   ]
+ },
+ "story": {
+  "title": "The story of Hemkund Sahib",
+  "beats": [
+   {
+    "arch": "lake",
+    "sky": "dawn",
+    "line": "Seven snow peaks ring a glacial lake"
+   },
+   {
+    "arch": "lake",
+    "sky": "night",
+    "line": "Guru Gobind Singh ji recalls tapasya at Hemkunt"
+   },
+   {
+    "arch": "gurudwara",
+    "sky": "snow",
+    "line": "Identified in the 1930s; first gurdwara, 1936"
+   },
+   {
+    "arch": "lake",
+    "sky": "dusk",
+    "line": "Lakshman's Lokpal shrine shares the same shore"
+   }
+  ]
  }
 }
