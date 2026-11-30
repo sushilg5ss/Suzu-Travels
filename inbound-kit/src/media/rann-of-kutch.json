@@ -1,0 +1,25 @@
+{
+ "_note": "Media for /india-tours/rann-of-kutch/ (guide). Made by the Page Builder (day) 30 Nov 2026 per page-builder.md Step 1.3 (row was researched, no media). Hero: 3 NEW Pexels Kutch photos (decorated camel on the White Rann = poster; two Milky Way night shots over the Rann) + library SUV px-35441447 (captioned without a place). Route: fact-pack Media notes coords (approximate, map only), labels only, no km. No cost ladder (price on request).",
+ "hero": {
+  "kicker": "GUJARAT · WHITE DESERT",
+  "scenes": [
+   {"img": "px-29230111.jpg", "kind": "land", "from": {"scale": 1.04, "x": 30, "y": 0}, "to": {"scale": 1.12, "x": -30, "y": 10}},
+   {"img": "px-23808903.jpg", "kind": "land", "from": {"scale": 1.12, "x": -20, "y": 0}, "to": {"scale": 1.04, "x": 20, "y": 0}},
+   {"img": "px-23808907.jpg", "kind": "tilt", "from": {"y": 1750}, "to": {"y": 1250}},
+   {"img": "px-35441447.jpg", "kind": "land", "from": {"scale": 1.04, "x": 20, "y": 0}, "to": {"scale": 1.12, "x": -20, "y": 10}}
+  ],
+  "steps": ["WHITE SALT DESERT", "RANN UTSAV NOV–MAR", "STARS OVER KUTCH", "PERMIT? WE ARRANGE"]
+ },
+ "route": {
+  "title": "AHMEDABAD → BHUJ → WHITE RANN · 3 NIGHTS",
+  "sub": "A Kutch add-on by flight and private car",
+  "bounds": "auto",
+  "dur": 11,
+  "stops": [
+   {"name": "Ahmedabad", "sub": "arrive", "day": "Arrive", "lat": 23.0225, "lon": 72.5714},
+   {"name": "Bhuj", "sub": "Aina Mahal · crafts", "day": "Day 1", "lat": 23.2420, "lon": 69.6669},
+   {"name": "White Rann", "sub": "sunset · moonrise", "day": "Day 2", "lat": 23.8270, "lon": 69.6620},
+   {"name": "Kala Dungar", "sub": "sunrise view", "day": "Day 3", "lat": 23.9010, "lon": 69.8330}
+  ]
+ }
+}
