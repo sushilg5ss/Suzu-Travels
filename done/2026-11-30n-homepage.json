@@ -1,0 +1,16 @@
+{
+ "id": "2026-11-30n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "Popular tour packages & trip costs block (#nz-pop, 25 money-keyword links with page prices) + marquee region role",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "01938876140e5f534ea4cd2f614cb82bf560c142d47b4fac5c9281ea00eba4cb",
+   "base_sha256": "05455be396f2ee9660e9d07a39e44323c6b1f385de697f128463dc21208b6f12",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-11-30T17:51:16Z",
+ "status": "deployed"
+}
