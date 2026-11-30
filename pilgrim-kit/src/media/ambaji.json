@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "devi",
+  "sky": "night",
+  "deva": "अम्बाजी",
+  "kicker": "Shakti Peeth · Banaskantha, Gujarat",
+  "beats": [
+   "Sati's heart falls on Arasur hills",
+   "Amba worshipped as a sacred yantra",
+   "Priests serve with eyes covered",
+   "Walkers sing their way at Poonam"
+  ]
+ },
+ "story": {
+  "title": "The legend of Ambaji",
+  "beats": [
+   {"arch": "pillar", "sky": "night", "line": "A grieving Shiva wanders with Sati"},
+   {"arch": "hills", "sky": "dusk", "line": "Tradition says her heart fell on Gabbar hill"},
+   {"arch": "devi", "sky": "night", "line": "A sacred yantra, served with eyes covered"},
+   {"arch": "devi", "sky": "saffron", "line": "Lakhs walk singing to Bhadarvi Poonam"}
+  ]
+ }
+}

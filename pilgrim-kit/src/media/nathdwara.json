@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "hills",
+  "sky": "saffron",
+  "deva": "श्रीनाथजी",
+  "kicker": "Shrinathji · Nathdwara, Rajasthan",
+  "beats": [
+   "Shrinathji emerges from Govardhan hill",
+   "Carried from Braj towards Mewar",
+   "Chariot wheels sink — he stays",
+   "Eight jhankis, a child's day"
+  ]
+ },
+ "story": {
+  "title": "The legend of Shrinathji",
+  "beats": [
+   {"arch": "hills", "sky": "dawn", "line": "Devotees believe he emerged from Govardhan hill"},
+   {"arch": "ghats", "sky": "night", "line": "Priests carry the sacred image away from Braj"},
+   {"arch": "hills", "sky": "dusk", "line": "The chariot's wheels sink — the Lord stays"},
+   {"arch": "devi", "sky": "saffron", "line": "Seven flags fly over his haveli today"}
+  ]
+ }
+}
