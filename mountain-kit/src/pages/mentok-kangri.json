@@ -1,0 +1,330 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/mentok-kangri/",
+ "peak_id": "mentok-kangri",
+ "title": "Mentok Kangri (6,250 m), Tso Moriri: Climbing Guide",
+ "seo_title": "Mentok Kangri (6,250 m), Tso Moriri: Climbing Guide",
+ "seo_desc": "Mentok Kangri above Tso Moriri, Ladakh: which summit is which, the Korzok route camp by camp, difficulty, best months, permits and 2026 ascents.",
+ "focus": "mentok kangri",
+ "commercial": false,
+ "label": "Mentok Kangri",
+ "blurb": "6,250 m · the six-thousander above Tso Moriri",
+ "verified": "30 Nov 2026",
+ "kicker": "Ladakh · Rupshu, above Tso Moriri · 6,250 m",
+ "tag": "The six-thousander above Tso Moriri.",
+ "sub": "Mentok Kangri is a group of summits on the west shore of Tso Moriri, the high lake of the Rupshu plateau in eastern Ladakh. Its highest top, Mentok I, is about 6,250 m. Here is which Mentok is which, the route from Korzok village camp by camp, how hard it really is in a snowy year and a dry one, the best months, the permits for foreign and Indian climbers, and who has climbed it.",
+ "chips": [
+  [
+   "6,250 m",
+   "Mentok I (20,505 ft)"
+  ],
+  [
+   "3 summits",
+   "names and heights vary"
+  ],
+  [
+   "Korzok",
+   "road-head, about 4,527 m"
+  ],
+  [
+   "Jun–Sep",
+   "climbing season"
+  ],
+  [
+   "2026",
+   "climbed in July and August"
+  ]
+ ],
+ "hero_alt": "Scree slopes, a high camp, a steep ridge and a mountain range (generic stock footage, not Mentok Kangri itself) with an altitude read-out rising from Leh at 3,500 m past Korzok at 4,527 m and base camp at 5,300 m to the 6,250 m summit of Mentok I",
+ "profile_alt": "Animated altitude profile of the Mentok Kangri climb: Leh 3,500 m for acclimatisation, Korzok road-head 4,527 m, base camp 5,300 m, an optional high camp at 5,450 m and the 6,250 m summit of Mentok I",
+ "q": "How high is Mentok Kangri, and where is it?",
+ "answer": "<b>Mentok Kangri</b> is a cluster of summits above the west shore of Tso Moriri in the Rupshu area of eastern <a href=\"/mountains-of-india/ladakh/\">Ladakh</a>. The highest, <b>Mentok I</b>, is about 6,250 m (20,505 ft), though sources give 6,250–6,270 m; Mentok II is about 6,210 m. Climbs start from Korzok village and usually take 8–12 days from Leh. See where it ranks in our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of the highest peaks in India</a>.",
+ "facts": [
+  [
+   "Height",
+   "Mentok I about 6,250 m / 20,505 ft (sources 6,250–6,270 m)"
+  ],
+  [
+   "Other summits",
+   "Mentok II about 6,210 m · a lower summit about 6,151 m (GPS)"
+  ],
+  [
+   "Location",
+   "West shore of Tso Moriri, Rupshu plateau, eastern Ladakh"
+  ],
+  [
+   "Name",
+   "'Mentok' means 'where flowers grow'"
+  ],
+  [
+   "Road-head",
+   "Korzok, about 4,527 m / 14,852 ft"
+  ],
+  [
+   "Base camp",
+   "About 5,300–5,400 m"
+  ],
+  [
+   "Grade",
+   "Trekking peak in dry conditions; crampons and rope in a snowy year"
+  ],
+  [
+   "Best months",
+   "June to September"
+  ],
+  [
+   "Status 2026",
+   "Climbed in July and August 2026; no closure order found"
+  ]
+ ],
+ "intro": [
+  "<b>Status, checked November 2026: climbed this year, no closure order found.</b> An all-women team from Pune climbed Mentok II in July 2026, and an Indian Army Corps of Signals team of 20 reached the top of Mt Mentok Kangri on 24 August 2026. Suzu does not sell Ladakh climbs; if you want a guided six-thousander, see the Himachal options in the <a href=\"#difficulty\">difficulty section</a>.",
+  "<b>Why climbers look at Mentok now.</b> Since 2020, <a href=\"/mountains-of-india/stok-kangri/\">Stok Kangri</a>, once Ladakh's most popular 6,000 m summit, has been closed. Mentok Kangri and <a href=\"/mountains-of-india/kang-yatse/\">Kang Yatse</a> are among the Ladakh peaks people climb instead. The <a href=\"#which-mentok\">summits table</a> below sorts out which Mentok is which, because maps and trip reports disagree."
+ ],
+ "route_h2": "The route from Korzok, camp by camp",
+ "route_text": [
+  "<b>From Leh to the lake.</b> Tso Moriri lies about 221 km south-east of Leh by road. The lake sits at about 4,500 m (14,800 ft); sources give 4,522 m and 4,595 m. Korzok, on its north-west shore, is the lake's only permanent settlement, with a monastery about 500 years old. Climbers drive here after a few days in Leh and spend time acclimatising before going higher.",
+  "<b>To base camp and the top.</b> From Korzok the path climbs to a base camp on a moraine ridge at about 5,300–5,400 m. Water is scarce there late in the season, and one 2016 party melted glacier ice. Some teams add a high camp at about 5,450 m; many climb from base camp with an alpine start at 2 or 3 a.m. A 2015 team left at 02:00 and stood on top at 08:30. Coming down to Korzok can take about six hours from the summit.",
+  "Longer approaches cross passes from Rumtse, Tso Kar or Lato and reach the same base area. The camp heights below are approximate and differ between reports."
+ ],
+ "route": [
+  {
+   "name": "Leh",
+   "m": 3500,
+   "note": "Two or three days of acclimatisation before driving south"
+  },
+  {
+   "name": "Korzok",
+   "m": 4527,
+   "note": "Road-head on the west shore of Tso Moriri; acclimatise here"
+  },
+  {
+   "name": "Base camp",
+   "m": 5300,
+   "note": "Moraine ridge; given as 5,300–5,400 m; water scarce late in the season"
+  },
+  {
+   "name": "High camp (optional)",
+   "m": 5450,
+   "note": "Used by some teams; many go from base camp"
+  },
+  {
+   "name": "Mentok I",
+   "m": 6250,
+   "note": "Summit; sources give 6,250–6,270 m"
+  }
+ ],
+ "itinerary_h2": "A typical Mentok Kangri plan from Leh",
+ "itinerary": [
+  [
+   "Days 1–3",
+   "Leh",
+   "Rest and short walks at about 3,500 m while your body adjusts. Foreign climbers finish their protected-area permit here."
+  ],
+  [
+   "Day 3",
+   "Drive to Korzok",
+   "About 221 km to Tso Moriri. Korzok is at about 4,527 m, so the drive is a big jump in height."
+  ],
+  [
+   "Day 4",
+   "Acclimatise at Korzok",
+   "A walk above the village and the lake, then back down to sleep."
+  ],
+  [
+   "Day 5",
+   "Up to base camp",
+   "Climb to the moraine camp at about 5,300 m."
+  ],
+  [
+   "Day 6",
+   "Rest and training",
+   "Acclimatisation, gear checks and a short rope and crampon session if there is snow."
+  ],
+  [
+   "Day 7",
+   "Summit day",
+   "Alpine start around 2–3 a.m., summit of Mentok I, and down to base camp or Korzok."
+  ],
+  [
+   "Day 8",
+   "Back to Leh",
+   "Drive back north. Plans run 8 to 12 days in all, longer if you trek in from Rumtse or Tso Kar."
+  ]
+ ],
+ "difficulty_h2": "How hard is it to climb Mentok Kangri?",
+ "difficulty": [
+  "Our dataset grades Mentok Kangri a <b>trekking peak</b>, but how hard it feels depends on the snow. In a dry October, a 2016 climber went up loose moraine and a steep, loose granite ridge in trekking boots with a pole, avoiding an ice wall beside the top section; he still used a rope and harness on the way down. In a snowy August, a 2015 team climbed a gully on crampons and rope in deep, rotten snow, finishing on steep rock, and avoided the normal route because its slopes were avalanche-prone. The Indian Navy team of 2018 reported an 11-hour summit day that included a 350 m wall at about 70°.",
+  "So bring crampons and know how to use them, even if you end up not needing them. The real test is altitude: you sleep above 5,000 m and climb to over 6,200 m. Read our <a href=\"/mountains-of-india/altitude-sickness/\">altitude sickness guide</a> before you go.",
+  "If you want a guided first six-thousander, Suzu arranges climbs in Himachal: <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m) above Manali is a good first snow summit, and <a href=\"/mountains-of-india/yunam-peak/\">Yunam Peak</a> (6,111 m) near Baralacha La is a high, non-technical next step. Compare more options in our <a href=\"/mountains-of-india/trekking-peaks/\">trekking peaks guide</a>."
+ ],
+ "skills": [
+  [
+   "Experience",
+   "A previous trek or summit above 5,000 m helps a lot."
+  ],
+  [
+   "Technique",
+   "Walking in crampons, moving on a fixed rope and basic rope work for the descent."
+  ],
+  [
+   "Fitness",
+   "A long summit day of 6 to 11 hours above 5,300 m, then the walk down."
+  ],
+  [
+   "Acclimatisation",
+   "Several nights at 3,500 m and 4,500 m before base camp."
+  ],
+  [
+   "Self-reliance",
+   "Korzok is remote; carry your own first-aid kit and know the signs of altitude sickness."
+  ]
+ ],
+ "months": {
+  "Jan": "no",
+  "Feb": "no",
+  "Mar": "no",
+  "Apr": "no",
+  "May": "no",
+  "Jun": "good",
+  "Jul": "good",
+  "Aug": "good",
+  "Sep": "good",
+  "Oct": "maybe",
+  "Nov": "no",
+  "Dec": "no"
+ },
+ "season_h2": "Best time to climb Mentok Kangri",
+ "season_text": [
+  "<b>June to September.</b> Dated ascents run from 10 June (Indian Navy, 2018) through July (2026) and August (2015, 2026) to 3 October (2016). Early in the season there is more snow, so expect crampons, a rope and possible avalanche risk in the gullies. Late in the season the mountain is dry, loose rock, and water at base camp gets scarce. Early October can still work in a good year.",
+  "Our <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a> guide compares the seasons region by region."
+ ],
+ "permits_h2": "Permits for Mentok Kangri (as of November 2026)",
+ "permits": [
+  "<b>Foreign climbers.</b> Tso Moriri is a protected area, so foreigners need a Protected Area Permit. It needs at least two foreigners, is valid for up to 15 days and is issued through the Deputy Commissioner's office in Leh. Foreign teams also apply to the Indian Mountaineering Foundation (IMF) for the peak. For peaks up to 6,500 m the IMF base fee is <b>US$500 for a team of two</b>, plus US$500 for liaison-officer equipment, and per-member charges apply (IMF peak-fee page, as of 1 Oct 2026). Check the IMF peak list for Mentok Kangri's current category. More in our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a> and <a href=\"/mountains-of-india/mountaineering-in-india/\">mountaineering in India for foreign climbers</a>.",
+  "<b>Indian climbers.</b> Since an order of 6 August 2021, Indian nationals no longer need an Inner Line Permit for Tso Moriri and the other notified protected areas of Ladakh. Local environment or wildlife fees may still apply; confirm them in Leh. Indian teams follow the IMF clearance rules in our fees guide.",
+  "<b>Visas.</b> A tourist visa covers open areas; the X (mountaineering) visa is for restricted areas. Always confirm with the Indian mission before you travel."
+ ],
+ "gear_h2": "What to pack",
+ "gear": [
+  "Mountaineering boots that take crampons (trekking boots only work in a dry year)",
+  "Crampons and an ice axe",
+  "Climbing harness, helmet, carabiners and a descender for the rope on the way down",
+  "Down jacket and a sleeping bag for −15 °C or colder",
+  "Windproof and waterproof shell jacket and trousers",
+  "Warm gloves plus liner gloves",
+  "Glacier sunglasses (UV400) and high-factor sunscreen",
+  "Headlamp with spare batteries for the 2 a.m. start",
+  "Water bottles, purification and a personal first-aid kit"
+ ],
+ "history_h2": "Climbing history of Mentok Kangri",
+ "history": [
+  "<b>The explorer.</b> Ramesh Bhattacharjee explored the Rupshu peaks around Tso Moriri and wrote about them in the Himalayan Journal in 1984 and 1993. Harish Kapadia credits him with the first ascent of Mentok II. The first ascent of Mentok I, the highest summit, is not recorded in the sources we checked.",
+  "<b>1994–1995, the area opens.</b> Restrictions on the Tso Moriri area were lifted for tourists in 1994. In 1995 Kapadia's Indian team made the first ascent of Lungser Kangri (6,666 m), the highest peak of southern Ladakh, and the second recorded ascent of its neighbour Chamser Kangri (6,622 m), on the far side of the lake.",
+  "<b>2015–2018, recorded ascents.</b> A British team reached the top of Mentok I through a snow gully on 3 August 2015. On 3 October 2016 a SummitPost climber took a GPS reading of 6,151 m on a lower summit about 1.5 km north of Mentok I. On 10 June 2018 an Indian Navy team of 11 from the Eastern Naval Command, including two women officers, climbed Mt Mentok Kangri (6,250 m).",
+  "<b>2026.</b> In July a Giripremi all-women team from Pune, led by Sonia Bhavsar, climbed Mentok Kangri II (6,210 m). On 24 August an Indian Army Corps of Signals team of 20 climbed Mt Mentok Kangri (6,250 m)."
+ ],
+ "extra_sections": [
+  {
+   "id": "which-mentok",
+   "label": "Which Mentok?",
+   "kicker": "The summits",
+   "h2": "Which Mentok Kangri is which",
+   "html": "<p>Mentok Kangri is not one summit but a small group, and maps, operators and trip reports number them differently. Our <a href=\"/mountains-of-india/highest-peaks-in-india/\">dataset of India's peaks</a> uses about 6,250 m for the highest summit, the figure in Indian Navy and Indian Army reports.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:600px\"><thead><tr><th>Summit</th><th>Height given</th><th>Notes</th></tr></thead><tbody><tr><td><b>Mentok I</b></td><td class=\"n\">about 6,250 m / 20,505 ft</td><td>The highest point of the range; also given as 6,261 m and 6,270 m. Navy (2018) and Army (2026) reports use 6,250 m.</td></tr><tr><td><b>Mentok II</b></td><td class=\"n\">about 6,210 m / 20,374 ft</td><td>Climbed by the Giripremi all-women team in July 2026. Kapadia credits its first ascent to Ramesh Bhattacharjee.</td></tr><tr><td><b>A lower summit</b></td><td class=\"n\">6,151 m / 20,180 ft (GPS)</td><td>About 1.5 km north of Mentok I and about 100 m lower; called 'Mentok 2' by one climber and 'Mentok 3' by his guide (2016).</td></tr></tbody></table></div><p>One British team report from 2015 even labels its summit 'Mentok I (6,151 m)'. When you compare trips, ask which summit is the goal and by which route.</p>"
+  },
+  {
+   "id": "stok",
+   "label": "Stok closed",
+   "kicker": "Ladakh in 2026",
+   "h2": "Stok Kangri is closed: what people climb instead",
+   "html": "<div class=\"szm-call\"><p><b>Stok Kangri (6,153 m) has been closed since 2020</b>, and we found no official reopening as of November 2026. Do not book a trip that promises it.</p></div><p>In Ladakh, climbers now look at <a href=\"/mountains-of-india/kang-yatse/\">Kang Yatse</a> above the Markha valley and at Mentok Kangri above Tso Moriri. Across the lake rise Lungser Kangri (6,666 m) and Chamser Kangri (6,622 m), but climbers reported them closed or without permits in 2014, 2015 and 2016, and we have not been able to verify their status for 2026.</p><p>If you would rather climb with a guided team, Himachal has strong first six-thousanders: see our <a href=\"/mountains-of-india/first-6000m-peak/\">guide to your first 6,000 m peak</a>.</p>"
+  }
+ ],
+ "ladder_label": "At true height",
+ "ladder_kicker": "Ladakh & Himachal",
+ "ladder_h2": "Mentok Kangri and nearby six-thousanders at true height",
+ "ladder_alt": "Animated chart of five summits at their true heights: Friendship Peak 5,289 m and Yunam Peak 6,111 m in Himachal, Stok Kangri 6,153 m (closed since 2020), Mentok Kangri 6,250 m above Tso Moriri and Lungser Kangri 6,666 m",
+ "ladder_text": [
+  "At about 6,250 m, Mentok I stands roughly 100 m above Stok Kangri (6,153 m) and about 140 m above Himachal's Yunam Peak (6,111 m). Lungser Kangri (6,666 m), across Tso Moriri, is the highest peak of southern Ladakh.",
+  "For the full picture of the region's summits, see our <a href=\"/mountains-of-india/ladakh/\">peaks of Ladakh</a> page and the <a href=\"/mountains-of-india/\">mountains of India</a> hub."
+ ],
+ "quote_h2": "Want a six-thousander with a guide? Start in Himachal",
+ "quote_text": "Suzu arranges climbs in Himachal only, so we do not sell Mentok Kangri. The closest Himachal match is Yunam Peak (6,111 m) near Baralacha La, and Friendship Peak (5,289 m) above Manali is a good first snow summit before it. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Mentok Kangri: questions people ask",
+ "faqs": [
+  [
+   "How high is Mentok Kangri?",
+   "The highest summit, Mentok I, is about 6,250 m (20,505 ft). Sources give 6,250–6,270 m, and Mentok II is about 6,210 m (20,374 ft)."
+  ],
+  [
+   "Which Mentok summit is the highest?",
+   "Mentok I. Names and heights differ between maps and operators, and one lower summit about 1.5 km to the north was measured at 6,151 m by GPS."
+  ],
+  [
+   "Where does the Mentok Kangri climb start?",
+   "At Korzok, the only permanent village on Tso Moriri, at about 4,527 m on the lake's north-west shore, about 221 km from Leh. Base camp is at about 5,300–5,400 m."
+  ],
+  [
+   "How difficult is Mentok Kangri?",
+   "In dry conditions it is a non-technical climb over moraine and loose rock. In a snowy year parties have needed crampons and a rope, and some reports describe a steep ice or rock section near the top."
+  ],
+  [
+   "How many days does it take?",
+   "Plans usually run 8 to 12 days from Leh, including acclimatisation, and longer if you trek in from Rumtse or Tso Kar."
+  ],
+  [
+   "When is the best time to climb Mentok Kangri?",
+   "June to September. Early season is snowier; late season is dry, with scarce water at base camp. Early October can work in a good year."
+  ],
+  [
+   "Do foreigners need a permit for Mentok Kangri?",
+   "Yes. A Protected Area Permit for Tso Moriri (at least two people, valid up to 15 days) plus IMF permission for the peak. Confirm visa rules with the Indian mission."
+  ],
+  [
+   "Is Mentok Kangri an alternative to Stok Kangri?",
+   "Stok Kangri has been closed since 2020. Mentok Kangri is one of the Ladakh peaks people climb instead, and it was climbed in July and August 2026."
+  ]
+ ],
+ "sources": [
+  [
+   "SummitPost — Mentok Kangri",
+   "https://www.summitpost.org/mentok-kangri-2/993166"
+  ],
+  [
+   "Himalayan Journal 52 — Nangpas are flying, Changpas are smiling",
+   "https://www.himalayanclub.org/hj/52/12/nangpas-are-flying-changpas-are-smiling/"
+  ],
+  [
+   "Harish Kapadia — Rupshu and the Tso Moriri peaks",
+   "https://www.harishkapadia.com/?p=8051"
+  ],
+  [
+   "Wikipedia — Tso Moriri",
+   "https://en.wikipedia.org/wiki/Tso_Moriri"
+  ],
+  [
+   "Ramsar Sites Information Service — Tso Moriri (site 1213)",
+   "https://rsis.ramsar.org/fr/ris/1213"
+  ],
+  [
+   "Wikipedia — List of mountain peaks of Ladakh",
+   "https://en.wikipedia.org/wiki/List_of_mountain_peaks_of_Ladakh"
+  ],
+  [
+   "Indian Navy — Eastern Naval Command expedition to Mt Mentok Kangri (2018)",
+   "https://indiannavy.nic.in/node/19170"
+  ],
+  [
+   "SSBCrack — Indian Army Corps of Signals climbs Mt Mentok Kangri (Aug 2026)",
+   "https://shop.ssbcrack.com/blogs/blog/indian-army-corps-of-signals-climbs-6-250m-mt-mentok-kangri-in-ladakh-eyes-final-peak"
+  ],
+  [
+   "Punekar News — All-women team completes Mount Mentok Kangri II (Jul 2026)",
+   "https://www.punekarnews.in/from-pune-to-the-himalayas-all-women-team-completes-mount-mentok-kangri-ii-at-6210-metres/"
+  ],
+  [
+   "Deccan Herald — Indian citizens no longer need Inner Line Permit in Ladakh (Aug 2021)",
+   "https://www.deccanherald.com/amp/story/india/indian-citizens-no-longer-need-inner-line-permit-to-visit-protected-areas-in-ladakh-1017167.html"
+  ]
+ ]
+}
