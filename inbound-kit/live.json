@@ -529,5 +529,14 @@
   "blurb": "The golden desert fort people still live in",
   "added": "2026-11-25",
   "focus": "jaisalmer"
+ },
+ "rann-of-kutch": {
+  "id": 26453,
+  "path": "/india-tours/rann-of-kutch/",
+  "kind": "guide",
+  "label": "Rann of Kutch",
+  "blurb": "Gujarat's white salt desert and Rann Utsav",
+  "added": "2026-11-30",
+  "focus": "rann of kutch"
  }
 }
