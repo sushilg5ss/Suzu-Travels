@@ -1019,5 +1019,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "kalka-taxi-service": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@7baac04288deaf5a19b27b3c6da48304971174a5/cab-kit/media/kalka-taxi-service/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@7baac04288deaf5a19b27b3c6da48304971174a5/cab-kit/media/kalka-taxi-service/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@7baac04288deaf5a19b27b3c6da48304971174a5/cab-kit/media/kalka-taxi-service/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
