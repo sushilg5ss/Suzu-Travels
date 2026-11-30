@@ -228,6 +228,7 @@ VARIANTS = {
   "chandigarh-to-kasauli-taxi": dict(routes=[("Chandigarh","Kasauli")], kicker="CHRIST CHURCH · MONKEY POINT"),
   "pathankot-taxi-service": dict(routes=[("Pathankot taxis",None)], kicker="DALHOUSIE · DHARAMSHALA · KATRA"),
   "dalhousie-taxi-service": dict(routes=[("Dalhousie taxis",None)], kicker="KHAJJIAR · KALATOP · CHAMBA"),
+  "kalka-taxi-service": dict(routes=[("Kalka taxis",None)], kicker="KALKA STATION · KASAULI · SHIMLA"),
   "chandigarh-to-delhi-taxi": dict(routes=[("Chandigarh","Delhi")], kicker="TRICITY TO DELHI NCR · IGI AIRPORT"),
   "delhi-to-jim-corbett-taxi": dict(routes=[("Delhi","Jim Corbett")], kicker="RAMNAGAR · TIGER SAFARI GATES"),
   "tempo-traveller-hire-delhi": dict(routes=[("Tempo Traveller",None)], kicker="12–17 SEATS · DELHI NCR", vehicle="tempo"),
