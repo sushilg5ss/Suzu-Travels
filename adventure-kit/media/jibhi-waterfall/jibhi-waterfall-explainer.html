@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 40%, #163a5c 0%, #0b1f33 70%); }
+      .kicker { position: absolute; left: 90px; top: 64px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; white-space: nowrap; }
+      .title { position: absolute; left: 90px; top: 108px; color: #fff; font-weight: 800; font-size: 70px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 60px; top: 220px; width: 1140px; height: 560px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .side { position: absolute; left: 1290px; top: 240px; width: 580px; height: 560px; }
+      .stat { position: absolute; left: 0; width: 580px; color: #fff; font-weight: 800; font-size: 46px; white-space: nowrap; }
+      .stat small { display: block; color: #d4a24c; font-size: 24px; letter-spacing: 0.14em; margin-bottom: 6px; }
+      .strip { position: absolute; left: 90px; top: 820px; width: 1100px; height: 180px; }
+      .strip .lab { position: absolute; left: 0; top: 0; color: #d4a24c; font-weight: 800; font-size: 24px; letter-spacing: 0.14em; white-space: nowrap; }
+      .bars { position: absolute; left: 0; top: 40px; width: 1100px; height: 100px; }
+      .b { position: absolute; bottom: 0; width: 78px; border-radius: 8px 8px 0 0; transform-origin: 50% 100%; }
+      .m { position: absolute; top: 146px; width: 78px; text-align: center; color: rgba(255,255,255,0.8); font-weight: 800; font-size: 20px; }
+      .note { position: absolute; left: 1290px; top: 1010px; color: rgba(255,255,255,0.6); font-weight: 500; font-size: 22px; white-space: nowrap; }
+      .quote { position: absolute; left: 1290px; top: 880px; height: 76px; padding: 0 34px; line-height: 76px; background: #d4a24c; color: #0b1f33; font-weight: 800; font-size: 36px; border-radius: 38px; white-space: nowrap; }
+      .key { position: absolute; top: 0; height: 24px; font-weight: 800; font-size: 20px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kicker" id="kk">HOW THE WALK WORKS · BANJAR VALLEY</div>
+        <div class="title" id="tt">Jibhi Waterfall in one picture</div>
+        <svg class="map" viewBox="0 0 1140 560">
+          <path id="roadp" d="M 40 470 C 160 430, 220 380, 320 360 S 470 300, 560 250" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="16" stroke-linecap="round" />
+          <circle cx="40" cy="470" r="14" fill="#fff" />
+          <text x="20" y="530" style="font-size:28px">Aut (NH-305)</text>
+          <text id="kmroad" x="20" y="330" style="font-size:28px;fill:#d4a24c">~30 km · 1–1.5 h by cab</text>
+          <circle cx="320" cy="360" r="12" fill="#fff" />
+          <text x="300" y="414" style="font-size:26px">Banjar</text>
+          <circle cx="560" cy="250" r="16" fill="#d4a24c" />
+          <text x="470" y="300" style="font-size:28px">Jibhi village</text>
+          <path id="trail" d="M 560 250 C 620 220, 660 180, 720 170 S 800 150, 850 120" fill="none" stroke="#d4a24c" stroke-width="9" stroke-dasharray="3 18" stroke-linecap="round" />
+          <path id="trailr" d="M 560 250 C 620 220, 660 180, 720 170 S 800 150, 850 120" fill="none" stroke="none" />
+          <rect x="640" y="190" width="40" height="10" rx="3" fill="#8a5a2b" stroke="#fff" stroke-width="2" />
+          <rect x="760" y="150" width="40" height="10" rx="3" fill="#8a5a2b" stroke="#fff" stroke-width="2" />
+          <text id="trl" x="560" y="66" style="font-size:28px;fill:#d4a24c">≈1 km · 10–15 min walk</text>
+          <g id="walker"><circle r="15" fill="#fff" stroke="#d4a24c" stroke-width="5" /></g>
+          <circle id="fallpin" cx="850" cy="120" r="18" fill="#2f8fb8" stroke="#fff" stroke-width="4" />
+          <text x="880" y="130" style="font-size:30px">the waterfall</text>
+          <g id="br1">
+            <path d="M 560 250 C 640 290, 720 320, 820 330" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round" />
+            <circle cx="820" cy="330" r="12" fill="#2f8fb8" stroke="#fff" stroke-width="3" />
+            <text x="844" y="326" style="font-size:26px">Mini Thailand</text>
+            <text x="844" y="358" style="font-size:22px;fill:rgba(255,255,255,0.85)">~5 min drive + ~15 min walk</text>
+          </g>
+          <g id="br2">
+            <path d="M 320 360 C 420 420, 560 450, 700 460" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round" />
+            <circle cx="700" cy="460" r="12" fill="#2f8fb8" stroke="#fff" stroke-width="3" />
+            <text x="724" y="456" style="font-size:26px">Chhoie falls</text>
+            <text x="724" y="488" style="font-size:22px;fill:rgba(255,255,255,0.85)">from Nagini · ~30–60 min one way</text>
+          </g>
+        </svg>
+        <div class="side">
+          <div class="stat" id="st1" style="top:0"><small>ALTITUDE</small>~1,600–1,700 m</div>
+          <div class="stat" id="st2" style="top:140px"><small>LEVEL</small>Easy · kids OK</div>
+          <div class="stat" id="st3" style="top:280px"><small>WATER</small>Feet-dip only</div>
+          <div class="stat" id="st4" style="top:420px"><small>TIMING</small>Daylight only</div>
+        </div>
+        <div class="strip">
+          <div class="lab" id="slab">FLOW · MONTH BY MONTH</div>
+          <div id="keys" style="position:absolute;left:440px;top:0;width:660px;height:24px">
+            <div class="key" style="left:0;color:#d4a24c">■ fullest flow</div>
+            <div class="key" style="left:210px;color:#9fd3ea">■ ice on shaded steps</div>
+            <div class="key" style="left:470px;color:rgba(255,255,255,0.8)">■ green, clear trail</div>
+          </div>
+          <div class="bars" id="bars">
+            <div class="b" id="b1" style="left:0;height:26px;background:#9fd3ea"></div>
+            <div class="b" id="b2" style="left:92px;height:26px;background:#9fd3ea"></div>
+            <div class="b" id="b3" style="left:184px;height:40px;background:rgba(255,255,255,0.45)"></div>
+            <div class="b" id="b4" style="left:276px;height:44px;background:rgba(255,255,255,0.45)"></div>
+            <div class="b" id="b5" style="left:368px;height:44px;background:rgba(255,255,255,0.45)"></div>
+            <div class="b" id="b6" style="left:460px;height:52px;background:rgba(255,255,255,0.45)"></div>
+            <div class="b" id="b7" style="left:552px;height:100px;background:#d4a24c"></div>
+            <div class="b" id="b8" style="left:644px;height:100px;background:#d4a24c"></div>
+            <div class="b" id="b9" style="left:736px;height:94px;background:#d4a24c"></div>
+            <div class="b" id="b10" style="left:828px;height:76px;background:#d4a24c"></div>
+            <div class="b" id="b11" style="left:920px;height:56px;background:rgba(255,255,255,0.45)"></div>
+            <div class="b" id="b12" style="left:1012px;height:30px;background:#9fd3ea"></div>
+          </div>
+          <div class="m" style="left:0">Jan</div><div class="m" style="left:92px">Feb</div><div class="m" style="left:184px">Mar</div><div class="m" style="left:276px">Apr</div><div class="m" style="left:368px">May</div><div class="m" style="left:460px">Jun</div><div class="m" style="left:552px;color:#d4a24c">Jul</div><div class="m" style="left:644px;color:#d4a24c">Aug</div><div class="m" style="left:736px;color:#d4a24c">Sep</div><div class="m" style="left:828px;color:#d4a24c">Oct</div><div class="m" style="left:920px">Nov</div><div class="m" style="left:1012px">Dec</div>
+        </div>
+        <div class="quote" id="qq">Cottage + cab: Get Quote</div>
+        <div class="note">Schematic, not to scale · flow indicative</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kk", "#tt"], { opacity: 0, y: 24, duration: 0.5, stagger: 0.12, ease: "power3.out" }, 0.1);
+      const rp = document.getElementById("roadp"); const RL = rp.getTotalLength();
+      tl.fromTo(rp, { strokeDasharray: RL, strokeDashoffset: RL }, { strokeDashoffset: 0, duration: 1.6, ease: "power2.inOut" }, 0.5);
+      tl.from("#kmroad", { opacity: 0, x: -20, duration: 0.4 }, 1.6);
+      const tr = document.getElementById("trailr"); const TL = tr.getTotalLength();
+      const w = document.getElementById("walker");
+      function put(t) { const a = tr.getPointAtLength(TL * t); w.setAttribute("transform", "translate(" + a.x.toFixed(2) + "," + a.y.toFixed(2) + ")"); }
+      put(0);
+      tl.from(["#trail", "#trl"], { opacity: 0, duration: 0.5 }, 2.2);
+      const st = { t: 0 };
+      tl.fromTo(st, { t: 0 }, { t: 1, duration: 3.0, ease: "sine.inOut", immediateRender: false, onUpdate: () => put(st.t) }, 2.4);
+      tl.fromTo("#fallpin", { scale: 0.4, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 5.3);
+      tl.from("#br1", { opacity: 0, duration: 0.6 }, 5.7);
+      tl.from("#br2", { opacity: 0, duration: 0.6 }, 6.2);
+      tl.from(["#st1", "#st2", "#st3", "#st4"], { opacity: 0, x: 30, duration: 0.45, stagger: 0.8, ease: "power3.out" }, 2.4);
+      tl.from(["#slab", "#keys"], { opacity: 0, y: 12, duration: 0.4, stagger: 0.15 }, 6.8);
+      tl.from(["#b1","#b2","#b3","#b4","#b5","#b6","#b7","#b8","#b9","#b10","#b11","#b12"], { scaleY: 0, duration: 0.45, stagger: 0.12, ease: "power2.out" }, 7.0);
+      tl.from("#qq", { opacity: 0, scale: 0.9, duration: 0.5, ease: "back.out(1.6)" }, 9.5);
+      tl.to("#qq", { opacity: 1, duration: 0.01 }, 11.98);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
