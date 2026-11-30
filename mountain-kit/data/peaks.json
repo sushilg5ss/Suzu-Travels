@@ -146,7 +146,7 @@
   "range": "Karakoram (Saltoro Mountains)",
   "area": "Siachen Glacier region, Leh district",
   "fa": 1962,
-  "fa_by": "Y. Takamura, A. Saito & Capt. Bashir (Japanese-Pakistani expedition)",
+  "fa_by": "Y. Takamura, A. Saito & R. Bashir (Pakistan–Japan expedition led by T. Shidei and A.H. Beg), 24 Jul 1962, SE ridge",
   "status": "restricted",
   "status_note": "On the India–Pakistan Actual Ground Position Line in the Siachen conflict zone; military area, not normally open to civilian expeditions.",
   "grade": "technical",
@@ -155,11 +155,12 @@
   "base": "Siachen Base Camp (Nubra) – army access only",
   "foreigners": "restricted",
   "rank": 4,
-  "notable": "Highest peak in Ladakh (on the AGPL); India also claims K2 (8,611 m) in Pakistan-administered Gilgit-Baltistan.",
+  "notable": "Highest peak in Ladakh (on the AGPL); about the 31st highest mountain on Earth; formerly 'Peak 36', K10. Second known ascent: Indian Army expedition led by Col. Narendra Kumar, 1981. India also claims K2 (8,611 m) in Pakistan-administered Gilgit-Baltistan.",
   "sources": [
    "https://en.wikipedia.org/wiki/Saltoro_Kangri",
-   "https://en.wikipedia.org/wiki/List_of_mountains_in_India",
-   "https://en.wikipedia.org/wiki/List_of_Indian_states_and_territories_by_highest_point"
+   "https://www.himalayanclub.org/hj/25/17/pakistan-japan-joint-kara-koram-expedition-to-saltoro-kangri-1962/",
+   "https://publications.americanalpineclub.org/articles/12196352500/Asia-Pakistan-Saltoro-Kangri",
+   "https://en.wikipedia.org/wiki/List_of_mountains_in_India"
   ]
  },
  {
@@ -848,19 +849,21 @@
   "range": "Garhwal Himalaya (Kamet group)",
   "area": "Chamoli",
   "fa": 1951,
-  "fa_by": "Ed Cotter, Pasang Dawa Lama & Earle Riddiford (New Zealand expedition)",
+  "fa_by": "Earle Riddiford, Ed Cotter & Pasang Dawa Lama (New Zealand Garhwal expedition), July 1951, NW ridge from the Dakhni Chamrao glacier",
   "status": "climbed",
   "status_note": "",
   "grade": "technical",
-  "grade_note": "Sharp, steep west ridge",
+  "grade_note": "Sharp, steep NW ridge above a col of about 6,400 m",
   "season": "May–Jun & Sep–Oct",
-  "base": "Badrinath/Mana (Saraswati valley)",
+  "base": "Badrinath → Mana (Saraswati valley, Dakhni Chamrao glacier)",
   "foreigners": "yes",
   "rank": 19,
-  "notable": "Ed Hillary was on the 1951 NZ expedition.",
+  "notable": "Ed Hillary and George Lowe were on the 1951 NZ expedition but turned back short of the summit. Mukut Parbat East (about 7,130 m) was first climbed by a Nehru Institute of Mountaineering team in 1999.",
   "sources": [
    "https://en.wikipedia.org/wiki/Mukut_Parbat",
-   "https://en.wikipedia.org/wiki/List_of_mountains_in_India"
+   "https://www.himalayanclub.org/hj/17/3/new-zealand-expedition-to-the-garhwal-himalaya-19511/",
+   "https://publications.americanalpineclub.org/articles/12199025804",
+   "https://publications.americanalpineclub.org/articles/12200035101"
   ]
  },
  {
@@ -3842,7 +3845,10 @@
  {
   "id": "shikar-beh",
   "name": "Shikar Beh",
-  "alt": [],
+  "alt": [
+   "Shikarbeh",
+   "Shikerbeh"
+  ],
   "m": 6200,
   "ft": 20341,
   "m_alt": [],
@@ -3851,21 +3857,23 @@
   "state_label": "Himachal Pradesh",
   "where": "Himachal Pradesh",
   "range": "Pir Panjal (Lahaul)",
-  "area": "Lahaul / Kangra",
-  "fa": 1973,
-  "fa_by": "Japanese team (claimed)",
+  "area": "Kullu–Lahaul divide (above the Solang nala and the Chandra valley)",
+  "fa": 1955,
+  "fa_by": "Bennet and Lees, RAF Mountaineering Association Lahul expedition (leader A.J.M. Smyth), June 1955",
   "status": "climbed",
-  "status_note": "Summit reported difficult due to crevasses; ultra-prominent.",
+  "status_note": "Rarely climbed; recent attempts (e.g. a Bengal team, June 2024) turned back below the summit in heavy crevassing. Ultra-prominent (about 2,220 m).",
   "grade": "technical",
-  "grade_note": "Crevassed summit cone",
+  "grade_note": "Crevassed glacier and a steep icy summit ridge",
   "season": "Jun–Sep",
-  "base": "Manali / Koksar (Lahaul)",
+  "base": "Manali / Koksar (Chandra valley, Lahaul)",
   "foreigners": "yes",
   "rank": null,
-  "notable": "",
+  "notable": "Ultra-prominent peak (prominence about 2,220 m) on the Kullu–Lahaul divide, seen across the upper Solang nala. A 1973 Japanese ascent is also reported.",
   "sources": [
+   "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/",
+   "https://www.himalayanclub.org/hj/19/13/the-expedition-of-the-royal-air-force-mountaineering-association-to-lahoul-june-1955/",
    "https://en.wikipedia.org/wiki/Shikar_Beh",
-   "https://en.wikipedia.org/wiki/List_of_mountain_peaks_of_Himachal_Pradesh"
+   "https://www.millenniumpost.in/bengal/10-member-team-from-bengal-to-scale-mt-shikar-beh-gupt-parbat-553694"
   ]
  },
  {
