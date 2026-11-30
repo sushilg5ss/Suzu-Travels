@@ -122,3 +122,14 @@ Effect (2 adults deluxe): Rajasthan Royal 10 Dec ₹54,000 → ₹58,600/adult, 
 | kashmir (Srinagar) | 7,550 → **8,650** (+14.6 %) | within ~8 % of target 9,400 → stop; re-measure with live searches |
 
 Effect (2 adults deluxe): Kashmir (gmpeak) 15 Jan ₹31,000 → ₹32,300/adult, 15 Nov ₹30,100 → ₹31,300; Rajasthan/Shimla–Manali unchanged.
+
+# Rate audit #8 — 30 Nov 2026 — Srinagar re-measure with live searches (no rate change)
+Public metasearch, 1 night, 2 adults, 3★+ (cheapest room, mostly with breakfast), searched 30 Nov 2026.
+
+| Place | Date | 3–4★ prices ₹/night | Median | Our deluxe (MAP) | Verdict |
+|---|---|---|---|---|---|
+| Srinagar | 15 Jan 27 (our off-peak) | 2,318 (3★), 6,860, 6,860, 7,787, 11,588, 15,853 (5★ 11,774–28,831) | 7,324 (≈ 8,400 with MAP) | 8,650 | at / above market → keep |
+| Srinagar | 15 May 27 (our peak ×1.25) | 3,337, 9,919, 11,495, 13,071, 15,389 (5★ 14,277–31,891) | 11,495 | 8,650 × 1.25 = 10,810 (+ MAP) | ≈ market → keep |
+
+Result: `kashmir` 8,650 confirmed on the higher side; Kashmir stepping finished. Next audit: Char Dham yatra window when 2027 rates publish (Apr 2027); Rajasthan/Kashmir re-check next season.
+Source: https://slicktrip.com/hotels?key=Srinagar,-Jammu-and-Kashmir%3B2027-01-15%3B2027-01-16%3B2%3B0&hotel_class=3,4,5 and …%3B2027-05-15%3B2027-05-16%3B2%3B0&hotel_class=3,4,5
