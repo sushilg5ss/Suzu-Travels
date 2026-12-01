@@ -779,13 +779,21 @@ def strip_tags(x):
     return html.unescape(re.sub(r"<[^>]+>", "", x))
 
 
+_ABBR = {"col", "lt", "lt-col", "mt", "capt", "dr", "maj", "gen", "brig", "sgt", "st", "no", "prof", "mr", "mrs", "cdr",
+         "sqn", "ldr", "wg", "fl", "hav", "nb", "sub", "sr", "jr", "e.g", "i.e", "c", "ca", "approx", "vs", "etc", "sq"}
+
+
 def short_note(x, k=175):
     """Table-cell note: keep it whole if short, else cut at the last clause end
     ('. ' or '; ') inside k chars (ends with a full stop), else at a word + '…'."""
     if len(x) <= k:
         return x
     head = x[:k]
-    cut = max(head.rfind(". "), head.rfind("; "))
+    cut = head.rfind("; ")
+    for m in re.finditer(r"\. ", head):  # a '. ' after an abbreviation or initial ('Col.', 'Mt.', 'R.') is not a clause end
+        w = re.split(r"[\s(]", head[:m.start()])[-1]
+        if w.lower() not in _ABBR and not re.fullmatch(r"[A-Z]", w):
+            cut = max(cut, m.start())
     if cut >= 80:
         return head[:cut].rstrip(" .;,") + "."
     return x[:170].rsplit(" ", 1)[0] + "…"
