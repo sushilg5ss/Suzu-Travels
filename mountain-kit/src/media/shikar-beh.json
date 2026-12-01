@@ -1,0 +1,110 @@
+{
+ "hero": {
+  "kicker": "SHIKAR BEH · KULLU–LAHAUL",
+  "scenes": [
+   {
+    "img": "px-17613105.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     0,
+     4.0
+    ],
+    "from": {
+     "y": 300
+    },
+    "to": {
+     "y": 900
+    }
+   },
+   {
+    "img": "px-10254837.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     3.4,
+     7.6
+    ],
+    "from": {
+     "scale": 1.02,
+     "x": 30
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -30
+    }
+   },
+   {
+    "img": "px-92081.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     7.0,
+     10.8
+    ],
+    "from": {
+     "scale": 1.06,
+     "x": -120
+    },
+    "to": {
+     "scale": 1.12,
+     "x": -170
+    }
+   },
+   {
+    "img": "px-15148510.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     10.2,
+     14.0
+    ],
+    "from": {
+     "scale": 1.02,
+     "x": 30
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -40
+    }
+   }
+  ],
+  "steps": [
+   [
+    2050,
+    "MANALI"
+   ],
+   [
+    3140,
+    "KOKSAR"
+   ],
+   [
+    3565,
+    "KULTI BASE · 1955"
+   ],
+   [
+    6200,
+    "SHIKAR BEH"
+   ]
+  ]
+ },
+ "ladder": {
+  "kicker": "MANALI'S HIGH SKYLINE",
+  "title": "Shikar Beh and its Himachal neighbours, at true height",
+  "peaks": [
+   "friendship-peak",
+   "hanuman-tibba",
+   "deo-tibba",
+   "shikar-beh",
+   "indrasan"
+  ],
+  "subs": {
+   "friendship-peak": "Himachal Pradesh",
+   "hanuman-tibba": "First climbed 1912",
+   "deo-tibba": "First climbed 1952",
+   "shikar-beh": "First climbed 1955",
+   "indrasan": "First climbed 1962"
+  },
+  "end": "All five are Himachal peaks"
+ }
+}

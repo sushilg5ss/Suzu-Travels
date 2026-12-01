@@ -1,0 +1,149 @@
+{
+ "hero": {
+  "kicker": "SALTORO KANGRI · KARAKORAM",
+  "scenes": [
+   {
+    "img": "px-35905430.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     0,
+     4.0
+    ],
+    "from": {
+     "y": 0
+    },
+    "to": {
+     "y": 500
+    }
+   },
+   {
+    "img": "px-35319376.jpg",
+    "kind": "tilt",
+    "h": 2560,
+    "t": [
+     3.4,
+     7.6
+    ],
+    "from": {
+     "y": 200
+    },
+    "to": {
+     "y": 800
+    }
+   },
+   {
+    "img": "px-9683997.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     7.0,
+     10.8
+    ],
+    "from": {
+     "scale": 1.02,
+     "x": 40
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -20
+    }
+   },
+   {
+    "img": "px-38930225.jpg",
+    "kind": "land",
+    "h": 1188,
+    "t": [
+     10.2,
+     14.0
+    ],
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": 1.08,
+     "x": -30
+    }
+   }
+  ],
+  "steps": [
+   [
+    4800,
+    "BILAFOND BASE"
+   ],
+   [
+    6400,
+    "CAMP 4 · 1962"
+   ],
+   [
+    7400,
+    "BIVOUAC · 1962"
+   ],
+   [
+    7742,
+    "SALTORO KANGRI"
+   ]
+  ]
+ },
+ "profile": {
+  "title": "Saltoro Kangri, camp by camp (1962)",
+  "sub": "1962 first-ascent line · Himalayan Journal 25",
+  "camps": [
+   {
+    "name": "Base",
+    "m": 4800,
+    "day": "Early Jun 1962"
+   },
+   {
+    "name": "Bilafond La",
+    "m": 5500,
+    "day": "Approx."
+   },
+   {
+    "name": "Camp 3",
+    "m": 6000,
+    "day": "16 Jul · approx."
+   },
+   {
+    "name": "Camp 4",
+    "m": 6400,
+    "day": "19 Jul · approx."
+   },
+   {
+    "name": "Camp 5",
+    "m": 6950,
+    "day": "22 Jul · approx."
+   },
+   {
+    "name": "Bivouac",
+    "m": 7400,
+    "day": "23 Jul · approx."
+   },
+   {
+    "name": "Summit",
+    "m": 7742,
+    "day": "24 Jul 1962"
+   }
+  ]
+ },
+ "ladder": {
+  "kicker": "LADAKH'S KARAKORAM GIANTS",
+  "title": "Saltoro Kangri and its neighbours, at true height",
+  "peaks": [
+   "apsarasas-kangri-i",
+   "mamostong-kangri",
+   "saser-kangri-i",
+   "saltoro-kangri"
+  ],
+  "subs": {
+   "apsarasas-kangri-i": "First climbed 1976",
+   "mamostong-kangri": "First climbed 1984",
+   "saser-kangri-i": "First climbed 1973",
+   "saltoro-kangri": "First climbed 1962"
+  },
+  "end": "Saltoro Kangri tops all four",
+  "names": {
+   "apsarasas-kangri-i": "Apsarasas I"
+  }
+ }
+}

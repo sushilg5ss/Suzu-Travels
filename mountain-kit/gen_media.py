@@ -486,6 +486,7 @@ def peak_ladder(slug):
          "kicker": "INDIA'S 7,000 m PEAKS", "title": "The seven-thousanders, side by side",
          "peaks": ["kamet", "nanda-devi", ...]   3-7 ids from data/peaks.json (heights + names are read from the dataset),
          "subs": {"nanda-devi": "Closed since 1983"}   optional sub-labels (default: the peak's state),
+"names": {"apsarasas-kangri-i": "Apsarasas I"}   optional shorter display names (same peak, never another name),
          "end": "48 peaks above 7,000 m in our list"   optional end-card line }"""
     spec = page_spec(slug)["media"]["ladder"]
     data = {p["id"]: p for p in json.loads((KIT / "data" / "peaks.json").read_text(encoding="utf-8"))}
@@ -496,7 +497,8 @@ def peak_ladder(slug):
     if missing:
         raise SystemExit(f"unknown peak ids: {missing}")
     subs = spec.get("subs", {})
-    items = [(esc(data[i]["name"]), data[i]["m"], esc(subs.get(i, data[i]["state_label"]))) for i in ids]
+    names = spec.get("names", {})   # optional short display names, e.g. {"apsarasas-kangri-i": "Apsarasas I"} (stops a 1-letter wrap)
+    items = [(esc(names.get(i, data[i]["name"])), data[i]["m"], esc(subs.get(i, data[i]["state_label"]))) for i in ids]
     return ladder_comp(f"{slug}-ladder", items, esc(spec.get("kicker", "MOUNTAINS OF INDIA")), esc(spec.get("title", "")),
                        esc(spec.get("end", f"{len(data)} peaks · heights · first ascents · climbing status")), "suzutravels.com/mountains-of-india")
 
