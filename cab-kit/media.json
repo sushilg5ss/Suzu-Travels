@@ -1028,5 +1028,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "chandigarh-to-kasol-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@816760e26b3a4adb49744624773205b8dc7b3223/cab-kit/media/chandigarh-to-kasol-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@816760e26b3a4adb49744624773205b8dc7b3223/cab-kit/media/chandigarh-to-kasol-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@816760e26b3a4adb49744624773205b8dc7b3223/cab-kit/media/chandigarh-to-kasol-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
