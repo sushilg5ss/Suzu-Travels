@@ -538,5 +538,14 @@
   "blurb": "Gujarat's white salt desert and Rann Utsav",
   "added": "2026-11-30",
   "focus": "rann of kutch"
+ },
+ "ajanta-ellora-caves": {
+  "id": 26685,
+  "path": "/india-tours/ajanta-ellora-caves/",
+  "kind": "guide",
+  "label": "Ajanta and Ellora caves",
+  "blurb": "Two UNESCO cave sites in Maharashtra",
+  "added": "2026-12-01",
+  "focus": "ajanta and ellora caves"
  }
 }
