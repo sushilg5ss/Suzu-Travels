@@ -1,0 +1,349 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/mamostong-kangri/",
+ "peak_id": "mamostong-kangri",
+ "title": "Mamostong Kangri (7,516 m): Highest Peak of the Rimo Muztagh",
+ "seo_title": "Mamostong Kangri (7,516 m): Rimo Muztagh Climbing History",
+ "seo_desc": "Mamostong Kangri in Ladakh's East Karakoram: height, the 1984 first ascent, both routes camp by camp, every recorded ascent, permits and season.",
+ "focus": "mamostong kangri",
+ "commercial": false,
+ "label": "Mamostong Kangri",
+ "blurb": "7,516 m · highest peak of the Rimo Muztagh",
+ "verified": "1 Dec 2026",
+ "kicker": "Ladakh · Rimo Muztagh, East Karakoram · 7,516 m",
+ "tag": "The 'mountain of a thousand devils' above the Nubra.",
+ "sub": "Mamostong Kangri is the highest summit of the Rimo Muztagh, one of the most remote subranges of the Karakoram, about 30 km east-south-east of the Siachen Glacier snout. Here is where it stands, why it tops its range, the 1984 first-ascent route and the eastern Saser La approach camp by camp, every recorded ascent from 1984 to 2025, and an honest, dated answer to whether you can climb it.",
+ "chips": [
+  [
+   "7,516 m",
+   "24,659 ft"
+  ],
+  [
+   "13 Sep 1984",
+   "first ascent"
+  ],
+  [
+   "Rimo Muztagh",
+   "its highest summit"
+  ],
+  [
+   "~1,800 m",
+   "prominence, an ultra"
+  ],
+  [
+   "US$1,000",
+   "IMF base fee, team of two"
+  ]
+ ],
+ "hero_alt": "A wide snowfield, a high range, a steep ridge and a night ascent (generic stock footage, not Mamostong Kangri itself) with an altitude read-out rising from base camp at 4,600 m past the Mamostong Col at 5,885 m, Camp 2 at 6,100 m and the top of the fixed ropes at 7,200 m to the 7,516 m summit first reached in 1984",
+ "profile_alt": "Animated altitude profile of the 1984 first-ascent route on Mamostong Kangri: base camp about 4,600 m on 15 August 1984, advance base about 4,900 m, the Mamostong Col 5,885 m, Camp 2 6,100 m on the Thangman side, Camp 3 about 6,500 m and the 7,516 m summit on 13 September 1984",
+ "q": "How high is Mamostong Kangri, and where is it?",
+ "answer": "<b>Mamostong Kangri</b> is 7,516 m (24,659 ft) high, the highest peak of the Rimo Muztagh in the eastern Karakoram of <a href=\"/mountains-of-india/ladakh/\">Ladakh</a>. It rises above the Nubra and Shyok valleys, about 30 km east-south-east of the Siachen Glacier snout. An Indo-Japanese expedition made the first ascent on 13 September 1984 by the east/northeast ridge. It ranks 7th on our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India's highest peaks</a>.",
+ "facts": [
+  [
+   "Height",
+   "7,516 m / 24,659 ft"
+  ],
+  [
+   "Location",
+   "Rimo Muztagh, East Karakoram, Leh district, Ladakh; about 30 km ESE of the Siachen Glacier snout"
+  ],
+  [
+   "Prominence",
+   "About 1,800 m (an ultra-prominent peak)"
+  ],
+  [
+   "Other names",
+   "Mamostang Kangri; old survey label K35"
+  ],
+  [
+   "First ascent",
+   "13 Sep 1984, Indo-Japanese expedition (Balwant Sandhu, Yoshio Ogata)"
+  ],
+  [
+   "Road-head",
+   "Sasoma, Nubra valley (158 km from Leh over the Khardung La)"
+  ],
+  [
+   "Grade",
+   "Technical: long glacier approach and fixed rope on the east/northeast ridge"
+  ],
+  [
+   "Status 2026",
+   "IMF joint expeditions only for foreigners; Indian Army team climbed it in July 2025"
+  ]
+ ],
+ "intro": [
+  "<b>Status, checked November 2026: no closure order, but not an open peak.</b> Mamostong Kangri lies in the East Karakoram near the Siachen sector. The IMF permits foreign teams there only on joint expeditions with Indian partners, and almost every recent ascent has been by Indian Army or paramilitary teams. The last civilian ascent we found was in 2010. Suzu does not sell this climb; see the Himachal alternatives in the <a href=\"#difficulty\">difficulty section</a>.",
+  "<b>A mountain of a thousand devils.</b> That is how the American climber Ad Carter rendered the name, as quoted by the 1984 expedition leader. Four glaciers drain its slopes: the South Chong Kumdan, the Kichik Kumdan (or Thangman), the Mamostong and the South Terong. Arthur Neve and D. G. Oliver explored the area in 1907.",
+  "<b>Big, but not the biggest in Ladakh.</b> In our dataset it is the fourth-highest peak in Ladakh, after <a href=\"/mountains-of-india/saser-kangri/\">Saser Kangri</a> I (7,672 m), Saser Kangri II East (7,518 m) and Saltoro Kangri (7,742 m). For the wider picture, read our <a href=\"/mountains-of-india/\">Indian Himalaya guide</a> or browse all <a href=\"/mountains-of-india/7000m-peaks/\">7,000 m peaks in India</a>."
+ ],
+ "route_h2": "The 1984 first-ascent route, camp by camp",
+ "route_text": [
+  "<b>From Sasoma up the Mamostong glacier.</b> The road-head is Sasoma in the Nubra valley, 158 km from Leh over the Khardung La. The 1984 team walked up the Tulum Puti valley past Skyangpoche to a base camp on the Mamostong glacier, reached on 15 August, and set advance base by a tarn three days later.",
+  "Next comes the steep Mamostong Col (also called Hope Col), 5,885 m, which leads east onto the Thangman glacier. From a saddle north-east of the summit the team fixed rope to about 7,200 m, and the first five climbers reached the top on 13 September, about four weeks after base camp. The table converts the 1984 feet to metres; Camp 3 is the 2010 figure, because the 1984 height was not given. Camps move from year to year."
+ ],
+ "route": [
+  {
+   "name": "Base camp, Skyangpoche North",
+   "m": 4600,
+   "note": "About 15,100 ft, on the Mamostong glacier, 15 Aug 1984"
+  },
+  {
+   "name": "Advance base",
+   "m": 4900,
+   "note": "About 16,075 ft, by a tarn north of the glacier, 18 Aug"
+  },
+  {
+   "name": "Mamostong (Hope) Col",
+   "m": 5885,
+   "note": "Steep crossing to the Thangman glacier; fixed rope on the far side in 2010"
+  },
+  {
+   "name": "Camp 2",
+   "m": 6100,
+   "note": "Thangman glacier side"
+  },
+  {
+   "name": "Camp 3",
+   "m": 6500,
+   "note": "Saddle north-east of the peak; about 6,500 m in 2010"
+  },
+  {
+   "name": "Mamostong Kangri",
+   "m": 7516,
+   "note": "Summit, 13 Sep 1984, by the east/northeast ridge"
+  }
+ ],
+ "itinerary_h2": "How a Mamostong Kangri expedition unfolds",
+ "itinerary": [
+  [
+   "Stage 1",
+   "Permits and Leh",
+   "IMF clearance, a Ladakh Protected Area Permit for foreigners and days in Leh to acclimatise. In 2010 the Himalayan Club team showed its permits at a checkpoint on the Leh–Sasoma road."
+  ],
+  [
+   "Stage 2",
+   "Leh to Sasoma and base camp",
+   "Over the Khardung La to Sasoma in the Nubra, then up the Tulum Puti valley to the Mamostong glacier. In 1984 the team left Leh after 3 August and set base camp on 15 August."
+  ],
+  [
+   "Stage 3",
+   "Over the col",
+   "Load carries to advance base and over the Mamostong Col onto the Thangman glacier, fixing rope on the steep sections."
+  ],
+  [
+   "Stage 4",
+   "The ridge and the summit",
+   "Camps on the Thangman side, then long fixed ropes up the east/northeast ridge to about 7,200 m and the final push to 7,516 m."
+  ],
+  [
+   "Stage 5",
+   "Weather days and the walk out",
+   "Spare days for storms, then clearing the camps. The 1984 expedition was back at Sasoma on 23 September, about seven weeks after leaving Leh; Army teams in 2019 and 2025 were reported to have summited within 18 days of setting out."
+  ]
+ ],
+ "difficulty_h2": "How hard is it to climb Mamostong Kangri?",
+ "difficulty": [
+  "There is no formal grade, but every account describes a serious expedition. The glacier approach is long, the snow and ice reach 55 to 70 degrees up to about 7,200 m, and teams have fixed 1,500 to 2,000 m of rope or more. The 2007 Army team used 28 ropes and a ladder. Crevasses, seracs and falling rock are all reported.",
+  "Logistics are part of the difficulty. Every account mentions Army support near Sasoma, and the approach crosses a sensitive border zone.",
+  "If a 7,000 m peak like this is your goal, build up in Himachal first: <a href=\"/mountains-of-india/menthosa/\">Menthosa</a> (6,443 m), <a href=\"/mountains-of-india/mulkila/\">Mulkila</a> (6,517 m) and <a href=\"/mountains-of-india/reo-purgyil/\">Reo Purgyil</a> (6,816 m) are good steps. Read our <a href=\"/mountains-of-india/altitude-sickness/\">altitude sickness guide</a> before you go high."
+ ],
+ "skills": [
+  [
+   "Experience",
+   "Earlier summits above 6,500 m and weeks on crevassed glaciers."
+  ],
+  [
+   "Technique",
+   "Crampons on 55–70° snow and ice, jumaring long fixed ropes, abseiling and crevasse rescue."
+  ],
+  [
+   "Fitness",
+   "Load carries over a 5,885 m col and a summit day above 7,500 m."
+  ],
+  [
+   "Logistics",
+   "IMF clearance, protected-area permits and, for foreign teams, Indian partners."
+  ],
+  [
+   "Training",
+   "A Basic and an Advanced Mountaineering Course at the very least."
+  ]
+ ],
+ "months": {
+  "Jan": "no",
+  "Feb": "no",
+  "Mar": "no",
+  "Apr": "no",
+  "May": "maybe",
+  "Jun": "maybe",
+  "Jul": "good",
+  "Aug": "good",
+  "Sep": "good",
+  "Oct": "no",
+  "Nov": "no",
+  "Dec": "no"
+ },
+ "season_h2": "Best time to climb Mamostong Kangri",
+ "season_text": [
+  "<b>Summer to early autumn.</b> Recorded ascents fall in July (2025), August (1992, 2007 and 2010) and September (1984, 2007 and 2019). Army teams have also climbed it in May: the Ladakh Scouts crossed the Saser La in early April 1988 and summited on 13 and 15 May.",
+  "Our <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a> guide compares the seasons region by region."
+ ],
+ "permits_h2": "Permits for Mamostong Kangri",
+ "permits": [
+  "<b>Foreign teams: joint expeditions only.</b> In the East Karakoram the IMF permits foreign expeditions only jointly with Indian partners. The last foreign ascent we found was the Indo-French joint team of August 2007. The IMF base fee above 7,000 m is <b>US$1,000 for a team of two</b>, plus US$500 for liaison-officer equipment, and per-member charges apply (IMF peak-fee page, as of 1 Oct 2026). More in our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a> and <a href=\"/mountains-of-india/mountaineering-in-india/\">mountaineering in India for foreign climbers</a>.",
+  "<b>Area permits and visas.</b> Sasoma and the Nubra valley need a Ladakh Protected Area Permit for foreigners. Indian citizens have needed no inner line permit since August 2021, but still need IMF clearance to climb. Mamostong is in a restricted area, which usually means an X (mountaineering) visa: confirm with the Indian mission before you apply.",
+  "<b>Not part of the Siachen tourism opening.</b> In October 2019 the government opened the area from Siachen Base Camp to Kumar Post for tourism. That covers the Siachen glacier sector only; it does not open Mamostong Kangri to climbers or trekkers."
+ ],
+ "gear_h2": "What to pack",
+ "gear": [
+  "Insulated mountaineering boots rated for 7,500 m, with crampons",
+  "Mountaineering axe plus a technical ice tool",
+  "Climbing harness, helmet, jumar (ascender), descender, carabiners and slings",
+  "Down suit and a sleeping bag for −30 °C or colder",
+  "Windproof and waterproof shell jacket and trousers",
+  "Summit mitts plus liner gloves",
+  "Glacier sunglasses (UV400), goggles and sunscreen",
+  "Headlamp with spare batteries for the pre-dawn start",
+  "Two insulated water bottles and a personal first-aid kit"
+ ],
+ "history_h2": "Climbing history of Mamostong Kangri",
+ "history": [
+  "<b>1907, the explorers.</b> Arthur Neve and D. G. Oliver explored the peak's surroundings. A local legend tells of Yarkandi traders lost while using the Mamostong glacier and its eastern col to bypass the Saser La.",
+  "<b>13 September 1984, the first ascent.</b> An Indo-Japanese expedition led by Col Balwant Sandhu of the Nehru Institute of Mountaineering, with Yoshio Ogata of the Himalayan Association of Japan as deputy, climbed the east/northeast ridge from the col east of the peak. N. Yamada, K. Yoshida, R. Sharma, P. M. Das and H. Chauhan reached the top first, around 11 am. Five more followed on 15 September, and two more with Sandhu on 16 September.",
+  "<b>1988–1992, a new approach and more ascents.</b> The Ladakh Scouts, led by Maj A. M. Sethi, made the second ascent in May 1988 by a new eastern approach over the Saser La and up the Thangman glacier: six summited on 13 May and nine on 15 May. An Army Corps of Engineers team followed in 1989 and the Border Security Force in 1990. On 15 August 1992 Bachendri Pal's all-women team put 15 climbers on the top in three groups.",
+  "<b>2007–2010, joint and club teams.</b> An Indo-French joint expedition climbed the normal route in August 2007, and an Indian Army team led by Col Ashok Abbey summited by the Saser La route on 20 September 2007. On 7 August 2010 the Himalayan Club Kolkata Silver Jubilee expedition put Debraj Dutta, Phurba, Pemba and Dawa Wanchuk on the summit.",
+  "<b>2019 and 2025, the Army returns.</b> A 22-member Ladakh Scouts team led by Maj Lotos Spalges was reported on the summit in September 2019, within 18 days. In July 2025 an Indian Army team flagged off from Leh on 10 July was reported to have summited in 18 days; the summiters were not named."
+ ],
+ "extra_sections": [
+  {
+   "id": "ascents",
+   "label": "All ascents",
+   "kicker": "The record",
+   "h2": "Every recorded ascent of Mamostong Kangri, 1984–2025",
+   "html": "<p>No single official count of ascents exists, and older summaries are out of date. This is the list we could verify from the Himalayan Journal, the American Alpine Journal and news reports.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:640px\"><thead><tr><th>When</th><th>Team</th><th>Route</th></tr></thead><tbody><tr><td class=\"n\">13–16 Sep 1984</td><td>Indo-Japanese expedition (Sandhu, Ogata), first ascent</td><td>Mamostong Col, east/northeast ridge</td></tr><tr><td class=\"n\">13 &amp; 15 May 1988</td><td>Ladakh Scouts (Maj A. M. Sethi), 15 summiters</td><td>New eastern approach: Saser La, Thangman glacier</td></tr><tr><td class=\"n\">1989</td><td>Army Corps of Engineers (Maj M. P. Yadav)</td><td>Reported as the first-ascent route; possibly a new line from the Kichik Kumdan glacier</td></tr><tr><td class=\"n\">1990</td><td>Border Security Force (S. C. Negi)</td><td>East ridge</td></tr><tr><td class=\"n\">15 Aug 1992</td><td>All-women team (Bachendri Pal), 15 summiters</td><td>Mamostong Col, east ridge</td></tr><tr><td class=\"n\">Aug 2007</td><td>Indo-French joint expedition</td><td>Normal route</td></tr><tr><td class=\"n\">20 Sep 2007</td><td>Indian Army (Col Ashok Abbey)</td><td>Saser La and Thangman glacier</td></tr><tr><td class=\"n\">7 Aug 2010</td><td>Himalayan Club Kolkata</td><td>Normal route</td></tr><tr><td class=\"n\">Sep 2019</td><td>Ladakh Scouts (Maj Lotos Spalges), 22 members</td><td>Not reported</td></tr><tr><td class=\"n\">Jul 2025</td><td>Indian Army team from Leh</td><td>Not reported</td></tr></tbody></table></div><p>In 1992 an Indo-Austrian team also made the first ascent of the subsidiary Mamostong Kangri II (7,025 m).</p>"
+  },
+  {
+   "id": "saser-la",
+   "label": "Saser La route",
+   "kicker": "The eastern approach",
+   "h2": "The Saser La route: the eastern approach, camp by camp",
+   "html": "<p>The Ladakh Scouts opened this line in 1988 and an Army team repeated it in 2007, avoiding the Mamostong Col. It crosses the old trade-route pass of the Saser La, about 5,400 m, then follows the Shyok to the Thangman glacier, about 17–18 km long, and climbs to a saddle east of the peak.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:600px\"><thead><tr><th>Point</th><th>1988</th><th>2007</th><th>Note</th></tr></thead><tbody><tr><td>Saser La</td><td class=\"n\">5,395 m</td><td class=\"n\">5,385 m</td><td>Crossed 5–6 Apr 1988 in deep snow</td></tr><tr><td>Base camp, Shyok bank</td><td class=\"n\">4,740 m</td><td class=\"n\">4,920 m</td><td>Set 24 Apr 1988</td></tr><tr><td>Camp 1, Thangman moraine</td><td class=\"n\">5,180 m</td><td class=\"n\">5,200 m</td><td>26 Apr 1988</td></tr><tr><td>Camp 2 / advance base</td><td class=\"n\">5,640 m</td><td class=\"n\">6,000 m</td><td>About 4 km south-east of the peak in 1988</td></tr><tr><td>Camp 3, east saddle</td><td class=\"n\">6,650 m</td><td class=\"n\">6,600 m</td><td>About 1,500 m of fixed rope above</td></tr><tr><td>False crest</td><td class=\"n\">7,450 m</td><td class=\"n\">about 7,360 m</td><td>True summit about 300 m further</td></tr><tr><td>Summit</td><td class=\"n\">7,516 m</td><td class=\"n\">7,516 m</td><td>13 &amp; 15 May 1988; 20 Sep 2007 (left Camp 3 at 2 am, top at 9.35 am)</td></tr></tbody></table></div>"
+  }
+ ],
+ "ladder_label": "At true height",
+ "ladder_kicker": "East Karakoram",
+ "ladder_h2": "Why it is the highest peak of the Rimo Muztagh",
+ "ladder_alt": "Animated chart of six East Karakoram summits at their true heights: Rimo III 7,233 m, Rimo I 7,385 m, Mamostong Kangri 7,516 m, Saser Kangri II East 7,518 m, Saser Kangri I 7,672 m and Saltoro Kangri 7,742 m",
+ "ladder_text": [
+  "The Rimo Muztagh is bounded by the Rimo and Teram Shehr glaciers to the north, the upper Shyok to the east, the Saser La to the south-east and the lower Siachen Glacier and Nubra River to the west. At 7,516 m Mamostong is its highest summit, ahead of <b>Rimo I</b> (7,385 m) and Rimo III (7,233 m). Rimo I is a different peak, not another name for Mamostong.",
+  "Across the Saser La, the Saser Muztagh's giants stand higher: Saser Kangri II East is just 2 m taller at 7,518 m, and Saser Kangri I reaches 7,672 m. See all of them on our <a href=\"/mountains-of-india/ladakh/\">peaks of Ladakh</a> page."
+ ],
+ "quote_h2": "Dreaming of peaks like Mamostong Kangri? Start in Himachal",
+ "quote_text": "Suzu arranges climbs in Himachal only, so we do not sell Mamostong Kangri. If a 7,000 m peak is your goal, Himachal climbs build the record it needs: Friendship Peak or Yunam first, then Menthosa, Mulkila or Reo Purgyil. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Mamostong Kangri: questions people ask",
+ "faqs": [
+  [
+   "How high is Mamostong Kangri?",
+   "7,516 m (24,659 ft). It is the 7th-highest peak in our dataset of Indian peaks and the highest of the Rimo Muztagh."
+  ],
+  [
+   "Where is Mamostong Kangri?",
+   "In the Rimo Muztagh, eastern Karakoram, in Leh district of Ladakh, about 30 km east-south-east of the Siachen Glacier snout, above the Nubra and Shyok valleys."
+  ],
+  [
+   "Why is it called the highest peak of the Rimo Muztagh?",
+   "At 7,516 m it is higher than Rimo I (7,385 m), Rimo III (7,233 m) and every other summit of that subrange."
+  ],
+  [
+   "What is K35?",
+   "K35 is its old survey label. The name is also spelt Mamostang Kangri."
+  ],
+  [
+   "Who first climbed Mamostong Kangri?",
+   "An Indo-Japanese expedition led by Col Balwant Sandhu with Yoshio Ogata as deputy. The first five climbers reached the summit on 13 September 1984 by the east/northeast ridge."
+  ],
+  [
+   "Has anyone climbed it recently?",
+   "Yes. A Ladakh Scouts team summited in 2019, and an Indian Army team flagged off from Leh in July 2025 was reported on the summit within 18 days."
+  ],
+  [
+   "Can foreigners climb Mamostong Kangri?",
+   "Only as a joint expedition with Indian partners through the IMF, with a Ladakh Protected Area Permit and, usually, an X (mountaineering) visa; confirm with the Indian mission. We found no foreign ascent after 2007."
+  ],
+  [
+   "Is Mamostong Kangri part of the Siachen tourism opening?",
+   "No. The 2019 opening covers Siachen Base Camp to Kumar Post only. It does not cover climbing Mamostong Kangri."
+  ]
+ ],
+ "sources": [
+  [
+   "Wikipedia — Mamostong Kangri",
+   "https://en.wikipedia.org/wiki/Mamostong_Kangri"
+  ],
+  [
+   "Wikipedia — Rimo Muztagh",
+   "https://en.wikipedia.org/wiki/Rimo_Muztagh"
+  ],
+  [
+   "PeakVisor — Mamostong Kangri",
+   "https://peakvisor.com/peak/mamostong-kangri.html"
+  ],
+  [
+   "Himalayan Journal 41 — First ascent of Mamostong (7,516 m)",
+   "https://himalayanclub.org/hj/41/16/first-ascent-of-mamostong-7516-m"
+  ],
+  [
+   "American Alpine Journal 1985 — Mamostong Kangri",
+   "https://aac-publications.s3.amazonaws.com/documents/aaj/1985/PDF/AAJ_1985_27_59_306c.pdf"
+  ],
+  [
+   "Alpine Journal 1985 — India notes (Kapadia)",
+   "https://www.alpinejournal.org.uk/Contents/Contents_1985_files/AJ%201985%20226-228%20Kapadia%20India.pdf"
+  ],
+  [
+   "Himalayan Journal 46 — The Ladakh Scouts Mamostong Kangri expedition",
+   "https://www.himalayanclub.org/hj/46/13/the-ladakh-scouts-mamostong-kangri-expedition/"
+  ],
+  [
+   "American Alpine Journal 1989 — Mamostong Kangri",
+   "https://publications.americanalpineclub.org/articles/12198924001"
+  ],
+  [
+   "American Alpine Journal 1993 — Mamostong Kangri, women's expedition",
+   "https://publications.americanalpineclub.org/articles/12199325101"
+  ],
+  [
+   "Himalayan Journal 64 — Mamostong Kangri (2007)",
+   "https://www.himalayanclub.org/hj/64/15/mamostong-kangri/"
+  ],
+  [
+   "Himalayan Journal 67 — Mamostong Kangri (2010)",
+   "https://www.himalayanclub.org/hj/67/15/mamostong-kangri/"
+  ],
+  [
+   "Republic World — Ladakh Scouts scale Mamostong Kangri (2019)",
+   "https://www.republicworld.com/india/ladakh-scouts-expedition-scales-mount-mamostong-kangri-in-18-days"
+  ],
+  [
+   "Brighter Kashmir — Army mountaineering expeditions (2025)",
+   "https://brighterkashmir.com/mountaineering-expeditions-boosting-armys-physical-and-mental-prowess"
+  ],
+  [
+   "Scroll.in — Siachen opened for tourism (Oct 2019)",
+   "https://scroll.in/latest/941252/scroll_in"
+  ],
+  [
+   "The Tribune — Siachen opened to tourists (2019)",
+   "https://www.tribuneindia.com/news/jammu-kashmir/siachen-opened-to-tourists/850400.html"
+  ],
+  [
+   "Indian Mountaineering Foundation — peak fees for foreign expeditions",
+   "https://www.indmount.org/IMF/peakfee"
+  ]
+ ],
+ "sameAs": [
+  "https://en.wikipedia.org/wiki/Mamostong_Kangri"
+ ]
+}
