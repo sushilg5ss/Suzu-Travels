@@ -1,0 +1,6 @@
+# Release 2026-12-01-assistant (Suzu v1.11) — LIVE
+- suzu-assistant.js sha256 f1fac3d4242f11480c20698a83b0d963ca28b3ed10a877fd1e9f7edb9e24a266 (90,753 B), base v1.10 409b1f40…
+- index.html: only `?v=1.10`→`1.11` in `#nz-sa-loader`; sha 886e553f…, base cb0b03fe…
+- Deployed 2026-12-01 10:21:26 UTC via deploy-static queue (attempt 1).
+- Rollback: queue `suzu-assistant-previous.js` (v1.10) bytes as `suzu-assistant.js` and bump `?v=`.
+- Rebuild: `python3 build111.py live-v1.10.js out.js`; test: `node test.js out.js tag`.
