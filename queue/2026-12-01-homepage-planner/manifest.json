@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-01-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v3.5 Lucknow hub + Lucknow\u2013Ayodhya\u2013Prayagraj\u2013Kashi yatra; homepage engine data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "877b386753b396b2ac8ca5058a375abba742e8a1537711b1a2f8d61c0e8960b2",
+   "base_sha256": "0c97360b7adb8f6261ddd21a5fa53de55814b50dd27196d520da38a0d05da650",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 416186
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "efdd97e97d064012fc5254ffcff73653a1575c59f440762570dddae54cff1084",
+   "base_sha256": "304bbfe2675024c9e68eceb5b7abe45ca82d07d72e17e0e8395aeaf489f49579",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 494546
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "cb0b03fea540a500011fe0b8263b0770f4d28885d500672b7cccf31355a613e9",
+   "base_sha256": "b9da26e6dbfe5ced0b8efb38e6a54104a77190b5339e1c665e4bab5b99872c02",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 1086216
+  }
+ ]
+}
