@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-01-assistant",
+ "agent": "Suzu Assistant",
+ "summary": "Suzu v1.11: cab date chips + real dates for kal/weekend in lead; 3 new /cabs/ pages (chandigarh-kasol, haridwar-rishikesh, kalka)",
+ "files": [
+  {
+   "target": "suzu-assistant.js",
+   "sha256": "f1fac3d4242f11480c20698a83b0d963ca28b3ed10a877fd1e9f7edb9e24a266",
+   "base_sha256": "409b1f409913495cecfbfae7c920252506dcfeb6ab2a4e151321968d8b2b0685",
+   "url": "https://suzutravels.com/suzu-assistant.js"
+  },
+  {
+   "target": "index.html",
+   "sha256": "886e553f533ac24a810d6ebc9dc6fae9b2f99d5e0f2c910a06055574640da2f2",
+   "base_sha256": "cb0b03fea540a500011fe0b8263b0770f4d28885d500672b7cccf31355a613e9",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-01T10:21:26Z",
+ "status": "deployed"
+}
