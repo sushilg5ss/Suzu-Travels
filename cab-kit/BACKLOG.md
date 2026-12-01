@@ -72,7 +72,7 @@ Re-ranked 2026-10-01 by Cab SEO/QA (Keyword Planner IN/English, 1 Oct; head-term
 | 57 | [x] leh-taxi-service — LIVE 2026-11-28 https://suzutravels.com/cabs/leh-taxi-service/ (ID 26016) | leh taxi service | 880 (LOW; peak 1,600 Jun) | NEW 20 Nov. Ladakh local sightseeing runs in Leh union taxis — page must say so (like srinagar-taxi-service); season May–Oct |
 | 58 | [x] haridwar-to-rishikesh-taxi — LIVE 2026-11-29 https://suzutravels.com/cabs/haridwar-to-rishikesh-taxi/ (ID 26251) | haridwar to rishikesh taxi | 720 (MEDIUM; peak 1,300 May) | NEW 20 Nov. Short transfer ~25 km; + dehradun to rishikesh 390 |
 | 59 | [x] kalka-taxi-service — LIVE 2026-11-30 https://suzutravels.com/cabs/kalka-taxi-service/ (ID 26446) | kalka taxi service | 590 (LOW) | NEW 20 Nov. Kalka station pickups (toy-train disruption 2026) → Shimla, Kasauli, Chail; links kalka-to-shimla |
-| 60 | [ ] chandigarh-to-kasol-taxi | chandigarh to kasol taxi | 590 (MEDIUM) | NEW 20 Nov. Via Mandi–Bhuntar; links delhi-to-kasol |
+| 60 | [x] chandigarh-to-kasol-taxi — LIVE 2026-12-01 https://suzutravels.com/cabs/chandigarh-to-kasol-taxi/ (ID 26680) | chandigarh to kasol taxi | 590 (MEDIUM) | NEW 20 Nov. Via Mandi–Bhuntar; links delhi-to-kasol |
 | 61 | [ ] manali-to-delhi-taxi | manali to delhi taxi | 480 (LOW; peak 880 Jun) | NEW 20 Nov. Reverse of delhi-to-manali; same km/f |
 | 62 | [ ] srinagar-to-leh-taxi | srinagar to leh taxi | 210 (LOW; peak 390 May–Jun) | NEW 29 Oct. Season Jun–Oct, Zojila — build before spring |
 | 63 | [ ] kashmir-taxi-package | kashmir taxi package | 210 (MEDIUM) | NEW 29 Oct. Multi-stop package page (per-day price) |
