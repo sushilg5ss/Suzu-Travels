@@ -256,6 +256,10 @@ add("ayodhya", "Ayodhya", "अयोध्या", 26.7922, 82.1998, "up", "temp
     [("Shri Ram Janmabhoomi Mandir darshan", 5, "Phones, bags and electronics not allowed — free lockers at the entry"),
      ("Hanuman Garhi & Kanak Bhawan", 5), ("Saryu Aarti at Ram ki Paidi / Naya Ghat", 5), ("Guptar Ghat & Dashrath Mahal", 15)],
     tip="Ayodhya Dham Jn railway station / Maharishi Valmiki airport; Ram Navami and Deepotsav (Diwali) bring very large crowds")
+# v3.5 (1 Dec 2026): Lucknow — the main fly-in airport (Chaudhary Charan Singh Intl) and railhead for Ayodhya, ~135 km
+add("lucknow", "Lucknow", "लखनऊ", 26.8467, 80.9462, "up", "hub", "metro",
+    [("Bara Imambara & Bhool Bhulaiya", 8), ("Rumi Darwaza & Clock Tower", 8), ("Hazratganj walk & Lucknowi food", 6),
+     ("Ambedkar Memorial Park", 12)], tip="Lucknow airport (Amausi) / Charbagh railway station pickup; Ayodhya is about 2½–3 hours by road")
 
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.

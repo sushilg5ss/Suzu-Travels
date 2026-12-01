@@ -168,6 +168,20 @@ const { chromium, devices } = require('playwright');
       r.kashi.hi.englishLeft = r.kashi.hi.days.join(' ').match(/Kashi Vishwanath|Ganga Aarti|Sangam|Hanuman|Anand Bhawan|Ram Janmabhoomi|Saryu|Sarnath/g) || [];
       await p3.screenshot({ path: `${out}/${name}-4i-kashi-hi.png`, fullPage: true });
     }
+    { // v3.5: Lucknow fly-in → Ayodhya → Prayagraj → Kashi (one-way), EN + HI
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('lucknow-ayodhya-kashi')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 240)));
+      r.lucknow = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.lucknow.ok = days.length === 6 && /Lucknow/.test(days[0]) && /Ayodhya/.test(days[0]) && /Varanasi/.test(days[days.length - 1]) && /Ram Janmabhoomi/.test(days.join(' ')) && !r.lucknow.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4j-lucknow.png`, fullPage: true });
+      const st = { v: 1, s: 'lucknow', e: 'lucknow', d: '2026-12-12', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['lucknow', 1], ['ayodhya', 1]], x: [], tp: '', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 300)));
+      r.lucknow.hi = { days: hd, englishLeft: hd.join(' ').match(/Imambara|Rumi Darwaza|Hazratganj|Ambedkar|Lucknow/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v2.0 golden-hour slots: sunrise sights first, sunset/aarti last, with IST times (EN + HI)
       const gl = async (l) => { const st = { v: 1, s: 'delhi', e: 'delhi', d: '2026-12-10', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['agra', 1], ['jaipur', 2]], x: [], tp: '' }; if (l) st.l = l;
         await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });

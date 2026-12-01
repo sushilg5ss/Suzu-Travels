@@ -475,7 +475,7 @@
   }
 
   /* ---------------- search (destinations + ideas) ---------------- */
-  var KEYS = { mata: 'mata devi shakti peeth darshan naina chintpurni jwala kangra chamunda vaishno navratri माता देवी', pilgrim: 'yatra char dham kedarnath badrinath gangotri yamunotri amarnath baltal chandanwari sheshnag pahalgam route pilgrimage golden temple kashi varanasi banaras vishwanath ayodhya ram mandir prayagraj allahabad sangam तीर्थ धाम अमरनाथ काशी वाराणसी अयोध्या प्रयागराज', honeymoon: 'honeymoon couple romantic हनीमून', kashmir: 'kashmir srinagar gulmarg pahalgam कश्मीर', ladakh: 'ladakh leh pangong nubra bike लद्दाख', himachal: 'himachal shimla manali spiti kinnaur dharamshala हिमाचल', uttarakhand: 'uttarakhand rishikesh mussoorie nainital corbett kumaon auli chopta kainchi उत्तराखंड', rajasthan: 'rajasthan jaipur jodhpur jaisalmer udaipur agra taj mahal golden triangle mathura vrindavan desert heritage राजस्थान आगरा' };
+  var KEYS = { mata: 'mata devi shakti peeth darshan naina chintpurni jwala kangra chamunda vaishno navratri माता देवी', pilgrim: 'yatra char dham kedarnath badrinath gangotri yamunotri amarnath baltal chandanwari sheshnag pahalgam route pilgrimage golden temple kashi varanasi banaras vishwanath ayodhya ram mandir prayagraj allahabad sangam lucknow तीर्थ धाम अमरनाथ काशी वाराणसी अयोध्या प्रयागराज लखनऊ', honeymoon: 'honeymoon couple romantic हनीमून', kashmir: 'kashmir srinagar gulmarg pahalgam कश्मीर', ladakh: 'ladakh leh pangong nubra bike लद्दाख', himachal: 'himachal shimla manali spiti kinnaur dharamshala हिमाचल', uttarakhand: 'uttarakhand rishikesh mussoorie nainital corbett kumaon auli chopta kainchi उत्तराखंड', rajasthan: 'rajasthan jaipur jodhpur jaisalmer udaipur agra taj mahal golden triangle mathura vrindavan desert heritage राजस्थान आगरा' };
   function search(q, onlyPlaces) {
     q = q.trim().toLowerCase();
     var res = [];
@@ -1072,7 +1072,7 @@
     'nainital-corbett': [11, 12, 1, 2, 3, 4, 5, 6], 'golden-triangle': [10, 11, 12, 1, 2, 3], 'agra-mathura': [10, 11, 12, 1, 2, 3], 'rajasthan-royal': [10, 11, 12, 1, 2, 3],
     'udaipur-mountabu': [10, 11, 12, 1, 2, 3], 'kumaon-kainchi': [3, 4, 5, 6, 10, 11], 'kumaon-grand': [3, 4, 5, 6, 10, 11], 'auli-chopta': [12, 1, 2, 3, 4, 5, 10, 11],
     'mussoorie-dhanaulti': [10, 11, 12, 1, 2, 3, 4, 5, 6], 'vaishno-patnitop': [9, 10, 11, 12, 1, 2, 3, 4, 5, 6], 'dalhousie-khajjiar': [10, 11, 12, 1, 2, 3, 4, 5, 6],
-    'ladakh-grand': [6, 7, 8, 9], 'kashi-ayodhya': [10, 11, 12, 1, 2, 3]
+    'ladakh-grand': [6, 7, 8, 9], 'kashi-ayodhya': [10, 11, 12, 1, 2, 3], 'lucknow-ayodhya-kashi': [10, 11, 12, 1, 2, 3]
   };
   var MFULLEN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   function bestMonth() { var q = $('#q-date'), d = (q && parseD(q.value)) || parseD(S.d) || today; return d.getMonth() + 1; }

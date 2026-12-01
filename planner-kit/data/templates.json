@@ -1033,5 +1033,31 @@
    "pilgrimage",
    "family"
   ]
+ },
+ {
+  "id": "lucknow-ayodhya-kashi",
+  "cat": "pilgrim",
+  "name": "Lucknow – Ayodhya – Prayagraj – Kashi yatra",
+  "hi": "लखनऊ – अयोध्या – प्रयागराज – काशी यात्रा",
+  "start": "lucknow",
+  "end": "varanasi",
+  "stops": [
+   [
+    "ayodhya",
+    2
+   ],
+   [
+    "prayagraj",
+    1
+   ],
+   [
+    "varanasi",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
  }
 ]
