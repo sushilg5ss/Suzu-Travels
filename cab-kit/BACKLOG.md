@@ -73,15 +73,25 @@ Re-ranked 2026-10-01 by Cab SEO/QA (Keyword Planner IN/English, 1 Oct; head-term
 | 58 | [x] haridwar-to-rishikesh-taxi — LIVE 2026-11-29 https://suzutravels.com/cabs/haridwar-to-rishikesh-taxi/ (ID 26251) | haridwar to rishikesh taxi | 720 (MEDIUM; peak 1,300 May) | NEW 20 Nov. Short transfer ~25 km; + dehradun to rishikesh 390 |
 | 59 | [x] kalka-taxi-service — LIVE 2026-11-30 https://suzutravels.com/cabs/kalka-taxi-service/ (ID 26446) | kalka taxi service | 590 (LOW) | NEW 20 Nov. Kalka station pickups (toy-train disruption 2026) → Shimla, Kasauli, Chail; links kalka-to-shimla |
 | 60 | [x] chandigarh-to-kasol-taxi — LIVE 2026-12-01 https://suzutravels.com/cabs/chandigarh-to-kasol-taxi/ (ID 26680) | chandigarh to kasol taxi | 590 (MEDIUM) | NEW 20 Nov. Via Mandi–Bhuntar; links delhi-to-kasol |
-| 61 | [ ] manali-to-delhi-taxi | manali to delhi taxi | 480 (LOW; peak 880 Jun) | NEW 20 Nov. Reverse of delhi-to-manali; same km/f |
-| 62 | [ ] srinagar-to-leh-taxi | srinagar to leh taxi | 210 (LOW; peak 390 May–Jun) | NEW 29 Oct. Season Jun–Oct, Zojila — build before spring |
-| 63 | [ ] kashmir-taxi-package | kashmir taxi package | 210 (MEDIUM) | NEW 29 Oct. Multi-stop package page (per-day price) |
-| 64 | [ ] delhi-to-lansdowne-taxi | delhi to lansdowne taxi | 170 (MEDIUM) | NEW 1 Nov. Weekend hill drive, ~260 km |
-| 65 | [ ] manali-to-spiti-taxi | manali to spiti taxi | 10 (HIGH) | (was 34) Kunzum season, Kaza — low volume now |
+| — | Re-ranked 2026-12-01 by Cab SEO/QA (monthly). Keyword Planner IN/English 1 Dec, 60 keywords appended to research/kw_all.csv. Value = volume × winnability (LOW ×1.2, MEDIUM ×1.0, HIGH ×0.8); SERP log 1 Oct–1 Dec unchanged = aggregators everywhere, suzutravels.com in none, so low-competition reverse/city pages first. | | | |
+| 61 | [ ] manali-to-chandigarh-taxi | manali to chandigarh taxi | 590 (MEDIUM; peak 1,000) | NEW 1 Dec. Reverse of chandigarh-to-manali (own pickup intent); same ROUTES km/f so fares agree |
+| 62 | [ ] manali-to-delhi-taxi | manali to delhi taxi | 480 (LOW; peak 880 Jun) | NEW 20 Nov. Reverse of delhi-to-manali; same km/f; + shimla to delhi 260 as FAQ/link |
+| 63 | [ ] ambala-taxi-service | ambala taxi service | 480 (LOW; peak 720) | NEW 1 Dec. City page: Ambala Cantt station pickups → Shimla, Manali, Kasauli, Chandigarh, Delhi (+ ambala to shimla 50, ambala to manali 30) |
+| 64 | [ ] dehradun-to-rishikesh-taxi | dehradun to rishikesh taxi | 390 (MEDIUM; peak 590) | NEW 1 Dec. Short transfer; keep distinct from dehradun-airport-taxi (city/ISBT pickup, + dehradun to haridwar 260) |
+| 65 | [ ] srinagar-to-gulmarg-taxi | srinagar to gulmarg taxi | 320 (MEDIUM; peak 590) | NEW 1 Dec. Kashmir local runs = J&K union taxis — page must say so (like srinagar-taxi-service); + srinagar to pahalgam 140 |
+| 66 | [ ] jammu-airport-taxi | jammu airport taxi | 260 (LOW) | NEW 1 Dec. IXJ pickups → Katra, Patnitop, Srinagar; links jammu-taxi-service, jammu-to-katra |
+| 67 | [ ] kasol-taxi-service | kasol taxi service | 260 (LOW; peak 480) | NEW 1 Dec. City page: Manikaran/Tosh/Malana road-end locals + drops to Bhuntar, Manali, Chandigarh, Delhi |
+| 68 | [ ] shimla-to-delhi-taxi | shimla to delhi taxi | 260 (MEDIUM; peak 480) | NEW 1 Dec. Reverse of delhi-to-shimla; same km/f; + shimla to chandigarh 170 |
+| 69 | [ ] srinagar-to-leh-taxi | srinagar to leh taxi | 210 (LOW; peak 390 May–Jun) | NEW 29 Oct. Season Jun–Oct, Zojila — build before spring |
+| 70 | [ ] kashmir-taxi-package | kashmir taxi package | 210 (MEDIUM) | NEW 29 Oct. Multi-stop package page (per-day price) |
+| 71 | [ ] delhi-to-lansdowne-taxi | delhi to lansdowne taxi | 170 (MEDIUM) | NEW 1 Nov. Weekend hill drive, ~260 km |
+| 72 | [ ] manali-to-spiti-taxi | manali to spiti taxi | 10 (HIGH) | (was 34) Kunzum season, Kaza — low volume now |
 
 <!-- Re-ranked 2026-11-20 by Cab SEO/QA: Keyword Planner IN/EN 52 kw (research/kw_all.csv); value = volume × winnability (LOW comp ×1.2; every cab SERP so far = aggregators, so low-competition city/reverse pages first). Not added: delhi to ludhiana 880 (plains, off-focus), delhi to mathura 590 (covered by delhi-to-vrindavan). -->
 
 ## Ideas (unranked — the SEO/QA agent re-ranks monthly from Keyword Planner)
 - Multi-stop itinerary cab pages: "Shimla Manali taxi package 6 days", "Himachal taxi tour from Delhi", "Dharamshala Dalhousie taxi package", "Kashmir taxi package" (price per day, route map with all stops).
 - Vehicle pages: Ertiga on rent, Urbania on rent, 17-seater tempo traveller, luxury tempo traveller Delhi.
-- Airport pages: IGI airport to Shimla/Manali, Bhuntar airport taxi, Gaggal airport taxi.
+- Airport pages: IGI airport to Shimla/Manali, Bhuntar airport taxi, Gaggal airport taxi (Planner 1 Dec: bhuntar 0, gaggal 10 — low).
+- "luxury tempo traveller" 2,900/mo (LOW, 1 Dec) — only if Sushil confirms a luxury/maharaja-seat class in the network (FLEET has none; never invent it).
+- Not added 1 Dec (cannibalisation): innova crysta on rent in delhi 390 (→ innova-crysta-on-rent), jammu to srinagar taxi fare 1,900 / chandigarh to kasauli taxi 390 (pages live).
