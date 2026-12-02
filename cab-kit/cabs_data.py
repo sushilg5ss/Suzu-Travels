@@ -239,6 +239,7 @@ ROUTES = [
     dict(slug="chandigarh-to-kasol-taxi", a="Chandigarh", b="Kasol", km=280, t="7–8 hrs", f=1.1),   # 1 Dec 2026: page live; Kharar–Ropar–Kiratpur Sahib, Kiratpur–Nerchowk four-lane past Bilaspur–Sundernagar, Mandi–Pandoh–Aut tunnel–Bhuntar, then Parvati valley road via Jari (Triveni 280 / 310 km, CabBazar 270, oneway.cab IXC 256, MMT IXC 253, Savaari 280–289); same km/f as the chandigarh-taxi-service Kasol row
     dict(slug="delhi-to-agra-taxi", a="Delhi", b="Agra", km=230, t="3.5–4.5 hrs", f=0.9),   # 23 Oct 2026: f 0.9 keeps sedan at the market median (Uber ₹2,537 · Triveni ₹3,300 · HurryUp ₹3,798)
     dict(slug="chandigarh-to-delhi-taxi", a="Chandigarh", b="Delhi", km=250, t="4–5 hrs", f=0.85),   # 22 Nov 2026: page live; reverse of delhi-to-chandigarh (same km/f so fares agree); NH44 via Zirakpur–Ambala–Kurukshetra–Karnal–Panipat–Murthal (houseoftaxi 245 km, sardartravels 244, fastcab 245–260, zipzap ~250, MMT 249)
+    dict(slug="manali-to-chandigarh-taxi", a="Manali", b="Chandigarh", km=290, t="7–8 hrs", f=0.95),   # 2 Dec 2026: page live; reverse of chandigarh-to-manali (same km/f so fares agree); Kullu–Bhuntar–Aut tunnel–Pandoh–Mandi, Nerchowk–Kiratpur four-lane past Sundernagar–Bilaspur, Ropar–Kharar (Triveni upd. 26 Nov 2026 310 km 7–8 h, CabBazar 300–310, Rajputana 285–287, Savaari 270)
 ]
 ROUTE_BY_SLUG = {r["slug"]: r for r in ROUTES if r["slug"]}
 

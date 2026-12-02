@@ -2249,3 +2249,22 @@ chandigarh to spiti taxi,0,,,,[]
 delhi to mcleod ganj taxi,0,,,,[]
 leh to nubra taxi,0,,,,[]
 delhi to bir billing taxi,0,,,,[]
+manali to chandigarh taxi,590,MEDIUM,17.874412,97.124676,"[590, 720, 590, 320, 480, 590, 720, 1000, 390, 590, 720, 590]"
+manali to chandigarh cab,590,MEDIUM,17.874412,97.124676,"[590, 720, 590, 320, 480, 590, 720, 1000, 390, 590, 720, 590]"
+manali to chandigarh taxi fare,260,MEDIUM,8.208042,41.849858,"[170, 260, 260, 170, 260, 260, 390, 390, 140, 210, 170, 170]"
+manali to chandigarh cab fare,260,MEDIUM,8.208042,41.849858,"[170, 260, 260, 170, 260, 260, 390, 390, 140, 210, 170, 170]"
+manali to chandigarh taxi price,260,MEDIUM,8.208042,41.849858,"[170, 260, 260, 170, 260, 260, 390, 390, 140, 210, 170, 170]"
+manali to chandigarh cab price,40,MEDIUM,6.269125,31.051814,"[20, 30, 30, 50, 40, 70, 50, 90, 20, 20, 30, 30]"
+manali to chandigarh one way taxi,20,HIGH,22.043282,97.751986,"[10, 10, 10, 10, 10, 10, 10, 90, 10, 10, 20, 20]"
+manali to chandigarh taxi service,30,MEDIUM,26.895617,114.75884,"[70, 40, 30, 20, 30, 30, 40, 50, 30, 20, 10, 30]"
+taxi from manali to chandigarh,40,HIGH,16.396749,96.055723,"[10, 30, 50, 30, 40, 40, 70, 90, 50, 20, 30, 40]"
+manali to chandigarh distance,18100,LOW,1.722906,16.801296,"[14800, 14800, 14800, 12100, 18100, 22200, 27100, 27100, 12100, 9900, 12100, 12100]"
+manali to chandigarh by road,90,LOW,,,"[50, 70, 70, 50, 90, 140, 210, 170, 90, 90, 90, 70]"
+manali to chandigarh car rental,10,MEDIUM,,,"[0, 10, 0, 10, 10, 0, 10, 10, 0, 10, 0, 10]"
+kullu to chandigarh taxi,40,MEDIUM,10.540034,78.067338,"[90, 70, 70, 70, 30, 30, 70, 40, 20, 20, 20, 30]"
+manali to chandigarh airport taxi,0,,,,[]
+manali to chandigarh innova,0,,,,[]
+manali to chandigarh one way cab,0,,,,[]
+manali to chandigarh tempo traveller,0,,,,[]
+manali to mohali taxi,0,,,,[]
+manali to chandigarh taxi one way fare,0,,,,[]
