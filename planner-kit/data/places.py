@@ -260,6 +260,12 @@ add("ayodhya", "Ayodhya", "अयोध्या", 26.7922, 82.1998, "up", "temp
 add("lucknow", "Lucknow", "लखनऊ", 26.8467, 80.9462, "up", "hub", "metro",
     [("Bara Imambara & Bhool Bhulaiya", 8), ("Rumi Darwaza & Clock Tower", 8), ("Hazratganj walk & Lucknowi food", 6),
      ("Ambedkar Memorial Park", 12)], tip="Lucknow airport (Amausi) / Charbagh railway station pickup; Ayodhya is about 2½–3 hours by road")
+# v3.6 (2 Dec 2026): Bodh Gaya + Gaya (Bihar) — Buddhist circuit and Gaya-ji pind daan; Gaya airport is ~7 km away
+add("bodhgaya", "Bodh Gaya & Gaya", "बोधगया और गया", 24.6961, 84.9870, "bihar", "hub", "pilgrim_city",
+    [("Mahabodhi Temple & Bodhi Tree", 3, "Mobile phones not allowed inside the temple complex — deposit them at the counter near the gate"),
+     ("Great Buddha Statue & monasteries (Thai, Japanese, Bhutanese)", 6), ("Vishnupad Temple & Phalgu river, Gaya (pind daan)", 30),
+     ("Sujata Stupa & Dungeshwari caves", 30)],
+    tip="Gaya airport (about 7 km) / Gaya Jn railway station pickup; Pitru Paksha (Sep–Oct) fills Gaya for pind daan — book early")
 
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.

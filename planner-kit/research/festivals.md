@@ -36,3 +36,8 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Ram Mandir, Ayodhya: phones/bags/electronics not allowed inside, lockers at entry — https://www.outlooktraveller.com/News/planning-a-visit-to-the-ram-mandir-in-ayodhya-read-this-first
 - Anand Bhawan, Prayagraj: open Tue–Sun (closed Mondays) — https://www.incredibleindia.gov.in/en/uttar-pradesh/prayagraj/anand-bhawan (added to CLOSED_DAYS)
 - Kashi Vishwanath: phones/bags not allowed inside, lockers near gates (temple trust rule, shrikashivishwanath.org). Magh Mela at Sangam Jan–Feb (crowds, diversions).
+
+## Bodh Gaya & Gaya (v3.6, 2 Dec 2026)
+- Mahabodhi Temple ~5 AM–9 PM; mobile phones deposited at the counter (camera fee separate) — https://tourism.bihar.gov.in/en/destinations/gaya/mahabodhi-temple , https://www.lonelyplanet.com/pois/1152213 (checked 2 Dec 2026).
+- Road: OSRM Varanasi–Bodh Gaya 248 km / 178 min → ×1.6 plains factor (EUP) ≈ 4¾–5 h (NH19 via Aurangabad). Gaya airport (GAY) ≈ 7 km from Bodh Gaya.
+- Pitru Paksha (Sep–Oct) = Gaya pind daan rush; Dec–Jan = international Buddhist pilgrim season.

@@ -37,4 +37,4 @@ for j in sorted(js):
     print('geo', ids[i1], ids[i2], km[i1][i2], 'km')
 R['ids'] = ids
 json.dump(R, open('data/roads.json', 'w'), separators=(',', ':'))
-print('ok', {x: (km[ni][ids.index(x)], R['min'][ni][ids.index(x)]) for x in ['sonamarg', 'srinagar', 'jammu', 'pahalgam']})
+print('ok', {x: (km[ni][ids.index(x)], R['min'][ni][ids.index(x)]) for x in (sys.argv[2].split(',') if len(sys.argv) > 2 else ['sonamarg', 'srinagar', 'jammu', 'pahalgam'])})

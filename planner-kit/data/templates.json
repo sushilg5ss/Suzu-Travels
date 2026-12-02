@@ -1059,5 +1059,27 @@
    "pilgrimage",
    "family"
   ]
+ },
+ {
+  "id": "kashi-bodhgaya",
+  "cat": "pilgrim",
+  "name": "Kashi – Sarnath – Bodh Gaya – Gaya yatra",
+  "hi": "काशी – सारनाथ – बोधगया – गया यात्रा",
+  "start": "varanasi",
+  "end": "bodhgaya",
+  "stops": [
+   [
+    "varanasi",
+    2
+   ],
+   [
+    "bodhgaya",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
  }
 ]
