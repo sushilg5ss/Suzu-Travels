@@ -1037,5 +1037,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "manali-to-chandigarh-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@414599d277aaba93b5ef7261d3ff979b597ed883/cab-kit/media/manali-to-chandigarh-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@414599d277aaba93b5ef7261d3ff979b597ed883/cab-kit/media/manali-to-chandigarh-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@414599d277aaba93b5ef7261d3ff979b597ed883/cab-kit/media/manali-to-chandigarh-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
