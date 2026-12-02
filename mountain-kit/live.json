@@ -607,5 +607,15 @@
   "added": "2026-12-01",
   "peak_id": "mamostong-kangri",
   "commercial": false
+ },
+ "thalay-sagar": {
+  "id": 26944,
+  "path": "/mountains-of-india/thalay-sagar/",
+  "kind": "peak",
+  "label": "Thalay Sagar",
+  "blurb": "6,904 m · the shale-banded spire above Kedartal, Gangotri",
+  "added": "2026-12-02",
+  "peak_id": "thalay-sagar",
+  "commercial": false
  }
 }
