@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 40%, #163a5c 0%, #0b1f33 70%); }
+      .kicker { position: absolute; left: 90px; top: 64px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; white-space: nowrap; }
+      .title { position: absolute; left: 90px; top: 108px; color: #fff; font-weight: 800; font-size: 70px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 60px; top: 220px; width: 1140px; height: 560px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .side { position: absolute; left: 1290px; top: 230px; width: 580px; height: 600px; }
+      .shead { position: absolute; left: 0; top: 0; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.14em; white-space: nowrap; }
+      .rule { position: absolute; left: 0; width: 590px; height: 92px; padding-left: 28px; border-left: 6px solid #d4a24c; color: #fff; font-weight: 800; font-size: 38px; line-height: 92px; white-space: nowrap; background: rgba(255,255,255,0.06); border-radius: 0 14px 14px 0; }
+      .strip { position: absolute; left: 90px; top: 820px; width: 1100px; height: 180px; }
+      .strip .lab { position: absolute; left: 0; top: 0; color: #d4a24c; font-weight: 800; font-size: 24px; letter-spacing: 0.14em; white-space: nowrap; }
+      .bars { position: absolute; left: 0; top: 40px; width: 1100px; height: 100px; }
+      .b { position: absolute; bottom: 0; width: 78px; border-radius: 8px 8px 0 0; transform-origin: 50% 100%; }
+      .m { position: absolute; top: 146px; width: 78px; text-align: center; color: rgba(255,255,255,0.8); font-weight: 800; font-size: 20px; }
+      .note { position: absolute; left: 1290px; top: 1010px; color: rgba(255,255,255,0.6); font-weight: 500; font-size: 22px; white-space: nowrap; }
+      .quote { position: absolute; left: 1290px; top: 880px; height: 76px; padding: 0 34px; line-height: 76px; background: #d4a24c; color: #0b1f33; font-weight: 800; font-size: 34px; border-radius: 38px; white-space: nowrap; }
+      .key { position: absolute; top: 0; height: 24px; font-weight: 800; font-size: 20px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kicker" id="kk">HOW THE TRIP WORKS · PARVATI VALLEY</div>
+        <div class="title" id="tt">Waichin Valley in one picture</div>
+        <svg class="map" viewBox="0 0 1140 560">
+          <path id="roadp" d="M 40 490 C 140 470, 220 450, 300 430" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="16" stroke-linecap="round" />
+          <path id="kas" d="M 300 430 C 380 420, 440 440, 520 470" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 14" />
+          <circle cx="40" cy="490" r="14" fill="#fff" />
+          <text x="20" y="544" style="font-size:28px">Bhuntar</text>
+          <circle cx="300" cy="430" r="14" fill="#fff" />
+          <text x="250" y="486" style="font-size:28px">Jari</text>
+          <text id="kasl" x="530" y="480" style="font-size:24px;fill:rgba(255,255,255,0.75)">→ Kasol</text>
+          <path id="taxi" d="M 300 430 C 340 370, 300 330, 360 300 S 420 270, 470 250" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="12" stroke-linecap="round" />
+          <text id="taxil" x="380" y="350" style="font-size:24px;fill:rgba(255,255,255,0.9)">taxi · Malana road</text>
+          <circle cx="470" cy="250" r="16" fill="#fff" />
+          <text x="452" y="236" text-anchor="end" style="font-size:26px">Malana Dam road-end</text>
+          <path id="trail" d="M 470 250 C 540 220, 590 170, 660 150 S 760 110, 820 80" fill="none" stroke="#d4a24c" stroke-width="9" stroke-dasharray="3 18" stroke-linecap="round" />
+          <path id="trailr" d="M 470 250 C 540 220, 590 170, 660 150 S 760 110, 820 80" fill="none" stroke="none" />
+          <text id="trl" x="600" y="252" style="font-size:28px;fill:#d4a24c">walk ~4 km · 2–4 h up</text>
+          <g id="walker"><circle r="15" fill="#fff" stroke="#d4a24c" stroke-width="5" /></g>
+          <path id="camp" d="M 796 92 L 820 52 L 844 92 Z" fill="#d4a24c" stroke="#fff" stroke-width="3" />
+          <text x="860" y="74" style="font-size:32px">Waichin meadow</text>
+          <text x="860" y="108" style="font-size:22px;fill:rgba(255,255,255,0.85)">basic camps · no hotels</text>
+          <g id="altg">
+            <rect x="640" y="330" width="460" height="150" rx="20" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.35)" stroke-width="2" />
+            <text x="666" y="374" style="font-size:22px;fill:#d4a24c;letter-spacing:3px">ALTITUDE</text>
+            <text id="alt" x="666" y="446" style="font-size:62px">~1,500 m</text>
+          </g>
+        </svg>
+        <div class="side">
+          <div class="shead" id="sh">PASSING MALANA</div>
+          <div class="rule" id="r1" style="top:48px">Don't touch walls or people</div>
+          <div class="rule" id="r2" style="top:156px">Ask before photos</div>
+          <div class="rule" id="r3" style="top:264px">No overnight in Malana</div>
+          <div class="rule" id="r4" style="top:372px">Cannabis is illegal (NDPS)</div>
+        </div>
+        <div class="strip">
+          <div class="lab" id="slab">MONTH BY MONTH</div>
+          <div id="keys" style="position:absolute;left:300px;top:0;width:800px;height:24px">
+            <div class="key" style="left:0;color:#d4a24c">■ best</div>
+            <div class="key" style="left:110px;color:#e8836b">■ monsoon: avoid</div>
+            <div class="key" style="left:320px;color:#9fd3ea">■ snow on path</div>
+            <div class="key" style="left:510px;color:rgba(255,255,255,0.8)">■ check snow</div>
+          </div>
+          <div class="bars" id="bars">
+            <div class="b" id="b1" style="left:0;height:30px;background:#9fd3ea"></div>
+            <div class="b" id="b2" style="left:92px;height:30px;background:#9fd3ea"></div>
+            <div class="b" id="b3" style="left:184px;height:46px;background:rgba(255,255,255,0.45)"></div>
+            <div class="b" id="b4" style="left:276px;height:56px;background:rgba(255,255,255,0.45)"></div>
+            <div class="b" id="b5" style="left:368px;height:100px;background:#d4a24c"></div>
+            <div class="b" id="b6" style="left:460px;height:100px;background:#d4a24c"></div>
+            <div class="b" id="b7" style="left:552px;height:34px;background:#e8836b"></div>
+            <div class="b" id="b8" style="left:644px;height:34px;background:#e8836b"></div>
+            <div class="b" id="b9" style="left:736px;height:92px;background:#d4a24c"></div>
+            <div class="b" id="b10" style="left:828px;height:100px;background:#d4a24c"></div>
+            <div class="b" id="b11" style="left:920px;height:92px;background:#d4a24c"></div>
+            <div class="b" id="b12" style="left:1012px;height:30px;background:#9fd3ea"></div>
+          </div>
+          <div class="m" style="left:0">Jan</div><div class="m" style="left:92px">Feb</div><div class="m" style="left:184px">Mar</div><div class="m" style="left:276px">Apr</div><div class="m" style="left:368px;color:#d4a24c">May</div><div class="m" style="left:460px;color:#d4a24c">Jun</div><div class="m" style="left:552px">Jul</div><div class="m" style="left:644px">Aug</div><div class="m" style="left:736px;color:#d4a24c">Sep</div><div class="m" style="left:828px;color:#d4a24c">Oct</div><div class="m" style="left:920px;color:#d4a24c">Nov</div><div class="m" style="left:1012px">Dec</div>
+        </div>
+        <div class="quote" id="qq">Camp + stay + cab: Get Quote</div>
+        <div class="note">Schematic, not to scale · heights approximate</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kk", "#tt"], { opacity: 0, y: 24, duration: 0.5, stagger: 0.12, ease: "power3.out" }, 0.1);
+      const rp = document.getElementById("roadp"); const RL = rp.getTotalLength();
+      tl.fromTo(rp, { strokeDasharray: RL, strokeDashoffset: RL }, { strokeDashoffset: 0, duration: 1.0, ease: "power2.inOut" }, 0.5);
+      tl.from(["#kas", "#kasl"], { opacity: 0, duration: 0.4 }, 1.3);
+      const tx = document.getElementById("taxi"); const XL = tx.getTotalLength();
+      tl.fromTo(tx, { strokeDasharray: XL, strokeDashoffset: XL }, { strokeDashoffset: 0, duration: 1.0, ease: "power2.inOut" }, 1.4);
+      tl.from("#taxil", { opacity: 0, x: -16, duration: 0.4 }, 1.9);
+      const tr = document.getElementById("trailr"); const TL = tr.getTotalLength();
+      const w = document.getElementById("walker"); const alt = document.getElementById("alt");
+      function put(t, m) { const a = tr.getPointAtLength(TL * t); w.setAttribute("transform", "translate(" + a.x.toFixed(2) + "," + a.y.toFixed(2) + ")"); alt.textContent = "~" + m.toLocaleString("en-US") + " m"; }
+      put(0, 1500);
+      tl.from("#altg", { opacity: 0, duration: 0.5 }, 0.6);
+      const a0 = { m: 1500 };
+      tl.fromTo(a0, { m: 1500 }, { m: 2000, duration: 1.4, ease: "none", immediateRender: false, onUpdate: () => put(0, Math.round(a0.m / 50) * 50) }, 1.0);
+      tl.from(["#trail", "#trl"], { opacity: 0, duration: 0.5 }, 2.5);
+      const st = { t: 0 };
+      tl.fromTo(st, { t: 0 }, { t: 1, duration: 3.0, ease: "sine.inOut", immediateRender: false, onUpdate: () => put(st.t, Math.round((2000 + 700 * st.t) / 50) * 50) }, 2.7);
+      tl.fromTo("#camp", { scale: 0.4, transformOrigin: "50% 100%" }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 5.6);
+      tl.from(["#sh", "#r1", "#r2", "#r3", "#r4"], { opacity: 0, x: 30, duration: 0.45, stagger: 0.55, ease: "power3.out" }, 3.0);
+      tl.from(["#slab", "#keys"], { opacity: 0, y: 12, duration: 0.4, stagger: 0.15 }, 6.4);
+      tl.from(["#b1","#b2","#b3","#b4","#b5","#b6","#b7","#b8","#b9","#b10","#b11","#b12"], { scaleY: 0, duration: 0.45, stagger: 0.12, ease: "power2.out" }, 6.6);
+      tl.from("#qq", { opacity: 0, scale: 0.9, duration: 0.5, ease: "back.out(1.6)" }, 9.3);
+      tl.to("#qq", { opacity: 1, duration: 0.01 }, 11.98);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
