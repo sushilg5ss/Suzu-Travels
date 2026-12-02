@@ -547,5 +547,14 @@
   "blurb": "Two UNESCO cave sites in Maharashtra",
   "added": "2026-12-01",
   "focus": "ajanta and ellora caves"
+ },
+ "kaziranga-national-park": {
+  "id": 26890,
+  "path": "/india-tours/kaziranga-national-park/",
+  "kind": "guide",
+  "label": "Kaziranga National Park",
+  "blurb": "One-horned rhinos in Assam, North-East India",
+  "added": "2026-12-02",
+  "focus": "kaziranga national park"
  }
 }

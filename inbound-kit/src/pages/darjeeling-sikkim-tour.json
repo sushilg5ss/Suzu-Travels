@@ -34,7 +34,7 @@
    "h2": "Why Darjeeling and Sikkim are worth the journey",
    "kind": "prose",
    "paras": [
-    "Darjeeling sits at about 2,200 m (7,200 ft) in the hills of West Bengal, in India's far east. On a clear morning the snow peaks of the Kanchenjunga range fill the northern sky. Around the town, more than 80 working tea gardens produce the tea that carries Darjeeling's name around the world.",
+    "Darjeeling sits at about 2,200 m (7,200 ft) in the hills of West Bengal, in India's far east. On a clear morning the snow peaks of the <a href=\"/mountains-of-india/kangchenjunga/\">Kanchenjunga range</a> fill the northern sky. Around the town, more than 80 working tea gardens produce the tea that carries Darjeeling's name around the world.",
     "The hill town is also home to the Darjeeling Himalayan Railway — the original Indian 'toy train', a 2-ft (610 mm) gauge line opened in 1881 and listed by UNESCO in 1999. Beyond Darjeeling lies Sikkim, a small Himalayan state with Gangtok as its capital.",
     "This corner of India is far from Delhi and the Golden Triangle, so many of our guests add it as a week of its own — often after Varanasi, with a flight to Bagdogra. It rewards slow travel: early starts for the views, short drives, and time to sit with a cup of tea."
    ]
@@ -168,7 +168,8 @@
   "shimla-toy-train",
   "varanasi-trip-guide",
   "private-driver-india",
-  "best-time-to-visit-india"
+  "best-time-to-visit-india",
+  "kaziranga-national-park"
  ],
  "talk": true
 }

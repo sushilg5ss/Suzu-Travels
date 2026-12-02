@@ -1,0 +1,349 @@
+{
+ "path": "/india-tours/kaziranga-national-park/",
+ "parent": 11411,
+ "kind": "guide",
+ "title": "Kaziranga National Park: A Guide for International Travellers",
+ "seo_title": "Kaziranga National Park Guide: Rhinos, Safaris, Season",
+ "seo_desc": "Kaziranga National Park for international visitors: the 2026–27 season, the four ranges, jeep vs elephant safari, getting there and Assam safety advice.",
+ "focus": "kaziranga national park",
+ "label": "Kaziranga National Park",
+ "blurb": "One-horned rhinos in Assam, North-East India",
+ "kicker": "Assam · North-East India · UNESCO",
+ "tag": "The home of the one-horned rhino.",
+ "sub": "An honest guide to Kaziranga for travellers from the US, UK, Europe, Australia and Canada: when the park is open, which range to choose, jeep or elephant safari, how to get there from Delhi, what the travel advice says about Assam — and how to add it to your India trip.",
+ "hero_alt": "A one-horned rhinoceros grazing on green grassland with a white egret beside it in Kaziranga National Park, Assam, India",
+ "cta1": "See the 4-day plan",
+ "talk": true,
+ "chips": [
+  [
+   "2,613 rhinos",
+   "in Kaziranga (2026 count)"
+  ],
+  [
+   "4 ranges",
+   "Central, Western, Eastern, Burapahar"
+  ],
+  [
+   "2–3 days",
+   "to see more than one range"
+  ],
+  [
+   "Nov–Apr",
+   "the best months"
+  ]
+ ],
+ "q": "When should I visit Kaziranga National Park, and how many days do I need?",
+ "answer": "Kaziranga National Park in Assam is a UNESCO World Heritage Site (1985) and home to about 2,613 one-horned rhinos — two-thirds of the world's population. The 2026–27 jeep-safari season opened on 3 October 2026; go November to April, before the monsoon closure. Allow 2–3 days for its four ranges and fly into Guwahati or Jorhat. We arrange it by private car — price on request.",
+ "facts": [
+  [
+   "2,613",
+   "one-horned rhinos in the park"
+  ],
+  [
+   "104",
+   "tigers — yet sightings are rare"
+  ],
+  [
+   "1985",
+   "UNESCO World Heritage Site"
+  ],
+  [
+   "Over 850 sq km",
+   "(about 330 sq mi) with additions"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "nav": "Why go",
+   "h2": "Why Kaziranga is worth the journey east",
+   "kind": "prose",
+   "paras": [
+    "Kaziranga National Park lies on the floodplain of the Brahmaputra in Assam, in north-east India, spread across the Golaghat, Nagaon and Biswanath districts. It became a UNESCO World Heritage Site in 1985 and is also a Tiger Reserve.",
+    "The big draw is the <b>Indian one-horned rhinoceros</b>. Kaziranga holds about two-thirds of the world's population: 2,613 rhinos in the park, out of 2,895 in all of Assam, according to the figures reported with the 2026 season opening. You drive through open grassland, swamps and patches of forest where rhinos graze in plain sight.",
+    "It is more than rhinos. The park has the largest population of wild Asiatic water buffalo, eastern swamp deer, wild elephants and 104 tigers — one of the highest densities anywhere — though the tall elephant grass hides them well, so a tiger sighting is luck, never a promise. The wetlands are rich in birdlife too.",
+    "Kaziranga is far from the Golden Triangle — it is a flight east from Delhi — so it suits a second India trip, a wildlife-focused holiday, or an add-on to Darjeeling and Sikkim."
+   ]
+  },
+  {
+   "id": "ranges",
+   "nav": "The 4 ranges",
+   "h2": "The four ranges — and which safari runs where",
+   "kind": "table",
+   "style": "alt",
+   "lead": "The park is visited through four main ranges. Jeep safaris run in all four; the forest department's elephant safaris run only in the Central and Western ranges, with limited seats.",
+   "head": [
+    "Range",
+    "Gate area",
+    "Safaris"
+   ],
+   "rows": [
+    [
+     "Central",
+     "Kohora / Mihimukh",
+     "Jeep + elephant safari — the most visited range"
+    ],
+    [
+     "Western",
+     "Bagori",
+     "Jeep + elephant safari — open grassland"
+    ],
+    [
+     "Eastern",
+     "Agaratoli",
+     "Jeep safari"
+    ],
+    [
+     "Burapahar",
+     "Burapahar",
+     "Jeep safari"
+    ]
+   ],
+   "note": "Every range has rhinos, but sightings are never guaranteed. Two or three days lets you see more than one range at different times of day."
+  },
+  {
+   "id": "safari",
+   "nav": "Jeep or elephant",
+   "h2": "Jeep or elephant safari?",
+   "kind": "cards",
+   "items": [
+    [
+     "Jeep safari",
+     "Runs in all four ranges on fixed forest-department slots, with a forest guide on board. Two to four jeep drives over two or three days is a common plan."
+    ],
+    [
+     "Elephant safari",
+     "Offered by the forest department in the Central and Western ranges only, with limited seats that need reserving in advance. It is your choice whether to take one — many visitors happily stick to jeeps."
+    ],
+    [
+     "Safari times",
+     "For the 2026–27 season, park entry times are 07:30–10:00 and 13:30–15:00. Slots and times are set by the forest division and can change — confirm when you book."
+    ],
+    [
+     "Safety on safari",
+     "Safaris run on fixed forest-department slots; sightings are never guaranteed. Stay in the vehicle and follow your guide's instructions — wild elephants and rhinos are dangerous."
+    ]
+   ]
+  },
+  {
+   "id": "when",
+   "nav": "When to go",
+   "h2": "When to go",
+   "kind": "cards",
+   "style": "alt",
+   "items": [
+    [
+     "November to April",
+     "The best months: the park is open and it is after the monsoon rains. Plan and book early — this is the busy season."
+    ],
+    [
+     "October",
+     "The park opens for the season — for 2026–27 it opened to jeep safaris on 3 October 2026."
+    ],
+    [
+     "June to September",
+     "The monsoon brings most of the year's rain (about 2,220 mm) and floods. The park usually closes to tourists for the monsoon; the dates are announced each year by the forest division — confirm before you plan."
+    ],
+    [
+     "Pair it with",
+     "Darjeeling and Sikkim, Meghalaya (Shillong) or a North India trip — we plan the flights and transfers in one quote."
+    ]
+   ]
+  },
+  {
+   "id": "route",
+   "nav": "4-day plan",
+   "h2": "A 4-day Kaziranga add-on from Delhi",
+   "kind": "table",
+   "lead": "Fly in to Guwahati, stay near the Central range at Kohora, and fly out from Jorhat — no backtracking, and a private car with driver links it all.",
+   "video": "route",
+   "video_caption": "Fly Delhi to Guwahati, drive to Kaziranga (Kohora) for safaris, fly out from Jorhat.",
+   "head": [
+    "Day",
+    "Where",
+    "What you do"
+   ],
+   "rows": [
+    [
+     "Day 1",
+     "Delhi → Guwahati → Kaziranga",
+     "Morning flight to Guwahati (GAU); your driver meets you; about 5 hours by road to Kohora"
+    ],
+    [
+     "Day 2",
+     "Central + Western ranges",
+     "Morning jeep safari in the Central range, afternoon in the Western range (Bagori)"
+    ],
+    [
+     "Day 3",
+     "Eastern range + tea country",
+     "Jeep safari in the Eastern range (Agaratoli); a tea-garden visit or Kakochang waterfall in the afternoon"
+    ],
+    [
+     "Day 4",
+     "Kaziranga → Jorhat",
+     "Optional early safari, then about 2 hours to Jorhat (JRH) for your flight onward"
+    ]
+   ],
+   "note": "Road times are estimates and depend on traffic and stops — confirm when you book. Flight schedules change: check airline sites or ask us. Prefer three days? Drop day 3 and see two ranges."
+  },
+  {
+   "id": "reach",
+   "nav": "Getting there",
+   "h2": "Getting there",
+   "kind": "table",
+   "head": [
+    "Leg",
+    "What to know"
+   ],
+   "rows": [
+    [
+     "Into Assam",
+     "Guwahati (GAU) is the main airport, with flights from Delhi. Jorhat (JRH) is the closest airport to the park."
+    ],
+    [
+     "Guwahati → Kohora",
+     "About 5 hours by road (estimate — confirm)."
+    ],
+    [
+     "Jorhat → Kohora",
+     "About 2 hours by road (estimate — confirm)."
+    ],
+    [
+     "Permits",
+     "Assam does not require the special permit some north-eastern states need — confirm when you book. Your normal Indian e-Visa covers the visit."
+    ]
+   ]
+  },
+  {
+   "id": "practical",
+   "nav": "Safety & visa",
+   "h2": "Travel advice, health and your visa",
+   "kind": "callout",
+   "style": "dark",
+   "text": "<b>Safety:</b> The UK Foreign Office (FCDO) advises against all but essential travel to the neighbouring state of Manipur — not Assam — and notes that protests and road blockades are common in north-east India. Check the latest FCDO / US State Department advice before you travel (as of 2 Dec 2026). <b>Health:</b> Assam is low-lying and humid; ask your doctor or see CDC / NHS Fit for Travel about vaccines and malaria advice for north-east India. <b>Visa:</b> Apply only at the official site indianvisaonline.gov.in — beware look-alike sites that charge extra. We are not a visa agency."
+  },
+  {
+   "id": "how",
+   "nav": "How we arrange it",
+   "h2": "How we arrange your Kaziranga trip",
+   "kind": "steps",
+   "lead": "Assam is outside our home region — we arrange it with trusted local partners. Suzu Travels plans the whole trip from our office in Himachal and stays your single point of contact.",
+   "items": [
+    [
+     "Tell us your plan",
+     "Your dates, where you are coming from and how many of you — and whether Kaziranga is part of a longer India trip."
+    ],
+    [
+     "Get a day-by-day plan",
+     "Flights, private car and driver, a lodge near the park and your safari slots, with a US-dollar quote. Safari and park fees are paid per jeep and per person; we include them in your quote."
+    ],
+    [
+     "Lock it with a 20% deposit",
+     "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."
+    ],
+    [
+     "Before the trip",
+     "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."
+    ],
+    [
+     "In the park",
+     "Jeep safaris across the ranges with a local naturalist guide; elephant safari only if you ask for it."
+    ]
+   ]
+  }
+ ],
+ "prices": {
+  "h2": "Prices",
+  "lead": "A Kaziranga trip is quoted on request — days, lodge level, flights, number of safaris and group size change the total. You get a day-by-day plan with a US-dollar total before you pay anything. Many guests pair it with the Golden Triangle, which has published prices:",
+  "rows": [
+   [
+    "Kaziranga, 3–4 days — added to your India trip",
+    "on request",
+    "Private car and driver from the airport, lodge near the park, 2–3 jeep safaris across ranges, park and camera fees arranged, local naturalist guide; flights quoted with it"
+   ],
+   [
+    "Golden Triangle — 4 days (Delhi, Agra, Jaipur)",
+    "from US$299",
+    "Per person, two sharing: private air-conditioned car and driver, hotels with breakfast, airport pick-up and drop, local guides at the main monuments"
+   ],
+   [
+    "Golden Triangle — classic 6 days",
+    "from US$449",
+    "Per person, two sharing: private air-conditioned car and driver, hotels with breakfast, airport pick-up and drop, local guides at the main monuments"
+   ]
+  ]
+ },
+ "faqs": [
+  [
+   "When is the best time to visit Kaziranga National Park?",
+   "November to April. The 2026–27 jeep-safari season opened on 3 October 2026. The park usually closes for the monsoon (June to September); closing dates are announced each year by the forest division."
+  ],
+  [
+   "How many days do I need in Kaziranga?",
+   "Two to three days. That gives you two to four jeep safaris across more than one of the four ranges, at different times of day."
+  ],
+  [
+   "Which range is best for seeing rhinos?",
+   "All four ranges have rhinos. The Central range (Kohora) is the most visited and the Western range (Bagori) has wide open grassland. Sightings are never guaranteed."
+  ],
+  [
+   "Should I choose a jeep or an elephant safari?",
+   "Jeep safaris run in all four ranges; the forest department offers elephant safaris only in the Central and Western ranges, with limited seats. It is your choice — many visitors only take jeep safaris."
+  ],
+  [
+   "Can I see a tiger in Kaziranga?",
+   "Kaziranga has 104 tigers, but the tall grass makes sightings rare. If tigers are your main goal, see our tiger safari guide for Ranthambore and Jim Corbett."
+  ],
+  [
+   "How do I get to Kaziranga from Delhi?",
+   "Fly to Guwahati (about 5 hours by road to the park) or Jorhat (about 2 hours). A private car with driver meets you at the airport."
+  ],
+  [
+   "Is Assam safe for tourists?",
+   "The UK FCDO advises against all but essential travel to neighbouring Manipur — not Assam — and notes that protests and road blockades are common in north-east India. Check the latest FCDO and US State Department advice before you travel."
+  ],
+  [
+   "Can I combine Kaziranga with Darjeeling, Sikkim or Meghalaya?",
+   "Yes. We arrange combined north-east trips with flights and private cars in one plan and one US-dollar quote."
+  ]
+ ],
+ "sources": [
+  [
+   "Assam Tourism — Kaziranga National Park",
+   "https://assamtourism.gov.in/Kaziranga.php"
+  ],
+  [
+   "IUCN World Heritage Outlook — Kaziranga National Park",
+   "https://worldheritageoutlook.iucn.org/node/1003"
+  ],
+  [
+   "UNESCO World Heritage List — Kaziranga National Park",
+   "https://whc.unesco.org/en/list/337/"
+  ],
+  [
+   "The Sentinel (Assam), 1 Oct 2026 — 2026–27 season opening notice",
+   "https://www.sentinelassam.com/topheadlines/kaziranga-national-park-to-open-for-tourists-from-october-3"
+  ],
+  [
+   "UK FCDO — India: regional risks",
+   "https://www.gov.uk/foreign-travel-advice/india/regional-risks"
+  ],
+  [
+   "Government of India — e-Visa (official site)",
+   "https://indianvisaonline.gov.in/"
+  ]
+ ],
+ "verified": "2 Dec 2026",
+ "cta": {
+  "h2": "Add Kaziranga to your India trip",
+  "text": "Tell us your dates, where you start and how many of you. We reply with a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).",
+  "wa": "Hello Suzu Travels, I'm planning a trip to Kaziranga National Park. Dates: ___ , travellers: ___ , country: ___"
+ },
+ "links": [
+  "tiger-safari-india",
+  "darjeeling-sikkim-tour",
+  "trains-vs-flights-in-india",
+  "private-driver-india"
+ ]
+}
