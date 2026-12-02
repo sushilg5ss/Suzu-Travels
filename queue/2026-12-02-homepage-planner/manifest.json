@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-02-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v3.6 Bodh Gaya & Gaya + Kashi\u2013Bodh Gaya yatra; homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "2820edf2bea2201b2f0e3dd7ed5482bb4e6fd5eae3bb29e2eb35e21c4d916b14",
+   "base_sha256": "877b386753b396b2ac8ca5058a375abba742e8a1537711b1a2f8d61c0e8960b2",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 422295
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "b3501abce11cab9d1fc80c7f7c271c067d874407561d063d3460a40f0ab8b9e2",
+   "base_sha256": "efdd97e97d064012fc5254ffcff73653a1575c59f440762570dddae54cff1084",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 500650
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "c64c7ee348be3c7d4ea2951c495ac6961f05bf0d9df6e8deddfde5f10871f242",
+   "base_sha256": "886e553f533ac24a810d6ebc9dc6fae9b2f99d5e0f2c910a06055574640da2f2",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 1086416
+  }
+ ]
+}
