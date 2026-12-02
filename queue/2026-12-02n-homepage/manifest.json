@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-02n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "nz-pop: 2 link rows (14 new pages: Jaipur/Udaipur packages, Ladakh permit, Taj tickets, places-to-visit guides); trip-sheet permits refreshed (Ladakh/Kinnaur official, 2 Dec)",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "d72c25828d3d24a764cc569ff6963c03fda0f3019c19ad59aabad8c97738bcdf",
+   "base_sha256": "c64c7ee348be3c7d4ea2951c495ac6961f05bf0d9df6e8deddfde5f10871f242",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 1088589
+  }
+ ]
+}
