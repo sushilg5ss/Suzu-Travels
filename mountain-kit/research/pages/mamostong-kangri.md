@@ -37,7 +37,7 @@ SEO title (55 chars): "Mamostong Kangri (7,516 m): Rimo Muztagh Climbing History
 | Saser La | 5,385 m (HJ 64) / 5,395 m (HJ 46). Page: "about 5,400 m" | same two | 2026-11-13 |
 | Mamostong (Hope) Col | 5,885 m, east col used to cross to the Thangman glacier | https://himalayanclub.org/hj/41/16/first-ascent-of-mamostong-7516-m ; https://publications.americanalpineclub.org/articles/12199325101 | 2026-11-13 |
 | Difficulty | No formal grade. Long glacier approach; 55–70° snow/ice to ~7,200 m (HJ 46); 1,500–2,000+ m of fixed rope (HJ 41, HJ 46); 28 ropes and a ladder in 2007 (HJ 64); crevasses, seracs, falling rock (HJ 67) | HJ 41, 46, 64, 67 URLs above | 2026-11-13 |
-| Siachen tourism | 21 Oct 2019: Rajnath Singh said "From Siachen Base Camp to Kumar Post, the entire area has been opened for tourism purposes". This is the Siachen glacier sector, not Mamostong's approach | https://scroll.in/latest/941252/scroll_in ; https://www.tribuneindia.com/news/jammu-kashmir/siachen-opened-to-tourists/850400.html | 2026-11-13 |
+| Siachen tourism | 21 Oct 2019: Rajnath Singh said "From Siachen Base Camp to Kumar Post, the entire area has been opened for tourism purposes". This is the Siachen glacier sector, not Mamostong's approach | https://scroll.in/latest/941252/scroll_in ; https://theprint.in/india/siachen-area-worlds-highest-battlefield-now-open-to-tourists-rajnath-singh/309161 | 2026-11-13 |
 
 ## Route and camps
 A) Normal (first-ascent) route: Sasoma → Tulum Puti Tokpo → Skyangpoche → Mamostong glacier → Mamostong/Hope Col → Thangman glacier → NE/E ridge. 1984 dates (AAJ 1985, feet converted):
@@ -128,7 +128,7 @@ B) Eastern approach over Saser La and up the Thangman glacier (1988 Ladakh Scout
 14. https://guwahatitimes.com/a-battalion-of-ladakh-scouts-completed-the-mountaineering-expedition-to-peak-of-mount-mamostong-kangri
 15. https://brighterkashmir.com/mountaineering-expeditions-boosting-armys-physical-and-mental-prowess
 16. https://scroll.in/latest/941252/scroll_in
-17. https://www.tribuneindia.com/news/jammu-kashmir/siachen-opened-to-tourists/850400.html
+17. https://theprint.in/india/siachen-area-worlds-highest-battlefield-now-open-to-tourists-rajnath-singh/309161 (ThePrint/PTI, 21 Oct 2019 — replaces the dead Tribune URL, 2 Dec 2026; Tribune archive copy: https://www.tribuneindia.com/news/archive/jammu-kashmir/siachen-opened-to-tourists-850400)
 18. https://mountainfieldguide.com/mamostong-kangri/ (secondary — research only)
 19. research/rules-records.md §1.2 (IMF East Karakoram joint-only, https://www.indmount.org/IMF/peakfee), §1.3 (fees), §1.7 (PAP/ILP), §1.10 (X visa)
 - Not fetched today: https://www.indmount.org/IMF/peakfee (relied on rules-records), en.wikipedia.org direct.

@@ -254,7 +254,18 @@
   ]
  },
  "Sickle Moon": {
-  "notable": "Highest summit of the Kishtwar Himalaya (also called Bharanzar); first climbed in 1975 by an Indian Army HAWS team."
+  "district_or_area": "Kishtwar (Kiar nala, Dachhan tehsil; Brammah glacier on the south side)",
+  "first_ascent_by": "Indian Army High Altitude Warfare School team led by Lt Col D.N. Tankha (1975; exact date not published in the sources found)",
+  "difficulty_note": "North ridge is the usual line (glacier, snow and ice); the south face and SE ridge carry 50–70° ice",
+  "base": "Kishtwar → Palmar (road-head Putimahal) → Nanth nala → Sondar → Brammah glacier (south side); or the Kiar nala from Dachhan (north side)",
+  "notable": "Highest peak of the Kishtwar Himalaya (also Bharanzar); an Ultra (prominence about 1,606 m). Named 'Mondsichelberg' by Fritz Kolb in 1946. A French Club Alpin Français team climbed the south face and SE ridge (AAJ 1987), with the first female ascent. Attempts: Japanese 1976, Cumbrian 1979.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sickle_Moon_Peak",
+   "https://publications.americanalpineclub.org/articles/12198726704",
+   "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/",
+   "https://mef.org.uk/expeditions/kishtwar-himalaya-sickle-moon-6639m",
+   "https://en.wikipedia.org/wiki/Kishtwar_Himalaya"
+  ]
  },
  "Menthosa": {
   "range": "Great Himalaya (Lahaul)",
@@ -698,6 +709,32 @@
    "https://www.himalayanclub.org/hj/17/3/new-zealand-expedition-to-the-garhwal-himalaya-19511/",
    "https://publications.americanalpineclub.org/articles/12199025804",
    "https://publications.americanalpineclub.org/articles/12200035101"
+  ]
+ },
+ "Mrigthuni": {
+  "first_ascent_by": "Gurdial Singh (leader), Rajendra Vikram Singh and porters Kalyan Singh & Dewan Singh, with Aamir Ali also credited — Indian expedition, 19 June 1958, north-east face",
+  "range": "Garhwal–Kumaon Himalaya (southern rim of the Nanda Devi Sanctuary)",
+  "difficulty_note": "North-east face: Trisul glacier, a 1,500 ft icefall, crevasses and long snow slopes",
+  "base": "Joshimath → Lata → Lata Kharak → Dharansi pass → Dibrugheta → Bethartoli → Trisul glacier",
+  "best_season": "Jun & Sep–Oct",
+  "notable": "Nearly climbed in 1951 (Greenwood, ~500 ft short) and 1956. The second ascent was the 1964 Bharat Scouts & Guides women's expedition led by Joyce Dunsheath (Rani Bhagwandas first; Durga Gurung & Usha Sarpeshkar two days later).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mrigthuni",
+   "https://www.himalayanclub.org/hj/21/9/mrigthuni-1958/",
+   "https://himalayanclub.org/hj/26/13/mrigthuni",
+   "https://publications.americanalpineclub.org/articles/12195932801"
+  ]
+ },
+ "Maiktoli": {
+  "first_ascent_by": "Eric Shipton, Ang Tharkay & Kusang Namgir, 12 September 1934 (from a camp at about 20,000 ft on the north face, inside the Nanda Devi Sanctuary)",
+  "difficulty_note": "Glaciated peak on the Sanctuary's southern rim; a sheer south wall above the Sunderdhunga valley",
+  "base": "Loharkhet → Jatoli (last village) → Sunderdhunga valley (Maiktoli glacier)",
+  "notable": "Shipton named it after the Maiktoli grazing ground at the head of the Sunderdhunga valley (on his map it was 'East Trisul'; he estimated 22,360 ft). Second ascent 21 June 1961 by an Indian team incl. Gurdial Singh and Hari Dang; a Japanese team made the first ascent of the south ridge; a Kumaon team (Lavraj Sinh) climbed the south face from the Sunderdhunga side (AAJ 1996).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maiktoli",
+   "https://www.alpinejournal.org.uk/Contents/Contents_1935_files/AJ47%201935%2058-75%20Shipton%20Nanda%20Devi.pdf",
+   "https://publications.americanalpineclub.org/articles/12199625402",
+   "https://himalayanclub.org/hj/25/22/expeditions-and-notes-25"
   ]
  }
 }
