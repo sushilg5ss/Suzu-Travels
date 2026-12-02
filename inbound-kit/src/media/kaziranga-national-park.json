@@ -1,0 +1,106 @@
+{
+ "_note": "Media for /india-tours/kaziranga-national-park/ (guide). Made by the Page Builder (day) 2 Dec 2026 per page-builder.md Step 1.3 (row was researched, no media). Hero: 4 NEW Pexels photos of one-horned rhinos (Kaziranga grassland with egret = poster; rhino in tall dry grass; mud wallow; two grazing). Route: fact-pack Media notes coords (approximate, map only), labels only, no km. No cost ladder (price on request).",
+ "hero": {
+  "kicker": "ASSAM · NORTH-EAST INDIA",
+  "scenes": [
+   {
+    "img": "px-37654954.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.04,
+     "x": 30,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": -30,
+     "y": 10
+    }
+   },
+   {
+    "img": "px-16258336.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.12,
+     "x": -20,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.04,
+     "x": 20,
+     "y": 0
+    }
+   },
+   {
+    "img": "px-37050557.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.04,
+     "x": 30,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": -30,
+     "y": 10
+    }
+   },
+   {
+    "img": "px-37623729.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.12,
+     "x": -20,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.04,
+     "x": 20,
+     "y": 0
+    }
+   }
+  ],
+  "steps": [
+   "ONE-HORNED RHINO",
+   "2,613 IN THE PARK",
+   "SAFARIS NOV–APR",
+   "WE ARRANGE IT"
+  ]
+ },
+ "route": {
+  "title": "DELHI → GUWAHATI → KAZIRANGA · 4 DAYS",
+  "sub": "A wildlife add-on by flight and private car",
+  "bounds": "auto",
+  "dur": 11,
+  "stops": [
+   {
+    "name": "Delhi",
+    "sub": "fly east",
+    "day": "Day 1",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   {
+    "name": "Guwahati",
+    "sub": "land · drive",
+    "day": "Day 1",
+    "lat": 26.14,
+    "lon": 91.74
+   },
+   {
+    "name": "Kaziranga",
+    "sub": "Kohora · safaris",
+    "day": "Days 2–4",
+    "lat": 26.58,
+    "lon": 93.41
+   },
+   {
+    "name": "Jorhat",
+    "sub": "fly out",
+    "day": "Day 4",
+    "lat": 26.75,
+    "lon": 94.2
+   }
+  ]
+ }
+}
