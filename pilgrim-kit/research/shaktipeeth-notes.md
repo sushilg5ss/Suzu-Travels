@@ -143,6 +143,7 @@ Valid photo ID (needed for Vaishno Devi registration) · light bag; the Shrine B
 | 18 | "Naina Devi is open 5 am – 9 pm" (Incredible India) or "4 am – 10 am" (utsav.gov.in typo). | The trust's official site srinainadevi.com: 04:00–22:00 on normal days, 02:00–24:00 in Navratri. nainadevi.com is NOT the trust's site. (added 2026-10-09) | [srinainadevi.com](https://srinainadevi.com/) |
 | 19 | "Kangra Devi (Brajeshwari) is open 6 am – 8 pm" (Incredible India) as the official timing. | The temple trust's own page (kangratemples.hp.gov.in/shri-bajreshwari-mata-temple/) gives winter 5:30–12 & 12:30–8 pm, summer 5–12 & 12:30–9 pm; its 'About' page differs again (5–12 & 12:30–9:30). Use the temple page + "confirm locally". Not the Vajreshwari temple near Mumbai. (added 2026-10-15) | [kangratemples.hp.gov.in](https://kangratemples.hp.gov.in/shri-bajreshwari-mata-temple/) |
 | 20 | Look-alike "official" Vaishno Devi sites (maavaishnodevi.live, vaishnodevidevasthan.org.in…) rank in search. | Only maavaishnodevi.org and online.maavaishnodevi.org are the Shrine Board's; never cite or link the others. (added 2026-10-15) | [maavaishnodevi.org](https://maavaishnodevi.org/blog/yatra-registration) |
+| 21 | "dakshineswarkalitemple.org is the Dakshineswar temple's official site." | Since at least 1 Dec 2026 the domain serves a gambling/spam page (hijacked/expired). No official site verified — never link it; timings from secondary sources, "confirm locally". | Page Builder fetch 2026-12-01 (LOG) |
 
 ---
 

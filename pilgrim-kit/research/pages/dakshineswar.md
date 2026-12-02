@@ -30,6 +30,7 @@
 - Best time: Oct–Mar (cooler); weekday mornings least crowded.
 
 ## 3. Disputes & fact traps
+- **Hijacked "official" domain (2 Dec 2026):** dakshineswarkalitemple.org now serves a gambling/spam page (seen 1 Dec 2026) — never link it; keep the fake-website warning on the page.
 - **Not a Shakti Peeth** (built 1855) — don't confuse with **Kalighat** (Shakti Peeth, ~19 km). State plainly.
 - Dream version differs (Kali vs Shiva) → "a dream" / "the Divine Mother" as tradition.
 - First priest: Ramkumar then Gadadhar (not Gadadhar first).
@@ -59,7 +60,7 @@
 - No route-map needed (single temple). If Visual Studio wants one: Dakshineswar 22.6548/88.3576 → Belur Math 22.6327/88.3560 → Kalighat 22.5207/88.3426.
 
 ## 6. Sources
-1. Dakshineswar Kali Temple (official; NOT reachable from cloud 2026-11-06) https://www.dakshineswarkalitemple.org — Page Builder re-check.
+1. ~~dakshineswarkalitemple.org~~ — **DO NOT LINK OR CITE**: the domain is hijacked (Indonesian gambling/spam page, Page Builder fetch 1 Dec 2026). No official temple website is verified; timings stay "about, confirm locally".
 2. OpenStreetMap / Nominatim — Dakshineswar Kali Hindu Temple node (2026-11-06); OSRM road distances (2026-11-06).
 3. yatradham — Dakshineswar Kali temple timings, history, how to reach (pub. 11 Nov 2024, mod. 7 Mar 2025) https://blog.yatradham.org/dakshineswar-kali-temple-timings-history-how-to-reach/
 4. Kamarpukur-Jayrambati guide — Dakshineswar timings & travel guide (20 May 2026) https://kamarpukurjayrambati.com/blog/dakshineswar-kali-temple-timings-and-travel-guide
