@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-03-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v3.7 Rajgir & Nalanda + Patna hub + Buddhist circuit template; homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "41b62e7b78fb3d4fcb6348bc3e20fa9676365818f193c27f9cc4c3de7f3f4da3",
+   "base_sha256": "2820edf2bea2201b2f0e3dd7ed5482bb4e6fd5eae3bb29e2eb35e21c4d916b14",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "be7a5fef74b7ffc46df0e2777d833dcce4019b09704921fcdc5c44d8540d3c1c",
+   "base_sha256": "b3501abce11cab9d1fc80c7f7c271c067d874407561d063d3460a40f0ab8b9e2",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "88ef034dc8ed160e4624856ebd8090e90c4885dfe9f560e9b870664bf64cbb34",
+   "base_sha256": "d72c25828d3d24a764cc569ff6963c03fda0f3019c19ad59aabad8c97738bcdf",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-03T06:36:41Z",
+ "status": "deployed"
+}
