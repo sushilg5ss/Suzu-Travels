@@ -2268,3 +2268,21 @@ manali to chandigarh one way cab,0,,,,[]
 manali to chandigarh tempo traveller,0,,,,[]
 manali to mohali taxi,0,,,,[]
 manali to chandigarh taxi one way fare,0,,,,[]
+manali to delhi taxi,480,LOW,12.9,98.48,"[480, 720, 720, 210, 390, 390, 590, 880, 320, 320, 590, 590]"
+manali to delhi cab,480,LOW,12.9,98.48,"[480, 720, 720, 210, 390, 390, 590, 880, 320, 320, 590, 590]"
+manali to delhi cab booking,480,LOW,12.9,98.48,"[480, 720, 720, 210, 390, 390, 590, 880, 320, 320, 590, 590]"
+manali to delhi taxi fare,140,MEDIUM,5.08,30.04,"[90, 110, 110, 70, 90, 110, 210, 260, 110, 90, 90, 140]"
+manali to delhi cab fare,140,MEDIUM,5.08,30.04,"[90, 110, 110, 70, 90, 110, 210, 260, 110, 90, 90, 140]"
+manali to delhi taxi price,140,MEDIUM,5.08,30.04,"[90, 110, 110, 70, 90, 110, 210, 260, 110, 90, 90, 140]"
+manali to delhi distance,12100,LOW,2.56,16.2,"[12100, 14800, 14800, 9900, 12100, 14800, 22200, 18100, 8100, 8100, 8100, 9900]"
+manali to delhi by road,70,LOW,,,"[40, 70, 70, 50, 90, 90, 110, 90, 50, 40, 50, 70]"
+manali to delhi time,30,LOW,2.96,6.46,"[20, 40, 40, 30, 20, 40, 50, 50, 30, 30, 30, 40]"
+manali to delhi taxi service,20,MEDIUM,30.92,117.22,"[40, 30, 40, 20, 10, 30, 10, 30, 10, 10, 10, 40]"
+manali to delhi one way taxi,10,MEDIUM,7.62,117.17,"[0, 10, 10, 0, 0, 10, 10, 10, 10, 0, 10, 10]"
+manali to delhi one way cab,10,HIGH,19.2,99.0,"[10, 10, 10, 0, 10, 10, 20, 20, 10, 10, 10, 10]"
+manali to delhi tempo traveller,10,HIGH,7.83,26.79,"[10, 10, 10, 10, 20, 10, 20, 20, 10, 10, 10, 10]"
+kullu to delhi taxi,10,LOW,,,"[10, 10, 10, 10, 0, 10, 20, 10, 10, 10, 10, 30]"
+kullu to delhi cab,10,HIGH,11.09,28.24,"[20, 10, 20, 10, 10, 10, 10, 10, 10, 10, 10, 10]"
+shimla to delhi taxi,260,MEDIUM,14.48,110.71,"[480, 480, 320, 170, 170, 260, 480, 320, 110, 210, 170, 210]"
+manali to delhi innova,0,,,,[]
+manali to delhi airport taxi,0,,,,[]
