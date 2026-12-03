@@ -51,5 +51,6 @@
  "guruvayur": {"id": 26346, "path": "/pilgrimage-tours/guruvayur/", "kind": "temple", "label": "Guruvayur, Thrissur", "blurb": "Guruvayurappan, the Dwaraka of the South", "added": "2026-11-29"},
  "tirupati-balaji": {"id": 26566, "path": "/pilgrimage-tours/tirupati-balaji/", "kind": "temple", "label": "Tirupati Balaji, Tirumala", "blurb": "Lord Venkateswara on the seven hills", "added": "2026-11-30"},
  "dakshineswar": {"id": 26777, "path": "/pilgrimage-tours/dakshineswar/", "kind": "temple", "label": "Dakshineswar Kali, Kolkata", "blurb": "Bhavatarini on the Hooghly, Ramakrishna's temple", "added": "2026-12-01"},
- "salasar-balaji": {"id": 26990, "path": "/pilgrimage-tours/salasar-balaji/", "kind": "temple", "label": "Salasar Balaji, Rajasthan", "blurb": "The bearded Balaji of Salasar Dham, Churu", "added": "2026-12-02"}
+ "salasar-balaji": {"id": 26990, "path": "/pilgrimage-tours/salasar-balaji/", "kind": "temple", "label": "Salasar Balaji, Rajasthan", "blurb": "The bearded Balaji of Salasar Dham, Churu", "added": "2026-12-02"},
+ "mehandipur-balaji": {"id": 27204, "path": "/pilgrimage-tours/mehandipur-balaji/", "kind": "temple", "label": "Mehandipur Balaji, Rajasthan", "blurb": "Balaji in child form between two Aravalli hills", "added": "2026-12-03"}
 }
