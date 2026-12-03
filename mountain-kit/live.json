@@ -617,5 +617,15 @@
   "added": "2026-12-02",
   "peak_id": "thalay-sagar",
   "commercial": false
+ },
+ "swargarohini": {
+  "id": 27164,
+  "path": "/mountains-of-india/swargarohini/",
+  "kind": "peak",
+  "label": "Swargarohini",
+  "blurb": "6,252 m · the 'stairway to heaven' above Har ki Dun and Ruinsara",
+  "added": "2026-12-03",
+  "peak_id": "swargarohini-i",
+  "commercial": false
  }
 }
