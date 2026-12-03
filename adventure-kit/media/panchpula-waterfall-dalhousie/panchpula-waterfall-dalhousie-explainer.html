@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 40%, #163a5c 0%, #0b1f33 70%); }
+      .kicker { position: absolute; left: 90px; top: 64px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; white-space: nowrap; }
+      .title { position: absolute; left: 90px; top: 108px; color: #fff; font-weight: 800; font-size: 66px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 60px; top: 230px; width: 1140px; height: 560px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .side { position: absolute; left: 1290px; top: 240px; width: 580px; height: 600px; }
+      .shead { position: absolute; left: 0; top: 0; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.14em; white-space: nowrap; }
+      .rule { position: absolute; left: 0; width: 560px; height: 92px; padding-left: 28px; border-left: 6px solid #d4a24c; color: #fff; font-weight: 800; font-size: 38px; line-height: 92px; white-space: nowrap; background: rgba(255,255,255,0.06); border-radius: 0 14px 14px 0; }
+      .strip { position: absolute; left: 90px; top: 830px; width: 1100px; height: 170px; }
+      .strip .lab { position: absolute; left: 0; top: 0; color: #d4a24c; font-weight: 800; font-size: 24px; letter-spacing: 0.14em; white-space: nowrap; }
+      .seg { position: absolute; top: 44px; height: 96px; border-radius: 12px; padding: 12px 18px; overflow: hidden; }
+      .seg .a { color: #0b1f33; font-weight: 800; font-size: 30px; white-space: nowrap; line-height: 36px; }
+      .seg .c { color: #0b1f33; font-weight: 500; font-size: 22px; white-space: nowrap; line-height: 32px; }
+      .note { position: absolute; left: 1290px; top: 1010px; color: rgba(255,255,255,0.6); font-weight: 500; font-size: 22px; white-space: nowrap; }
+      .quote { position: absolute; left: 1290px; top: 880px; height: 76px; padding: 0 34px; line-height: 76px; background: #d4a24c; color: #0b1f33; font-weight: 800; font-size: 32px; border-radius: 38px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+      <div id="ov" class="clip" data-start="0" data-duration="10" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kicker" id="k">HOW THE PANCHPULA HALF-DAY WORKS</div>
+        <div class="title" id="ti">Dalhousie → Satdhara → Panchpula</div>
+        <svg class="map" viewBox="0 0 1140 560">
+          <path id="main" d="M 90 110 C 250 110, 330 200, 460 250 S 680 330, 760 400" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+          <path id="trail" d="M 760 400 C 850 380, 920 300, 1010 250 S 1080 170, 1100 130" fill="none" stroke="#fff" stroke-opacity="0.85" stroke-width="7" stroke-linecap="round" stroke-dasharray="4 18" />
+          <path id="branch" d="M 90 110 C 200 60, 300 30, 420 30 S 600 40, 700 40" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="7" stroke-linecap="round" stroke-dasharray="20 16" />
+          <g id="n0"><circle cx="90" cy="110" r="16" fill="#fff" /><text x="90" y="170" text-anchor="middle" style="font-size:30px">Gandhi Chowk</text><text x="90" y="204" text-anchor="middle" style="font-size:22px;fill:rgba(255,255,255,0.75);font-weight:500">your hotel · cab pickup</text></g>
+          <g id="n1"><circle cx="460" cy="250" r="16" fill="#fff" /><text x="430" y="316" text-anchor="middle" style="font-size:30px">1 · Satdhara springs</text><text x="430" y="350" text-anchor="middle" style="font-size:22px;fill:rgba(255,255,255,0.75);font-weight:500">“seven springs” · 10–15 min</text></g>
+          <g id="n2"><circle cx="760" cy="400" r="22" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="760" y="470" text-anchor="middle" style="font-size:32px">2 · Panchpula</text><text x="760" y="506" text-anchor="middle" style="font-size:22px;fill:rgba(255,255,255,0.75);font-weight:500">5 bridges · Ajit Singh memorial</text></g>
+          <g id="n3"><path d="M 1074 130 L 1100 90 L 1126 130 Z" fill="#fff" /><text x="1130" y="34" text-anchor="end" style="font-size:28px">Ganji Pahari</text><text x="1130" y="68" text-anchor="end" style="font-size:22px;fill:rgba(255,255,255,0.75);font-weight:500">optional short hike</text></g>
+          <g id="n4"><text x="700" y="22" text-anchor="end" style="font-size:24px;fill:rgba(255,255,255,0.8)">via Lakkar Mandi → Dainkund · Kalatop · Khajjiar</text></g>
+          <g id="dot"><circle r="12" fill="#fff" stroke="#d4a24c" stroke-width="5" /></g>
+        </svg>
+        <div class="side">
+          <div class="shead" id="sh">AT A GLANCE</div>
+          <div class="rule" id="r1" style="top:50px">About 3–4 km by road</div>
+          <div class="rule" id="r2" style="top:162px">1–2 hours on site</div>
+          <div class="rule" id="r3" style="top:274px">5 bridges · 7 springs</div>
+          <div class="rule" id="r4" style="top:386px">Free to visit</div>
+        </div>
+        <div class="strip">
+          <div class="lab" id="sl">WHEN TO GO</div>
+          <div class="seg" id="s1" style="left:0;width:262px;background:#e9f1f8"><div class="a">Dec–Feb</div><div class="c">snow &amp; icicles</div></div>
+          <div class="seg" id="s2" style="left:276px;width:262px;background:#d4a24c"><div class="a">Mar–Jun</div><div class="c">best · busy</div></div>
+          <div class="seg" id="s3" style="left:552px;width:262px;background:#9fb3c6"><div class="a">Jul–Sep</div><div class="c">bridges only</div></div>
+          <div class="seg" id="s4" style="left:828px;width:262px;background:#cfe3c8"><div class="a">Oct–Nov</div><div class="c">calm &amp; clear</div></div>
+        </div>
+        <div class="quote" id="q">Cab + hotel together: Get Quote</div>
+        <div class="note" id="nt">Schematic route · not to scale</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      function prep(id) { const p = document.getElementById(id); const L = p.getTotalLength(); return [p, L]; }
+      const [mp, mL] = prep("main");
+      const tr = document.getElementById("trail"), br = document.getElementById("branch");
+      gsap.set(mp, { attr: { "stroke-dasharray": mL + " " + mL, "stroke-dashoffset": mL } });
+      tl.fromTo("#k", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 0.1);
+      tl.fromTo("#ti", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.2);
+      tl.fromTo("#n0", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.5);
+      tl.to(mp, { attr: { "stroke-dashoffset": 0 }, duration: 2.6, ease: "sine.inOut" }, 0.8);
+      const dot = document.getElementById("dot");
+      const st = { t: 0 };
+      function put(t) { const a = mp.getPointAtLength(mL * t); dot.setAttribute("transform", "translate(" + a.x.toFixed(2) + "," + a.y.toFixed(2) + ")"); }
+      put(0);
+      tl.fromTo(st, { t: 0 }, { t: 1, duration: 2.6, ease: "sine.inOut", immediateRender: false, onUpdate: () => put(st.t) }, 0.8);
+      tl.fromTo("#n1", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, 1.9);
+      tl.fromTo("#n2", { opacity: 0, scale: 0.6, transformOrigin: "760px 400px" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, 3.3);
+      tl.fromTo(tr, { opacity: 0 }, { opacity: 1, duration: 0.6 }, 3.9);
+      tl.fromTo(tr, { attr: { "stroke-dashoffset": 0 } }, { attr: { "stroke-dashoffset": -110 }, duration: 6, ease: "none" }, 3.9);
+      tl.fromTo("#n3", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4 }, 4.3);
+      tl.fromTo(br, { opacity: 0 }, { opacity: 1, duration: 0.6 }, 4.8);
+      tl.fromTo("#n4", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 5.0);
+      tl.fromTo("#sh", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.0);
+      ["#r1", "#r2", "#r3", "#r4"].forEach((r, i) => tl.fromTo(r, { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.45, ease: "power2.out" }, 1.3 + i * 0.8));
+      tl.fromTo("#sl", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 5.4);
+      ["#s1", "#s2", "#s3", "#s4"].forEach((s, i) => tl.fromTo(s, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "back.out(1.6)" }, 5.6 + i * 0.35));
+      tl.fromTo("#q", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, 7.4);
+      tl.fromTo("#nt", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 7.6);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
