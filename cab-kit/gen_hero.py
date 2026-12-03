@@ -232,6 +232,7 @@ VARIANTS = {
   "kalka-taxi-service": dict(routes=[("Kalka taxis",None)], kicker="KALKA STATION · KASAULI · SHIMLA"),
   "manali-to-chandigarh-taxi": dict(routes=[("Manali","Chandigarh")], kicker="KULLU VALLEY TO THE TRICITY · IXC AIRPORT"),
   "chandigarh-to-delhi-taxi": dict(routes=[("Chandigarh","Delhi")], kicker="TRICITY TO DELHI NCR · IGI AIRPORT"),
+  "manali-to-delhi-taxi": dict(routes=[("Manali","Delhi")], kicker="KULLU VALLEY TO DELHI NCR · IGI AIRPORT"),
   "delhi-to-jim-corbett-taxi": dict(routes=[("Delhi","Jim Corbett")], kicker="RAMNAGAR · TIGER SAFARI GATES"),
   "tempo-traveller-hire-delhi": dict(routes=[("Tempo Traveller",None)], kicker="12–17 SEATS · DELHI NCR", vehicle="tempo"),
   "innova-crysta-on-rent": dict(routes=[("Innova Crysta",None)], kicker="ON RENT WITH DRIVER"),
