@@ -556,5 +556,14 @@
   "blurb": "One-horned rhinos in Assam, North-East India",
   "added": "2026-12-02",
   "focus": "kaziranga national park"
+ },
+ "mysore": {
+  "id": 27109,
+  "path": "/india-tours/mysore/",
+  "kind": "guide",
+  "label": "Mysore Palace & Mysuru",
+  "blurb": "Palace hours, the Sunday lights and a 2-day plan from Bengaluru",
+  "added": "2026-12-03",
+  "focus": "mysore palace"
  }
 }
