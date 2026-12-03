@@ -78,7 +78,7 @@
   /* ---------------- roads ---------------- */
   var WP = { summer: [6, 7, 8, 9, 10], zojilaShut: [1, 2, 3], zojilaRisk: [12, 4], spiti: { kaza: 1, tabo: 1 }, ladakh: { leh: 1, nubra: 1, pangong: 1, tsomoriri: 1, lamayuru: 1, kargil: 1 } };
   function km(a, b) { if (a === b) return 0; return ROADS.km[IDX[a]][IDX[b]] || 0; }
-  var EUP = { varanasi: 1, prayagraj: 1, ayodhya: 1, bodhgaya: 1 };  /* v1.8: east-UP highways run through towns — OSRM ~84 km/h is far too fast (Google ~45–50 km/h, 29 Oct 2026) */
+  var EUP = { varanasi: 1, prayagraj: 1, ayodhya: 1, bodhgaya: 1, rajgir: 1, patna: 1 };  /* v1.8: east-UP highways run through towns — OSRM ~84 km/h is far too fast (Google ~45–50 km/h, 29 Oct 2026) */
   function hillF(a, b) { return (HILL[PL[a].region] || HILL[PL[b].region]) ? 1.3 : (EUP[a] || EUP[b]) ? 1.6 : 1.1; }
   function mins(a, b) { if (a === b) return 0; return Math.round((ROADS.min[IDX[a]][IDX[b]] || 0) * hillF(a, b)); }
   function dec(s) {
@@ -475,7 +475,7 @@
   }
 
   /* ---------------- search (destinations + ideas) ---------------- */
-  var KEYS = { mata: 'mata devi shakti peeth darshan naina chintpurni jwala kangra chamunda vaishno navratri माता देवी', pilgrim: 'yatra char dham kedarnath badrinath gangotri yamunotri amarnath baltal chandanwari sheshnag pahalgam route pilgrimage golden temple kashi varanasi banaras vishwanath ayodhya ram mandir prayagraj allahabad sangam lucknow bodh gaya bodhgaya gaya pind daan buddha buddhist mahabodhi sarnath bihar तीर्थ धाम अमरनाथ काशी वाराणसी अयोध्या प्रयागराज लखनऊ बोधगया गया पिंडदान', honeymoon: 'honeymoon couple romantic हनीमून', kashmir: 'kashmir srinagar gulmarg pahalgam कश्मीर', ladakh: 'ladakh leh pangong nubra bike लद्दाख', himachal: 'himachal shimla manali spiti kinnaur dharamshala हिमाचल', uttarakhand: 'uttarakhand rishikesh mussoorie nainital corbett kumaon auli chopta kainchi उत्तराखंड', rajasthan: 'rajasthan jaipur jodhpur jaisalmer udaipur agra taj mahal golden triangle mathura vrindavan desert heritage राजस्थान आगरा' };
+  var KEYS = { mata: 'mata devi shakti peeth darshan naina chintpurni jwala kangra chamunda vaishno navratri माता देवी', pilgrim: 'yatra char dham kedarnath badrinath gangotri yamunotri amarnath baltal chandanwari sheshnag pahalgam route pilgrimage golden temple kashi varanasi banaras vishwanath ayodhya ram mandir prayagraj allahabad sangam lucknow bodh gaya bodhgaya gaya pind daan buddha buddhist mahabodhi sarnath bihar rajgir nalanda patna pawapuri jain buddhist circuit राजगीर नालंदा पटना तीर्थ धाम अमरनाथ काशी वाराणसी अयोध्या प्रयागराज लखनऊ बोधगया गया पिंडदान', honeymoon: 'honeymoon couple romantic हनीमून', kashmir: 'kashmir srinagar gulmarg pahalgam कश्मीर', ladakh: 'ladakh leh pangong nubra bike लद्दाख', himachal: 'himachal shimla manali spiti kinnaur dharamshala हिमाचल', uttarakhand: 'uttarakhand rishikesh mussoorie nainital corbett kumaon auli chopta kainchi उत्तराखंड', rajasthan: 'rajasthan jaipur jodhpur jaisalmer udaipur agra taj mahal golden triangle mathura vrindavan desert heritage राजस्थान आगरा' };
   function search(q, onlyPlaces) {
     q = q.trim().toLowerCase();
     var res = [];
@@ -1072,7 +1072,7 @@
     'nainital-corbett': [11, 12, 1, 2, 3, 4, 5, 6], 'golden-triangle': [10, 11, 12, 1, 2, 3], 'agra-mathura': [10, 11, 12, 1, 2, 3], 'rajasthan-royal': [10, 11, 12, 1, 2, 3],
     'udaipur-mountabu': [10, 11, 12, 1, 2, 3], 'kumaon-kainchi': [3, 4, 5, 6, 10, 11], 'kumaon-grand': [3, 4, 5, 6, 10, 11], 'auli-chopta': [12, 1, 2, 3, 4, 5, 10, 11],
     'mussoorie-dhanaulti': [10, 11, 12, 1, 2, 3, 4, 5, 6], 'vaishno-patnitop': [9, 10, 11, 12, 1, 2, 3, 4, 5, 6], 'dalhousie-khajjiar': [10, 11, 12, 1, 2, 3, 4, 5, 6],
-    'ladakh-grand': [6, 7, 8, 9], 'kashi-ayodhya': [10, 11, 12, 1, 2, 3], 'lucknow-ayodhya-kashi': [10, 11, 12, 1, 2, 3], 'kashi-bodhgaya': [10, 11, 12, 1, 2, 3]
+    'ladakh-grand': [6, 7, 8, 9], 'kashi-ayodhya': [10, 11, 12, 1, 2, 3], 'lucknow-ayodhya-kashi': [10, 11, 12, 1, 2, 3], 'kashi-bodhgaya': [10, 11, 12, 1, 2, 3], 'buddhist-circuit': [10, 11, 12, 1, 2, 3]
   };
   var MFULLEN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   function bestMonth() { var q = $('#q-date'), d = (q && parseD(q.value)) || parseD(S.d) || today; return d.getMonth() + 1; }
@@ -1258,7 +1258,7 @@
     pilgrim: ['Temples open early (5–6 AM) and close for 1–2 hours midday; plan darshan before 11 AM.', 'Navratri and weekends bring long queues — carry water, and leave leather items and cameras in the car.', 'Dress modestly; cover shoulders and knees at shrines.'],
     rajasthan: ['Forts and palaces open ~9 AM–5 PM; start early to beat the heat.', 'October to March is the comfortable season; summer afternoons cross 40 °C — carry a cap, sunscreen and 2 litres of water per person.', 'Monument tickets are cheaper online; Taj Mahal is closed on Fridays.'],
     up: ['Taj Mahal is closed on Fridays; sunrise entry has the shortest queues.', 'Mathura–Vrindavan temples close in the afternoon (approx. 12–4 PM); plan darshan morning and evening.', 'Kashi Vishwanath and Ram Mandir, Ayodhya: phones, bags and electronics are not allowed inside — use the lockers at the gate; dress modestly.'],
-    bihar: ['Mahabodhi Temple opens about 5 AM–9 PM; early morning chanting under the Bodhi Tree is the calmest time.', 'Pind daan at Vishnupad Temple and the Phalgu river is done with a local panda — we arrange the car; rituals are price on request.', 'December–January brings Buddhist pilgrims from across Asia (and the Dalai Lama\'s teachings in some years) — book hotels early.'],
+    bihar: ['Mahabodhi Temple opens about 5 AM–9 PM; early morning chanting under the Bodhi Tree is the calmest time.', 'Pind daan at Vishnupad Temple and the Phalgu river is done with a local panda — we arrange the car; rituals are price on request.', 'December–January brings Buddhist pilgrims from across Asia (and the Dalai Lama\'s teachings in some years) — book hotels early.', 'Nalanda Mahavihara ruins and Vishwa Shanti Stupa ropeway in Rajgir are day-time visits — keep half a day for each; carry water and a cap.'],
     punjab: ['Cover your head and remove shoes at gurudwaras; the langar is open to everyone.']
   };
   function regionTips(plan) {

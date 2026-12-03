@@ -195,6 +195,19 @@ const { chromium, devices } = require('playwright');
       r.bodhgaya.hi = { days: hd, englishLeft: hd.join(' ').match(/Mahabodhi|Bodhi Tree|Vishnupad|Sujata|Great Buddha|Bodh Gaya/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v3.7: Buddhist circuit Varanasi → Bodh Gaya → Rajgir & Nalanda → Patna (one-way), EN + HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('buddhist-circuit')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 400)));
+      r.buddhist = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.buddhist.ok = days.length === 7 && /Varanasi/.test(days[0]) && /Patna/.test(days[days.length - 1]) && /Nalanda Mahavihara/.test(days.join(' ')) && /Mahabodhi/.test(days.join(' ')) && !r.buddhist.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4l-buddhist.png`, fullPage: true });
+      const st = { v: 1, s: 'bodhgaya', e: 'patna', d: '2026-12-15', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['bodhgaya', 1], ['rajgir', 2]], x: [], tp: '', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 400)));
+      r.buddhist.hi = { days: hd, englishLeft: hd.join(' ').match(/Nalanda|Rajgir|Vishwa Shanti|Brahmakund|Xuanzang|Pawapuri|Patna Sahib|Bihar Museum|Golghar/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v2.0 golden-hour slots: sunrise sights first, sunset/aarti last, with IST times (EN + HI)
       const gl = async (l) => { const st = { v: 1, s: 'delhi', e: 'delhi', d: '2026-12-10', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['agra', 1], ['jaipur', 2]], x: [], tp: '' }; if (l) st.l = l;
         await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });

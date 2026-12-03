@@ -1081,5 +1081,31 @@
    "pilgrimage",
    "family"
   ]
+ },
+ {
+  "id": "buddhist-circuit",
+  "cat": "pilgrim",
+  "name": "Buddhist circuit — Sarnath, Bodh Gaya, Rajgir & Nalanda",
+  "hi": "बौद्ध सर्किट — सारनाथ, बोधगया, राजगीर और नालंदा",
+  "start": "varanasi",
+  "end": "patna",
+  "stops": [
+   [
+    "varanasi",
+    2
+   ],
+   [
+    "bodhgaya",
+    2
+   ],
+   [
+    "rajgir",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
  }
 ]

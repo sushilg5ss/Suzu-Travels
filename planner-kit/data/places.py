@@ -267,6 +267,19 @@ add("bodhgaya", "Bodh Gaya & Gaya", "बोधगया और गया", 24.69
      ("Sujata Stupa & Dungeshwari caves", 30)],
     tip="Gaya airport (about 7 km) / Gaya Jn railway station pickup; Pitru Paksha (Sep–Oct) fills Gaya for pind daan — book early")
 
+# v3.7 (3 Dec 2026): Rajgir & Nalanda (Bihar Buddhist / Jain circuit, ~75 km from Bodh Gaya) + Patna hub (Bihar's main airport)
+add("rajgir", "Rajgir & Nalanda", "राजगीर और नालंदा", 25.0270, 85.4200, "bihar", "temple", "pilgrim_city",
+    [("Vishwa Shanti Stupa ropeway & Griddhakuta (Vulture's Peak)", 8),
+     ("Nalanda Mahavihara ruins (UNESCO) & site museum", 28),
+     ("Brahmakund hot springs & Venu Van", 4), ("Xuanzang Memorial Hall, Nalanda", 30),
+     ("Pawapuri Jal Mandir (Jain)", 76)],
+    tip="Gaya airport is about 2 h away, Patna airport about 2½–3 h; Rajgir railway station pickup. Nalanda ruins are 12 km from Rajgir")
+
+add("patna", "Patna", "पटना", 25.5941, 85.1376, "bihar", "hub", "metro",
+    [("Takht Sri Harimandir Ji, Patna Sahib", 20, "Cover your head and remove shoes; langar open to all"),
+     ("Bihar Museum (closed Mondays)", 10), ("Golghar & Gandhi Maidan", 8)],
+    tip="Patna airport (Jay Prakash Narayan) / Patna Jn railway station pickup; Rajgir and Nalanda are about 2½–3 hours by road")
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -275,6 +288,7 @@ CLOSED_DAYS = {
     "Bhuri Singh Museum": [1],                         # bhurisinghmuseumchamba.in/visit: closed Mondays & gazetted holidays
     "Virasat-e-Khalsa museum (closed Mondays)": [1],   # already noted in the name
     "Anand Bhawan (closed Mondays)": [1],              # incredibleindia.gov.in/en/uttar-pradesh/prayagraj/anand-bhawan: Tue–Sun
+    "Bihar Museum (closed Mondays)": [1],              # biharmuseum.org/visit: Tue–Sun, closed Mondays
 }
 for _p in P:
     for _s in _p["sights"]:

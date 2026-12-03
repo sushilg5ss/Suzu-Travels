@@ -41,3 +41,9 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Mahabodhi Temple ~5 AM–9 PM; mobile phones deposited at the counter (camera fee separate) — https://tourism.bihar.gov.in/en/destinations/gaya/mahabodhi-temple , https://www.lonelyplanet.com/pois/1152213 (checked 2 Dec 2026).
 - Road: OSRM Varanasi–Bodh Gaya 248 km / 178 min → ×1.6 plains factor (EUP) ≈ 4¾–5 h (NH19 via Aurangabad). Gaya airport (GAY) ≈ 7 km from Bodh Gaya.
 - Pitru Paksha (Sep–Oct) = Gaya pind daan rush; Dec–Jan = international Buddhist pilgrim season.
+
+## Rajgir & Nalanda + Patna (v3.7, 3 Dec 2026)
+- Bihar Tourism — Nalanda / Rajgir destinations and Vishwa Shanti Stupa: https://tourism.bihar.gov.in/en/destinations/nalanda , https://tourism.bihar.gov.in/en/destinations/nalanda/vishwa-shanti-stupa ; Rajgir ropeway (BSTDC): https://bstdc.bihar.gov.in/ropewayrajgir
+- Bihar Museum, Patna: closed Mondays — https://www.biharmuseum.org/visit/
+- Road: OSRM Bodh Gaya–Rajgir 84 km / 65 min, Rajgir–Patna 98 km / 78 min, Bodh Gaya–Patna 115 km, Varanasi–Patna 245 km → ×1.6 plains factor (EUP) ≈ 1.5 h / 2 h / 2.5 h / 5 h. Nalanda ruins ≈ 12 km from Rajgir.
+- Hotel class: rajgir = pilgrim_city (₹4,000 base, higher side of 3★ Rajgir listings); patna = metro.
