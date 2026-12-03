@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "hills",
+  "sky": "dawn",
+  "deva": "सांवलिया सेठ",
+  "kicker": "Sanwaliya Ji · Chittorgarh, Rajasthan",
+  "beats": [
+   "A cowherd dreams of buried images",
+   "Three dark Krishnas rise from earth",
+   "Three temples within a few km",
+   "Traders make him their partner"
+  ]
+ },
+ "story": {
+  "title": "The legend of Sanwaliya Seth",
+  "beats": [
+   {"arch": "pillar", "sky": "night", "line": "A cowherd dreams the Lord lies buried"},
+   {"arch": "hills", "sky": "dawn", "line": "Villagers dig — three dark Krishnas rise"},
+   {"arch": "hills", "sky": "dusk", "line": "A shrine rises for each, a few km apart"},
+   {"arch": "devi", "sky": "saffron", "line": "Traders offer him a share of their earnings"}
+  ]
+ }
+}

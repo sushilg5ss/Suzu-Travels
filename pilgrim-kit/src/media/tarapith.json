@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "ghats",
+  "sky": "night",
+  "deva": "तारापीठ",
+  "kicker": "Maa Tara · Birbhum, West Bengal",
+  "beats": [
+   "Shiva drinks the ocean's poison",
+   "Tara cradles him like a child",
+   "Tradition says Sati's eye fell here",
+   "Bamakhepa prays to Tara all night"
+  ]
+ },
+ "story": {
+  "title": "The legend of Tara",
+  "beats": [
+   {"arch": "nagara", "sky": "dusk", "line": "Shiva drinks the poison of the churning ocean"},
+   {"arch": "pillar", "sky": "night", "line": "Tara cradles him until the fire cools"},
+   {"arch": "ghats", "sky": "dawn", "line": "Tradition says Sati's eye fell by the Dwarka"},
+   {"arch": "ghats", "sky": "dusk", "line": "Saint Bamakhepa sings to Tara through the night"}
+  ]
+ }
+}
