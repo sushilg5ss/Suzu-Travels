@@ -565,5 +565,14 @@
   "blurb": "Palace hours, the Sunday lights and a 2-day plan from Bengaluru",
   "added": "2026-12-03",
   "focus": "mysore palace"
+ },
+ "pushkar": {
+  "id": 27320,
+  "path": "/india-tours/pushkar/",
+  "kind": "guide",
+  "label": "Pushkar",
+  "blurb": "Sacred lake, Brahma temple, holy-town etiquette and the Camel Fair",
+  "added": "2026-12-04",
+  "focus": "pushkar"
  }
 }

@@ -1,0 +1,330 @@
+{
+ "path": "/india-tours/pushkar/",
+ "parent": 11411,
+ "kind": "guide",
+ "title": "Pushkar: A Guide to the Sacred Lake Town for International Travellers",
+ "seo_title": "Pushkar Guide: Sacred Lake, Brahma Temple & Camel Fair",
+ "seo_desc": "Pushkar for foreign visitors: the lake and 52 ghats, the Brahma temple, holy-town etiquette, Camel Fair dates and how to get there from Jaipur.",
+ "focus": "pushkar",
+ "label": "Pushkar",
+ "blurb": "Rajasthan's sacred lake town and its camel fair",
+ "kicker": "Pushkar · Rajasthan · North India",
+ "tag": "A holy lake town between Jaipur and Jodhpur.",
+ "sub": "An honest guide to Pushkar for travellers from the US, UK, Europe, Australia and Canada: the lake and its ghats, the Brahma temple, how to behave in a holy town, when the Camel Fair happens, how to get there from Jaipur — and how to fit it into a Rajasthan trip.",
+ "hero_alt": "Stone ghats and a bathing platform on Pushkar Lake in Rajasthan, with a white pavilion and the town and hills across the water",
+ "cta1": "See how to fit it in",
+ "talk": true,
+ "chips": [
+  [
+   "52 ghats",
+   "around the sacred lake"
+  ],
+  [
+   "~15 km / 9 mi",
+   "from Ajmer"
+  ],
+  [
+   "1–2 nights",
+   "is enough for most trips"
+  ],
+  [
+   "Oct–Mar",
+   "the comfortable months"
+  ]
+ ],
+ "q": "Is Pushkar worth visiting, and how long should I stay?",
+ "answer": "Pushkar is a small holy lake town in Rajasthan, about 15 km (9 mi) from Ajmer and 145–150 km (90–93 mi) from Jaipur. Its lake is ringed by 52 ghats, and it has one of the very few temples in the world dedicated to Brahma. One or two nights is enough; October to March is best. We drive you there by private car — price on request.",
+ "facts": [
+  [
+   "52",
+   "ghats ring Pushkar Lake"
+  ],
+  [
+   "~14th c.",
+   "date of the present Brahma temple"
+  ],
+  [
+   "650",
+   "stone steps up to the Savitri Temple"
+  ],
+  [
+   "~1 week",
+   "Camel Fair, ending on the Kartik full moon"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "nav": "Why go",
+   "h2": "Why Pushkar is worth a stop",
+   "kind": "prose",
+   "paras": [
+    "Pushkar is a small sacred town in central Rajasthan, about 15 km (9 mi) from Ajmer, with the Nag Pahar hill between the two. It grew around <b>Pushkar Lake</b>, which Incredible India describes as \"adorned with 52 ghats\" — the stone steps where pilgrims come for ritual bathing. Hindu belief holds that the lake was created by a lotus flower dropped by Lord Brahma himself.",
+    "The town is best known for its <b>Brahma temple</b>, one of the very few temples in the world dedicated to Brahma. Hundreds of smaller temples surround the lake. A dip in the lake followed by a temple visit is, for pilgrims, the heart of a visit.",
+    "For a traveller from abroad, Pushkar is a calm change of pace on a Rajasthan trip: a lake, ghats, temples and a hilltop sunrise, between the busy cities of Jaipur, Jodhpur and Udaipur. Once a year it fills up for the Pushkar Camel Fair."
+   ]
+  },
+  {
+   "id": "see",
+   "nav": "What to see",
+   "h2": "What to see in Pushkar",
+   "kind": "cards",
+   "style": "alt",
+   "items": [
+    [
+     "Pushkar Lake and the ghats",
+     "Walk the ghats around the lake, especially early in the morning. Evening aarti (prayer) takes place on the ghats — timings vary, check locally."
+    ],
+    [
+     "Brahma Temple",
+     "Made of marble and stone slabs, with a red spire and the hamsa (swan) motif; the sanctum is dedicated to Brahma and Gayatri. The present temple dates from around the 14th century; by tradition the site is far older."
+    ],
+    [
+     "Savitri Temple",
+     "On Ratnagiri Hill above the town: about 650 stone steps, or a ropeway for an easier ride up. Open 06:00–18:00, with views over Pushkar Lake."
+    ],
+    [
+     "Ajmer Sharif Dargah",
+     "In Ajmer, about 15 km away: the Sufi shrine of Khwaja Moinuddin Chishty (\"Garib Nawaz\"), visited by people of all faiths. Food cooked in huge cauldrons is served as prasad."
+    ]
+   ]
+  },
+  {
+   "id": "visit",
+   "nav": "Visiting",
+   "h2": "Temple times and holy-town etiquette",
+   "kind": "table",
+   "lead": "Times from Incredible India (as of 4 Dec 2026). The Rajasthan temple department lists slightly different hours, so confirm locally.",
+   "head": [
+    "What",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Brahma Temple hours",
+     "Open early morning to evening with a midday break (about 13:30–15:00); in winter about 06:00–13:30 and 15:00–20:30 (IST, UTC+5:30)"
+    ],
+    [
+     "Savitri Temple",
+     "06:00–18:00; about 650 steps, or the ropeway"
+    ],
+    [
+     "Food and drink",
+     "Pushkar is a holy town for Hindus. Restaurants serve vegetarian food and alcohol is not sold openly — please respect this."
+    ],
+    [
+     "Dress and shoes",
+     "Dress modestly, and take off your shoes near the ghats and in temples"
+    ],
+    [
+     "Photos",
+     "Ask before photographing people or rituals"
+    ],
+    [
+     "Offerings at the ghats",
+     "Someone may offer you flowers or a blessing and then ask for a large donation. You never have to accept: a polite \"no, thank you\" is fine."
+    ]
+   ],
+   "note": "If you want to do a puja at the lake, we can tell you what's customary beforehand."
+  },
+  {
+   "id": "fair",
+   "nav": "Camel Fair",
+   "h2": "The Pushkar Camel Fair",
+   "kind": "prose",
+   "style": "alt",
+   "paras": [
+    "The Pushkar Fair is an annual camel and livestock fair organised by Rajasthan Tourism and described by the Government of India's festival site as \"one of the world's largest camel fairs\". It is held between October and November, in the bright half of the Hindu month of Kartik, and runs for about a week, ending on the Kartik Purnima full moon, when pilgrims bathe in the lake.",
+    "Expect livestock trading, camel parades and camel beauty contests, folk music and dance, puppet shows, a horse race and light-hearted contests such as <i>matka phod</i> (pot breaking) and the longest moustache. In 2026 the Tourism Department added rural games for foreign visitors.",
+    "<b>Dates:</b> The 2026 Pushkar Fair ran from 17 to 24 November, ending on the Kartik Purnima full moon. Rajasthan Tourism announces each year's dates; the 2027 fair is expected around mid-November — we confirm the dates before you book. (Guru Nanak's Birthday, on the same full moon, is 14 November 2027 on the Government of India holiday list.)",
+    "Fair week is very crowded and rooms book out early. Camel and horse rides are optional."
+   ]
+  },
+  {
+   "id": "route",
+   "nav": "Getting there",
+   "h2": "Getting to Pushkar, and fitting it into Rajasthan",
+   "kind": "table",
+   "lead": "Pushkar sits naturally between Jaipur and Jodhpur or Udaipur on a Rajasthan trip by private car. Most guests stay one or two nights; fair week is worth two.",
+   "video": "route",
+   "video_caption": "Our Rajasthan loop by private car: Jaipur, a night in Pushkar, then Jodhpur and Udaipur.",
+   "head": [
+    "How",
+    "Details"
+   ],
+   "rows": [
+    [
+     "By road from Jaipur",
+     "About 145–150 km (90–93 mi) — a half-day drive. Your driver picks you up at your Jaipur hotel or Jaipur International Airport (JAI)."
+    ],
+    [
+     "By train",
+     "The nearest main station is Ajmer Junction, about 15 km (9 mi) from Pushkar, on the Delhi–Jaipur–Ahmedabad–Mumbai line; most trains stop there."
+    ],
+    [
+     "By air",
+     "Jaipur International Airport is the main gateway. Kishangarh Airport, near Ajmer, has limited domestic flights."
+    ],
+    [
+     "Sample loop",
+     "Jaipur (days 1–2) → Pushkar (day 3) → Jodhpur (days 4–5) → Udaipur (days 6–7)"
+    ]
+   ],
+   "note": "We give no fixed drive time — it depends on traffic and stops; we confirm timings when you book. FCDO advises avoiding night driving and driving in fog, so we plan daylight drives."
+  },
+  {
+   "id": "when",
+   "nav": "When to go",
+   "h2": "When to go",
+   "kind": "cards",
+   "items": [
+    [
+     "October to March",
+     "The comfortable months. December runs about 7–30 °C (45–87 °F), January about 6–29 °C (43–85 °F) — cool mornings, warm afternoons."
+    ],
+    [
+     "October–November: fair time",
+     "The Camel Fair falls in the run-up to the Kartik full moon. The most colourful time, and the most crowded."
+    ],
+    [
+     "April to June",
+     "Very hot — May reaches about 43.5 °C (110 °F). If you are sensitive to heat or have a heart condition, consult your doctor; see CDC or NHS Fit for Travel."
+    ],
+    [
+     "July to September",
+     "Still hot — daytime highs of about 35–39 °C (95–102 °F). Check the forecast before you go."
+    ]
+   ]
+  },
+  {
+   "id": "practical",
+   "nav": "Visa & health",
+   "h2": "Your visa and health",
+   "kind": "callout",
+   "style": "dark",
+   "text": "<b>Visa:</b> Apply only at the official site indianvisaonline.gov.in — beware look-alike sites that charge extra. We are not a visa agency. <b>Health:</b> Ask your doctor or see CDC / NHS Fit for Travel before you travel. <b>In Pushkar:</b> vegetarian food, no alcohol sold openly, shoes off near the ghats and in temples, ask before photographing people."
+  },
+  {
+   "id": "how",
+   "nav": "How we arrange it",
+   "h2": "How we arrange your Pushkar stop",
+   "kind": "steps",
+   "lead": "Rajasthan is part of our own private-car routes. Suzu Travels plans the whole trip from our office in Himachal and stays your single point of contact.",
+   "items": [
+    [
+     "Tell us your plan",
+     "Your dates, where you start and how many of you — and whether you want to be there for the Camel Fair."
+    ],
+    [
+     "Get a day-by-day plan",
+     "Private car and driver from Jaipur or Delhi, your hotel level, Pushkar timed between Jaipur and Jodhpur or Udaipur, with a US-dollar quote."
+    ],
+    [
+     "Lock it with a 20% deposit",
+     "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."
+    ],
+    [
+     "Before the trip",
+     "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."
+    ]
+   ]
+  }
+ ],
+ "prices": {
+  "h2": "Prices",
+  "lead": "A Rajasthan trip with Pushkar is quoted on request — the number of days, hotel level, the month (fair week is busiest) and where you start change the total. You get a day-by-day plan with a US-dollar total before you pay anything. Many guests add Pushkar to a Golden Triangle trip, which has published prices:",
+  "rows": [
+   [
+    "Pushkar, 1–2 nights — added to your Rajasthan trip",
+    "on request",
+    "Private car and driver, hotels, Pushkar timed between Jaipur and Jodhpur or Udaipur"
+   ],
+   [
+    "Golden Triangle — 4 days (Delhi, Agra, Jaipur)",
+    "from US$299",
+    "Per person, two sharing: private air-conditioned car and driver, hotels with breakfast, airport pick-up and drop, local guides at the main monuments"
+   ],
+   [
+    "Golden Triangle — classic 6 days",
+    "from US$449",
+    "Per person, two sharing: private air-conditioned car and driver, hotels with breakfast, airport pick-up and drop, local guides at the main monuments"
+   ]
+  ]
+ },
+ "faqs": [
+  [
+   "Is Pushkar worth visiting?",
+   "Yes, as a calm one- or two-night stop between Jaipur and Jodhpur or Udaipur: the lake and its 52 ghats, the Brahma temple, and sunrise from the Savitri Temple hill."
+  ],
+  [
+   "How many days do you need in Pushkar?",
+   "One or two nights is enough for most trips. During Camel Fair week, two nights lets you see both the fairground and the ghats."
+  ],
+  [
+   "When is the Pushkar Camel Fair 2027?",
+   "Official 2027 dates are not announced yet. The fair runs for about a week up to the Kartik Purnima full moon, expected around mid-November 2027. The 2026 fair ran 17–24 November. We confirm the dates before you book."
+  ],
+  [
+   "Is the Brahma temple in Pushkar the only one in the world?",
+   "It is one of the very few temples in the world dedicated to Brahma. It is open from early morning to evening with a midday break of about 13:30–15:00 — confirm locally."
+  ],
+  [
+   "Can I eat meat or drink alcohol in Pushkar?",
+   "Pushkar is a holy town for Hindus. Restaurants serve vegetarian food and alcohol is not sold openly — please respect this during your stay."
+  ],
+  [
+   "How do I get from Jaipur to Pushkar?",
+   "By road it is about 145–150 km (90–93 mi), a half-day drive — we drive you in a private car. By train, go to Ajmer Junction, about 15 km (9 mi) away."
+  ],
+  [
+   "What is the best time to visit Pushkar?",
+   "October to March is the most comfortable. April to June passes 40 °C (104 °F)."
+  ],
+  [
+   "What should I know about the ghats?",
+   "Take off your shoes, dress modestly and ask before photographing people or rituals. If someone offers flowers or a blessing and asks for a donation, you never have to accept — a polite \"no, thank you\" is fine."
+  ]
+ ],
+ "sources": [
+  [
+   "Incredible India — Brahma Temple, Pushkar (hours, climate, how to reach)",
+   "https://www.incredibleindia.gov.in/en/rajasthan/ajmer/brahma-temple"
+  ],
+  [
+   "Incredible India — Savitri Temple",
+   "https://www.incredibleindia.gov.in/en/rajasthan/ajmer/savitri-temple"
+  ],
+  [
+   "Rajasthan Tourism — Brahma Temple",
+   "https://www.tourism.rajasthan.gov.in/brahma-temple.html"
+  ],
+  [
+   "Rajasthan Tourism — Pushkar Fair",
+   "https://www.tourism.rajasthan.gov.in/pushkar-fair.html"
+  ],
+  [
+   "Utsav (Government of India) — Pushkar Fair",
+   "https://utsav.gov.in/view-event/pushkar-fair-3"
+  ],
+  [
+   "All India Radio, 17 Nov 2026 — Pushkar Fair 2026 begins",
+   "https://newsonair.gov.in/world-famous-pushkar-fair-begins-in-rajasthan-with-traditional-flag-hoisting-ceremony/"
+  ],
+  [
+   "Government of India — e-Visa (official site)",
+   "https://indianvisaonline.gov.in/"
+  ]
+ ],
+ "verified": "4 Dec 2026",
+ "cta": {
+  "h2": "Add Pushkar to your Rajasthan trip",
+  "text": "Tell us your dates, where you start and how many of you. We reply with a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).",
+  "wa": "Hello Suzu Travels, I'm planning a trip to Pushkar and Rajasthan. Dates: ___ , travellers: ___ , country: ___"
+ },
+ "links": [
+  "rajasthan-tour",
+  "jaisalmer",
+  "private-driver-india",
+  "india-festivals-calendar"
+ ]
+}
