@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-04-assistant",
+ "agent": "Suzu Assistant",
+ "summary": "Suzu v1.12: 75 cab pages (+ambala, manali-to-delhi, manali-to-chandigarh); trek/activity spots matched to nearest trips with honest not-a-package note; more place names",
+ "files": [
+  {
+   "target": "suzu-assistant.js",
+   "source": "suzu-assistant.js",
+   "sha256": "862201bd5ac1d61ed693d9145311adc5cf2b39fc402ebab5b1ec611373492fa3",
+   "base_sha256": "f1fac3d4242f11480c20698a83b0d963ca28b3ed10a877fd1e9f7edb9e24a266",
+   "backup": "suzu-assistant-previous.js",
+   "url": "https://suzutravels.com/suzu-assistant.js",
+   "bytes": 92558
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "44d20d87d8d631f2037640604df1d0f7ca2ff1e49d02c0aa0402a5be4543b68f",
+   "base_sha256": "9c3dbbc9f302a3cb5bb012abd71baae802053e48727a58b9adbe139aa0c03f71",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 1089252
+  }
+ ]
+}
