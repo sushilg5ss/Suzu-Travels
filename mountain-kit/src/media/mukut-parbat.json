@@ -1,0 +1,140 @@
+{
+ "_note": "Media for /mountains-of-india/mukut-parbat/ — altitudes from research/pages/mukut-parbat.md (HJ 17 1951 line; AAJ 1990 Army line). Generic photos only (no named-peak photo).",
+ "hero": {
+  "kicker": "MUKUT PARBAT · KAMET GROUP",
+  "scenes": [
+   {
+    "img": "px-38930225.jpg",
+    "kind": "land",
+    "h": 1188,
+    "t": [
+     0,
+     4.0
+    ],
+    "from": {
+     "scale": 1.0,
+     "x": 20
+    },
+    "to": {
+     "scale": 1.08,
+     "x": -30
+    }
+   },
+   {
+    "img": "px-10254837.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     3.4,
+     7.6
+    ],
+    "from": {
+     "scale": 1.02,
+     "x": 30
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -30
+    }
+   },
+   {
+    "img": "px-9683997.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     7.0,
+     10.8
+    ],
+    "from": {
+     "scale": 1.02,
+     "x": 50,
+     "y": 20
+    },
+    "to": {
+     "scale": 1.12,
+     "x": -20,
+     "y": 60
+    }
+   },
+   {
+    "img": "px-37358046.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     10.2,
+     14.0
+    ],
+    "from": {
+     "y": 300
+    },
+    "to": {
+     "y": 1200
+    }
+   }
+  ],
+  "steps": [
+   [
+    3110,
+    "BADRINATH"
+   ],
+   [
+    6400,
+    "COL · 1951"
+   ],
+   [
+    6860,
+    "SUBSIDIARY PEAK"
+   ],
+   [
+    7242,
+    "MUKUT PARBAT"
+   ]
+  ]
+ },
+ "profile": {
+  "title": "Mukut Parbat, the 1989 Army line",
+  "sub": "1989 Indian Army line · AAJ 1990",
+  "camps": [
+   {
+    "name": "Base camp",
+    "m": 5100,
+    "day": "28 Aug 1989"
+   },
+   {
+    "name": "Camp 2",
+    "m": 5500,
+    "day": "3 Sep"
+   },
+   {
+    "name": "West ridge",
+    "m": 6800,
+    "day": "15 Sep"
+   },
+   {
+    "name": "High point",
+    "m": 6900,
+    "day": "18–27 Sep"
+   },
+   {
+    "name": "Summit",
+    "m": 7242,
+    "day": "Not reached 1989"
+   }
+  ]
+ },
+ "ladder": {
+  "kicker": "THE KAMET GROUP",
+  "title": "Mukut Parbat beside Abi Gamin and Kamet",
+  "peaks": [
+   "mukut-parbat",
+   "abi-gamin",
+   "kamet"
+  ],
+  "subs": {
+   "mukut-parbat": "First climbed 1951",
+   "abi-gamin": "First climbed 1950",
+   "kamet": "First climbed 1931"
+  },
+  "end": "Mukut Parbat is the lowest of the three"
+ }
+}
