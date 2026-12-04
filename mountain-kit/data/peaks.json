@@ -2477,6 +2477,40 @@
   ]
  },
  {
+  "id": "gangotri-i",
+  "name": "Gangotri I",
+  "alt": [
+   "Gangotri-I"
+  ],
+  "m": 6672,
+  "ft": 21890,
+  "m_alt": [
+   6682,
+   6671
+  ],
+  "band": "6000",
+  "state": "uttarakhand",
+  "state_label": "Uttarakhand",
+  "where": "Uttarakhand",
+  "range": "Garhwal Himalaya (Gangotri group, Rudugaira valley)",
+  "area": "Uttarkashi",
+  "fa": 1952,
+  "fa_by": "Oxford University expedition (J.B. Tyson, Huggins, Pasang Dawa Lama, Govardan, Annullu), 2 Oct 1952, northeast ridge",
+  "status": "climbed",
+  "status_note": "Not confirmed by name in the Feb 2026 reports of Uttarakhand's 83 opened peaks — confirm with UKMPS / IMF (Dec 2026).",
+  "grade": "technical",
+  "grade_note": "Glaciated NE ridge from a saddle camp ~5,620 m; IMF 1983 Everest selection camp held here",
+  "season": "May–Jun & Sep–Oct",
+  "base": "Gangotri (3,012 m) → Rudugaira kharak → base camp ~4,480 m",
+  "foreigners": "unknown",
+  "rank": null,
+  "notable": "Highest of the Gangotri group above the Rudugaira valley; Auden's 'Peak 1' (1935). NIM has trained in the valley since 1969.",
+  "sources": [
+   "https://www.himalayanclub.org/hj/59/9/footprints-in-the-rudra-valley/",
+   "https://en.wikipedia.org/wiki/Jogin_III"
+  ]
+ },
+ {
   "id": "lungser-kangri",
   "name": "Lungser Kangri",
   "alt": [],
@@ -2553,20 +2587,21 @@
   "where": "Himachal Pradesh",
   "range": "Great Himalaya (Parvati valley)",
   "area": "Kullu",
-  "fa": null,
-  "fa_by": "",
-  "status": "unclimbed",
-  "status_note": "No documented summit ascent found; Wikipedia records a 2004 attempt (L.S. Dharamshaktu) that stopped in a whiteout below higher points – treat as uncertain.",
+  "fa": 1968,
+  "fa_by": "Marino Tremonti's Italian party (Gaspard, Perron, Zardini, Lorenzi), 10 Jun 1968, from the Dibibokri glacier via the Dibibokri Col and the east ridge (reported as 'Mount Parvati', 21,760 ft)",
+  "status": "climbed",
+  "status_note": "Only one documented summit ascent found (1968, Himalayan Journal 30); a 2004 IMF-listed attempt (L.S. Dharamshaktu) stopped in a whiteout. Highest point of Khirganga National Park (est. 2010).",
   "grade": "technical",
   "grade_note": "Remote glaciated peak",
   "season": "May–Jun & Sep–Oct",
   "base": "Barshaini (Parvati valley)",
   "foreigners": "yes",
   "rank": null,
-  "notable": "Ultra-prominent peak.",
+  "notable": "Ultra-prominent (about 2,090 m); the highest peak of the Kullu–Lahaul watershed. Not to be confused with South Parbati (Pt 6,128 m).",
   "sources": [
    "https://en.wikipedia.org/wiki/Parbati_Parbat",
-   "https://en.wikipedia.org/wiki/List_of_mountain_peaks_of_Himachal_Pradesh"
+   "https://www.himalayanclub.org/hj/30/18/the-first-ascent-of-mount-parvati-1968/",
+   "https://en.wikipedia.org/wiki/Khirganga_National_Park"
   ]
  },
  {
@@ -2751,6 +2786,68 @@
    "https://himalayanclub.org/hj/51/11/manirang-a-mountain-of-surprises/",
    "https://www.alpinejournal.org.uk/Contents/Contents_1995_files/AJ%201995%2065-70%20Nunn%20Manirang.pdf",
    "https://en.wikipedia.org/wiki/List_of_mountain_peaks_of_Himachal_Pradesh"
+  ]
+ },
+ {
+  "id": "gangotri-ii",
+  "name": "Gangotri II",
+  "alt": [
+   "Gangotri-II"
+  ],
+  "m": 6590,
+  "ft": 21621,
+  "m_alt": [],
+  "band": "6000",
+  "state": "uttarakhand",
+  "state_label": "Uttarakhand",
+  "where": "Uttarakhand",
+  "range": "Garhwal Himalaya (Gangotri group, Rudugaira valley)",
+  "area": "Uttarkashi",
+  "fa": null,
+  "fa_by": "",
+  "status": "climbed",
+  "status_note": "Climbed by NIM's 35th Advance Mountaineering Course on 23 May 1976 (earliest ascent found). Confirm 2026 status with UKMPS / IMF.",
+  "grade": "technical",
+  "grade_note": "Glaciated ridge peak on the SE ridge of Gangotri I",
+  "season": "May–Jun & Sep–Oct",
+  "base": "Gangotri (3,012 m) → Rudugaira kharak → base camp ~4,480 m",
+  "foreigners": "unknown",
+  "rank": null,
+  "notable": "Middle summit of the Gangotri group; first-ascent year not established in the sources read.",
+  "sources": [
+   "https://www.himalayanclub.org/hj/59/9/footprints-in-the-rudra-valley/",
+   "https://en.wikipedia.org/wiki/Jogin_III"
+  ]
+ },
+ {
+  "id": "gangotri-iii",
+  "name": "Gangotri III",
+  "alt": [
+   "Gangotri-III"
+  ],
+  "m": 6577,
+  "ft": 21578,
+  "m_alt": [],
+  "band": "6000",
+  "state": "uttarakhand",
+  "state_label": "Uttarakhand",
+  "where": "Uttarakhand",
+  "range": "Garhwal Himalaya (Gangotri group, Rudugaira valley)",
+  "area": "Uttarkashi",
+  "fa": 1952,
+  "fa_by": "Lamprey, Tyson & Annullu (1952 Oxford University party), northeast ridge",
+  "status": "climbed",
+  "status_note": "NIM 14th Advance Course climbed it 27 Jun 1969. Confirm 2026 status with UKMPS / IMF.",
+  "grade": "technical",
+  "grade_note": "Glaciated; a 2002 accident on this peak killed three climbers",
+  "season": "May–Jun & Sep–Oct",
+  "base": "Gangotri (3,012 m) → Rudugaira kharak → base camp ~4,480 m",
+  "foreigners": "unknown",
+  "rank": null,
+  "notable": "Southernmost of the three Gangotri summits; a common NIM course and club objective.",
+  "sources": [
+   "https://www.himalayanclub.org/hj/59/9/footprints-in-the-rudra-valley/",
+   "https://en.wikipedia.org/wiki/Jogin_III"
   ]
  },
  {
@@ -3493,6 +3590,37 @@
   "notable": "",
   "sources": [
    "https://en.wikipedia.org/wiki/Changuch"
+  ]
+ },
+ {
+  "id": "ramjak",
+  "name": "Ramjak",
+  "alt": [],
+  "m": 6318,
+  "ft": 20728,
+  "m_alt": [],
+  "band": "6000",
+  "state": "himachal-pradesh",
+  "state_label": "Himachal Pradesh",
+  "where": "Himachal Pradesh",
+  "range": "Great Himalaya (Lahaul–Zanskar divide, south of Shinku La)",
+  "area": "Lahaul (Lahaul & Spiti)",
+  "fa": 2002,
+  "fa_by": "IMF expedition led by Sangay Dorjee Sherpa; summit 4 Aug 2002 (Sangay Dorjee, Mul Dorjay, Nima Dorjay, Dawa Wanchuk)",
+  "status": "climbed",
+  "status_note": "Several Indian ascents in Aug–Sep 2026 (Nirmand team, early Aug; Munnar team, 10 Sep). Approach from the Darcha–Shinku La road; no protected-area permit known for this side (Dec 2026).",
+  "grade": "technical",
+  "grade_note": "Glaciated: crevasses, seracs, cornices, steep rock bands; fixed ropes used; a 2021 team turned back ~60–70 m below the top short of rope",
+  "season": "Jul–Sep",
+  "base": "Darcha → Zanskar Sumdo / Chika → Chuminakpo base camp ~4,620–4,700 m",
+  "foreigners": "yes",
+  "rank": null,
+  "notable": "Repeated IMF attempts in 2000 and 2001 before the 2002 first ascent; base camp sits close to the Darcha–Shinku La road.",
+  "sources": [
+   "https://publications.americanalpineclub.org/articles/12200337502/Asia-India-Himachal-Pradesh-Lahaul-Ramjak-First-Ascent",
+   "https://www.himalayanclub.org/hj/77/17/expeditions-explorations/",
+   "https://clarityupsc.com/news/article/ramjak-munnar-team-summits-a-6318-m-lahaul-peak-4169",
+   "https://www.amarujala.com/himachal-pradesh/scaled-the-6-318-meter-high-ramjak-peak-amidst-bad-weather-and-strong-winds-2026-08-05"
   ]
  },
  {

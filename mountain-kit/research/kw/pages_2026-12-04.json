@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-04",
+ "customer": "1172710099",
+ "lang": "1000 English",
+ "note": "Pipeboard get_google_ads_keyword_ideas; avg monthly (banded); ww / IN / intl-6 (US GB AU DE FR IL); 12-mo window Nov 2025-Oct 2026",
+ "ramjak peak": [
+  110,
+  90,
+  10,
+  "rising: Jul-Sep 2026 210-260 ww"
+ ],
+ "ramjak": [
+  390,
+  40,
+  70,
+  "mostly non-India meanings; H1 word only"
+ ],
+ "ramjak peak expedition": [
+  null,
+  null,
+  null,
+  "no data"
+ ],
+ "parvati parbat": [
+  110,
+  50,
+  10,
+  "May-Oct 2026 140 ww"
+ ],
+ "parbati parbat": [
+  null,
+  null,
+  null,
+  "no data"
+ ],
+ "parvati parbat peak": [
+  null,
+  null,
+  null,
+  "no data"
+ ],
+ "pin parvati pass trek": [
+  4400,
+  null,
+  null,
+  "Jun 2026 8,100 \u2014 trek intent, Adventure lane; H2/link only"
+ ],
+ "pin parvati": [
+  1600,
+  null,
+  null,
+  "trek intent"
+ ],
+ "parvati trek": [
+  170,
+  null,
+  null,
+  ""
+ ],
+ "pin parvati peak": [
+  30,
+  null,
+  null,
+  ""
+ ],
+ "gangotri peak": [
+  140,
+  110,
+  10,
+  "Oct 2026 210"
+ ],
+ "gangotri 1 peak": [
+  30,
+  30,
+  10,
+  ""
+ ],
+ "gangotri 2 peak": [
+  null,
+  null,
+  null,
+  "no data"
+ ],
+ "rudugaira": [
+  40,
+  40,
+  10,
+  "H2"
+ ],
+ "discovery": {
+  "tirsuli": [
+   40500,
+   12100,
+   null,
+   "spike Aug 2026 301,000 ww / 90,500 IN; baseline 5,400-6,600 ww, 390-880 IN; CPC US$29-158 = commercial meaning, not the peak; 'tirsuli peak' no data -> do not build"
+  ]
+ }
+}
