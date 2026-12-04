@@ -1055,5 +1055,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "ambala-taxi-service": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@83084e4d62b74e443640559d0043bd92b2c28ba9/cab-kit/media/ambala-taxi-service/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@83084e4d62b74e443640559d0043bd92b2c28ba9/cab-kit/media/ambala-taxi-service/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@83084e4d62b74e443640559d0043bd92b2c28ba9/cab-kit/media/ambala-taxi-service/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
