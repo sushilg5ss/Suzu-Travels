@@ -230,6 +230,7 @@ VARIANTS = {
   "pathankot-taxi-service": dict(routes=[("Pathankot taxis",None)], kicker="DALHOUSIE · DHARAMSHALA · KATRA"),
   "dalhousie-taxi-service": dict(routes=[("Dalhousie taxis",None)], kicker="KHAJJIAR · KALATOP · CHAMBA"),
   "kalka-taxi-service": dict(routes=[("Kalka taxis",None)], kicker="KALKA STATION · KASAULI · SHIMLA"),
+  "ambala-taxi-service": dict(routes=[("Ambala taxis",None)], kicker="AMBALA CANTT · SHIMLA · MANALI"),
   "manali-to-chandigarh-taxi": dict(routes=[("Manali","Chandigarh")], kicker="KULLU VALLEY TO THE TRICITY · IXC AIRPORT"),
   "chandigarh-to-delhi-taxi": dict(routes=[("Chandigarh","Delhi")], kicker="TRICITY TO DELHI NCR · IGI AIRPORT"),
   "manali-to-delhi-taxi": dict(routes=[("Manali","Delhi")], kicker="KULLU VALLEY TO DELHI NCR · IGI AIRPORT"),
