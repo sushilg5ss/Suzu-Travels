@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-04n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "Trip explorer: +2 money-keyword trips (Manali tour package from Delhi \u20b914,999, Shimla trip from Chandigarh \u20b99,499) with sheets, road times, counts 63->65",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "f481040ead419fa577b8a60ab934394cee8949455249f5085acbe710ae2bbd58",
+   "base_sha256": "44d20d87d8d631f2037640604df1d0f7ca2ff1e49d02c0aa0402a5be4543b68f",
+   "url": "https://suzutravels.com/"
+  },
+  {
+   "target": "suzu-nz-trips.json",
+   "sha256": "d3f55d233bc54ea84cabfb8c4e75ba51618ce9d62fc761d33d3bc09a77a30cb9",
+   "base_sha256": "0e4d9fb693bfaab1677b4341bdb2ab5f726a1b445f6a1cbb86ce7f58c2b748ba",
+   "url": "https://suzutravels.com/suzu-nz-trips.json"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-04T17:52:17Z",
+ "status": "deployed"
+}
