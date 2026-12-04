@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-04-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "planner v3.8: Adi Kailash & Om Parvat yatra (Jageshwar, Dharchula, Gunji) + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "4ae9f9d01909316a995ede4bf1d7062a5c2604ceadbb400b2d65fafa7370cdca",
+   "base_sha256": "41b62e7b78fb3d4fcb6348bc3e20fa9676365818f193c27f9cc4c3de7f3f4da3",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 446014
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "994b70b0f826f7c2a17dcb3c42979f13147104b15f1cd34b7b0aa2c836f48606",
+   "base_sha256": "be7a5fef74b7ffc46df0e2777d833dcce4019b09704921fcdc5c44d8540d3c1c",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 538375
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "9c3dbbc9f302a3cb5bb012abd71baae802053e48727a58b9adbe139aa0c03f71",
+   "base_sha256": "c64a8ceba1cc0d2cab862ce4b1534d0078b2227ef2babadabdb64daebf1bae07",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 1089252
+  }
+ ]
+}
