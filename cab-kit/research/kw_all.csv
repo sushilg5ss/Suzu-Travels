@@ -2286,3 +2286,22 @@ kullu to delhi cab,10,HIGH,11.09,28.24,"[20, 10, 20, 10, 10, 10, 10, 10, 10, 10,
 shimla to delhi taxi,260,MEDIUM,14.48,110.71,"[480, 480, 320, 170, 170, 260, 480, 320, 110, 210, 170, 210]"
 manali to delhi innova,0,,,,[]
 manali to delhi airport taxi,0,,,,[]
+ambala taxi service,480,LOW,11.63,45.39,"[390, 480, 590, 390, 480, 590, 590, 590, 390, 480, 480, 720]"
+taxi service in ambala,720,MEDIUM,8.3,41.11,"[720, 880, 880, 720, 880, 720, 720, 880, 590, 590, 590, 590]"
+ambala cab service,720,MEDIUM,8.3,41.11,"[720, 880, 880, 720, 880, 720, 720, 880, 590, 590, 590, 590]"
+ambala cantt taxi service,480,MEDIUM,7.81,40.46,"[390, 480, 390, 390, 480, 480, 480, 590, 390, 390, 320, 480]"
+taxi in ambala cantt,480,MEDIUM,7.81,40.46,"[390, 480, 390, 390, 480, 480, 480, 590, 390, 390, 320, 480]"
+ambala to delhi taxi,140,LOW,9.27,55.37,"[170, 210, 110, 90, 210, 140, 140, 140, 110, 140, 70, 140]"
+ambala to shimla taxi fare,70,MEDIUM,4.07,19.37,"[40, 70, 70, 70, 90, 70, 110, 90, 30, 70, 50, 70]"
+ambala to chandigarh taxi,70,HIGH,9.13,86.88,"[90, 50, 50, 50, 70, 70, 90, 90, 70, 70, 50, 40]"
+ambala to shimla taxi,50,MEDIUM,6.53,35.21,"[50, 90, 70, 40, 50, 70, 70, 70, 20, 30, 50, 40]"
+ambala to shimla cab,50,MEDIUM,6.53,35.21,"[50, 90, 70, 40, 50, 70, 70, 70, 20, 30, 50, 40]"
+ambala to manali taxi fare,50,MEDIUM,4.9,29.57,"[70, 50, 50, 20, 50, 70, 110, 50, 20, 30, 40, 50]"
+ambala to manali taxi,30,MEDIUM,8.88,56.68,"[30, 30, 20, 20, 40, 40, 70, 40, 10, 10, 10, 30]"
+ambala to delhi airport taxi,20,MEDIUM,6.71,35.47,"[20, 40, 30, 30, 40, 30, 20, 40, 10, 10, 10, 10]"
+ambala to kasauli taxi,10,LOW,,,"[10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]"
+ambala to haridwar taxi,10,HIGH,6.42,56.87,"[10, 10, 10, 10, 10, 10, 10, 20, 10, 10, 10, 10]"
+ambala to dharamshala taxi,10,HIGH,6.63,38.32,"[10, 10, 10, 0, 10, 0, 10, 10, 0, 10, 0, 10]"
+ambala cantt to shimla taxi,10,HIGH,,,"[10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]"
+ambala to amritsar taxi,10,MEDIUM,,,"[10, 10, 10, 30, 10, 10, 10, 10, 10, 10, 10, 10]"
+ambala to chandigarh airport taxi,0,,,,[]
