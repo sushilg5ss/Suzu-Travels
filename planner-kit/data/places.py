@@ -280,6 +280,21 @@ add("patna", "Patna", "पटना", 25.5941, 85.1376, "bihar", "hub", "metro",
      ("Bihar Museum (closed Mondays)", 10), ("Golghar & Gandhi Maidan", 8)],
     tip="Patna airport (Jay Prakash Narayan) / Patna Jn railway station pickup; Rajgir and Nalanda are about 2½–3 hours by road")
 
+# v3.8 (4 Dec 2026): Adi Kailash – Om Parvat yatra (Pithoragarh, Kumaon) — Jageshwar Dham on the way, Dharchula (Inner Line Permit town), Gunji base
+add("jageshwar", "Jageshwar Dham", "जागेश्वर धाम", 29.6380, 79.8540, "uttarakhand", "temple", "pilgrim",
+    [("Jageshwar temple group (124 stone temples)", 2), ("Vridh Jageshwar", 14), ("Jageshwar archaeological museum", 2)],
+    tip="About 35 km from Almora in a deodar forest; the Shravan month (Jul–Aug) brings big crowds for the Jyotirlinga darshan")
+
+add("dharchula", "Dharchula", "धारचूला", 29.8466, 80.5369, "uttarakhand", "stay", "remote",
+    [("Kali river walk & Nepal border bridge view", 4), ("Narayan Ashram", 90, "Rough mountain road — about 2 h each way")],
+    tip="Inner Line Permit town for Adi Kailash and Om Parvat (Tehsil office, after the medical fitness check); last ATMs and good mobile network before Gunji")
+
+add("gunji", "Gunji (Adi Kailash & Om Parvat base)", "गुंजी (आदि कैलाश और ॐ पर्वत बेस)", 30.1840, 80.8650, "uttarakhand", "stay", "remote",
+    [("Adi Kailash darshan, Jolingkong & Parvati Kund", 75, "Full day: Shiva temple at Jolingkong (about 4,600 m) and Parvati Kund — start early"),
+     ("Om Parvat view at Nabhidhang (via Kalapani)", 40, "Clouds often hide Om Parvat after noon — go early morning"),
+     ("Kuti village & Gunji homestays", 10)], months=[5, 6, 7, 8, 9, 10, 11],
+    tip="Gunji is about 3,200 m — homestays and simple camps only, no ATMs; carry cash, woollens and your Inner Line Permit")
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {

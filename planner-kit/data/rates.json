@@ -13,7 +13,7 @@
       {"id": "urbania", "name": "Force Urbania (17 seats)",    "hi": "अर्बानिया",        "seats": 17, "rate": 36, "allow": 500}
     ],
     "suv_only_regions": ["remote_route"],
-    "suv_places": ["kaza", "tabo", "nako", "chandratal", "jispa", "sarchu", "leh", "nubra", "pangong", "kargil", "chitkul", "tsomoriri", "lamayuru", "auli", "chopta"],
+    "suv_places": ["kaza", "tabo", "nako", "chandratal", "jispa", "sarchu", "leh", "nubra", "pangong", "kargil", "chitkul", "tsomoriri", "lamayuru", "auli", "chopta", "gunji"],
     "local_union_factor": {"kashmir": 1.25, "ladakh": 1.35},
     "local_union_note": "In Kashmir and Ladakh sightseeing runs on local union taxis; the estimate already includes their higher rates."
   },

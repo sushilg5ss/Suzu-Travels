@@ -1107,5 +1107,40 @@
    "pilgrimage",
    "family"
   ]
+ },
+ {
+  "id": "adi-kailash",
+  "cat": "pilgrim",
+  "name": "Adi Kailash & Om Parvat Yatra — via Jageshwar Dham",
+  "hi": "आदि कैलाश और ॐ पर्वत यात्रा — जागेश्वर धाम होकर",
+  "start": "kathgodam",
+  "end": "kathgodam",
+  "stops": [
+   [
+    "jageshwar",
+    1
+   ],
+   [
+    "dharchula",
+    1
+   ],
+   [
+    "gunji",
+    2
+   ],
+   [
+    "dharchula",
+    1
+   ],
+   [
+    "almora",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "adventure"
+  ],
+  "pkg": "https://suzutravels.com/pilgrimage-tours/"
  }
 ]

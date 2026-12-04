@@ -47,3 +47,11 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Bihar Museum, Patna: closed Mondays — https://www.biharmuseum.org/visit/
 - Road: OSRM Bodh Gaya–Rajgir 84 km / 65 min, Rajgir–Patna 98 km / 78 min, Bodh Gaya–Patna 115 km, Varanasi–Patna 245 km → ×1.6 plains factor (EUP) ≈ 1.5 h / 2 h / 2.5 h / 5 h. Nalanda ruins ≈ 12 km from Rajgir.
 - Hotel class: rajgir = pilgrim_city (₹4,000 base, higher side of 3★ Rajgir listings); patna = metro.
+
+## Adi Kailash – Om Parvat yatra (Pithoragarh) — checked 4 Dec 2026 (v3.8)
+- 2026 season: Jolingkong Shiva temple gates opened 1 May; online ILP processing from 28 Apr; ILP issued by the Dharchula Tehsil office via the district portal — https://english.hindusthansamachar.in/Encyc/2026/4/22/UK-Adi-Kailash-Pilgrimage-.php (22 Apr 2026)
+- From 24 May 2026 ILPs also issued at the Pithoragarh district hospital (room 10) right after the medical fitness test — https://www.devdiscourse.com/article/politics/3920017-new-permit-facility-opens-at-pithoragarh-district-hospital-for-adi-kailash-pilgrims
+- Winter halt: ILPs stopped from 1 Dec 2025 as the lakes around Adi Kailash freeze — https://www.deccanchronicle.com/nation/uttarakhand-government-halts-adi-kailash-pilgrimage-for-winter-1920307 → planner months for Gunji = May–Nov.
+- Monsoon 2026: ILPs suspended from 2 Jul (landslide risk); 2nd phase postponed to 20 Sep after the Kulagad Bailey bridge on Dharchula–Gunji washed away — https://theprint.in/india/ukahnd-second-phase-of-adi-kailash-yatra-in-pithoragarh-postponed-until-september-20/3042344/ → template best months May–Jun, Sep–Oct.
+- Documents (general tourism page, undated): ID, passport photos, MBBS fitness certificate, police verification form, affidavit — https://www.euttaranchal.com/tourism/permits-for-adi-kailash-yatra.php
+- Road: OSRM Dharchula–Gunji 80 km / 72 min is unrealistic for the border road → planner factor ×3.6 (≈ 4.3 h); Jageshwar/Dharchula legs ×1.6; any leg to Gunji is routed via Dharchula. Gunji altitude ~3,200 m, Jolingkong ~4,600 m (common figures; no official page found).

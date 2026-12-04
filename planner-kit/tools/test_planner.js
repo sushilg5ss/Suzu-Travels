@@ -208,6 +208,21 @@ const { chromium, devices } = require('playwright');
       r.buddhist.hi = { days: hd, englishLeft: hd.join(' ').match(/Nalanda|Rajgir|Vishwa Shanti|Brahmakund|Xuanzang|Pawapuri|Patna Sahib|Bihar Museum|Golghar/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v3.8: Adi Kailash & Om Parvat (Kathgodam → Jageshwar → Dharchula → Gunji 2N → Dharchula → Almora → Kathgodam), EN + HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('adi-kailash')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 400)));
+      const warns = await p3.evaluate(() => document.body.innerText);
+      r.adik = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.adik.ok = days.length === 7 && /Kathgodam/.test(days[0]) && /Adi Kailash darshan/.test(days.join(' ')) && /Om Parvat/.test(days.join(' ')) && /Inner Line Permit/.test(warns) && !/Keep 2 nights at Gunji/.test(warns) && !r.adik.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4m-adikailash.png`, fullPage: true });
+      const st = { v: 1, s: 'kathgodam', e: 'kathgodam', d: '2027-05-20', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['dharchula', 1], ['gunji', 1]], x: [], tp: '', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 400)));
+      const hw = await p3.evaluate(() => document.body.innerText);
+      r.adik.hi = { days: hd, warn2: /गुंजी \(लगभग 3,200 मीटर\) में 2 रातें/.test(hw), englishLeft: (hd.join(' ') + hw).match(/Inner Line Permit|Adi Kailash darshan|Om Parvat view|Jolingkong|Kuti village|Keep 2 nights/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v2.0 golden-hour slots: sunrise sights first, sunset/aarti last, with IST times (EN + HI)
       const gl = async (l) => { const st = { v: 1, s: 'delhi', e: 'delhi', d: '2026-12-10', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['agra', 1], ['jaipur', 2]], x: [], tp: '' }; if (l) st.l = l;
         await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
