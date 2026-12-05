@@ -53,5 +53,6 @@
  "dakshineswar": {"id": 26777, "path": "/pilgrimage-tours/dakshineswar/", "kind": "temple", "label": "Dakshineswar Kali, Kolkata", "blurb": "Bhavatarini on the Hooghly, Ramakrishna's temple", "added": "2026-12-01"},
  "salasar-balaji": {"id": 26990, "path": "/pilgrimage-tours/salasar-balaji/", "kind": "temple", "label": "Salasar Balaji, Rajasthan", "blurb": "The bearded Balaji of Salasar Dham, Churu", "added": "2026-12-02"},
  "mehandipur-balaji": {"id": 27204, "path": "/pilgrimage-tours/mehandipur-balaji/", "kind": "temple", "label": "Mehandipur Balaji, Rajasthan", "blurb": "Balaji in child form between two Aravalli hills", "added": "2026-12-03"},
- "kamakhya": {"id": 27701, "path": "/pilgrimage-tours/kamakhya/", "kind": "temple", "label": "Kamakhya Temple, Guwahati", "blurb": "The Adi Shakti Peeth on Nilachal Hill, Assam", "added": "2026-12-04", "shrine": "kamakhya-guwahati"}
+ "kamakhya": {"id": 27701, "path": "/pilgrimage-tours/kamakhya/", "kind": "temple", "label": "Kamakhya Temple, Guwahati", "blurb": "The Adi Shakti Peeth on Nilachal Hill, Assam", "added": "2026-12-04", "shrine": "kamakhya-guwahati"},
+ "kalighat": {"id": 27900, "path": "/pilgrimage-tours/kalighat/", "kind": "temple", "label": "Kalighat Kali Temple, Kolkata", "blurb": "Kolkata's Shakti Peeth on the old Ganga", "added": "2026-12-05", "shrine": "kalighat-kolkata"}
 }
