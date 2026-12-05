@@ -627,5 +627,15 @@
   "added": "2026-12-03",
   "peak_id": "swargarohini-i",
   "commercial": false
+ },
+ "cb-13": {
+  "id": 27854,
+  "path": "/mountains-of-india/cb-13/",
+  "kind": "peak",
+  "label": "CB-13",
+  "blurb": "6,264 m · technical Chandra Bhaga peak above Batal",
+  "added": "2026-12-05",
+  "peak_id": "cb-13",
+  "commercial": true
  }
 }
