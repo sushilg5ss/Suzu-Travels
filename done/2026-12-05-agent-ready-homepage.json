@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-05-agent-ready-homepage",
+ "agent": "Agent-Ready Interactive",
+ "summary": "Homepage: Organization/LocalBusiness schema, WebMCP tools, markdown alternate link, head CSS moved to /nz/home-head.96dae9d9.css",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "a6384c5383f551b3da8f7b23ff3ba5c5525bd6da64206e15f7bbab3bd6e20344",
+   "base_sha256": "b8cabae6cee2fca51de083cb9097d7a4ab2a411126a81d3a0beb543f723f30a1",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-05T11:08:34Z",
+ "status": "deployed"
+}
