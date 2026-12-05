@@ -1064,5 +1064,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "dehradun-to-rishikesh-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@18b7792d4ae9e57d32809158d827eb0d7de810af/cab-kit/media/dehradun-to-rishikesh-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@18b7792d4ae9e57d32809158d827eb0d7de810af/cab-kit/media/dehradun-to-rishikesh-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@18b7792d4ae9e57d32809158d827eb0d7de810af/cab-kit/media/dehradun-to-rishikesh-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
