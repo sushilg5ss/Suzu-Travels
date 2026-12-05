@@ -157,7 +157,7 @@ if ( ! function_exists( 'suzu_mcp_trips' ) ) {
 			if ( '' === $q ) { return suzu_mcp_text( 'query is required', true ); }
 			$posts = get_posts( array(
 				's' => $q, 'post_type' => array( 'post', 'page', 'suzu_package', 'product' ), 'post_status' => 'publish',
-				'posts_per_page' => min( 20, max( 1, (int) ( $a['limit'] ?? 8 ) ) ), 'no_found_rows' => true, 'suppress_filters' => false,
+				'posts_per_page' => min( 20, max( 1, (int) ( $a['limit'] ?? 8 ) ) ), 'orderby' => 'relevance', 'order' => 'DESC', 'no_found_rows' => true, 'suppress_filters' => false,
 			) );
 			$out = array();
 			foreach ( $posts as $p ) {
