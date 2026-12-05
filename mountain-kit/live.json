@@ -39,7 +39,7 @@
   "path": "/mountains-of-india/himachal-pradesh/",
   "kind": "state",
   "label": "Peaks of Himachal Pradesh",
-  "blurb": "29 peaks · Reo Purgyil 6,816 m to Churdhar",
+  "blurb": "30 peaks · Reo Purgyil 6,816 m to Churdhar",
   "added": "2026-10-01",
   "state": "himachal-pradesh",
   "commercial": true
@@ -232,7 +232,7 @@
   "path": "/mountains-of-india/6000m-peaks/",
   "kind": "band",
   "label": "6,000 m peaks of India",
-  "blurb": "80 six-thousanders · grade, season, status",
+  "blurb": "86 six-thousanders · grade, season, status",
   "added": "2026-10-22",
   "band": "6000",
   "commercial": false
@@ -262,7 +262,7 @@
   "path": "/mountains-of-india/unclimbed-peaks/",
   "kind": "guide",
   "label": "Unclimbed peaks of India",
-  "blurb": "8 virgin summits · closed and sacred peaks",
+  "blurb": "7 virgin summits · closed and sacred peaks",
   "added": "2026-10-25",
   "commercial": false
  },
@@ -350,7 +350,7 @@
   "path": "/mountains-of-india/uttarakhand/",
   "kind": "state",
   "label": "Peaks of Uttarakhand",
-  "blurb": "62 peaks · Nanda Devi 7,816 m to Nag Tibba",
+  "blurb": "67 peaks · Nanda Devi 7,816 m to Nag Tibba",
   "added": "2026-11-04",
   "state": "uttarakhand",
   "commercial": false

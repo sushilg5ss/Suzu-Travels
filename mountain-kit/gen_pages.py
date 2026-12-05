@@ -411,12 +411,12 @@ def hub():
               + li("manimahesh-kailash", "Chamba, Himachal. Pilgrims circle the lake below; the summit itself has no confirmed ascent.")
               + li("shrikhand-mahadev", "Kullu, Himachal. A July pilgrim trek to the rock lingam, not a climbing objective.")
               + "<li><b>Siachen and border peaks</b> — Saltoro Kangri, K12, Ghent Kangri and the Teram Kangri group sit in a military zone and are not normally open to civilian teams.</li>")
-    unclimbed = (li("apsarasas-kangri-ii", "Siachen; listed as virgin by the IMF.")
+    unclimbed = (li("zemu-gap-peak", "North Sikkim; a Kangchenjunga subsidiary with no known attempts.")
+                 + li("apsarasas-kangri-ii", "Siachen; listed as virgin by the IMF.")
                  + li("nyegyi-kansang", "Arunachal; a 1995 claim is disputed.")
                  + li("shudu-tsenpa", "Sikkim; no recorded attempts.")
                  + li("chiumo", "Arunachal; no documented ascent.")
                  + li("chombu", "North Sikkim; no documented ascent.")
-                 + li("parvati-parbat", "Kullu, Himachal; no documented ascent found (treat as uncertain).")
                  + f"<li><b>Recently climbed:</b> Kangto ({hm('kangto')}), Arunachal's highest, got its first recorded ascent in late 2025.</li>")
     hard = [
         ("changabang", "A granite fang above the Bagini glacier. First climbed in 1974 by an Indo-British team; Peter Boardman and Joe Tasker's 1976 West Wall is a landmark of Himalayan big-wall climbing."),
