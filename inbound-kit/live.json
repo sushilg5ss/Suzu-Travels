@@ -574,5 +574,14 @@
   "blurb": "Sacred lake, Brahma temple, holy-town etiquette and the Camel Fair",
   "added": "2026-12-04",
   "focus": "pushkar"
+ },
+ "pondicherry": {
+  "id": 27812,
+  "path": "/india-tours/pondicherry/",
+  "kind": "guide",
+  "label": "Pondicherry (Puducherry)",
+  "blurb": "The French Quarter, Auroville and the coast road from Chennai",
+  "added": "2026-12-05",
+  "focus": "pondicherry"
  }
 }

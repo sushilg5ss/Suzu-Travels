@@ -15,18 +15,42 @@
  "cta1": "See the 2-day plan",
  "talk": true,
  "chips": [
-  ["10:00–17:30", "open daily, last entry 17:00"],
-  ["~97,000 bulbs", "lit Sundays and public holidays"],
-  ["2–3 hours", "for palace, temples and gardens"],
-  ["140 km / 87 mi", "from Bengaluru"]
+  [
+   "10:00–17:30",
+   "open daily, last entry 17:00"
+  ],
+  [
+   "~97,000 bulbs",
+   "lit Sundays and public holidays"
+  ],
+  [
+   "2–3 hours",
+   "for palace, temples and gardens"
+  ],
+  [
+   "140 km / 87 mi",
+   "from Bengaluru"
+  ]
  ],
  "q": "When is Mysore Palace open, and when is it lit up?",
  "answer": "Mysore Palace (Amba Vilas) in Mysuru, Karnataka, is open 10:00–17:30 daily, last entry 17:00. It is lit with about 97,000 bulbs on Sunday and public-holiday evenings, 19:00–20:00, and nightly during Dasara. Shoes come off and photos are not allowed inside; allow 2–3 hours. Mysuru is about 140 km (87 mi) from Bengaluru — we arrange it by private car, price on request.",
  "facts": [
-  ["1897–1912", "the present palace was built"],
-  ["~97,000", "bulbs light it up on Sunday evenings"],
-  ["72 acres", "of palace grounds and gardens"],
-  ["12", "temples inside the palace grounds"]
+  [
+   "1897–1912",
+   "the present palace was built"
+  ],
+  [
+   "~97,000",
+   "bulbs light it up on Sunday evenings"
+  ],
+  [
+   "72 acres",
+   "of palace grounds and gardens"
+  ],
+  [
+   "12",
+   "temples inside the palace grounds"
+  ]
  ],
  "sections": [
   {
@@ -48,16 +72,43 @@
    "kind": "table",
    "style": "alt",
    "lead": "Times and rules from Karnataka Tourism (page updated 26 Nov 2026). They can change on festival days — confirm before you go.",
-   "head": ["What", "Details"],
+   "head": [
+    "What",
+    "Details"
+   ],
    "rows": [
-    ["Opening hours", "10:00–17:30 every day; last entry 17:00 (IST, UTC+5:30)"],
-    ["Illumination", "About 97,000 bulbs, lit 19:00–20:00 on Sundays and public holidays; nightly for about two hours during the ten days of Dasara (September or October)"],
-    ["Sound-and-light show", "In English Thursday to Saturday, 19:00–20:00 (Kannada Monday to Wednesday); paused during Dasara"],
-    ["Shoes", "Shoes come off before you go inside"],
-    ["Photos", "No photography or video inside the palace; the outside and the gardens can be photographed"],
-    ["Bags", "Large bags are not allowed in; cloth bags are provided"],
-    ["Ticket", "Foreign visitors pay a separate, higher ticket than Indian citizens — check the current fee at the counter; we include it in your quote"],
-    ["Gates", "Visitors enter through the Varaha Gate and the Ambavilasa Gate"]
+    [
+     "Opening hours",
+     "10:00–17:30 every day; last entry 17:00 (IST, UTC+5:30)"
+    ],
+    [
+     "Illumination",
+     "About 97,000 bulbs, lit 19:00–20:00 on Sundays and public holidays; nightly for about two hours during the ten days of Dasara (September or October)"
+    ],
+    [
+     "Sound-and-light show",
+     "In English Thursday to Saturday, 19:00–20:00 (Kannada Monday to Wednesday); paused during Dasara"
+    ],
+    [
+     "Shoes",
+     "Shoes come off before you go inside"
+    ],
+    [
+     "Photos",
+     "No photography or video inside the palace; the outside and the gardens can be photographed"
+    ],
+    [
+     "Bags",
+     "Large bags are not allowed in; cloth bags are provided"
+    ],
+    [
+     "Ticket",
+     "Foreign visitors pay a separate, higher ticket than Indian citizens — check the current fee at the counter; we include it in your quote"
+    ],
+    [
+     "Gates",
+     "Visitors enter through the Varaha Gate and the Ambavilasa Gate"
+    ]
    ],
    "note": "Allow 2–3 hours for the palace, its temples and gardens. Weekday mornings right after opening are the calmest."
   },
@@ -67,11 +118,26 @@
    "h2": "What else to see in Mysuru",
    "kind": "cards",
    "items": [
-    ["Chamundi Hills", "The hills at the edge of the city — Mysuru sits at their foot. Go up early for the view back over the city."],
-    ["Jaganmohan Palace", "An older palace, built in 1861, that now houses an art gallery."],
-    ["Devaraja Market", "Mysuru's traditional market, listed by Karnataka Tourism among the city's sights — a good walk for colour and everyday life."],
-    ["Srirangapatna", "On the road from Bengaluru, a short stop before you reach Mysuru."],
-    ["Mysuru Zoo and the Sand Sculpture Museum", "Two easy stops listed by Karnataka Tourism if you have a spare afternoon."]
+    [
+     "Chamundi Hills",
+     "The hills at the edge of the city — Mysuru sits at their foot. Go up early for the view back over the city."
+    ],
+    [
+     "Jaganmohan Palace",
+     "An older palace, built in 1861, that now houses an art gallery."
+    ],
+    [
+     "Devaraja Market",
+     "Mysuru's traditional market, listed by Karnataka Tourism among the city's sights — a good walk for colour and everyday life."
+    ],
+    [
+     "Srirangapatna",
+     "On the road from Bengaluru, a short stop before you reach Mysuru."
+    ],
+    [
+     "Mysuru Zoo and the Sand Sculpture Museum",
+     "Two easy stops listed by Karnataka Tourism if you have a spare afternoon."
+    ]
    ]
   },
   {
@@ -82,10 +148,22 @@
    "lead": "A day trip from Bengaluru is possible, but staying one night lets you see the palace by day and — on a Sunday or a public holiday — lit up at night. Arrive on Sunday for the lights.",
    "video": "route",
    "video_caption": "Bengaluru to Mysuru by private car, via Srirangapatna, with a night in Mysuru for the palace lights.",
-   "head": ["Day", "Where", "What you do"],
+   "head": [
+    "Day",
+    "Where",
+    "What you do"
+   ],
    "rows": [
-    ["Day 1 (Sunday)", "Bengaluru → Srirangapatna → Mysuru", "Your driver meets you at Kempegowda International Airport (BLR) or your hotel; about 3–3.5 hours by road on the Bengaluru–Mysuru Expressway with a stop at Srirangapatna; evening at the palace for the 19:00–20:00 illumination"],
-    ["Day 2", "Mysuru", "Palace at 10:00 when it opens (2–3 hours), Devaraja Market, Jaganmohan Palace, then up Chamundi Hills; drive back to Bengaluru or on to Coorg or Ooty"]
+    [
+     "Day 1 (Sunday)",
+     "Bengaluru → Srirangapatna → Mysuru",
+     "Your driver meets you at Kempegowda International Airport (BLR) or your hotel; about 3–3.5 hours by road on the Bengaluru–Mysuru Expressway with a stop at Srirangapatna; evening at the palace for the 19:00–20:00 illumination"
+    ],
+    [
+     "Day 2",
+     "Mysuru",
+     "Palace at 10:00 when it opens (2–3 hours), Devaraja Market, Jaganmohan Palace, then up Chamundi Hills; drive back to Bengaluru or on to Coorg or Ooty"
+    ]
    ],
    "note": "Road times are estimates and depend on traffic — confirm when you book. Mysuru Junction station is about 2 km from the palace; Mysore Airport (MYQ) has only limited domestic flights."
   },
@@ -96,10 +174,22 @@
    "kind": "cards",
    "style": "alt",
    "items": [
-    ["November to February", "Cooler and quieter — the most comfortable months. January runs about 16–29 °C (61–84 °F)."],
-    ["October — Dasara", "Mysuru's great festival: the palace is lit every night and the Jumbo Savari elephant procession ends it. The most rewarding time, and the most crowded — book early. See our <a href=\"https://suzutravels.com/mysore-dasara-2026-dates-tickets-and-schedule/\">Mysore Dasara guide</a> for how the festival runs."],
-    ["March to May", "Hotter — April runs about 21–34 °C (70–94 °F). Visit early in the day."],
-    ["Mid-year", "July runs about 20–29 °C (68–84 °F) — check the forecast before you go."]
+    [
+     "November to February",
+     "Cooler and quieter — the most comfortable months. January runs about 16–29 °C (61–84 °F)."
+    ],
+    [
+     "October — Dasara",
+     "Mysuru's great festival: the palace is lit every night and the Jumbo Savari elephant procession ends it. The most rewarding time, and the most crowded — book early. See our <a href=\"https://suzutravels.com/mysore-dasara-2026-dates-tickets-and-schedule/\">Mysore Dasara guide</a> for how the festival runs."
+    ],
+    [
+     "March to May",
+     "Hotter — April runs about 21–34 °C (70–94 °F). Visit early in the day."
+    ],
+    [
+     "Mid-year",
+     "July runs about 20–29 °C (68–84 °F) — check the forecast before you go."
+    ]
    ]
   },
   {
@@ -117,10 +207,22 @@
    "kind": "steps",
    "lead": "Karnataka is outside our home region — we arrange it with trusted local partners. Suzu Travels plans the whole trip from our office in Himachal and stays your single point of contact.",
    "items": [
-    ["Tell us your plan", "Your dates, where you start and how many of you — and whether Mysuru is part of a longer South India trip."],
-    ["Get a day-by-day plan", "Private car and driver from Bengaluru, your hotel level, palace tickets arranged and the Sunday illumination timed in, with a US-dollar quote."],
-    ["Lock it with a 20% deposit", "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."],
-    ["Before the trip", "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."]
+    [
+     "Tell us your plan",
+     "Your dates, where you start and how many of you — and whether Mysuru is part of a longer South India trip."
+    ],
+    [
+     "Get a day-by-day plan",
+     "Private car and driver from Bengaluru, your hotel level, palace tickets arranged and the Sunday illumination timed in, with a US-dollar quote."
+    ],
+    [
+     "Lock it with a 20% deposit",
+     "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."
+    ],
+    [
+     "Before the trip",
+     "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."
+    ]
    ]
   }
  ],
@@ -128,26 +230,73 @@
   "h2": "Prices",
   "lead": "Mysuru is quoted on request — the number of days, hotel level, the month (Dasara is busiest) and where you start change the total. You get a day-by-day plan with a US-dollar total and what it covers before you pay anything.",
   "rows": [
-   ["Mysuru, 2 days from Bengaluru", "on request", "Private car and driver from Bengaluru airport or hotel, 1 night in Mysuru, palace and garden tickets arranged, Sunday illumination timed in, Chamundi Hills and Srirangapatna; excludes flights and tips"],
-   ["Mysuru as part of a South India tour", "on request", "Combined with Hampi, Coorg, Ooty, Kerala or Tamil Nadu — see our South India tour for a full itinerary"]
+   [
+    "Mysuru, 2 days from Bengaluru",
+    "on request",
+    "Private car and driver from Bengaluru airport or hotel, 1 night in Mysuru, palace and garden tickets arranged, Sunday illumination timed in, Chamundi Hills and Srirangapatna; excludes flights and tips"
+   ],
+   [
+    "Mysuru as part of a South India tour",
+    "on request",
+    "Combined with Hampi, Coorg, Ooty, Kerala or Tamil Nadu — see our South India tour for a full itinerary"
+   ]
   ]
  },
  "faqs": [
-  ["What are Mysore Palace timings?", "10:00 to 17:30 every day, with last entry at 17:00 (IST). Times can change on festival days — confirm before you go."],
-  ["When is Mysore Palace lit up?", "On Sunday and public-holiday evenings from 19:00 to 20:00, with about 97,000 bulbs, and every night during the ten days of Dasara in September or October."],
-  ["Can I take photos inside Mysore Palace?", "No. Photography and video are not allowed inside, and shoes come off at the entrance. You can photograph the outside and the gardens."],
-  ["How much is the Mysore Palace ticket for foreigners?", "Foreign visitors pay a separate, higher ticket than Indian citizens. Published figures differ, so check the current fee at the counter — if you travel with us, it is included in your quote."],
-  ["How long do I need at Mysore Palace?", "Allow 2–3 hours for the palace, its temples and gardens. A full day covers the palace, Devaraja Market, Jaganmohan Palace and Chamundi Hills."],
-  ["Is Mysore worth a day trip from Bangalore?", "It is possible — Mysuru is about 140 km (87 mi) and 3–3.5 hours by road from Bengaluru — but one night is better, ideally Sunday, so you also see the palace lit up."],
-  ["When is Mysore Dasara?", "Dasara runs for ten days in September or October, with the palace lit every night and the Jumbo Savari elephant procession at the end. Dates change every year — see our Mysore Dasara guide."],
-  ["What is the best time to visit Mysore?", "November to February is cooler and quieter. October brings Dasara — the most spectacular time, and the most crowded."]
+  [
+   "What are Mysore Palace timings?",
+   "10:00 to 17:30 every day, with last entry at 17:00 (IST). Times can change on festival days — confirm before you go."
+  ],
+  [
+   "When is Mysore Palace lit up?",
+   "On Sunday and public-holiday evenings from 19:00 to 20:00, with about 97,000 bulbs, and every night during the ten days of Dasara in September or October."
+  ],
+  [
+   "Can I take photos inside Mysore Palace?",
+   "No. Photography and video are not allowed inside, and shoes come off at the entrance. You can photograph the outside and the gardens."
+  ],
+  [
+   "How much is the Mysore Palace ticket for foreigners?",
+   "Foreign visitors pay a separate, higher ticket than Indian citizens. Published figures differ, so check the current fee at the counter — if you travel with us, it is included in your quote."
+  ],
+  [
+   "How long do I need at Mysore Palace?",
+   "Allow 2–3 hours for the palace, its temples and gardens. A full day covers the palace, Devaraja Market, Jaganmohan Palace and Chamundi Hills."
+  ],
+  [
+   "Is Mysore worth a day trip from Bangalore?",
+   "It is possible — Mysuru is about 140 km (87 mi) and 3–3.5 hours by road from Bengaluru — but one night is better, ideally Sunday, so you also see the palace lit up."
+  ],
+  [
+   "When is Mysore Dasara?",
+   "Dasara runs for ten days in September or October, with the palace lit every night and the Jumbo Savari elephant procession at the end. Dates change every year — see our Mysore Dasara guide."
+  ],
+  [
+   "What is the best time to visit Mysore?",
+   "November to February is cooler and quieter. October brings Dasara — the most spectacular time, and the most crowded."
+  ]
  ],
  "sources": [
-  ["Karnataka Tourism — Mysore Palace (updated 26 Nov 2026)", "https://www.karnatakatourism.org/tour-item/mysuru-palace/"],
-  ["Karnataka Tourism — Mysuru", "https://karnatakatourism.org/destinations/mysuru"],
-  ["Incredible India — Mysuru", "https://www.incredibleindia.gov.in/en/karnataka/mysuru"],
-  ["Star of Mysore, 25 Oct 2024 — palace entry fee revision", "https://starofmysore.com/shell-out-more-to-see-mysore-palace/amp"],
-  ["Government of India — e-Visa (official site)", "https://indianvisaonline.gov.in/"]
+  [
+   "Karnataka Tourism — Mysore Palace (updated 26 Nov 2026)",
+   "https://www.karnatakatourism.org/tour-item/mysuru-palace/"
+  ],
+  [
+   "Karnataka Tourism — Mysuru",
+   "https://karnatakatourism.org/destinations/mysuru"
+  ],
+  [
+   "Incredible India — Mysuru",
+   "https://www.incredibleindia.gov.in/en/karnataka/mysuru"
+  ],
+  [
+   "Star of Mysore, 25 Oct 2024 — palace entry fee revision",
+   "https://starofmysore.com/shell-out-more-to-see-mysore-palace/amp"
+  ],
+  [
+   "Government of India — e-Visa (official site)",
+   "https://indianvisaonline.gov.in/"
+  ]
  ],
  "verified": "3 Dec 2026",
  "cta": {
@@ -155,5 +304,11 @@
   "text": "Tell us your dates, where you start and how many of you. We reply with a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).",
   "wa": "Hello Suzu Travels, I'm planning a trip to Mysore (Mysuru). Dates: ___ , travellers: ___ , country: ___"
  },
- "links": ["south-india-tour", "hampi", "kerala-tour", "india-festivals-calendar"]
+ "links": [
+  "south-india-tour",
+  "hampi",
+  "kerala-tour",
+  "india-festivals-calendar",
+  "pondicherry"
+ ]
 }
