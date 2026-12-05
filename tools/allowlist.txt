@@ -8,3 +8,7 @@ suzu-nz-trips.json
 plan-your-trip/**
 deploy-test.txt
 suzu-weather-feed.json
+# 2026-12-05 agent-readiness: Markdown twin of the homepage, cached homepage CSS, MCP server card
+index.md
+nz/**
+.well-known/mcp/server-card.json

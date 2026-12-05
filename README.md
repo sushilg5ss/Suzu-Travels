@@ -43,3 +43,15 @@ Temporary problems (token missing, site/API unreachable) keep the release queued
 max 6 tries.
 
 Rollback by hand: queue the `*-previous` file's bytes as a new release for the main target.
+
+## Agent-readiness files (added 5 Dec 2026)
+- `index.html` no longer carries its `<head>` CSS inline: all head `<style>` blocks live, in order, in
+  `nz/home-head.<sha8>.css` (linked as `#nz-head-css`). To change head CSS either add a new inline `<style>`
+  block (fine) or edit that file, save it under a NEW `<sha8>` name, update the `<link>` and queue both files.
+  Body `<style>` blocks and all scripts are still inline, as before.
+- `index.md` = Markdown twin of the homepage (served for `Accept: text/markdown` via .htaccess).
+  Rebuild after a homepage release that changes trips/prices/menu:
+  `python3 tools/home_md.py after.html index.md` and queue `index.md` together with `index.html`.
+- `.well-known/mcp/server-card.json` describes the read-only MCP server at `/wp-json/suzu/v1/mcp`
+  (WPCode snippet "Suzu Agent-Ready"; it reads `#nz-data` from the live index.html, so keep that id).
+- `<script id="nz-webmcp-js">` before `</body>` registers WebMCP tools; it reads `#nz-data` too. Keep it.
