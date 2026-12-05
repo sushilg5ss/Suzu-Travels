@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-05-agent-ready-files",
+ "agent": "Agent-Ready Interactive",
+ "summary": "New files: index.md (Markdown twin), nz/home-head.96dae9d9.css (homepage head CSS), MCP server card",
+ "files": [
+  {
+   "target": "index.md",
+   "sha256": "3e7920e9880d84b33b115534830e279c376985e91d432dd1d095b1058988b796",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/index.md"
+  },
+  {
+   "target": "nz/home-head.96dae9d9.css",
+   "sha256": "96dae9d9bf55a2b90144b83ad1014e7c217cf8997b2b3d0647b108b065119ab6",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/home-head.96dae9d9.css"
+  },
+  {
+   "target": ".well-known/mcp/server-card.json",
+   "sha256": "02a5fed85d38813114bcc610524d38b5ee1c29f3c760203902425f118617a1ce",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/.well-known/mcp/server-card.json"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-05T11:02:48Z",
+ "status": "deployed"
+}
