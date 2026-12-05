@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-05-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "planner v3.9: Sikkim & Darjeeling (Siliguri hub, Gangtok, Pelling, Darjeeling) + template; homepage data sync + REG/order",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "3cde69b0a8545c1c9c0b4f6bdb1803ac93537dd7f86db121044e9c521b3ba1ce",
+   "base_sha256": "4ae9f9d01909316a995ede4bf1d7062a5c2604ceadbb400b2d65fafa7370cdca",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 465365
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "bb35f275e64989dc509a1976fea59047e42cdf87f35dac45dd51e0c9d39b2663",
+   "base_sha256": "994b70b0f826f7c2a17dcb3c42979f13147104b15f1cd34b7b0aa2c836f48606",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 569608
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "9f3427da257d0d141c72f186c3a623ea50db7e8cecc30d3d63aefda9e7534c04",
+   "base_sha256": "f481040ead419fa577b8a60ab934394cee8949455249f5085acbe710ae2bbd58",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 1097683
+  }
+ ]
+}
