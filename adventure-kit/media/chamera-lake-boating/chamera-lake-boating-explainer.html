@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: #0b1f33; }
+      .bgimg { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; opacity: 0.16; }
+      .h { position: absolute; left: 96px; top: 70px; color: #fff; font-weight: 800; font-size: 66px; letter-spacing: -0.01em; white-space: nowrap; }
+      .k { position: absolute; left: 96px; top: 40px; color: #d4a24c; font-weight: 800; font-size: 24px; letter-spacing: 0.14em; white-space: nowrap; }
+      svg.route { position: absolute; left: 96px; top: 190px; width: 1060px; height: 560px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; font-size: 34px; }
+      .glance { position: absolute; left: 1240px; top: 200px; width: 600px; }
+      .gl { color: #fff; font-weight: 800; font-size: 40px; line-height: 1.15; margin-bottom: 30px; white-space: nowrap; }
+      .gl span { display: block; color: #d4a24c; font-size: 22px; letter-spacing: 0.12em; font-weight: 800; margin-bottom: 4px; }
+      .season { position: absolute; left: 96px; top: 800px; width: 1728px; height: 130px; }
+      .mo { position: absolute; top: 40px; width: 136px; height: 58px; border-radius: 10px; color: #0b1f33; font-weight: 800; font-size: 26px; text-align: center; line-height: 58px; }
+      .slab { position: absolute; left: 0; top: 0; color: #fff; font-weight: 800; font-size: 24px; letter-spacing: 0.12em; white-space: nowrap; }
+      .note { position: absolute; top: 106px; color: rgba(255,255,255,0.85); font-weight: 500; font-size: 24px; white-space: nowrap; }
+      .cta { position: absolute; left: 96px; top: 972px; color: #0b1f33; background: #d4a24c; font-weight: 800; font-size: 34px; padding: 14px 30px; border-radius: 40px; white-space: nowrap; }
+      .foot { position: absolute; left: 1300px; top: 994px; color: rgba(255,255,255,0.7); font-weight: 500; font-size: 22px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+      <div id="bg" class="clip" data-start="0" data-duration="10" data-track-index="0" style="position:absolute;inset:0"><img class="bgimg" src="assets/chamera.jpg" alt="" /></div>
+      <div id="ov" class="clip" data-start="0" data-duration="10" data-track-index="1" style="position:absolute;inset:0">
+        <div class="k">HALF-DAY FROM DALHOUSIE</div>
+        <div class="h">Chamera Lake: drive down, then boat</div>
+        <svg class="route" viewBox="0 0 1060 560">
+          <path d="M 60 80 C 260 90, 330 200, 470 260 S 760 420, 960 470" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="22" stroke-linecap="round" />
+          <path id="road" d="M 60 80 C 260 90, 330 200, 470 260 S 760 420, 960 470" fill="none" stroke="#d4a24c" stroke-width="8" stroke-linecap="round" />
+          <path id="lake" transform="translate(50,0)" d="M 820 500 Q 900 470 1000 490 Q 1060 505 1040 535 Q 960 560 860 545 Q 790 530 820 500 Z" fill="#2a7fb0" opacity="0" />
+          <circle id="p0" cx="60" cy="80" r="16" fill="#fff" />
+          <circle id="p1" cx="470" cy="260" r="14" fill="#fff" opacity="0.4" />
+          <circle id="p2" cx="960" cy="470" r="16" fill="#fff" opacity="0.4" />
+          <text x="0" y="40">Dalhousie</text>
+          <text x="0" y="140" style="font-size:24px;fill:#d4a24c">about 2,000 m</text>
+          <text x="500" y="240">Banikhet</text>
+          <text id="tlab" x="470" y="500">Taleru boat point</text>
+          <text x="470" y="538" style="font-size:26px;fill:#d4a24c">Chamera Lake · about 760 m</text>
+          <g id="car"><rect x="-22" y="-14" width="44" height="28" rx="8" fill="#d4a24c" stroke="#fff" stroke-width="3" /></g>
+        </svg>
+        <div class="glance">
+          <div class="gl" id="g1"><span>DISTANCE</span><b id="km">0</b> km · about 1 h</div>
+          <div class="gl" id="g2"><span>HEIGHT ON THE WAY DOWN</span>2,000 → <b id="alt">2,000</b> m</div>
+          <div class="gl" id="g3"><span>ON THE WATER</span>Motor · speed · paddle</div>
+          <div class="gl" id="g4"><span>PLAN</span>Half-day + Khajjiar</div>
+        </div>
+        <div class="season">
+          <div class="slab">BOATS THROUGH THE YEAR</div>
+          <div class="mo" id="m0" style="left:0px">Jan</div><div class="mo" id="m1" style="left:144px">Feb</div><div class="mo" id="m2" style="left:288px">Mar</div><div class="mo" id="m3" style="left:432px">Apr</div><div class="mo" id="m4" style="left:576px">May</div><div class="mo" id="m5" style="left:720px">Jun</div><div class="mo" id="m6" style="left:864px">Jul</div><div class="mo" id="m7" style="left:1008px">Aug</div><div class="mo" id="m8" style="left:1152px">Sep</div><div class="mo" id="m9" style="left:1296px">Oct</div><div class="mo" id="m10" style="left:1440px">Nov</div><div class="mo" id="m11" style="left:1584px">Dec</div>
+          <div class="note" id="n1" style="left:300px">Mar–Jun best</div>
+          <div class="note" id="n2" style="left:880px">Monsoon: often stopped</div>
+          <div class="note" id="n3" style="left:1310px">Oct–Nov clear</div>
+        </div>
+        <div class="cta" id="cta">Cab + stay together: Get Quote</div>
+        <div class="foot">Schematic route · not to scale</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const road = document.getElementById("road"); const L = road.getTotalLength();
+      road.setAttribute("stroke-dasharray", L); road.setAttribute("stroke-dashoffset", L);
+      const car = document.getElementById("car"); const st = { p: 0 };
+      const km = document.getElementById("km"); const alt = document.getElementById("alt");
+      function place() { const pt = road.getPointAtLength(L * st.p); car.setAttribute("transform", "translate(" + pt.x.toFixed(1) + "," + pt.y.toFixed(1) + ")"); road.setAttribute("stroke-dashoffset", (L * (1 - st.p)).toFixed(1)); km.textContent = Math.round(25 * st.p); alt.textContent = (Math.round((2000 - 1240 * st.p) / 10) * 10).toLocaleString("en-IN"); }
+      place();
+      tl.from([".k", ".h"], { opacity: 0, y: 24, duration: 0.5, stagger: 0.1, ease: "power2.out" }, 0);
+      tl.from(".gl", { opacity: 0, x: 30, duration: 0.45, stagger: 0.25, ease: "power2.out" }, 0.4);
+      tl.to(st, { p: 1, duration: 4.2, ease: "sine.inOut", onUpdate: place }, 0.8);
+      tl.to("#p1", { opacity: 1, attr: { fill: "#d4a24c" }, duration: 0.3 }, 2.6);
+      tl.to("#p2", { opacity: 1, attr: { fill: "#d4a24c" }, duration: 0.3 }, 4.9);
+      tl.to("#lake", { opacity: 0.9, duration: 0.6 }, 4.9);
+      tl.from(".slab", { opacity: 0, duration: 0.4 }, 5.2);
+      for (let i = 0; i < 12; i++) {
+        const off = i >= 6 && i <= 8;
+        const best = (i >= 2 && i <= 5) || i === 9 || i === 10;
+        tl.fromTo("#m" + i, { opacity: 0, y: 20, backgroundColor: "#ffffff" }, { opacity: 1, y: 0, backgroundColor: off ? "#6b7785" : (best ? "#d4a24c" : "#ffffff"), duration: 0.3, ease: "power2.out" }, 5.4 + i * 0.08);
+      }
+      tl.from(["#n1", "#n2", "#n3"], { opacity: 0, y: 10, duration: 0.4, stagger: 0.2 }, 6.6);
+      tl.from("#cta", { opacity: 0, scale: 0.9, duration: 0.5, ease: "back.out(1.6)" }, 7.6);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
