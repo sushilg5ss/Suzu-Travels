@@ -241,6 +241,7 @@ ROUTES = [
     dict(slug="chandigarh-to-delhi-taxi", a="Chandigarh", b="Delhi", km=250, t="4–5 hrs", f=0.85),   # 22 Nov 2026: page live; reverse of delhi-to-chandigarh (same km/f so fares agree); NH44 via Zirakpur–Ambala–Kurukshetra–Karnal–Panipat–Murthal (houseoftaxi 245 km, sardartravels 244, fastcab 245–260, zipzap ~250, MMT 249)
     dict(slug="manali-to-chandigarh-taxi", a="Manali", b="Chandigarh", km=290, t="7–8 hrs", f=0.95),   # 2 Dec 2026: page live; reverse of chandigarh-to-manali (same km/f so fares agree); Kullu–Bhuntar–Aut tunnel–Pandoh–Mandi, Nerchowk–Kiratpur four-lane past Sundernagar–Bilaspur, Ropar–Kharar (Triveni upd. 26 Nov 2026 310 km 7–8 h, CabBazar 300–310, Rajputana 285–287, Savaari 270)
     dict(slug="manali-to-delhi-taxi", a="Manali", b="Delhi", km=540, t="11–13 hrs", f=0.85),   # 3 Dec 2026: page live; reverse of delhi-to-manali (same km/f so fares agree); Kullu–Aut–Mandi, Nerchowk–Kiratpur four-lane, Ropar–Kharar–Zirakpur, NH44 via Ambala–Karnal–Panipat (Triveni upd. 26 Nov 2026 540 km, CabBazar 530–536, oneway.cab ~536)
+    dict(slug="dehradun-to-rishikesh-taxi", a="Dehradun", b="Rishikesh", km=45, t="1–1.5 hrs", f=1.0),   # 5 Dec 2026: page live; Haridwar road via Harrawala–Doiwala, then Jolly Grant–Bhaniyawala and the Rajaji forest road to Nepali Farm/Rishikesh (Triveni upd. 14 Sep 2026 45 km 1–1.5 h, Uber 42 km ~1 h, MMT/oneway.cab 43 km, CabBazar 40 km, EMT 45 km); same km/f as the dehradun-taxi-service Rishikesh row
 ]
 ROUTE_BY_SLUG = {r["slug"]: r for r in ROUTES if r["slug"]}
 

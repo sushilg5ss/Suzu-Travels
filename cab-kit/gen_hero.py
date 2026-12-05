@@ -224,6 +224,7 @@ VARIANTS = {
   "haridwar-to-kedarnath-taxi": dict(routes=[("Haridwar","Kedarnath")], kicker="SONPRAYAG · KEDARNATH YATRA"),
   "haridwar-to-badrinath-taxi": dict(routes=[("Haridwar","Badrinath")], kicker="JYOTIRMATH · BADRINATH DHAM"),
   "haridwar-to-rishikesh-taxi": dict(routes=[("Haridwar","Rishikesh")], kicker="HAR KI PAURI · RAM JHULA"),
+  "dehradun-to-rishikesh-taxi": dict(routes=[("Dehradun","Rishikesh")], kicker="DOON VALLEY · JOLLY GRANT · RAM JHULA"),
   "chandigarh-to-amritsar-taxi": dict(routes=[("Chandigarh","Amritsar")], kicker="GOLDEN TEMPLE · WAGAH BORDER"),
   "chandigarh-to-kasauli-taxi": dict(routes=[("Chandigarh","Kasauli")], kicker="CHRIST CHURCH · MONKEY POINT"),
   "chandigarh-to-kasol-taxi": dict(routes=[("Chandigarh","Kasol")], kicker="PARVATI VALLEY · MANIKARAN"),
