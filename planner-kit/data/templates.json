@@ -1142,5 +1142,32 @@
    "adventure"
   ],
   "pkg": "https://suzutravels.com/pilgrimage-tours/"
+ },
+ {
+  "id": "sikkim-darjeeling",
+  "cat": "honeymoon",
+  "name": "Sikkim & Darjeeling — Gangtok, Pelling, Darjeeling",
+  "hi": "सिक्किम और दार्जिलिंग — गंगटोक, पेलिंग, दार्जिलिंग",
+  "start": "siliguri",
+  "end": "siliguri",
+  "stops": [
+   [
+    "gangtok",
+    3
+   ],
+   [
+    "pelling",
+    2
+   ],
+   [
+    "darjeeling",
+    2
+   ]
+  ],
+  "tags": [
+   "couple",
+   "family",
+   "snow"
+  ]
  }
 ]

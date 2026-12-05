@@ -295,6 +295,28 @@ add("gunji", "Gunji (Adi Kailash & Om Parvat base)", "गुंजी (आदि
      ("Kuti village & Gunji homestays", 10)], months=[5, 6, 7, 8, 9, 10, 11],
     tip="Gunji is about 3,200 m — homestays and simple camps only, no ATMs; carry cash, woollens and your Inner Line Permit")
 
+# v3.9 (5 Dec 2026): Sikkim & Darjeeling — Siliguri hub (Bagdogra airport / NJP railway station), Gangtok, Pelling, Darjeeling
+add("siliguri", "Siliguri – Bagdogra / NJP", "सिलीगुड़ी – बागडोगरा / NJP", 26.7271, 88.3953, "northeast", "hub", "metro",
+    [("Mahananda riverside & Salugara Monastery", 12), ("Coronation Bridge (Sevoke) view", 40)],
+    tip="Bagdogra airport, about 14 km / New Jalpaiguri NJP railway station pickup; Gangtok and Darjeeling are about 3½–4½ hours by road")
+
+add("gangtok", "Gangtok", "गंगटोक", 27.3314, 88.6138, "northeast", "stay", "hill_premium",
+    [("MG Marg & Enchey Monastery", 8), ("Tsomgo Lake & Baba Harbhajan Mandir", 80, "Protected area — permit through a registered agent with photo ID and 2 photos; snow can close the road for a day"),
+     ("Nathu La Pass (closed Mondays & Tuesdays)", 40, "Usually done with Tsomgo Lake the same day; Indian nationals only; permit a day ahead through a registered agent"),
+     ("Rumtek Monastery", 50), ("Banjhakri Falls & Tashi viewpoint", 18)],
+    tip="Sikkim-registered taxis run local sightseeing and the permit areas Tsomgo and Nathu La; foreign nationals need a Sikkim Restricted Area Permit at Rangpo / Bagdogra")
+
+add("pelling", "Pelling", "पेलिंग", 27.3008, 88.2366, "northeast", "stay", "hill",
+    [("Pemayangtse Monastery & Rabdentse ruins", 10), ("Pelling Skywalk & Chenrezig statue", 6),
+     ("Khecheopalri Lake", 55), ("Kanchenjunga Falls & Rimbi", 50)],
+    tip="Clearest Kanchenjunga sunrise views October–December and March–April; West Sikkim roads are slow — about 30 km/h")
+
+add("darjeeling", "Darjeeling", "दार्जिलिंग", 27.0410, 88.2663, "northeast", "stay", "hill_premium",
+    [("Tiger Hill sunrise", 25, "Leave about 4 AM; sunrise over Kanchenjunga when the sky is clear"),
+     ("Batasia Loop & Ghoom Monastery", 16), ("Darjeeling Himalayan Railway toy train joy ride (UNESCO)", 6, "Toy train tickets price on request — book early on IRCTC"),
+     ("Padmaja Naidu Zoo & Himalayan Mountaineering Institute (closed Thursdays)", 6), ("Happy Valley Tea Estate & Peace Pagoda", 10)],
+    tip="Mall Road (Chowrasta) is walking only; Darjeeling gets fog and cold nights from November to February — carry warm layers")
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -304,6 +326,8 @@ CLOSED_DAYS = {
     "Virasat-e-Khalsa museum (closed Mondays)": [1],   # already noted in the name
     "Anand Bhawan (closed Mondays)": [1],              # incredibleindia.gov.in/en/uttar-pradesh/prayagraj/anand-bhawan: Tue–Sun
     "Bihar Museum (closed Mondays)": [1],              # biharmuseum.org/visit: Tue–Sun, closed Mondays
+    "Nathu La Pass (closed Mondays & Tuesdays)": [1, 2],   # Sikkim Tourism / East Sikkim permits: Nathu La open Wed–Sun for Indian nationals
+    "Padmaja Naidu Zoo & Himalayan Mountaineering Institute (closed Thursdays)": [4],  # pnhzp.gov.in: zoo + HMI closed on Thursdays
 }
 for _p in P:
     for _s in _p["sights"]:

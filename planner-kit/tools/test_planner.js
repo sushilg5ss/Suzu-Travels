@@ -223,6 +223,19 @@ const { chromium, devices } = require('playwright');
       r.adik.hi = { days: hd, warn2: /गुंजी \(लगभग 3,200 मीटर\) में 2 रातें/.test(hw), englishLeft: (hd.join(' ') + hw).match(/Inner Line Permit|Adi Kailash darshan|Om Parvat view|Jolingkong|Kuti village|Keep 2 nights/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v3.9: Sikkim & Darjeeling (Siliguri → Gangtok 3N → Pelling 2N → Darjeeling 2N → Siliguri), EN + HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('sikkim-darjeeling')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 400)));
+      r.sikkim = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.sikkim.ok = days.length === 8 && /Siliguri/.test(days[0]) && /Gangtok/.test(days[0]) && /Tsomgo Lake/.test(days.join(' ')) && /Tiger Hill/.test(days.join(' ')) && /Pemayangtse/.test(days.join(' ')) && !r.sikkim.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4n-sikkim.png`, fullPage: true });
+      const st = { v: 1, s: 'siliguri', e: 'siliguri', d: '2027-04-12', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['gangtok', 2], ['darjeeling', 2]], x: [], tp: '', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 400)));
+      r.sikkim.hi = { days: hd, englishLeft: hd.join(' ').match(/Tsomgo|Nathu La|Tiger Hill|Batasia|Rumtek|Enchey|Happy Valley|Padmaja|Siliguri|Gangtok|Darjeeling|Protected area|Bagdogra airport|Sikkim-registered/g) || [], zooThu: /गुरु[^]*पद्मजा/.test(hd[3] || ''), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v2.0 golden-hour slots: sunrise sights first, sunset/aarti last, with IST times (EN + HI)
       const gl = async (l) => { const st = { v: 1, s: 'delhi', e: 'delhi', d: '2026-12-10', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['agra', 1], ['jaipur', 2]], x: [], tp: '' }; if (l) st.l = l;
         await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });

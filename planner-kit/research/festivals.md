@@ -55,3 +55,11 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Monsoon 2026: ILPs suspended from 2 Jul (landslide risk); 2nd phase postponed to 20 Sep after the Kulagad Bailey bridge on Dharchula–Gunji washed away — https://theprint.in/india/ukahnd-second-phase-of-adi-kailash-yatra-in-pithoragarh-postponed-until-september-20/3042344/ → template best months May–Jun, Sep–Oct.
 - Documents (general tourism page, undated): ID, passport photos, MBBS fitness certificate, police verification form, affidavit — https://www.euttaranchal.com/tourism/permits-for-adi-kailash-yatra.php
 - Road: OSRM Dharchula–Gunji 80 km / 72 min is unrealistic for the border road → planner factor ×3.6 (≈ 4.3 h); Jageshwar/Dharchula legs ×1.6; any leg to Gunji is routed via Dharchula. Gunji altitude ~3,200 m, Jolingkong ~4,600 m (common figures; no official page found).
+
+## Sikkim & Darjeeling (v3.9, 5 Dec 2026)
+- Nathu La: open Wednesday–Sunday, Indian nationals only, permit through a registered Sikkim travel agent a day ahead (Sikkim Tourism, sikkimtourism.gov.in — protected areas / East Sikkim; also standard permit practice). Tsomgo (Changu) Lake: protected-area permit, photo ID + 2 photos; road closes after heavy snow.
+- Foreign nationals: Restricted Area Permit (RAP) for Sikkim at Rangpo / Bagdogra (Sikkim Tourism, Ministry of Home Affairs RAP rules).
+- Padmaja Naidu Himalayan Zoological Park & HMI, Darjeeling: closed on Thursdays (pnhzp.gov.in).
+- Darjeeling Himalayan Railway joy ride: UNESCO World Heritage; tickets on IRCTC — price on request.
+- Drive times: OSRM is ~3× too fast on NH10 / West Sikkim roads; typical Google/route times: Siliguri–Gangtok 114 km ≈ 4 h, Siliguri–Darjeeling 65 km ≈ 2½–3 h, Gangtok–Pelling 117 km ≈ 4½–5 h, Pelling–Darjeeling 66 km ≈ 3½ h → ROUGH factors gangtok 2.7, darjeeling 2.8, pelling 2.9.
+- Best seasons: March–May and October–December (clear Kanchenjunga views Oct–Dec); monsoon Jun–Sep brings NH10 landslide closures. Hotel rates use the default hill peak windows (Mar 15–Jun 30, October, Dec 20–Jan 5), which match the Sikkim/Darjeeling high season.
