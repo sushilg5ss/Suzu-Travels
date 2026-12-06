@@ -248,6 +248,7 @@
     var DAYN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
     function shut(s, dt) { return !!(s && s.cl && s.cl.indexOf(dt.getDay()) > -1); }
     var shutSkip = {};
+    var PAIR = { 'Tsomgo Lake & Baba Harbhajan Mandir': 'Nathu La Pass' };
     function takeOpen(id, dt, test) {
       var L = left[id];
       for (var i = 0; i < L.length; i++) {
@@ -302,6 +303,9 @@
           if (!s) break;
           if (ld.sights.length && (budget + s.km > 130 || s.km >= 80 || ld.sights.length >= 3)) break;
           left[st.id].splice(left[st.id].indexOf(s), 1); ld.sights.push(s); budget += s.km;
+          /* sights usually done together on one road (Tsomgo Lake + Nathu La): pull the partner into the same day when it is open */
+          var pn = PAIR[s.n.split(' (')[0]];
+          if (pn) { var pr = left[st.id].filter(function (y) { return y.n.indexOf(pn) === 0; })[0]; if (pr) { if (shut(pr, date)) shutSkip[pr.n] = { id: st.id, s: pr, d: date }; else { left[st.id].splice(left[st.id].indexOf(pr), 1); ld.sights.push(pr); budget += pr.km; } } }
           if (s.km >= 80) break;
         }
         if (!ld.sights.length) ld.sights.push({ n: 'Free day — relax, cafés, local markets', km: 15 });
@@ -311,7 +315,7 @@
         date = addD(date, 1);
       }
       var lastLocal = out.days[out.days.length - 1];
-      lastLocal.opt = left[st.id].filter(function (x) { return !shutSkip[x.n]; }).slice(0, 3);
+      lastLocal.opt = left[st.id].filter(function (x) { return !shutSkip[x.n] && !shut(x, lastLocal.date); }).slice(0, 3);
       pending = { from: st.id, via: [], km: 0, min: 0, path: [st.id] };
     });
     /* departure day */
