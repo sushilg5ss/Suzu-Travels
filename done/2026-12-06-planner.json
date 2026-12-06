@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-06-planner",
+ "agent": "Trip Planner",
+ "summary": "v4.0 Nathu La paired with Tsomgo on open days; never shown on Mon/Tue (also-possible fix)",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "8420de37c24f2bcfc97e3c290e4a8ed4c3487ab8f739e5ce8c2f48d0c06e0679",
+   "base_sha256": "3cde69b0a8545c1c9c0b4f6bdb1803ac93537dd7f86db121044e9c521b3ba1ce",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-06T06:35:58Z",
+ "status": "deployed"
+}
