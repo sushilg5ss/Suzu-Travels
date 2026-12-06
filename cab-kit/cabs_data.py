@@ -129,7 +129,7 @@ PLACES = {
     "Jalandhar": (31.33, 75.58), "Beas": (31.52, 75.29), "Attari": (31.60, 74.60),
     "Palampur": (32.11, 76.54), "Bir": (32.05, 76.73), "Baijnath": (32.05, 76.65), "Bhagsu": (32.25, 76.33),
     "Gulmarg": (34.05, 74.38), "Tangmarg": (34.06, 74.43), "Sonamarg": (34.30, 75.29), "Pahalgam": (34.02, 75.32),
-    "Doodhpathri": (33.87, 74.56), "Yusmarg": (33.83, 74.66), "Baramulla": (34.20, 74.34), "Kargil": (34.56, 76.13),
+    "Narbal": (34.12, 74.72), "Magam": (34.09, 74.59), "Srinagar Airport": (33.99, 74.77), "Doodhpathri": (33.87, 74.56), "Yusmarg": (33.83, 74.66), "Baramulla": (34.20, 74.34), "Kargil": (34.56, 76.13),
     "Batala": (31.82, 75.20), "Gurdaspur": (32.04, 75.40),
     "Ghaziabad": (28.67, 77.44), "Hapur": (28.73, 77.78), "Garhmukteshwar": (28.79, 78.10), "Gajraula": (28.85, 78.24),
     "Moradabad": (28.84, 78.77), "Rampur": (28.81, 79.03), "Rudrapur": (28.98, 79.40), "Haldwani": (29.22, 79.51),
@@ -242,6 +242,7 @@ ROUTES = [
     dict(slug="manali-to-chandigarh-taxi", a="Manali", b="Chandigarh", km=290, t="7–8 hrs", f=0.95),   # 2 Dec 2026: page live; reverse of chandigarh-to-manali (same km/f so fares agree); Kullu–Bhuntar–Aut tunnel–Pandoh–Mandi, Nerchowk–Kiratpur four-lane past Sundernagar–Bilaspur, Ropar–Kharar (Triveni upd. 26 Nov 2026 310 km 7–8 h, CabBazar 300–310, Rajputana 285–287, Savaari 270)
     dict(slug="manali-to-delhi-taxi", a="Manali", b="Delhi", km=540, t="11–13 hrs", f=0.85),   # 3 Dec 2026: page live; reverse of delhi-to-manali (same km/f so fares agree); Kullu–Aut–Mandi, Nerchowk–Kiratpur four-lane, Ropar–Kharar–Zirakpur, NH44 via Ambala–Karnal–Panipat (Triveni upd. 26 Nov 2026 540 km, CabBazar 530–536, oneway.cab ~536)
     dict(slug="dehradun-to-rishikesh-taxi", a="Dehradun", b="Rishikesh", km=45, t="1–1.5 hrs", f=1.0),   # 5 Dec 2026: page live; Haridwar road via Harrawala–Doiwala, then Jolly Grant–Bhaniyawala and the Rajaji forest road to Nepali Farm/Rishikesh (Triveni upd. 14 Sep 2026 45 km 1–1.5 h, Uber 42 km ~1 h, MMT/oneway.cab 43 km, CabBazar 40 km, EMT 45 km); same km/f as the dehradun-taxi-service Rishikesh row
+    dict(slug="srinagar-to-gulmarg-taxi", a="Srinagar", b="Gulmarg", km=50, t="1.5–2 hrs", f=1.7),   # 6 Dec 2026: page live; Srinagar–Narbal–Magam–Tangmarg–Gulmarg road (Triveni upd. 26 Nov 2026 50 km 1.5–2 h, CabBazar 50 km, HurryUp upd. 10 Nov 2026 ~51 km via Narbal–Magam–Tangmarg, Savaari 51 km); same km/f as the srinagar-taxi-service Gulmarg row; every class at its minimum fare
 ]
 ROUTE_BY_SLUG = {r["slug"]: r for r in ROUTES if r["slug"]}
 
