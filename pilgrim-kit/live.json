@@ -54,5 +54,6 @@
  "salasar-balaji": {"id": 26990, "path": "/pilgrimage-tours/salasar-balaji/", "kind": "temple", "label": "Salasar Balaji, Rajasthan", "blurb": "The bearded Balaji of Salasar Dham, Churu", "added": "2026-12-02"},
  "mehandipur-balaji": {"id": 27204, "path": "/pilgrimage-tours/mehandipur-balaji/", "kind": "temple", "label": "Mehandipur Balaji, Rajasthan", "blurb": "Balaji in child form between two Aravalli hills", "added": "2026-12-03"},
  "kamakhya": {"id": 27701, "path": "/pilgrimage-tours/kamakhya/", "kind": "temple", "label": "Kamakhya Temple, Guwahati", "blurb": "The Adi Shakti Peeth on Nilachal Hill, Assam", "added": "2026-12-04", "shrine": "kamakhya-guwahati"},
- "kalighat": {"id": 27900, "path": "/pilgrimage-tours/kalighat/", "kind": "temple", "label": "Kalighat Kali Temple, Kolkata", "blurb": "Kolkata's Shakti Peeth on the old Ganga", "added": "2026-12-05", "shrine": "kalighat-kolkata"}
+ "kalighat": {"id": 27900, "path": "/pilgrimage-tours/kalighat/", "kind": "temple", "label": "Kalighat Kali Temple, Kolkata", "blurb": "Kolkata's Shakti Peeth on the old Ganga", "added": "2026-12-05", "shrine": "kalighat-kolkata"},
+ "belur-math": {"id": 28151, "path": "/pilgrimage-tours/belur-math/", "kind": "temple", "label": "Belur Math, Howrah", "blurb": "Ramakrishna Mission's riverside home on the Ganga", "added": "2026-12-06"}
 }
