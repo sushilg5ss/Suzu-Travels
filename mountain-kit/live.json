@@ -637,5 +637,15 @@
   "added": "2026-12-05",
   "peak_id": "cb-13",
   "commercial": true
+ },
+ "kolahoi": {
+  "id": 28109,
+  "path": "/mountains-of-india/kolahoi/",
+  "kind": "peak",
+  "label": "Kolahoi",
+  "blurb": "5,425 m · the 'Matterhorn of Kashmir' above Aru and Pahalgam",
+  "added": "2026-12-06",
+  "peak_id": "kolahoi",
+  "commercial": false
  }
 }

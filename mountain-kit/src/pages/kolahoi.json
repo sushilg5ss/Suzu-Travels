@@ -1,0 +1,149 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/kolahoi/",
+ "peak_id": "kolahoi",
+ "title": "Mount Kolahoi (5,425 m): The Matterhorn of Kashmir and Its Glacier",
+ "seo_title": "Mount Kolahoi (5,425 m): Matterhorn of Kashmir Guide",
+ "seo_desc": "Mount Kolahoi above Pahalgam: its height, the 1912 first ascent, the Aru route camp by camp, the shrinking Kolahoi glacier and the trail status in 2026.",
+ "focus": "mount kolahoi",
+ "commercial": false,
+ "label": "Kolahoi",
+ "blurb": "5,425 m · the 'Matterhorn of Kashmir' above Aru and Pahalgam",
+ "verified": "6 Dec 2026",
+ "kicker": "Jammu & Kashmir · Lidder valley, Pahalgam · 5,425 m",
+ "tag": "The rock pyramid at the head of the Lidder, and the glacier that feeds it.",
+ "sub": "Kolahoi is the steep pyramid that closes the West Lidder valley above Aru and Pahalgam, the highest peak of the Kashmir Valley. Here is how high it is, why it was called the Matterhorn of Kashmir, who climbed it first in 1912, the route from Aru camp by camp, what the measurements say about its shrinking glacier, and why the trails beyond Aru have been closed since 2025.",
+ "chips": [
+  ["5,425 m", "17,799 ft"],
+  ["28 Jun 1912", "first ascent, Neve & Mason"],
+  ["2,414 m", "Aru road-head"],
+  ["−23 %", "glacier area, 1962–2014"],
+  ["Closed", "trails beyond Aru, 2026"]
+ ],
+ "hero_alt": "Mountain meadows, a glacier and a corniced ridge (generic stock footage, not Kolahoi itself) with an altitude read-out rising from the Aru road-head at 2,414 m past Lidderwat at about 2,780 m, base camp at 3,750 m and the glacier camp at 4,700 m to the 5,425 m summit of Kolahoi",
+ "profile_alt": "Animated altitude profile of the approach to Kolahoi from the 2023 ascent, approximate: Aru road-head 2,414 m, Lidderwat about 2,780 m, Satlanjan about 3,300 m, Dudhsar base camp 3,750 m, glacier advance base 4,700 m and the 5,425 m summit",
+ "q": "How high is Mount Kolahoi, and where is it?",
+ "answer": "<b>Mount Kolahoi</b> is 5,425 m (17,799 ft), the highest peak of the Kashmir Valley, at the head of the West Lidder valley above Aru and Pahalgam in Anantnag district. Nun (7,135 m) is higher in <a href=\"/mountains-of-india/jammu-kashmir/\">Jammu &amp; Kashmir's highest peaks</a>. Ernest Neve and Kenneth Mason made the first ascent on 28 June 1912. See it on our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India's highest peaks</a>.",
+ "facts": [
+  ["Height", "5,425 m / 17,799 ft"],
+  ["Location", "Head of the West Lidder valley, Great Himalaya; Anantnag district (Pahalgam), Jammu & Kashmir, on the edge of the Overa-Aru Wildlife Sanctuary"],
+  ["Prominence", "About 1,570 m (an 'ultra'); coordinates about 34.165° N, 75.327° E"],
+  ["Local names", "Gashibrar, said to mean 'the Goddess of Light'; also spelled Kolhoi"],
+  ["First ascent", "28 June 1912, Ernest Neve and Kenneth Mason, by a snow couloir to the east ridge"],
+  ["Road-head", "Aru, 2,414 m, about 12 km above Pahalgam"],
+  ["Grade", "Technical: crevassed glacier, a snow couloir and a corniced ridge, with rockfall on warm afternoons"],
+  ["Status 2026", "Trails beyond Aru closed to trekkers since the April 2025 Pahalgam attack; no reopening found as of December 2026"]
+ ],
+ "intro": [
+  "<b>Status, checked December 2026: the trails beyond Aru are closed.</b> After the April 2025 attack at Baisaran near Pahalgam, the Jammu &amp; Kashmir administration shut dozens of tourist spots and trekking routes. Aru Valley itself reopened on 29 September 2025, and 14 more spots reopened in February 2026, but in June 2026 trek operators were still appealing for routes such as the Kolahoi Glacier trek to reopen, and we found no official reopening order. Check the J&amp;K administration's current advisory before you plan. Suzu does not sell this climb; see the Himachal alternatives in the <a href=\"#difficulty\">difficulty section</a>.",
+  "<b>The Kashmir Valley's high point.</b> Kolahoi stands at the head of the West Lidder valley in Anantnag district, on the edge of the Overa-Aru Wildlife Sanctuary, which names it as its highest point. It is the highest mountain of the Kashmir Division; Nun (7,135 m / 23,409 ft), on the Jammu &amp; Kashmir–Ladakh border, is higher in the Union Territory as a whole. Its glacier is the main source of the Lidder river, which runs 73 km to the Jhelum.",
+  "<b>Why 'the Matterhorn of Kashmir'.</b> The phrase is Ernest Neve's own: in the Alpine Journal of 1910 he wrote of 'Mt. Kolahoi, the Matterhorn of Kashmir', for its steep rock pyramid. The rock is a 'very stable trap' that early climbers called good for rock practice, though later parties warn of loose rock and rockfall on the warm south face. For the wider range, start with our <a href=\"/mountains-of-india/\">mountains of India</a> guide."
+ ],
+ "route_h2": "From Aru to the Kolahoi glacier, camp by camp",
+ "route_text": [
+  "<b>Up the West Lidder.</b> The road ends at Aru, 2,414 m (7,920 ft), a village about 12 km above Pahalgam that Neve called 'the last village' in 1910. The trail follows the river to the meadow at Lidderwat and on to Satlanjan. The joint team that climbed Kolahoi in September 2023 left Aru on 3 September and camped at Satlanjan the same day, then set base camp at Dudhsar, 3,750 m (12,303 ft).",
+  "<b>Onto the glacier.</b> From Dudhsar the 2023 team roped up through crevasses and icefalls to an advance base on the Kolahoi glacier at 4,700 m (15,420 ft), and reached the summit by the east ridge at 10:15 a.m. on 6 September, four days after leaving Aru. Plan on about a week from Aru and back, plus spare days for weather. The older approach, used in 1912 and 1935, came up the Armiun Nar from Pahalgam to the ice-field south of the peak."
+ ],
+ "route": [
+  {"name": "Aru", "m": 2414, "note": "Road-head, about 12 km above Pahalgam (2,200 m)"},
+  {"name": "Lidderwat", "m": 2780, "note": "Riverside meadow up the West Lidder; altitude approximate"},
+  {"name": "Satlanjan", "m": 3300, "note": "Intermediate camp (2023); about 3,200–3,400 m"},
+  {"name": "Dudhsar base camp", "m": 3750, "note": "Base camp of the 2023 ascent"},
+  {"name": "Glacier advance base", "m": 4700, "note": "On the Kolahoi glacier, through crevasses and icefalls"},
+  {"name": "Kolahoi summit", "m": 5425, "note": "East ridge (Neve-Mason couloir), south face or south-west ridge"}
+ ],
+ "itinerary_h2": "How a Kolahoi climb unfolds",
+ "itinerary": [
+  ["Stage 1", "Permission and the drive", "IMF permission for the climb (foreign teams with a liaison officer), a check of the J&K advisory, then the drive from Srinagar to Pahalgam and Aru."],
+  ["Stage 2", "Aru to Lidderwat and Satlanjan", "Up the West Lidder valley through the meadows; the 2023 team reached Satlanjan on its first day."],
+  ["Stage 3", "Base camp at Dudhsar", "On to Dudhsar at 3,750 m to acclimatise and sort loads."],
+  ["Stage 4", "The glacier", "A roped day through crevasses and icefalls to advance base at about 4,700 m."],
+  ["Stage 5", "Summit and descent", "An early start up the couloir and east ridge, and a descent before the sun warms the face. Allow about a week from Aru and back, plus weather days."]
+ ],
+ "difficulty_h2": "How hard is it to climb Kolahoi?",
+ "difficulty": [
+  "Kolahoi is a technical alpine climb, not a trekking peak. The approach crosses a crevassed glacier and icefalls, and the normal line climbs a snow couloir to a corniced east ridge. The Himalayan Journal of 1951 said it 'presents no outstanding difficulties' and that 'the difficulty depends on the amount and condition of the snow'. Rockfall is the real danger: on 7 September 2018 two members of a local team were killed by falling rock while descending after the summit, and officials blamed a descent made after the afternoon sun had warmed the face. Start early and be off the face before it warms.",
+  "Want a first 5,000 m summit you can book today? Climb in Himachal: <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft) above Manali is a similar height with a similar season, and <a href=\"/mountains-of-india/hanuman-tibba/\">Hanuman Tibba</a> (5,982 m) is the technical next step. See our <a href=\"/adventure/himalayan-peak-expeditions/\">guided Himalayan peak expeditions</a>."
+ ],
+ "skills": [
+  ["Experience", "Earlier glaciated summits above 5,000 m and multi-day camping at altitude."],
+  ["Technique", "Crampons, ice axe and rope on a crevassed glacier; a steep snow couloir and a corniced ridge."],
+  ["Fitness", "A long summit day from about 4,700 m, up and down 700 m or more."],
+  ["Judgement", "Early starts and early descents to stay off rockfall-prone slopes."],
+  ["Training", "A Basic Mountaineering Course is the usual minimum."]
+ ],
+ "months": {"Jan": "no", "Feb": "no", "Mar": "no", "Apr": "no", "May": "maybe", "Jun": "good", "Jul": "good", "Aug": "good", "Sep": "good", "Oct": "maybe", "Nov": "no", "Dec": "no"},
+ "season_h2": "Best time to climb Kolahoi",
+ "season_text": [
+  "<b>June to early September.</b> 'Without doubt June is the best month,' wrote the Himalayan Journal in 1951, when the snow still binds the rock. The dated summits fit that window: 28 June 1912, 12 July 1935, 15 July 1987 and 6 September 2023. The Jammu &amp; Kashmir tourism corporation gives mid-May to mid-October as the climbing season in Kashmir.",
+  "Our <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a> guide compares the seasons region by region."
+ ],
+ "permits_h2": "Permits for Kolahoi",
+ "permits": [
+  "<b>IMF permission.</b> The Jammu &amp; Kashmir tourism corporation says mountaineering in Kashmir needs permission from the Government of India through the Indian Mountaineering Foundation (IMF), and foreign expeditions need IMF permission for all listed peaks. At 5,425 m Kolahoi falls in the up-to-6,500 m band: IMF base fee <b>US$500</b> for a team of two, plus US$500 for liaison-officer equipment; per-member charges apply (IMF peak-fee page, as of 1 Oct 2026). Foreign teams apply through the IMF and climb with a liaison officer, as both foreign parties did in 1987.",
+  "<b>Access first.</b> A permit does not open a closed trail: check the J&amp;K administration's current advisory for the routes beyond Aru. More in our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a> and <a href=\"/mountains-of-india/mountaineering-in-india/\">mountaineering in India for foreign climbers</a>."
+ ],
+ "gear_h2": "What to pack",
+ "gear": [
+  "Mountaineering boots with crampons",
+  "Ice axe, helmet and harness",
+  "Rope, ascender, descender, slings and crevasse-rescue kit for the glacier",
+  "Down jacket and a sleeping bag for −10 °C or colder",
+  "Windproof and waterproof shell jacket and trousers",
+  "Warm gloves plus liner gloves",
+  "Glacier sunglasses (UV400) and sunscreen",
+  "Headlamp with spare batteries for an early start",
+  "Personal first-aid kit"
+ ],
+ "history_h2": "Climbing history of Kolahoi",
+ "history": [
+  "<b>1909–1911, the first looks.</b> Dr Ernest Neve explored the northern glacier and called Kolahoi 'the Matterhorn of Kashmir' in 1910. In 1911 Captain Corry and Lieutenant Squires came within about 40 feet of the top, and on 21 June 1911 Neve and Kenneth Mason climbed the lower south peak.",
+  "<b>28 June 1912, the first ascent.</b> Neve and Mason, of the Survey of India, came up the Armiun Nar and over the Har Nag pass to the ice-field south of the peak, camped at about 16,200 ft, climbed a snow couloir to the east ridge and reached the summit at 2 p.m. They found the 1911 cairn on the way. The gully is still called Neve's couloir, or the Neve-Mason couloir.",
+  "<b>1926–1945, new lines.</b> Cooke and Battye made the second ascent by the east ridge around 10 July 1926. On 12 July 1935 John Hunt and Reggie Brotherhood climbed a rib on the south face from a camp at Armiun. In August 1936 M. V. Sanderson, with the shikari Aziza, became the first woman on the summit. F. Leeson climbed the south-west ridge in 1941, and in 1945 R. D. Leakey went up the east ridge solo and a Punjab Mountaineering Club party led by H. A. Hamid Khan also reached the top.",
+  "<b>1987, two parties.</b> A Canadian expedition summited by the Neve-Mason couloir on 15 July, and a Scottish schools party from Glenalmond climbed the south face later that month.",
+  "<b>2018 and 2023.</b> On 7 September 2018 rockfall killed two climbers of a local team on the descent. On 6 September 2023 a joint team of the Jawahar Institute of Mountaineering &amp; Winter Sports and the All J&amp;K Mountaineering Foundation, led by Col Hem Chandra Singh, reached the summit by the east ridge."
+ ],
+ "extra_sections": [
+  {
+   "id": "glacier",
+   "label": "Glacier",
+   "kicker": "Kolahoi glacier",
+   "h2": "The Kolahoi glacier: how fast is it shrinking?",
+   "html": "<p>The Kolahoi glacier lies under the north side of the peak at an average height of about 4,700 m and feeds the Lidder river. It was about 5 km long in 1974. Locals call it the 'Goddess of Light'. Three studies measured its retreat over different periods, so their numbers should not be mixed:</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:560px\"><thead><tr><th>Study</th><th>Period</th><th>What it found</th></tr></thead><tbody><tr><td>Shukla, Ali, Hasan &amp; Romshoo (Environmental Monitoring and Assessment, 2016/17)</td><td class=\"n\">1962–2014</td><td>Area 14.46 → 11.28 km², a loss of about 23 %; 11.1 % lost in 2000–2014 alone</td></tr><tr><td>Shukla et al. (same study)</td><td class=\"n\">1857–2014</td><td>Snout retreated about 3,423 m, roughly 21.8 m a year; about 27.8 m a year in 2000–2014</td></tr><tr><td>Kanth et al. (2011)</td><td class=\"n\">1963–2005</td><td>Area 13.57 → 10.69 km²</td></tr><tr><td>TERI with the University of Kashmir</td><td class=\"n\">1980–2015</td><td>Length −10 %, area −13.5 %, volume −18 %; weather station at 3,925 m since 2009</td></tr></tbody></table></div><div class=\"szm-call\"><p><b>In short:</b> every study finds the glacier shrinking, and the most recent decades are the fastest.</p></div>"
+  }
+ ],
+ "quote_h2": "Dreaming of peaks like Kolahoi? Climb in Himachal",
+ "quote_text": "Suzu arranges climbs in Himachal only, so we do not sell Kolahoi. If a first 5,000 m summit is your goal, Friendship Peak above Manali has a similar height and season, and Hanuman Tibba is the technical next step. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Mount Kolahoi: questions people ask",
+ "faqs": [
+  ["How high is Mount Kolahoi?", "Kolahoi is 5,425 m (17,799 ft) high."],
+  ["Where is Kolahoi?", "At the head of the West Lidder valley above Aru and Pahalgam, in Anantnag district, Jammu & Kashmir, on the edge of the Overa-Aru Wildlife Sanctuary."],
+  ["Is Kolahoi the highest peak in Jammu and Kashmir?", "It is the highest peak of the Kashmir Valley. Nun (7,135 m), on the Jammu & Kashmir–Ladakh border, is higher."],
+  ["Why is Kolahoi called the Matterhorn of Kashmir?", "Ernest Neve, who later made the first ascent, used the phrase in the Alpine Journal in 1910 for its steep rock pyramid."],
+  ["Who first climbed Kolahoi?", "Ernest Neve and Kenneth Mason, on 28 June 1912, by a snow couloir to the east ridge. A 1911 party had stopped about 40 feet short."],
+  ["Can you trek to the Kolahoi glacier?", "The usual trail runs from Aru via Lidderwat. It has been closed to trekkers since the April 2025 Pahalgam attack, and we found no reopening as of December 2026. Check the current J&K advisory."],
+  ["Is the Kolahoi glacier melting?", "Yes. One study measured its area shrinking by about 23 % between 1962 and 2014, and its snout has retreated about 3.4 km since 1857."],
+  ["How difficult is climbing Kolahoi?", "It is a technical climb: a crevassed glacier, a snow couloir and a corniced ridge, with rockfall when the face warms up. Two climbers died in a rockfall on the descent in 2018."]
+ ],
+ "sources": [
+  ["Wikipedia — Mount Kolahoi", "https://en.wikipedia.org/wiki/Mount_Kolahoi"],
+  ["Himalayan Journal 8 (1936) — Kolahoi by the South Face (John Hunt, with a note by Kenneth Mason)", "https://www.himalayanclub.org/hj/8/11/kolahoi-by-the-south-face/"],
+  ["Himalayan Journal 16 (1951) — The Kolahoi Group: an historical sketch", "https://www.himalayanclub.org/hj/16/8/expeditions-16/"],
+  ["Himalayan Journal 44 (1988) — Canadian Kashmir Himalayan", "https://himalayanclub.org/hj/44/20/canadian-kashmir-himalayan/"],
+  ["Alpine Journal 1910 — Mt. Kolahoi and its Northern Glacier (E. F. Neve)", "https://alpinejournal.org.uk/Contents/Contents_1910_files/AJ%201910%20Vol%2025%2039-42%20Neve%20Kolahoi.pdf"],
+  ["Alpine Journal 1911 — Peaks and Glaciers of Mt. Kolahoi (E. F. Neve)", "https://alpinejournal.org.uk/Contents/Contents_1911_files/AJ%201911%20Vol%2025%20679-683%20Neve%20Kolahoi.pdf"],
+  ["Alpine Journal 1990 — Schoolboys on Kolahoi (D. Comins)", "https://www.alpinejournal.org.uk/Contents/Contents_1990-91_files/AJ%201990%2050-53%20Comins%20Kolahoi.pdf"],
+  ["Shukla et al. — Dimensional changes in the Kolahoi glacier from 1857 to 2014 (Springer)", "https://link.springer.com/article/10.1007/s10661-016-5703-7"],
+  ["TERI — Kashmir's crown Kolahoi glacier is in deep water", "https://www.teriin.org/photo-story/kashmir-crown-kolahoi-glacier-deep-water"],
+  ["JKTDC — Mountaineering in Kashmir", "https://jktdc.co.in/info.aspx?id=78"],
+  ["Greater Kashmir — Joint team of AJKMF, JIM&WS summit Mt Kolahoi (Sep 2023)", "https://greaterkashmir.com/uncategorized/joint-team-of-ajkmf-jimws-summit-mt-kolahoi"],
+  ["The Citizen — 'Lapse of Judgement' kills 2 Kolahoi glacier trekkers (2018)", "https://www.thecitizen.in/index.php/en/NewsDetail/index/3/14922/Lapse-of-Judgement-Kills-2-Kolahai-Glacier-Trekkers"],
+  ["Deccan Herald — J&K L-G orders reopening of more tourist spots (Sep 2025)", "https://www.deccanherald.com/amp/story/india%2Fjammu-and-kashmir%2Fjammu-kashmir-l-g-orders-reopening-of-more-tourist-spots-shut-since-pahalgam-attack-in-april-3744474"],
+  ["Business Today — J&K reopens 14 tourist destinations (Feb 2026)", "https://www.businesstoday.in/amp/india/story/jammu-lashmir-reopen-14-tourist-destination-after-security-review-since-pahalgam-attack-516428-2026-02-17"],
+  ["Kashmir Life — 'Reopen Great Lakes routes' (Jun 2026)", "https://kashmirlife.net/reopen-great-lakes-routes-trekking-community-raises-livelihood-concerns-438790/"],
+  ["Wikipedia — Aru, Jammu and Kashmir", "https://en.wikipedia.org/wiki/Aru,_Jammu_and_Kashmir"],
+  ["Wikipedia — Overa-Aru Wildlife Sanctuary", "https://en.wikipedia.org/wiki/Overa-Aru_Wildlife_Sanctuary"],
+  ["PeakVisor — Kolahoi", "https://peakvisor.com/peak/kolahoi.html"]
+ ],
+ "sameAs": ["https://en.wikipedia.org/wiki/Mount_Kolahoi"]
+}
