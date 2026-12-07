@@ -1,0 +1,176 @@
+{
+ "path": "/india-tours/gokarna/",
+ "parent": 11411,
+ "kind": "guide",
+ "title": "Gokarna: A Guide for International Travellers",
+ "seo_title": "Gokarna Guide: Beaches, Temple Town & the Goa Side Trip",
+ "seo_desc": "Gokarna for foreign visitors: the five beaches and the cliff trail, Mahabaleshwar Temple rules, swimming safety, best months and the drive from Goa.",
+ "focus": "gokarna",
+ "label": "Gokarna",
+ "blurb": "Quiet beaches, a temple town and the cliff trail, 3 hours from Goa",
+ "kicker": "Gokarna · Karnataka coast · South India",
+ "tag": "A temple town with five beaches, south of Goa.",
+ "sub": "An honest guide to Gokarna for travellers from the US, UK, Europe, Australia and Canada: the five beaches and the cliff-top walk between them, what the Mahabaleshwar Temple asks of visitors, where the sea is dangerous, the best months — and how to get there from Goa's airports by private car.",
+ "hero_alt": "A sandy cove below dark rocks and a wooded headland on the beach trail at Gokarna, Karnataka",
+ "cta1": "See how to get there",
+ "talk": true,
+ "chips": [
+  ["2–3 nights", "in Gokarna itself"],
+  ["~145 km", "about 90 mi south of Goa"],
+  ["Oct–Mar", "the dry, pleasant months"],
+  ["5 beaches", "linked by a cliff trail"]
+ ],
+ "q": "Is Gokarna worth visiting, and how do I get there from Goa?",
+ "answer": "Gokarna is a small temple town and beach area in Uttara Kannada, Karnataka, about 145 km (90 mi) south of Goa — roughly 3 hours by road. It has the Mahabaleshwar Shiva temple and five beaches linked by a 2–4 hour cliff walk. Go October to March, spend 2–3 nights, and swim only where it is safe. We arrange it by private car from Goa — price on request.",
+ "facts": [
+  ["5", "beaches: Main, Kudle, Om, Half Moon, Paradise"],
+  ["2–4 h", "the cliff-top beach walk"],
+  ["06:00–20:00", "temple hours (closed 12:30–17:00)"],
+  ["~10 km", "to Gokarna Road station (Konkan Railway)"]
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "nav": "Why go",
+   "h2": "Why Gokarna is worth the trip from Goa",
+   "kind": "prose",
+   "paras": [
+    "Gokarna sits in Uttara Kannada district of Karnataka, on the Arabian Sea coast, about 145 km (90 mi) south of Goa. It is two places in one: an old Hindu pilgrimage town around the Mahabaleshwar Temple, and a string of beaches to its south, several of them reached only on foot along the cliffs or by boat.",
+    "The temple is an ancient Shiva shrine, rebuilt in the 18th century. Its legend says the demon king Ravana was carrying Shiva's Atmalinga to Lanka when Ganesha, disguised as a cowherd boy, set it down on the ground here — where it became immovable. That story is why pilgrims come from across India, especially for Maha Shivaratri.",
+    "For a visitor from abroad, Gokarna is a <b>quieter</b> alternative to the Goa beaches: a small town rather than a resort strip, a coastal walk instead of beach clubs, and easy to add to a Goa or Hampi trip by car. Kannada, Konkani and Tulu are spoken; Hindi and English are understood in tourist areas."
+   ]
+  },
+  {
+   "id": "beaches",
+   "nav": "The beaches",
+   "h2": "Gokarna's five beaches — which one suits you",
+   "kind": "cards",
+   "style": "alt",
+   "lead": "From town southwards, as described by Karnataka Tourism (as of 7 Dec 2026).",
+   "items": [
+    ["Gokarna Main Beach", "Closest to the temple and the town. Lively in the evenings, but <b>not for swimming</b> — Karnataka Tourism warns of strong currents."],
+    ["Kudle Beach", "About a 10-minute walk south of town and the largest of Gokarna's beaches — the easiest to reach and the start of the cliff walk."],
+    ["Om Beach", "About 6–7 km from town, named for its curved shape. The semi-enclosed curve has calmer water than the open beaches — calmer does not mean safe."],
+    ["Half Moon Beach", "Reached only by a cliffside trail from Om Beach, or by boat. Small and quiet."],
+    ["Paradise Beach", "The furthest: walk on past Half Moon Beach, or take a boat from Om Beach."]
+   ]
+  },
+  {
+   "id": "trek",
+   "nav": "Beach walk",
+   "h2": "The cliff-top beach walk",
+   "kind": "steps",
+   "lead": "Gokarna's best-known activity is the coastal walk that links the beaches — Karnataka Tourism calls it a 2–4 hour hike, and the last stretch involves a little rock scrambling.",
+   "items": [
+    ["Start at Kudle", "Walk south from town to Kudle Beach, then over the headland towards Om Beach."],
+    ["Om to Half Moon", "A cliffside path with rocky, uneven sections — the only way in on foot."],
+    ["Half Moon to Paradise", "The roughest part. Many walkers come back by boat from here or from Om Beach."],
+    ["Go prepared", "The beach walk from Kudle to Om, Half Moon and Paradise takes 2–4 hours with rocky, uneven sections. Wear proper shoes, carry water, and avoid the cliff path after dark or in rain."]
+   ]
+  },
+  {
+   "id": "temple",
+   "nav": "The temple",
+   "h2": "Visiting the Mahabaleshwar Temple",
+   "kind": "table",
+   "style": "alt",
+   "lead": "Rules from Karnataka Tourism (page updated 26 Nov 2026). They are set by the temple, not by us — please ask at the gate.",
+   "head": ["What", "Details"],
+   "rows": [
+    ["Opening hours", "06:00–12:30 and 17:00–20:00, every day."],
+    ["Entry", "Free; donations go to the temple trust."],
+    ["Dress code", "Men in a dhoti (bare-chested); women in a saree or salwar suit. Jeans and shorts are not allowed, and the rule is strictly enforced."],
+    ["Inner sanctum", "Only Hindus may enter the inner sanctum. Ask at the gate before going further."],
+    ["Busy days", "Maha Shivaratri (late February or early March) brings large crowds and a chariot procession along Car Street; Kartika Purnima and Diwali are busy too. Book rooms early for these dates."]
+   ],
+   "note": "Mahabaleshwar Temple has a strict dress code (men in a dhoti, bare-chested; women in a saree or salwar suit; no jeans or shorts), and only Hindus may enter the inner sanctum. Please respect this — you can still see the temple street and the town's other shrines."
+  },
+  {
+   "id": "route",
+   "nav": "Getting there",
+   "h2": "Getting to Gokarna from Goa",
+   "kind": "table",
+   "lead": "Most visitors from abroad fly into Goa and drive south along the coast through Karwar.",
+   "video": "route",
+   "video_caption": "Our plan by private car: Goa airport, down the coast through Karwar, then 2–3 nights in Gokarna.",
+   "head": ["How", "Details"],
+   "rows": [
+    ["From Goa by road", "About 145 km (90 mi), around 3 hours. From Goa's Dabolim airport (GOI) it is about 149 km; from Manohar International Airport, Mopa (GOX) about 175 km — allow 3–4 hours. Your driver meets you at arrivals."],
+    ["By train", "Gokarna Road station (GOK) on the Konkan Railway is about 10 km from town; Ankola (about 20 km) and Kumta (about 31 km) have more trains."],
+    ["Other airports", "Hubballi (HBX) and Mangaluru (IXE) also serve the region, mostly with domestic flights."],
+    ["Other distances", "Karwar about 60 km, Hubballi about 140 km, Mangaluru about 238 km, Bengaluru about 485 km."],
+    ["Sample plan", "Goa airport (day 1) → Karwar on the coast road → Gokarna (days 1–3, beach walk on day 2) → back to Goa, or on to Hampi"]
+   ],
+   "note": "Drive times depend on traffic and stops; we confirm them when you book. Gokarna also fits a Goa–Hampi–Gokarna loop."
+  },
+  {
+   "id": "when",
+   "nav": "When to go",
+   "h2": "When to go — and when not to swim",
+   "kind": "cards",
+   "items": [
+    ["October to March", "The best months: pleasant weather for beaches and the temple. October to February is peak season, and December is the busiest month."],
+    ["March to May", "Hot and humid, around 35–38 °C (95–100 °F). If you are sensitive to heat, ask your doctor; see CDC or NHS Fit for Travel."],
+    ["June to September: monsoon", "Heavy south-west monsoon rain. The beaches are closed for swimming and water sports because of rough seas."],
+    ["Festival dates", "Maha Shivaratri (late February or early March) is the big one — rooms fill up; plan ahead or avoid those days."]
+   ]
+  },
+  {
+   "id": "safety",
+   "nav": "Sea safety",
+   "h2": "Swimming safety, visa and health",
+   "kind": "callout",
+   "style": "dark",
+   "text": "<b>The sea:</b> The sea at Gokarna can be dangerous. Gokarna Main beach has strong currents and is not for swimming, and all beaches close to swimming in the monsoon. People have drowned here, including in November 2026. Swim only where locals or lifeguards say it is safe, never after drinking, and never alone. <b>Visa:</b> Apply only at the official site indianvisaonline.gov.in — beware look-alike sites that charge extra. We are not a visa agency. <b>Health:</b> For vaccines and heat advice, consult your doctor; see CDC or NHS Fit for Travel."
+  },
+  {
+   "id": "how",
+   "nav": "How we arrange it",
+   "h2": "How we arrange your Gokarna trip",
+   "kind": "steps",
+   "lead": "Karnataka is not our home region — we arrange it for you, plan the whole trip from our office in Himachal and stay your single point of contact.",
+   "items": [
+    ["Tell us your plan", "Your dates, which Goa airport you land at and how many of you — and whether Gokarna is a side trip from Goa or part of a longer South India trip."],
+    ["Get a day-by-day plan", "Private car and driver from Goa, 2–3 nights in Gokarna at your hotel level, the beach walk and temple visit timed in, with a US-dollar quote."],
+    ["Lock it with a 20% deposit", "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."],
+    ["Before the trip", "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."]
+   ]
+  }
+ ],
+ "prices": {
+  "h2": "Prices",
+  "lead": "Gokarna is quoted on request — the number of nights, hotel level, the month and where you start change the total. You get a day-by-day plan with a US-dollar total and what it covers before you pay anything.",
+  "rows": [
+   ["Goa → Gokarna → Goa, 3–4 days", "on request", "Private car and driver from Goa airport (GOI or GOX), 2–3 nights in Gokarna, beach walk and temple visit timed in; excludes flights, boat rides, meals and tips"],
+   ["Gokarna as part of a Goa, Hampi or South India trip", "on request", "Combined with Goa beaches, the Hampi ruins or Mysuru by private car"]
+  ]
+ },
+ "faqs": [
+  ["How far is Gokarna from Goa, and how do I get there?", "About 145 km (90 mi) — roughly 3 hours by road. From Goa's Dabolim airport (GOI) it is about 149 km, from Mopa (GOX) about 175 km. Gokarna Road station on the Konkan Railway is about 10 km from town. We drive you from either Goa airport by private car."],
+  ["Which Gokarna beach is best?", "Kudle is the easiest to reach, a 10-minute walk from town. Om Beach has its famous curve and calmer water. Half Moon and Paradise are for walkers, or reached by boat from Om Beach. Gokarna Main is lively but not for swimming."],
+  ["Is it safe to swim in Gokarna?", "Only where locals or lifeguards say it is safe. Gokarna Main has strong currents, all beaches close to swimming in the monsoon, and people have drowned on this coast, including in November 2026. Never swim after drinking or alone."],
+  ["Can foreigners visit the Mahabaleshwar Temple?", "The temple has a strict dress code — men in a dhoti, bare-chested; women in a saree or salwar suit; no jeans or shorts — and only Hindus may enter the inner sanctum. Ask at the gate. Hours are 06:00–12:30 and 17:00–20:00."],
+  ["How long is the Gokarna beach trek?", "About 2–4 hours from Kudle past Om and Half Moon to Paradise, with rocky, uneven sections and a little scrambling. Wear proper shoes, carry water, and stay off the cliff path after dark or in rain."],
+  ["What is the best time to visit Gokarna?", "October to March. December is the busiest month; March to May is hot and humid; June to September is the monsoon, when the beaches close for swimming."],
+  ["How many days do you need in Gokarna?", "Two to three nights is enough for the temple town, the beaches and the cliff walk. Add Hampi for a Goa–Hampi–Gokarna loop."],
+  ["Is Gokarna quieter than Goa?", "Yes — it is a small temple town rather than a resort strip, and the southern beaches are reached on foot or by boat."]
+ ],
+ "sources": [
+  ["Karnataka Tourism — Gokarna", "https://karnatakatourism.org/destinations/gokarna"],
+  ["Incredible India — Gokarna", "https://incredibleindia.gov.in/en/karnataka/gokarna"],
+  ["Incredible India — 25 things to do in Gokarna", "https://www.incredibleindia.gov.in/en/karnataka/gokarna/25-things-to-do-in-gokarna"],
+  ["Government of India — e-Visa (official site)", "https://indianvisaonline.gov.in/"]
+ ],
+ "verified": "7 Dec 2026",
+ "cta": {
+  "h2": "Add Gokarna to your Goa trip",
+  "text": "Tell us your dates, where you land and how many of you. We reply with a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).",
+  "wa": "Hello Suzu Travels, I'm planning a trip to Gokarna and Goa. Dates: ___ , travellers: ___ , country: ___"
+ },
+ "links": [
+  "goa-holiday",
+  "hampi",
+  "south-india-tour",
+  "private-driver-india"
+ ]
+}

@@ -583,5 +583,14 @@
   "blurb": "The French Quarter, Auroville and the coast road from Chennai",
   "added": "2026-12-05",
   "focus": "pondicherry"
+ },
+ "gokarna": {
+  "id": 28294,
+  "path": "/india-tours/gokarna/",
+  "kind": "guide",
+  "label": "Gokarna",
+  "blurb": "Quiet beaches, a temple town and the cliff trail, 3 hours from Goa",
+  "added": "2026-12-07",
+  "focus": "gokarna"
  }
 }
