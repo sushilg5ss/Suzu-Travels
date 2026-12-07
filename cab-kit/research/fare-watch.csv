@@ -110,3 +110,21 @@ date,route,source_domain,url,sedan,crysta,note
 2026-11-23,Chandigarh to Shimla,cabbazar.com,https://cabbazar.com/route/chandigarh-to-shimla,1499,,AC Sedan; Assured Innova 13.5/km only; toll/state tax incl vs FAQ contradiction; +5% GST
 2026-11-23,Chandigarh to Shimla,rajputanacabs.in,https://rajputanacabs.in/chandigarh/chandigarh-to-shimla-taxi/,2200,4000,one side Dzire / Crysta; page contradicts itself (chart 2000/5000); modified 2026-05-23
 2026-11-30,FARE WATCH INCOMPLETE,-,-,,,"web-fetch of all 18 competitor URLs (trivenicabs, rajputanacabs, cabbazar, easemytrip, uber, oneway.cab) failed: permission request unanswered in unattended run; no fares read, nothing estimated; engine unchanged (DEL-MNL 6899/11999, CHD-MNL 4199/7199, DEL-CHD 3199/5599, DEL-DDN 3099/5399, DEL-HDW 2899/4899, CHD-SML 2499/4499)"
+2026-12-07,Delhi to Manali,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/delhi-to-manali,5940,9720,540 km @11/18 per km; tolls/parking/state tax extra; same as 23 Nov; engine 6899/11999
+2026-12-07,Delhi to Manali,rajputanacabs.in,https://rajputanacabs.in/delhi/manali-taxi/fare/,6999,12999,one side Dzire / Crysta; unchanged
+2026-12-07,Delhi to Manali,easemytrip.com,https://www.easemytrip.com/cabs/delhi-to-manali-cab-booking/,7684,22177,Sedan 'starts from' 7319 + ~5% tax; Crysta card 21155+1022 (outlier); 504 km -> sedan median 6999 (engine -1%); Crysta median 12999 (engine -8%)
+2026-12-07,Chandigarh to Manali,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/chandigarh-to-manali,3410,5580,310 km; tolls/parking/state entry extra; unchanged; engine 4199/7199
+2026-12-07,Chandigarh to Manali,rajputanacabs.in,https://rajputanacabs.in/chandigarh/manali-taxi/fare/,4400,10500,midpoints sedan 4000-4800 / Crysta 9999-11000
+2026-12-07,Chandigarh to Manali,easemytrip.com,https://www.easemytrip.com/cabs/chandigarh-to-manali-cab-booking/,4451,13977,4236+215 / 13328+649 taxes; 265 km; Uber Sedan Intercity 5105 (uber.com/in/en/r/intercity/chandigarh-chandigarh-to-manali-himachal-pradesh/) -> sedan median ~4426 (engine -5%); Crysta 5580/10500/13977 spread too wide (median 10500, engine -31%)
+2026-12-07,Delhi to Chandigarh,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/delhi-to-chandigarh,3300,5400,engine 3199/5599
+2026-12-07,Delhi to Chandigarh,easemytrip.com,https://www.easemytrip.com/cabs/delhi-to-chandigarh-cab-booking/,3504,9714,3332+172 / 9259+455; 249 km
+2026-12-07,Delhi to Chandigarh,easemytrip.com,https://www.easemytrip.com/cabs/chandigarh-to-delhi-cab-booking/,3708,9714,reverse; 3526+182 / 9259+455 -> sedan median 3504 (engine -9%); Crysta Triveni 5400 (engine +4%)
+2026-12-07,Delhi to Dehradun,trivenicabs.in,https://www.trivenicabs.in/delhi-to-dehradun,3300,5400,255 km; engine 3099/5399
+2026-12-07,Delhi to Dehradun,easemytrip.com,https://www.easemytrip.com/cabs/delhi-to-dehradun-cab-booking/,3542,11813,3371+171 / 11262+551
+2026-12-07,Delhi to Dehradun,uber.com,https://www.uber.com/in/en/r/intercity/delhi-new-delhi-to-dehradun-uttarakhand/,3122,,Uber Sedan Intercity; Go 2801; XL 4146 -> sedan median 3300 (engine -6%)
+2026-12-07,Delhi to Haridwar,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/delhi-to-haridwar,3300,5400,230 km; engine 2899/4899
+2026-12-07,Delhi to Haridwar,easemytrip.com,https://www.easemytrip.com/cabs/delhi-to-haridwar-cab-booking/,3206,10303,3052+154 / 9821+482; 221 km
+2026-12-07,Delhi to Haridwar,uber.com,https://www.uber.com/in/en/r/intercity/delhi-new-delhi-to-haridwar-uttarakhand/,3651,,Uber Sedan Intercity; Go 3383; oneway.cab hatch from 2994 all-in -> sedan median 3300, engine 2899 = -12% -> QUESTION to Sushil
+2026-12-07,Chandigarh to Shimla,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/chandigarh-to-shimla,3300,5400,115 km billed on 300 km min; engine 2499/4499
+2026-12-07,Chandigarh to Shimla,rajputanacabs.in,https://rajputanacabs.in/chandigarh/chandigarh-to-shimla-taxi/,2200,4000,one side Dzire / Crysta
+2026-12-07,Chandigarh to Shimla,easemytrip.com,https://www.easemytrip.com/cabs/chandigarh-to-shimla-cab-booking/,2622,7986,2495+127 / 7609+377; 118 km; Uber Sedan 2569 -> sedan median ~2596 (engine -4%, 23 Nov question now within range); Crysta median 5400 (engine -17%)
