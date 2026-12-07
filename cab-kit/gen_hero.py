@@ -220,6 +220,7 @@ VARIANTS = {
   "chandigarh-airport-taxi": dict(routes=[("Chandigarh Airport",None)], kicker="IXC · SHIMLA · MANALI"),
   "dehradun-airport-taxi": dict(routes=[("Dehradun Airport",None)], kicker="JOLLY GRANT · RISHIKESH · MUSSOORIE"),
   "delhi-airport-taxi": dict(routes=[("Delhi Airport",None)], kicker="IGI T1 · T2 · T3 · AGRA · HILLS"),
+  "jammu-airport-taxi": dict(routes=[("Jammu Airport",None)], kicker="IXJ · KATRA · PATNITOP · SRINAGAR"),
   "one-way-taxi-delhi": dict(routes=[("Delhi one-way",None)], kicker="PAY ONE SIDE ONLY · 18 ROUTES"),
   "haridwar-to-kedarnath-taxi": dict(routes=[("Haridwar","Kedarnath")], kicker="SONPRAYAG · KEDARNATH YATRA"),
   "haridwar-to-badrinath-taxi": dict(routes=[("Haridwar","Badrinath")], kicker="JYOTIRMATH · BADRINATH DHAM"),
