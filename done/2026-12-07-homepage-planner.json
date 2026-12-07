@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-07-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v4.1 North Sikkim: Lachung, Yumthang & Zero Point + template sikkim-north; homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "fd1957b227ab0367a3b0b3212de59ec83bc3fcc38e50a8918f0a962d974ac145",
+   "base_sha256": "8420de37c24f2bcfc97e3c290e4a8ed4c3487ab8f739e5ce8c2f48d0c06e0679",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "db4d0e9c1e8ccc31b9023f89f2c68395c0ede13f5b1ba7224a4558e241e72740",
+   "base_sha256": "bb35f275e64989dc509a1976fea59047e42cdf87f35dac45dd51e0c9d39b2663",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "8cb6720cf995d31a30036efe0261e060802c6bd9c22cc0735e69fee45ca09e9b",
+   "base_sha256": "a6384c5383f551b3da8f7b23ff3ba5c5525bd6da64206e15f7bbab3bd6e20344",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-07T06:36:59Z",
+ "status": "deployed"
+}
