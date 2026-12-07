@@ -3109,21 +3109,24 @@
   "state": "uttarakhand",
   "state_label": "Uttarakhand",
   "where": "Uttarakhand",
-  "range": "Garhwal Himalaya (Kamet group)",
+  "range": "Garhwal Himalaya (south of Kamet, above the Valley of Flowers)",
   "area": "Chamoli",
   "fa": 1937,
-  "fa_by": "Frank Smythe",
+  "fa_by": "Frank Smythe with Wangdi Nurbu and Nurbu, mid-July 1937 — from the Valley of Flowers over the Khulia Ghata, north-west face to the north-east ridge",
   "status": "climbed",
-  "status_note": "",
-  "grade": "moderate",
-  "grade_note": "Glaciated peak",
-  "season": "May–Jun & Sep–Oct",
-  "base": "Joshimath → Gamshali",
+  "status_note": "Inside Valley of Flowers National Park. Not confirmed on Uttarakhand's Feb 2026 list of 83 open peaks — check UKMPS.",
+  "grade": "technical",
+  "grade_note": "Snow-and-ice climb: icefalls, séracs and 45–50° slopes",
+  "season": "May–Jul",
+  "base": "Govindghat → Ghangaria → Valley of Flowers → Khulia Ghata → Khulia Garvia glacier",
   "foreigners": "yes",
   "rank": null,
-  "notable": "",
+  "notable": "Second ascent 1962 (Indian team led by Amulya Sen); Indian Army ascent 7 Jun 1994 (AAJ 1995).",
   "sources": [
-   "https://en.wikipedia.org/wiki/Nilgiri_Parbat"
+   "https://en.wikipedia.org/wiki/Nilgiri_Parbat",
+   "https://archive.org/stream/TheValleyOfFlowers-FrankSmythe/valleyofflowers_djvu.txt",
+   "https://www.himalayanclub.org/hj/24/10/mana-nilgiri-expedition-1962/",
+   "https://publications.americanalpineclub.org/articles/12199526204"
   ]
  },
  {
@@ -3140,19 +3143,22 @@
   "range": "Great Himalaya (Kinnaur Kailash range)",
   "area": "Kinnaur",
   "fa": 1974,
-  "fa_by": "Indo-Tibetan Border Police",
+  "fa_by": "Indo-Tibetan Border Police team led by D.S. Malik, 26 May 1974 (six summiters; Himalayan Journal 33/45)",
   "status": "climbed",
-  "status_note": "",
+  "status_note": "No recorded ascent after 1978 (Army, 13 Jun 1978). Not listed in the Ministry of Tourism annexure of peaks open to foreigners (Rajya Sabha USQ 2386, 16 Mar 2021) — confirm with the IMF before planning.",
   "grade": "technical",
-  "grade_note": "Highest of the Kinnaur Kailash range",
-  "season": "Jun–Sep",
-  "base": "Kalpa / Reckong Peo",
+  "grade_note": "Highest of the Kinnaur Kailash range; icefalls and crevasses, fixed rope needed (1973 report)",
+  "season": "May–Jun",
+  "base": "Shongtong bridge (Sutlej, below Kalpa) → Tangling nala; Kalpa / Reckong Peo = viewpoint & staging towns",
   "foreigners": "yes",
   "rank": null,
-  "notable": "Often confused with sacred Kinnaur Kailash (6,050 m) whose rock pillar is a pilgrimage site.",
+  "notable": "Lies about 4 km south of Kinnaur Kailash (6,050 m), the sacred summit with the Shivling rock pillar — the two are often confused. Recce by P.R. Oliver 1931; Army attempt 1973 stopped near 6,100 m; Army ascents 1974 and 1978.",
   "sources": [
    "https://en.wikipedia.org/wiki/Jorkanden",
-   "https://en.wikipedia.org/wiki/Kinnaur_Kailash"
+   "https://himalayanclub.org/hj/32/20/kinnaur-kailas-1973/",
+   "https://www.himalayanclub.org/hj/45/21/climbs-of-indo-tibet-border-police/",
+   "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/",
+   "https://tourism.gov.in/sites/default/files/2021-03/usq%202386%20for%2016032021.pdf"
   ]
  },
  {
@@ -4756,7 +4762,7 @@
   "m": 5142,
   "ft": 16870,
   "m_alt": [
-   5300
+   5143
   ],
   "band": "5000",
   "state": "jammu-kashmir",
@@ -4765,18 +4771,22 @@
   "range": "Great Himalaya (Harmukh)",
   "area": "Ganderbal / Bandipora",
   "fa": 1899,
-  "fa_by": "Dr Ernest Neve & Geoffrey Millais",
+  "fa_by": "Ernest Neve & Geoffrey Millais, 1899 — eastern (highest) summit from the Erin valley by the west ridge (Neve, Himalayan Journal 12)",
   "status": "climbed",
-  "status_note": "",
+  "status_note": "Gangabal / Great Lakes trekking routes closed since the April 2025 Pahalgam attack; still not reopened in reports up to Sep 2026 (Naranag reopened 20 Jun 2026; escorted Gangabal yatra held 2025–26). Not on the 2021 list of J&K peaks open to foreigners.",
   "grade": "moderate",
-  "grade_note": "Easiest route via Arin",
-  "season": "Jun–Sep",
+  "grade_note": "Snow and rock; climbed from the Erin (Arin) valley or from Gangabal lake",
+  "season": "Jul–Sep",
   "base": "Arin (Bandipora) / Naranag",
   "foreigners": "yes",
   "rank": null,
-  "notable": "Sacred 'Kailash of Kashmir' above Gangabal lake.",
+  "notable": "Sacred 'Kailash of Kashmir' above Gangabal lake (3,570 m). Western peak climbed 1887 by Ernest & Arthur Neve; Station Peak (4,698 m) used by Montgomerie's survey in the 1850s.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Harmukh"
+   "https://en.wikipedia.org/wiki/Harmukh",
+   "https://www.britannica.com/place/Haramukh",
+   "https://www.himalayanclub.org/hj/12/10/memories-of-early-kashmir-climbing/",
+   "https://kashmirlife.net/reopen-great-lakes-routes-trekking-community-raises-livelihood-concerns-438790/",
+   "https://theprint.in/india/naranag-tourist-spot-in-j-ks-ganderbal-reopened-after-14-months/2965544/"
   ]
  },
  {

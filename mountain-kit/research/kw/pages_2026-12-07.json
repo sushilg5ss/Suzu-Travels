@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-07",
+ "customer": "1172710099",
+ "lang": "1000 English",
+ "note": "Pipeboard get_google_ads_keyword_ideas; avg monthly (banded); ww / IN / intl-6 (US GB AU DE FR IL); 12-mo window Nov 2025-Oct 2026",
+ "jorkanden": [
+  720,
+  590,
+  50,
+  "May-Jun 2026 1,000 ww"
+ ],
+ "jorkanden peak": [
+  170,
+  170,
+  10,
+  "Jun 2026 320"
+ ],
+ "kinnaur kailash range": [
+  170,
+  140,
+  10,
+  "Apr-Jun 260-320; H2"
+ ],
+ "jorkanden height": [
+  null,
+  null,
+  null,
+  "no data"
+ ],
+ "harmukh mountain": [
+  880,
+  880,
+  50,
+  "Apr 2026 1,900 ww"
+ ],
+ "harmukh": [
+  720,
+  720,
+  30,
+  ""
+ ],
+ "harmukh peak": [
+  170,
+  170,
+  10,
+  ""
+ ],
+ "harmukh trek": [
+  40,
+  40,
+  10,
+  ""
+ ],
+ "gangbal lake": [
+  320,
+  null,
+  null,
+  "Apr 2026 1,000; H2"
+ ],
+ "gangbal": [
+  480,
+  null,
+  null,
+  ""
+ ],
+ "gangbal lake trek": [
+  null,
+  10,
+  null,
+  ""
+ ],
+ "nilgiri parbat": [
+  210,
+  110,
+  70,
+  "Aug-Oct 2026 260"
+ ],
+ "nilgiri parvat": [
+  1600,
+  1300,
+  10,
+  "mostly Nilgiri Hills (Tamil Nadu) GK intent - alt spelling only"
+ ],
+ "nilgiri parbat peak": [
+  null,
+  null,
+  null,
+  "no data"
+ ],
+ "discovery": {
+  "apharwat peak": [
+   4400,
+   null,
+   null,
+   "May 2026 6,600; Gulmarg gondola tourist intent, overlaps /gulmarg-gondola/"
+  ],
+  "menthosa": [
+   210,
+   null,
+   null,
+   "live"
+  ],
+  "menthosa peak": [
+   140,
+   null,
+   null,
+   "live, Aug 2026 590"
+  ],
+  "sunset peak kashmir": [
+   170,
+   null,
+   null,
+   ""
+  ],
+  "mount jopuno": [
+   140,
+   null,
+   null,
+   ""
+  ],
+  "mt jopuno": [
+   50,
+   null,
+   null,
+   ""
+  ],
+  "mount gya": [
+   70,
+   null,
+   null,
+   ""
+  ],
+  "ghent kangri": [
+   70,
+   null,
+   null,
+   ""
+  ],
+  "frey peak": [
+   50,
+   null,
+   null,
+   ""
+  ],
+  "leo pargial": [
+   40,
+   null,
+   null,
+   ""
+  ],
+  "kishtwar shivling": [
+   40,
+   null,
+   null,
+   "Sep 2026 110"
+  ],
+  "hagshu peak": [
+   30,
+   null,
+   null,
+   ""
+  ],
+  "rimo peak": [
+   30,
+   null,
+   null,
+   ""
+  ],
+  "rimo mountain": [
+   40,
+   null,
+   null,
+   ""
+  ],
+  "kharchakund": [
+   30,
+   null,
+   null,
+   ""
+  ],
+  "jogin peak": [
+   30,
+   null,
+   null,
+   ""
+  ],
+  "kullu pumori": [
+   20,
+   null,
+   null,
+   ""
+  ],
+  "jopuno peak": [
+   20,
+   null,
+   null,
+   ""
+  ],
+  "sri kailash peak": [
+   10,
+   null,
+   null,
+   ""
+  ],
+  "white sail peak": [
+   null,
+   null,
+   null,
+   "no data"
+  ]
+ }
+}
