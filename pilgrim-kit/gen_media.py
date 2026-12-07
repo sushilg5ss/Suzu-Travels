@@ -9,7 +9,7 @@
 
 Why illustrated: every visual is drawn here from SVG shapes, so there is no photo licence to worry about (Sushil, 8 Oct
 2026: "copyright claim na ho"). Temple drawings are stylised ARCHETYPES (himalaya, nagara, ghats, gopuram, cave, devi,
-pillar, gurudwara, pagoda, devi-cave, lake, hills, kerala) — never captioned as an exact architectural likeness.
+pillar, gurudwara, pagoda, devi-cave, lake, hills, kerala, gopuram-sea) — never captioned as an exact architectural likeness.
 
 Rules (same as the mountain kit): 1920x1080, 30 fps, silent, seamless loop (last frame == first frame), deterministic
 (no Math.random at runtime — every random number is generated here with a fixed seed). Hero text stays in the RIGHT 55%
@@ -221,6 +221,19 @@ def arch_gopuram():
     return tiers + vault + kal + base + '<rect x="-40" y="940" width="2000" height="160" fill="#120714"/>'
 
 
+def arch_gopuram_sea():
+    """South-Indian gopuram on a rocky headland with the sea in front and rolling waves (Murudeshwar-type coastal shrine).
+    Same tower as `gopuram`, but the flat ground is replaced by a dark headland + waves that loop like `nagara`
+    (wave paths wv0..3 shift by exactly two 120-px wavelengths per loop => seamless). Added 7 Dec 2026."""
+    tower = arch_gopuram().rsplit('<rect x="-40" y="940"', 1)[0]
+    head = ('<path d="M170 940 L730 940 L840 985 L60 985Z" fill="#1a0b1e" stroke="rgba(242,193,78,.35)" stroke-width="2"/>'
+            '<path d="M60 985 L860 985 L920 1030 L0 1030Z" fill="#140812"/>')
+    sea = '<rect x="-40" y="930" width="2000" height="200" fill="url(#rv)"/>' + "".join(
+        f'<path id="wv{i}" d="M-200 {955 + i * 34} q60 -16 120 0' + " t120 0" * 20 + f'" stroke="{GOLD}" stroke-opacity="{.5 - i * .11:.2f}" stroke-width="3" fill="none"/>'
+        for i in range(4))
+    return sea + tower + head
+
+
 def arch_cave():
     mtn = ('<path d="M-40 1080 L-40 620 L180 300 L320 420 L470 180 L640 400 L900 520 L1250 380 L1600 560 L1960 450 L1960 1080Z" fill="#26325c"/>'
            '<path d="M470 180 L540 285 L500 270 L470 300 L440 268 L405 285Z M180 300 L230 370 L200 362 L175 385 L150 360Z" fill="url(#snowg)"/>'
@@ -394,8 +407,8 @@ def arch_kerala():
 ARCH = {"himalaya": arch_himalaya, "nagara": arch_nagara_sea, "ghats": arch_ghats, "devi": arch_devi,
         "gopuram": arch_gopuram, "cave": arch_cave, "pillar": arch_pillar, "gurudwara": arch_gurudwara,
         "pagoda": arch_pagoda, "devi-cave": arch_devicave, "lake": arch_lake, "hills": arch_hills,
-        "kerala": arch_kerala}
-SKY_FOR = {"himalaya": "snow", "nagara": "dusk", "ghats": "saffron", "devi": "dawn", "gopuram": "dusk", "cave": "night", "pillar": "night", "gurudwara": "dawn", "pagoda": "snow", "devi-cave": "dusk", "lake": "snow", "hills": "dawn", "kerala": "dusk"}
+        "kerala": arch_kerala, "gopuram-sea": arch_gopuram_sea}
+SKY_FOR = {"himalaya": "snow", "nagara": "dusk", "ghats": "saffron", "devi": "dawn", "gopuram": "dusk", "cave": "night", "pillar": "night", "gurudwara": "dawn", "pagoda": "snow", "devi-cave": "dusk", "lake": "snow", "hills": "dawn", "kerala": "dusk", "gopuram-sea": "dusk"}
 
 
 def scene_svg(arch, uid, sky=None):
@@ -411,7 +424,7 @@ def arch_js(arch, uid_prefix, dur, start=0.0):
     js = []
     if arch in ("himalaya", "nagara", "devi", "pagoda", "devi-cave", "lake", "hills", "kerala"):
         js.append(f'tl.fromTo("{uid_prefix} #fg",{{rotation:-6}},{{rotation:6,duration:{dur / 8:.3f},ease:"sine.inOut",yoyo:true,repeat:7}},{start});')
-    if arch == "nagara":
+    if arch in ("nagara", "gopuram-sea"):
         for i in range(4):
             js.append(f'tl.fromTo("{uid_prefix} #wv{i}",{{x:0}},{{x:-240,duration:{dur:.3f},ease:"none"}},{start});')
     if arch == "ghats":

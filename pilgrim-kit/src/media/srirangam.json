@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "gopuram",
+  "sky": "dawn",
+  "deva": "श्रीरंगम",
+  "kicker": "Ranganatha · Trichy, Tamil Nadu",
+  "beats": [
+   "Rama gifts Ranganatha to Vibhishana",
+   "Set down on the Kaveri island",
+   "The Lord stays, facing Lanka",
+   "Seven walls, twenty-one towers rise"
+  ]
+ },
+ "story": {
+  "title": "The legend of Srirangam",
+  "beats": [
+   {"arch": "gopuram", "sky": "night", "line": "After his crowning, Rama gifts Ranganatha to Vibhishana"},
+   {"arch": "ghats", "sky": "dawn", "line": "Vibhishana rests the image on the Kaveri island"},
+   {"arch": "pillar", "sky": "night", "line": "It will not move — the Lord stays, facing Lanka"},
+   {"arch": "gopuram", "sky": "saffron", "line": "Seven walls and twenty-one gopurams rise around him"}
+  ]
+ }
+}

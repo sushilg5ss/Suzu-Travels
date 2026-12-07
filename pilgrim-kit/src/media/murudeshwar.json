@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "gopuram-sea",
+  "sky": "dusk",
+  "deva": "मुरुडेश्वर",
+  "kicker": "Murdeshwar · Coastal Karnataka",
+  "beats": [
+   "Ravana wins Shiva's Atmalinga",
+   "A boy sets it down at Gokarna",
+   "Its cloth falls on Kanduka hill",
+   "Shiva watches over the Arabian Sea"
+  ]
+ },
+ "story": {
+  "title": "The legend of Murudeshwar",
+  "beats": [
+   {"arch": "pillar", "sky": "night", "line": "Ravana's penance wins Shiva's own Atmalinga"},
+   {"arch": "nagara", "sky": "dusk", "line": "At Gokarna, a boy sets it on the earth"},
+   {"arch": "gopuram-sea", "sky": "night", "line": "Tradition says its cloth fell on Kanduka hill"},
+   {"arch": "gopuram-sea", "sky": "saffron", "line": "A towering gopuram now faces the Arabian Sea"}
+  ]
+ }
+}
