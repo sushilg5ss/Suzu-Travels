@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-07n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "Christmas & New Year 2026-27 guides block (20 links) + 111 Explore links to 27 Nov-7 Dec pages",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "3276aff08dbd6522f044e0711f7a5676b43c70cd8fdfacbb6b5976440c0939c0",
+   "base_sha256": "8cb6720cf995d31a30036efe0261e060802c6bd9c22cc0735e69fee45ca09e9b",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 914303
+  }
+ ]
+}
