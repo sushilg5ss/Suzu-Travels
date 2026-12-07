@@ -241,6 +241,22 @@ const { chromium, devices } = require('playwright');
       r.sikkim.nathula = { sunPaired: /Tsomgo Lake[^]*Nathu La/.test(sun[1] || ''), tueNone: !/Nathu La Pass/.test(tue.join(' ')) };
       r.sikkim.nathula.ok = r.sikkim.nathula.sunPaired && r.sikkim.nathula.tueNone;
     }
+    { // v4.1: North Sikkim (Siliguri → Gangtok 2N → Lachung 2N → Gangtok 1N → Darjeeling 2N → Siliguri), EN + HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('sikkim-north')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 500)));
+      const warns = await p3.evaluate(() => document.body.innerText);
+      r.nsk = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.nsk.ok = /Yumthang Valley[^]*Zero Point/.test(days[3] || '') && days.length === 8 && /Siliguri/.test(days[0]) && /Lachung/.test(days.join(' ')) && /Yumthang Valley/.test(days.join(' ')) && /Zero Point/.test(days.join(' ')) && /North Sikkim \(Lachung, Yumthang, Zero Point\) is a protected area/.test(warns) && !/Stay at least one night in Gangtok before Lachung/.test(warns) && !r.nsk.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4o-northsikkim.png`, fullPage: true });
+      const st = { v: 1, s: 'siliguri', e: 'siliguri', d: '2027-04-14', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['lachung', 2], ['gangtok', 2]], x: [], tp: '', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 500)));
+      const hw = await p3.evaluate(() => document.body.innerText);
+      r.nsk.hi = { days: hd, warn2: /लाचुंग से पहले कम से कम एक रात गंगटोक/.test(hw), englishLeft: (hd.join(' ') + hw).match(/Yumthang Valley &|Zero Point \(|Lachung Monastery|protected area|Stay at least one night|Rhododendrons/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.nsk.hi.ok = r.nsk.hi.warn2 && !r.nsk.hi.englishLeft.length && !r.nsk.hi.overflow;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v2.0 golden-hour slots: sunrise sights first, sunset/aarti last, with IST times (EN + HI)
       const gl = async (l) => { const st = { v: 1, s: 'delhi', e: 'delhi', d: '2026-12-10', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['agra', 1], ['jaipur', 2]], x: [], tp: '' }; if (l) st.l = l;
         await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });

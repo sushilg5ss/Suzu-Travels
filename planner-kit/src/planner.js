@@ -79,10 +79,11 @@
   var WP = { summer: [6, 7, 8, 9, 10], zojilaShut: [1, 2, 3], zojilaRisk: [12, 4], spiti: { kaza: 1, tabo: 1 }, ladakh: { leh: 1, nubra: 1, pangong: 1, tsomoriri: 1, lamayuru: 1, kargil: 1 } };
   function km(a, b) { if (a === b) return 0; return ROADS.km[IDX[a]][IDX[b]] || 0; }
   var EUP = { varanasi: 1, prayagraj: 1, ayodhya: 1, bodhgaya: 1, rajgir: 1, patna: 1 };  /* v1.8: east-UP highways run through towns — OSRM ~84 km/h is far too fast (Google ~45–50 km/h, 29 Oct 2026) */
-  var ROUGH = { gunji: 3.6, dharchula: 1.6, jageshwar: 1.6, gangtok: 2.7, darjeeling: 2.8, pelling: 2.9 };  /* v3.9: Sikkim / Darjeeling hill roads — Siliguri–Gangtok 114 km ≈ 4 h, Siliguri–Darjeeling 65 km ≈ 2½ h, Gangtok–Pelling ≈ 4½–5 h (OSRM is ~3× too fast here) */  /* v3.8: Pithoragarh border roads — Dharchula–Gunji (80 km) is a 4–5 h mountain track; Kumaon interior roads ~1.6× OSRM */
+  var ROUGH = { gunji: 3.6, dharchula: 1.6, jageshwar: 1.6, gangtok: 2.7, darjeeling: 2.8, pelling: 2.9, lachung: 2.8 };  /* v4.1: Gangtok–Lachung 116 km ≈ 5½ h on the North Sikkim road */  /* v3.9: Sikkim / Darjeeling hill roads — Siliguri–Gangtok 114 km ≈ 4 h, Siliguri–Darjeeling 65 km ≈ 2½ h, Gangtok–Pelling ≈ 4½–5 h (OSRM is ~3× too fast here) */  /* v3.8: Pithoragarh border roads — Dharchula–Gunji (80 km) is a 4–5 h mountain track; Kumaon interior roads ~1.6× OSRM */
   function hillF(a, b) { var r = Math.max(ROUGH[a] || 0, ROUGH[b] || 0); if (r) return r; return (HILL[PL[a].region] || HILL[PL[b].region]) ? 1.3 : (EUP[a] || EUP[b]) ? 1.6 : 1.1; }
   function mins(a, b) { if (a === b) return 0;
     if ((a === 'gunji' || b === 'gunji') && a !== 'dharchula' && b !== 'dharchula' && PL.dharchula) { var o = a === 'gunji' ? b : a; return mins('gunji', 'dharchula') + mins('dharchula', o); }  /* the only road to Gunji runs through Dharchula */
+    if ((a === 'lachung' || b === 'lachung') && a !== 'gangtok' && b !== 'gangtok' && PL.gangtok) { var o2 = a === 'lachung' ? b : a; return mins('lachung', 'gangtok') + mins('gangtok', o2); }  /* v4.1: North Sikkim tours start and end at Gangtok (permit + Sikkim taxi) */
     return Math.round((ROADS.min[IDX[a]][IDX[b]] || 0) * hillF(a, b)); }
   function dec(s) {
     var pts = [], i = 0, lat = 0, lon = 0;
@@ -248,7 +249,7 @@
     var DAYN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
     function shut(s, dt) { return !!(s && s.cl && s.cl.indexOf(dt.getDay()) > -1); }
     var shutSkip = {};
-    var PAIR = { 'Tsomgo Lake & Baba Harbhajan Mandir': 'Nathu La Pass' };
+    var PAIR = { 'Tsomgo Lake & Baba Harbhajan Mandir': 'Nathu La Pass', 'Yumthang Valley & hot spring': 'Zero Point' };  /* v4.1: Zero Point is 23 km beyond Yumthang on the same road */
     function takeOpen(id, dt, test) {
       var L = left[id];
       for (var i = 0; i < L.length; i++) {
@@ -360,6 +361,13 @@
       out.warn.push({ r: 1, k: 'adik', t: 'Adi Kailash & Om Parvat: every yatri needs an Inner Line Permit (apply on the Pithoragarh district portal; issued at the Dharchula Tehsil office or the Pithoragarh district hospital desk after the medical fitness check) — carry photo ID, passport photos and the police verification form. The yatra usually opens about 1 May and stops for winter in late November; the district pauses permits when monsoon landslides block the Dharchula–Gunji road (July–September in 2026), so keep one buffer day.' });
       if (g.n < 2) out.warn.push({ r: 1, k: 'adik2', t: 'Keep 2 nights at Gunji (about 3,200 m): a full day for Adi Kailash, Parvati Kund and Om Parvat (early morning), and time to get used to the altitude. You have ' + g.n + ' night' + (g.n === 1 ? '' : 's') + ' here.' });
       if (!(gi > 0 && stops[gi - 1].id === 'dharchula' && stops[gi - 1].n > 0)) out.warn.push({ r: 0, k: 'adik3', t: 'Stay one night at Dharchula before Gunji — the permit check, the last ATMs and an early start for the 4–5 hour mountain road.' });
+    })();
+    /* v4.1 North Sikkim — Lachung / Yumthang / Zero Point (research/festivals.md, 7 Dec 2026) */
+    (function () {
+      var li = -1; stops.forEach(function (st, i) { if (st.id === 'lachung' && li < 0) li = i; });
+      if (li < 0) return;
+      out.warn.push({ r: 1, k: 'nsk', t: 'North Sikkim (Lachung, Yumthang, Zero Point) is a protected area: the permit is made through a registered agent at Gangtok with photo ID and 2 passport photos, and the trip runs on a Sikkim tour taxi. Landslides can close the North Sikkim road at short notice — in 2025 it stayed closed from June to early September — so keep one buffer day and a Gangtok plan B.' });
+      if (!(li > 0 && stops[li - 1].id === 'gangtok' && stops[li - 1].n > 0)) out.warn.push({ r: 0, k: 'nsk2', t: 'Stay at least one night in Gangtok before Lachung — the North Sikkim permit is issued there and the tour taxis leave Gangtok by late morning for the 5–6 hour drive.' });
     })();
     /* seasons */
     out.days.forEach(function (dy) {
@@ -491,7 +499,7 @@
   }
 
   /* ---------------- search (destinations + ideas) ---------------- */
-  var KEYS = { mata: 'mata devi shakti peeth darshan naina chintpurni jwala kangra chamunda vaishno navratri माता देवी', pilgrim: 'yatra char dham kedarnath badrinath gangotri yamunotri amarnath baltal chandanwari sheshnag pahalgam route pilgrimage golden temple kashi varanasi banaras vishwanath ayodhya ram mandir prayagraj allahabad sangam lucknow bodh gaya bodhgaya gaya pind daan buddha buddhist mahabodhi sarnath bihar rajgir nalanda patna pawapuri jain buddhist circuit adi kailash om parvat gunji dharchula jageshwar jolingkong parvati kund pithoragarh आदि कैलाश ॐ पर्वत जागेश्वर धारचूला गुंजी राजगीर नालंदा पटना तीर्थ धाम अमरनाथ काशी वाराणसी अयोध्या प्रयागराज लखनऊ बोधगया गया पिंडदान', honeymoon: 'honeymoon couple romantic sikkim gangtok darjeeling pelling siliguri bagdogra njp north east northeast tsomgo changu nathula nathu la kanchenjunga toy train tiger hill हनीमून सिक्किम गंगटोक दार्जिलिंग पेलिंग', kashmir: 'kashmir srinagar gulmarg pahalgam कश्मीर', ladakh: 'ladakh leh pangong nubra bike लद्दाख', himachal: 'himachal shimla manali spiti kinnaur dharamshala हिमाचल', uttarakhand: 'uttarakhand rishikesh mussoorie nainital corbett kumaon auli chopta kainchi उत्तराखंड', rajasthan: 'rajasthan jaipur jodhpur jaisalmer udaipur agra taj mahal golden triangle mathura vrindavan desert heritage राजस्थान आगरा' };
+  var KEYS = { mata: 'mata devi shakti peeth darshan naina chintpurni jwala kangra chamunda vaishno navratri माता देवी', pilgrim: 'yatra char dham kedarnath badrinath gangotri yamunotri amarnath baltal chandanwari sheshnag pahalgam route pilgrimage golden temple kashi varanasi banaras vishwanath ayodhya ram mandir prayagraj allahabad sangam lucknow bodh gaya bodhgaya gaya pind daan buddha buddhist mahabodhi sarnath bihar rajgir nalanda patna pawapuri jain buddhist circuit adi kailash om parvat gunji dharchula jageshwar jolingkong parvati kund pithoragarh आदि कैलाश ॐ पर्वत जागेश्वर धारचूला गुंजी राजगीर नालंदा पटना तीर्थ धाम अमरनाथ काशी वाराणसी अयोध्या प्रयागराज लखनऊ बोधगया गया पिंडदान', honeymoon: 'honeymoon couple romantic sikkim gangtok darjeeling pelling siliguri bagdogra njp north east northeast north sikkim lachung yumthang zero point tsomgo changu nathula nathu la kanchenjunga toy train tiger hill हनीमून सिक्किम गंगटोक दार्जिलिंग पेलिंग लाचुंग युमथांग', kashmir: 'kashmir srinagar gulmarg pahalgam कश्मीर', ladakh: 'ladakh leh pangong nubra bike लद्दाख', himachal: 'himachal shimla manali spiti kinnaur dharamshala हिमाचल', uttarakhand: 'uttarakhand rishikesh mussoorie nainital corbett kumaon auli chopta kainchi उत्तराखंड', rajasthan: 'rajasthan jaipur jodhpur jaisalmer udaipur agra taj mahal golden triangle mathura vrindavan desert heritage राजस्थान आगरा' };
   function search(q, onlyPlaces) {
     q = q.trim().toLowerCase();
     var res = [];
@@ -1088,7 +1096,7 @@
     'nainital-corbett': [11, 12, 1, 2, 3, 4, 5, 6], 'golden-triangle': [10, 11, 12, 1, 2, 3], 'agra-mathura': [10, 11, 12, 1, 2, 3], 'rajasthan-royal': [10, 11, 12, 1, 2, 3],
     'udaipur-mountabu': [10, 11, 12, 1, 2, 3], 'kumaon-kainchi': [3, 4, 5, 6, 10, 11], 'kumaon-grand': [3, 4, 5, 6, 10, 11], 'auli-chopta': [12, 1, 2, 3, 4, 5, 10, 11],
     'mussoorie-dhanaulti': [10, 11, 12, 1, 2, 3, 4, 5, 6], 'vaishno-patnitop': [9, 10, 11, 12, 1, 2, 3, 4, 5, 6], 'dalhousie-khajjiar': [10, 11, 12, 1, 2, 3, 4, 5, 6],
-    'ladakh-grand': [6, 7, 8, 9], 'kashi-ayodhya': [10, 11, 12, 1, 2, 3], 'lucknow-ayodhya-kashi': [10, 11, 12, 1, 2, 3], 'kashi-bodhgaya': [10, 11, 12, 1, 2, 3], 'sikkim-darjeeling': [3, 4, 5, 10, 11, 12], 'adi-kailash': [5, 6, 9, 10], 'buddhist-circuit': [10, 11, 12, 1, 2, 3]
+    'ladakh-grand': [6, 7, 8, 9], 'kashi-ayodhya': [10, 11, 12, 1, 2, 3], 'lucknow-ayodhya-kashi': [10, 11, 12, 1, 2, 3], 'kashi-bodhgaya': [10, 11, 12, 1, 2, 3], 'sikkim-darjeeling': [3, 4, 5, 10, 11, 12], 'sikkim-north': [3, 4, 5, 10, 11], 'adi-kailash': [5, 6, 9, 10], 'buddhist-circuit': [10, 11, 12, 1, 2, 3]
   };
   var MFULLEN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   function bestMonth() { var q = $('#q-date'), d = (q && parseD(q.value)) || parseD(S.d) || today; return d.getMonth() + 1; }

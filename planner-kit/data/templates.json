@@ -1169,5 +1169,36 @@
    "family",
    "snow"
   ]
+ },
+ {
+  "id": "sikkim-north",
+  "cat": "honeymoon",
+  "name": "Sikkim with North Sikkim — Gangtok, Lachung & Yumthang, Darjeeling",
+  "hi": "उत्तर सिक्किम के साथ सिक्किम — गंगटोक, लाचुंग और युमथांग, दार्जिलिंग",
+  "start": "siliguri",
+  "end": "siliguri",
+  "stops": [
+   [
+    "gangtok",
+    2
+   ],
+   [
+    "lachung",
+    2
+   ],
+   [
+    "gangtok",
+    1
+   ],
+   [
+    "darjeeling",
+    2
+   ]
+  ],
+  "tags": [
+   "couple",
+   "family",
+   "snow"
+  ]
  }
 ]

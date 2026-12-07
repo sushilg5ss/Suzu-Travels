@@ -317,6 +317,13 @@ add("darjeeling", "Darjeeling", "दार्जिलिंग", 27.0410, 88.26
      ("Padmaja Naidu Zoo & Himalayan Mountaineering Institute (closed Thursdays)", 6), ("Happy Valley Tea Estate & Peace Pagoda", 10)],
     tip="Mall Road (Chowrasta) is walking only; Darjeeling gets fog and cold nights from November to February — carry warm layers")
 
+# v4.1 (7 Dec 2026): North Sikkim — Lachung base for Yumthang Valley & Zero Point (protected area: permit through a registered agent at Gangtok)
+add("lachung", "Lachung (Yumthang Valley)", "लाचुंग (युमथांग घाटी)", 27.6891, 88.7434, "northeast", "stay", "remote",
+    [("Yumthang Valley & hot spring", 48, "Rhododendrons bloom April–May; snow from December to March"),
+     ("Zero Point (Yumesamdong)", 48, "About 4,700 m beyond Yumthang — snow can stop cars short in winter; extra local taxi fare on request"),
+     ("Lachung Monastery", 4)],
+    tip="Lachung is about 2,700 m — homestays and simple hotels, cash only; North Sikkim permit through a registered agent at Gangtok (photo ID + 2 photos)")
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {

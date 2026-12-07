@@ -63,3 +63,8 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Darjeeling Himalayan Railway joy ride: UNESCO World Heritage; tickets on IRCTC — price on request.
 - Drive times: OSRM is ~3× too fast on NH10 / West Sikkim roads; typical Google/route times: Siliguri–Gangtok 114 km ≈ 4 h, Siliguri–Darjeeling 65 km ≈ 2½–3 h, Gangtok–Pelling 117 km ≈ 4½–5 h, Pelling–Darjeeling 66 km ≈ 3½ h → ROUGH factors gangtok 2.7, darjeeling 2.8, pelling 2.9.
 - Best seasons: March–May and October–December (clear Kanchenjunga views Oct–Dec); monsoon Jun–Sep brings NH10 landslide closures. Hotel rates use the default hill peak windows (Mar 15–Jun 30, October, Dec 20–Jan 5), which match the Sikkim/Darjeeling high season.
+
+## North Sikkim — Lachung, Yumthang, Zero Point (added 7 Dec 2026, v4.1)
+- Protected area; tourist permits issued through registered tour operators at Gangtok; trips run on Sikkim tour taxis with route timings — India Today NE, 6 Sep 2025: https://www.indiatodayne.in/sikkim/story/travel-permits-to-sikkims-lachung-to-resume-from-september-8-tour-operators-directed-to-follow-route-timings-1273570-2025-09-06
+- North Sikkim tourism closed about four months after the June 2025 landslides, resumed 8 Sep 2025 — All India Radio News, 7 Sep 2025: https://www.newsonair.gov.in/tourism-in-north-sikkim-to-resume-tomorrow-after-four-month-closure
+- Drive time: OSRM Gangtok–Lachung 116 km / 121 min; operator norm 5–6 h → ROUGH factor 2.8 (≈ 5.5 h). Zero Point ≈ 23 km beyond Yumthang (same road) → paired with Yumthang on one day.
