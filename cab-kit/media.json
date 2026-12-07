@@ -1082,5 +1082,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "jammu-airport-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@04fabc5b51c33dd951b47535a56d34beb0c70aad/cab-kit/media/jammu-airport-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@04fabc5b51c33dd951b47535a56d34beb0c70aad/cab-kit/media/jammu-airport-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@04fabc5b51c33dd951b47535a56d34beb0c70aad/cab-kit/media/jammu-airport-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
