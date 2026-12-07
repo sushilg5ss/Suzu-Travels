@@ -80,7 +80,11 @@
     ["Opening hours", "06:00–12:30 and 17:00–20:00, every day."],
     ["Entry", "Free; donations go to the temple trust."],
     ["Dress code", "Men in a dhoti (bare-chested); women in a saree or salwar suit. Jeans and shorts are not allowed, and the rule is strictly enforced."],
-    ["Inner sanctum", "Only Hindus may enter the inner sanctum. Ask at the gate before going further."],
+    ["Inner sanctum", "Only Hindus may enter the inner sanctum; non-Hindus are generally allowed in the outer hall and common areas. Ask at the gate before going further."],
+   [
+    "Photography",
+    "Not allowed inside the temple."
+   ],
     ["Busy days", "Maha Shivaratri (late February or early March) brings large crowds and a chariot procession along Car Street; Kartika Purnima and Diwali are busy too. Book rooms early for these dates."]
    ],
    "note": "Mahabaleshwar Temple has a strict dress code (men in a dhoti, bare-chested; women in a saree or salwar suit; no jeans or shorts), and only Hindus may enter the inner sanctum. Please respect this — you can still see the temple street and the town's other shrines."
@@ -157,6 +161,10 @@
  ],
  "sources": [
   ["Karnataka Tourism — Gokarna", "https://karnatakatourism.org/destinations/gokarna"],
+  [
+   "Karnataka Tourism — Mahabaleshwar Temple, Gokarna",
+   "https://karnatakatourism.org/attractions/mahabaleshwar-temple-gokarna"
+  ],
   ["Incredible India — Gokarna", "https://incredibleindia.gov.in/en/karnataka/gokarna"],
   ["Incredible India — 25 things to do in Gokarna", "https://www.incredibleindia.gov.in/en/karnataka/gokarna/25-things-to-do-in-gokarna"],
   ["Government of India — e-Visa (official site)", "https://indianvisaonline.gov.in/"]
