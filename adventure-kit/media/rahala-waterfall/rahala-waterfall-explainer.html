@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(circle at 70% 20%, #16324f 0%, #0b1f33 60%); }
+      .k { position: absolute; left: 110px; top: 70px; color: #d4a24c; font-weight: 800; font-size: 34px; letter-spacing: 0.14em; white-space: nowrap; }
+      .h { position: absolute; left: 110px; top: 118px; color: #fff; font-weight: 800; font-size: 76px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 80px; top: 230px; width: 1760px; height: 520px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .permit { position: absolute; left: 640px; top: 236px; padding: 14px 24px; border: 3px solid #d4a24c; border-radius: 16px; background: rgba(11,31,51,0.92); color: #fff; font-weight: 800; font-size: 30px; white-space: nowrap; }
+      .permit b { color: #d4a24c; }
+      .months { position: absolute; left: 110px; top: 800px; width: 1700px; height: 120px; }
+      .m { position: absolute; top: 0; width: 132px; height: 64px; border-radius: 10px; color: #0b1f33; font-weight: 800; font-size: 28px; display: flex; align-items: center; justify-content: center; }
+      .leg { position: absolute; top: 80px; color: #fff; font-weight: 500; font-size: 28px; white-space: nowrap; }
+      .dotl { display: inline-block; width: 20px; height: 20px; border-radius: 5px; margin-right: 10px; vertical-align: -2px; }
+      .winter { position: absolute; left: 110px; top: 800px; width: 1700px; padding: 26px 34px; border-radius: 18px; background: #f4f7fa; color: #0b1f33; font-weight: 800; font-size: 40px; white-space: nowrap; }
+      .winter span { color: #2a6f97; }
+      .end { position: absolute; left: 110px; top: 970px; color: #fff; font-weight: 800; font-size: 36px; white-space: nowrap; }
+      .end b { color: #d4a24c; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="k">RAHALA FALLS · ROHTANG ROAD</div>
+        <div class="h">Can you reach it this month?</div>
+        <svg class="map" viewBox="0 0 1760 520">
+          <line x1="0" y1="470" x2="1760" y2="470" stroke="rgba(255,255,255,0.15)" stroke-width="2" />
+          <path id="base" d="M 60 430 L 360 390 L 640 340 L 900 290 L 1180 230 L 1640 60" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+          <path id="lineA" d="M 60 430 L 360 390 L 640 340" fill="none" stroke="#d4a24c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+          <path id="lineB" d="M 640 340 L 900 290 L 1180 230 L 1640 60" fill="none" stroke="#d4a24c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+          <path id="lineW" d="M 640 340 L 900 290 L 1180 230 L 1640 60" fill="none" stroke="#8aa0b4" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 18" opacity="0" />
+          <g id="pts">
+            <circle cx="60" cy="430" r="14" fill="#fff" /><text x="60" y="490" text-anchor="middle" style="font-size:30px">Manali</text><text x="60" y="380" text-anchor="middle" style="font-size:24px;fill:rgba(255,255,255,0.8)">~2,050 m</text>
+            <circle cx="360" cy="390" r="11" fill="#fff" /><text x="360" y="450" text-anchor="middle" style="font-size:28px">Kothi</text>
+            <rect x="624" y="312" width="32" height="44" rx="5" fill="#0b1f33" stroke="#d4a24c" stroke-width="5" /><text x="640" y="400" text-anchor="middle" style="font-size:30px">Gulaba</text>
+            <circle cx="900" cy="290" r="18" fill="#2f8fb8" stroke="#d4a24c" stroke-width="5" /><text x="900" y="350" text-anchor="middle" style="font-size:34px;fill:#d4a24c">Rahala</text><text x="900" y="388" text-anchor="middle" style="font-size:26px">~2,500 m · ~25–29 km</text>
+            <circle cx="1180" cy="230" r="11" fill="#fff" /><text x="1180" y="290" text-anchor="middle" style="font-size:28px">Marhi</text>
+            <circle cx="1640" cy="60" r="14" fill="#fff" /><text x="1640" y="120" text-anchor="middle" style="font-size:30px">Rohtang</text><text x="1640" y="20" text-anchor="middle" style="font-size:24px;fill:rgba(255,255,255,0.8)">3,978 m</text>
+          </g>
+          <g id="water">
+            <line id="w1" x1="930" y1="200" x2="930" y2="270" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 16" />
+            <line id="w2" x1="946" y1="210" x2="946" y2="270" stroke="#d4a24c" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 18" />
+          </g>
+          <g id="snow" opacity="0">
+            <text x="1010" y="215" style="font-size:44px;fill:#cfe3f2">❄</text>
+            <text x="1330" y="150" style="font-size:44px;fill:#cfe3f2">❄</text>
+            <text x="1500" y="230" style="font-size:44px;fill:#cfe3f2">❄</text>
+            <text x="1240" y="330" style="font-size:32px;fill:#cfe3f2">Closed above Gulaba in winter</text>
+          </g>
+        </svg>
+        <div id="permit" class="permit"><b>Permit check</b> · vehicles past Gulaba · online · closed Tuesdays</div>
+        <div id="months" class="months">
+          <div class="m" style="left:0;background:#8aa0b4">Jan</div><div class="m" style="left:142px;background:#8aa0b4">Feb</div><div class="m" style="left:284px;background:#8aa0b4">Mar</div><div class="m" style="left:426px;background:#8aa0b4">Apr</div>
+          <div class="m" style="left:568px;background:linear-gradient(90deg,#8aa0b4 50%,#7fc48a 50%)">May</div><div class="m" style="left:710px;background:#7fc48a">Jun</div><div class="m" style="left:852px;background:#7fc48a">Jul</div><div class="m" style="left:994px;background:#7fc48a">Aug</div><div class="m" style="left:1136px;background:#7fc48a">Sep</div><div class="m" style="left:1278px;background:#7fc48a">Oct</div>
+          <div class="m" style="left:1420px;background:#e6b65c">Nov</div><div class="m" style="left:1562px;background:#8aa0b4">Dec</div>
+          <div class="leg" style="left:0"><span class="dotl" style="background:#7fc48a"></span>Road open ~mid-May–Oct (monsoon: we check)</div>
+          <div class="leg" style="left:760px"><span class="dotl" style="background:#e6b65c"></span>Nov: first snow</div>
+          <div class="leg" style="left:1100px"><span class="dotl" style="background:#8aa0b4"></span>Dec–mid-May: snowbound</div>
+        </div>
+        <div id="winter" class="winter">Winter instead: <span>Solang · Kothi · Gulaba · Atal Tunnel–Sissu</span></div>
+        <div id="end" class="end">We check road &amp; permit status before you go · <b>Get Quote</b></div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const A = document.getElementById("lineA").getTotalLength();
+      const B = document.getElementById("lineB").getTotalLength();
+      tl.fromTo("#lineA", { strokeDasharray: A, strokeDashoffset: A }, { strokeDashoffset: 0, duration: 1.4, ease: "power1.inOut" }, 0.3);
+      tl.fromTo("#lineB", { strokeDasharray: B, strokeDashoffset: B }, { strokeDashoffset: 0, duration: 2.0, ease: "power1.inOut" }, 2.4);
+      tl.fromTo("#pts", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 0.1);
+      tl.fromTo("#permit", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 1.7);
+      tl.fromTo(["#w1", "#w2"], { strokeDashoffset: 0 }, { strokeDashoffset: -240, duration: 12, ease: "none" }, 0);
+      tl.fromTo("#months", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 4.4);
+      tl.to("#months", { opacity: 0, duration: 0.4 }, 8.2);
+      tl.to("#lineB", { opacity: 0.15, duration: 0.6 }, 8.4);
+      tl.to("#lineW", { opacity: 1, duration: 0.6 }, 8.4);
+      tl.to("#snow", { opacity: 1, duration: 0.6 }, 8.6);
+      tl.fromTo("#winter", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 8.7);
+      tl.fromTo("#end", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 9.6);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
