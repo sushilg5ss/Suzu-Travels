@@ -647,5 +647,15 @@
   "added": "2026-12-06",
   "peak_id": "kolahoi",
   "commercial": false
+ },
+ "lungser-kangri": {
+  "id": 28358,
+  "path": "/mountains-of-india/lungser-kangri/",
+  "kind": "peak",
+  "label": "Lungser Kangri",
+  "blurb": "6,666 m · Rupshu's highest, above Tso Moriri, with Chamser Kangri",
+  "added": "2026-12-07",
+  "peak_id": "lungser-kangri",
+  "commercial": false
  }
 }

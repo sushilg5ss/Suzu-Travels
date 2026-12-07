@@ -1,0 +1,134 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/lungser-kangri/",
+ "peak_id": "lungser-kangri",
+ "title": "Lungser Kangri (6,666 m) & Chamser Kangri, Tso Moriri",
+ "seo_title": "Lungser Kangri (6,666 m): Route, History & Chamser Kangri",
+ "seo_desc": "Lungser Kangri above Tso Moriri: its height, the 1995 first ascent, the Korzok route camp by camp, neighbouring Chamser Kangri and its access status.",
+ "focus": "lungser kangri",
+ "commercial": false,
+ "label": "Lungser Kangri",
+ "blurb": "6,666 m · Rupshu's highest, above Tso Moriri, with Chamser Kangri",
+ "verified": "7 Dec 2026",
+ "kicker": "Ladakh · Rupshu, above Tso Moriri · 6,666 m",
+ "tag": "The golden mountain on the far shore of Tso Moriri, and its twin, the place of worship.",
+ "sub": "Lungser Kangri and Chamser Kangri are the two snow summits that rise above the eastern shore of Tso Moriri in southeast Ladakh. Here is how high they are, what their names mean, who climbed them first in 1995, the route from Korzok camp by camp, how hard the climb really is, and what we could and could not confirm about access in 2026.",
+ "chips": [["6,666 m", "21,870 ft"], ["16 Jul 1995", "first ascent, Kapadia's team"], ["6,622 m", "Chamser Kangri, its twin"], ["4,527 m", "Korzok road-head"], ["Unconfirmed", "civilian access, 2026"]],
+ "hero_alt": "High desert, a crevassed glacier and a roped snow slope (generic stock footage, not Lungser Kangri itself) with an altitude read-out rising from Leh at 3,500 m past the Korzok road-head at 4,527 m, base camp at 4,915 m, advance base at 5,720 m and high camp at 6,240 m to the 6,666 m summit of Lungser Kangri",
+ "profile_alt": "Animated altitude profile of the 1995 route to Lungser Kangri, approximate: Korzok 4,527 m, Kurchyu base camp 4,915 m, advance base 5,720 m, high camp 6,240 m, Chamser Kangri 6,622 m as a side peak and the 6,666 m summit of Lungser Kangri",
+ "q": "How high is Lungser Kangri, and where is it?",
+ "answer": "<b>Lungser Kangri</b> is 6,666 m (21,870 ft), the highest peak of the Rupshu area of southeast Ladakh, above the eastern shore of Tso Moriri. Its twin, Chamser Kangri, is 6,622 m. Harish Kapadia's team made the first ascent on 16 July 1995 by the north ridge. Compare it with the other <a href=\"/mountains-of-india/ladakh/\">peaks of Ladakh</a> and on our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India's highest peaks</a>.",
+ "facts": [
+  ["Height", "6,666 m / 21,870 ft (some sources give 6,645–6,667 m)"],
+  ["Location", "Above the eastern shore of Tso Moriri, Rupshu area, Leh district, southeast Ladakh; about 32.93° N, 78.46° E"],
+  ["Name", "Lungser, 'the golden mountain', as the elders of Korzok told Kapadia in 1995"],
+  ["Twin peak", "Chamser Kangri (Chhamser Kangri), 6,622 m / 21,726 ft, 'the place to worship', on the same massif"],
+  ["First ascent", "16 July 1995, Harish Kapadia, Kaivan Mistry, Harsinh Sr. and Harsinh Jr., by the north ridge"],
+  ["Road-head", "Korzok (Karzok), 4,527 m, on the western shore of Tso Moriri, about 221 km from Leh"],
+  ["Grade", "Non-technical by Himalayan standards but glaciated: crevasses, a steep snow and ice slope, crampons, ice axe and rope"],
+  ["Status 2026", "Climbed by institute and Army teams in 2024 and 2026; civilian and foreign access not confirmed, check with the IMF and DC Leh"]
+ ],
+ "intro": [
+  "<b>Status, checked December 2026: civilian access is not confirmed.</b> Lungser and Chamser Kangri were climbed by a team of the Jawahar Institute of Mountaineering &amp; Winter Sports in July 2024, and an Indian Army team climbed Chamser Kangri in August 2026. But climbers reported the peaks closed to civilian teams by the Army in 2014–2016, neither peak is named in the 2021 government list of peaks opened to foreigners, and we found no recent official order opening them. Confirm the current status with the Indian Mountaineering Foundation (IMF) and the Deputy Commissioner's office in Leh before you plan. Suzu does not sell this climb; see the Himachal alternatives in the <a href=\"#difficulty\">difficulty section</a>.",
+  "<b>Rupshu's highest.</b> Seen from Korzok, the two peaks tower above the far, eastern shore of Tso Moriri, the high lake at about 4,500 m (14,800 ft) that is protected as a Ramsar wetland. Harish Kapadia, who led the first ascent, called Lungser the highest peak of the Rupshu area and the second highest of Mangrik, the wide south of Ladakh outside Zanskar. It is not the highest peak of Ladakh: that story is on our <a href=\"/mountains-of-india/ladakh/\">Ladakh peaks</a> page. From the top you look across to Tso Moriri in the west and over Chumar, Hanle and the great bend of the Pare chu to the east.",
+  "<b>Two names from Korzok.</b> Earlier maps suggested 'Thalda Kurmi peaks' for the massif, a name nobody in Korzok knew. The village elders told Kapadia's team that the higher peak was Lungser, the golden mountain, and the lower one Chhamser, the place to worship. Across the lake stands <a href=\"/mountains-of-india/mentok-kangri/\">Mentok Kangri</a> (6,250 m), the other six-thousander of Tso Moriri. For the wider picture, start with our <a href=\"/mountains-of-india/\">Indian Himalaya guide</a>."
+ ],
+ "route_h2": "From Korzok to Lungser Kangri, camp by camp",
+ "route_text": [
+  "<b>Across the lake.</b> The road from Leh runs about 221 km via Upshi, Chumathang and Mahe bridge to Korzok, 4,527 m (14,852 ft), the only permanent village on Tso Moriri. Spend two or three days in Leh first, as Kapadia's team did. From Korzok the route crosses to the eastern shore and base camp at Kurchyu, 4,915 m (16,125 ft), one of the very few places with drinking water. In 1995 pack animals carried the loads from Korzok.",
+  "<b>Onto the plateau.</b> Above base camp the route climbs to an advance base on the Rungyado phu plateau at about 5,720 m (18,766 ft), sited for its water. From there Chamser Kangri goes up its southwest ridge, and Lungser is reached from a high camp at about 6,240 m (20,472 ft) between the two peaks, then over the col to the north ridge. Kapadia advised against a summit camp that has to be re-climbed, about 250 m, on the way down. Other sources put these camps a little lower. Allow about 10–15 days from Leh, more with a trek-in."
+ ],
+ "route": [
+  {"name": "Leh", "m": 3500, "note": "Acclimatise for at least 2–3 days"},
+  {"name": "Korzok (road-head)", "m": 4527, "note": "About 221 km from Leh, on the western shore of Tso Moriri"},
+  {"name": "Kurchyu base camp", "m": 4915, "note": "Eastern shore; water. Other sources give 4,700–4,850 m"},
+  {"name": "Advance base, Rungyado phu", "m": 5720, "note": "Plateau below Chamser; other sources 5,630–5,680 m"},
+  {"name": "High camp", "m": 6240, "note": "Between the two peaks, for Lungser; other sources 6,000–6,100 m"},
+  {"name": "Chamser Kangri", "m": 6622, "note": "Side peak by the southwest ridge, from advance base"},
+  {"name": "Lungser Kangri summit", "m": 6666, "note": "Over the Lungser col and up the north ridge"}
+ ],
+ "itinerary_h2": "How a Lungser Kangri climb unfolds",
+ "itinerary": [
+  ["Stage 1", "Permission and Leh", "Confirm the peak's current status with the IMF and DC Leh, arrange IMF permission and, for foreigners, a Protected Area Permit; then two or three days of acclimatisation in Leh at 3,500 m."],
+  ["Stage 2", "The drive to Korzok", "About 221 km via Upshi, Chumathang and Mahe bridge to Korzok on Tso Moriri, at 4,527 m. Kapadia's team rested here for two days."],
+  ["Stage 3", "Base camp on the eastern shore", "Across to Kurchyu base camp at about 4,915 m, with pack animals for the loads."],
+  ["Stage 4", "Advance base and Chamser", "Up to the Rungyado phu plateau at about 5,720 m. Chamser Kangri, 6,622 m, can be climbed from here by its southwest ridge."],
+  ["Stage 5", "High camp and Lungser", "A high camp at about 6,240 m, then an early start over the col and up the north ridge to 6,666 m, and back down the same way to Korzok and Leh. About 10–15 days in all from Leh."]
+ ],
+ "difficulty_h2": "How hard is it to climb Lungser Kangri?",
+ "difficulty": [
+  "Lungser Kangri is non-technical by Himalayan standards, but it is a glaciated six-thousander, not a walk. On the first ascent the gentle northeast slopes were crevassed and one climber fell into a crevasse and was held by the rope; the team then climbed a steep ice slope of about 150 m, crossed a summit plateau that rises for 1.5 km to the true top at its southern end, and came down with two rappels. Chamser Kangri's southwest ridge starts with steep moraine and a snow slope with patches of ice, where the 1995 team wore crampons and belayed the porters. Some guides call the peaks easy; plan instead on crampons, an ice axe and a rope, and on the altitude being the hardest part.",
+  "Want a six-thousander you can book today? Climb in Himachal: <a href=\"/mountains-of-india/yunam-peak/\">Yunam Peak</a> (6,111 m / 20,049 ft) near Baralacha La is the closest Himachal match, with a similar summer season, and <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m) above Manali is a good first snow summit before it. Our <a href=\"/mountains-of-india/first-6000m-peak/\">first 6000m peak</a> guide compares the options, and our <a href=\"/adventure/himalayan-peak-expeditions/\">guided Himalayan peak expeditions</a> page is where to start."
+ ],
+ "skills": [
+  ["Experience", "Earlier summits above 5,000 m and several nights camping at altitude."],
+  ["Technique", "Crampons, ice axe and roped glacier travel; abseiling for the descent."],
+  ["Fitness", "A long summit day of 400 m or more from high camp, above 6,000 m."],
+  ["Acclimatisation", "The road-head alone is at 4,527 m, so build up slowly from Leh."],
+  ["Training", "A Basic Mountaineering Course is the usual minimum."]
+ ],
+ "months": {"Jan": "no", "Feb": "no", "Mar": "no", "Apr": "no", "May": "no", "Jun": "maybe", "Jul": "good", "Aug": "good", "Sep": "maybe", "Oct": "no", "Nov": "no", "Dec": "no"},
+ "season_h2": "Best time to climb Lungser Kangri",
+ "season_text": [
+  "<b>July and August, inside a June–September window.</b> Every dated ascent we found fits it: 14–16 July 1995, 22 July 2013, 25–27 July 2024 and August 2026.",
+  "Our <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a> guide compares the seasons region by region."
+ ],
+ "permits_h2": "Permits for Lungser and Chamser Kangri",
+ "permits": [
+  "<b>Status first.</b> A permit does not open a closed area. Neither peak is named in the March 2021 list of peaks opened to foreign climbers, and civilian teams were reported turned back in 2014–2016, so confirm with the IMF and the Deputy Commissioner's office in Leh that the peaks are open to your team before you book anything (as of December 2026).",
+  "<b>IMF permission.</b> At 6,622 m and 6,666 m both peaks fall in the IMF's 6,501–7,000 m band: base fee <b>US$700</b> for a team of two, plus US$500 for liaison-officer equipment; per-member charges apply (IMF peak-fee page, as of 1 Oct 2026). They are not IMF-listed trekking peaks, so the full peak fee applies. Indian teams also need IMF clearance for a peak above 6,000 m. More in our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a>.",
+  "<b>Foreign climbers.</b> Tso Moriri is a protected area, so foreigners need a Protected Area Permit, issued through the Leh permit portal for the Tso Moriri and Korzok circuit: at least two foreigners, valid for up to 15 days, and some nationalities need extra clearance. See <a href=\"/mountains-of-india/mountaineering-in-india/\">mountaineering in India for foreign climbers</a>. A tourist visa covers open areas; the X (mountaineering) visa is for restricted areas, so always confirm with the Indian mission.",
+  "<b>Indian climbers.</b> Since an order of 6 August 2021, Indians no longer need an Inner Line Permit for Tso Moriri. An environment fee is collected through the Leh permit portal."
+ ],
+ "gear_h2": "What to pack",
+ "gear": [
+  "Double or high-altitude mountaineering boots with crampons",
+  "Ice axe, helmet and harness",
+  "Rope, ascender, descender, slings and crevasse-rescue kit",
+  "Down jacket and a sleeping bag for −15 °C or colder",
+  "Windproof shell jacket and trousers",
+  "Warm mittens plus liner gloves",
+  "Glacier sunglasses (UV400), sunscreen and lip balm for the high-desert sun",
+  "Water bottles and purification: water is scarce above base camp",
+  "Headlamp with spare batteries and a personal first-aid kit"
+ ],
+ "history_h2": "Climbing history of Lungser and Chamser Kangri",
+ "history": [
+  "<b>Before 1995, the surveyors.</b> A khalasi of the Survey of India, a surveyor's assistant, built cairns on Chamser Kangri's southwest ridge and summit at an unrecorded date, so Chamser's first ascent has no name or year. Tso Moriri opened to tourists only in 1994.",
+  "<b>July 1995, the South East Ladakh Expedition.</b> Harish Kapadia led a team of The Mountaineers, Bombay, through Rupshu from 26 June to 1 August 1995. On 14 July Kapadia, Kaivan Mistry, Harsinh Jr. and Kesarsinh climbed Chamser Kangri by the southwest ridge and found the giant cairn on top, so the Himalayan Journal logged it as the second ascent. The next day Divyesh and Vineeta Muni climbed Chamser by the northeast ridge, not knowing the others had been there. On 16 July Kapadia, Mistry, Harsinh Sr. and Harsinh Jr. made the first ascent of Lungser Kangri by the north ridge, leaving camp at 6:30 a.m. and reaching the top at 1:30 p.m. 'Thank God, there was no cairn here!' Kapadia wrote. The Munis had also made the first ascent of nearby Lapgo Peak (6,405 m) on 10 July.",
+  "<b>2013–2016, guided teams and closures.</b> A guided commercial team put six climbers on Lungser's summit on 22 July 2013. From 2014 climbers and operators reported Lungser closed to civilian expeditions by the Army over border-security concerns, and in 2016 a team on Mentok Kangri described it as forbidden.",
+  "<b>2024–2026, institutes and the Army.</b> A team of the Jawahar Institute of Mountaineering &amp; Winter Sports led by its principal, Col Hem Chandra Singh, climbed Chamser Kangri on 25 July 2024 and Lungser Kangri on 27 July 2024. An Indian Army Corps of Signals team climbed Chamser Kangri in August 2026, after Mentok Kangri. In September 2026 a team of the Defence Ministry's NIMAS institute made first ascents of twenty unnamed peaks above 6,000 m in the Chamser–Lungser, Gyama Nala and Chokula areas; those were other peaks, not Lungser or Chamser."
+ ],
+ "extra_sections": [
+  {"id": "chamser", "label": "Chamser", "kicker": "Chamser Kangri", "h2": "Chamser Kangri (6,622 m): Lungser's twin", "html": "<p>Chamser Kangri, also written Chhamser Kangri, is the lower summit of the same massif, 6,622 m (21,726 ft) by the dataset and the Himalayan Journal; the 2024 institute team gave 6,630 m. It is climbed from the same advance base on the Rungyado phu plateau, which is why most teams that try one try both.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:560px\"><thead><tr><th></th><th>Lungser Kangri</th><th>Chamser Kangri</th></tr></thead><tbody><tr><td>Height</td><td class=\"n\">6,666 m / 21,870 ft</td><td class=\"n\">6,622 m / 21,726 ft</td></tr><tr><td>Name means</td><td>The golden mountain</td><td>The place to worship</td></tr><tr><td>First ascent</td><td>16 July 1995, Kapadia's team, north ridge</td><td>Unrecorded: a Survey of India cairn was already on top in 1995</td></tr><tr><td>1995 ascents</td><td>16 July (first)</td><td>14 July, southwest ridge (second); 15 July, northeast ridge</td></tr><tr><td>Usual line</td><td>High camp, the Lungser col and the north ridge</td><td>Southwest ridge from advance base</td></tr><tr><td>Recent ascents</td><td>27 July 2024 (JIM&amp;WS)</td><td>25 July 2024 (JIM&amp;WS); August 2026 (Army)</td></tr></tbody></table></div><div class=\"szm-call\"><p><b>In short:</b> Lungser is 44 m higher and was first climbed in 1995; Chamser had been climbed before anyone recorded it. Access to both is unconfirmed for civilian teams in 2026.</p></div>"}
+ ],
+ "quote_h2": "Dreaming of a six-thousander like Lungser? Climb in Himachal",
+ "quote_text": "Suzu arranges climbs in Himachal only, so we do not sell Lungser or Chamser Kangri. The closest Himachal match is Yunam Peak (6,111 m) near Baralacha La, and Friendship Peak (5,289 m) above Manali is a good first snow summit before it. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Lungser Kangri: questions people ask",
+ "faqs": [
+  ["How high is Lungser Kangri?", "Lungser Kangri is 6,666 m (21,870 ft) high. Some sources give 6,645–6,667 m."],
+  ["Where is Lungser Kangri?", "Above the eastern shore of Tso Moriri in the Rupshu area of southeast Ladakh. Climbs start from Korzok village (4,527 m) on the western shore, about 221 km from Leh."],
+  ["Who first climbed Lungser Kangri?", "Harish Kapadia, Kaivan Mistry, Harsinh Sr. and Harsinh Jr., on 16 July 1995, by the north ridge (Himalayan Journal 52)."],
+  ["Is Lungser Kangri open for climbing?", "Not confirmed. Institute and Army teams climbed Lungser and Chamser in 2024 and 2026, but civilian expeditions were reported blocked in 2014–2016 and we found no recent official opening. Check with the IMF and DC Leh (as of December 2026)."],
+  ["How difficult is Lungser Kangri?", "Non-technical by Himalayan standards but glaciated. The first-ascent team met crevasses and an ice slope of about 150 m and rappelled on the way down, so take crampons, an ice axe and a rope. The altitude is the main challenge."],
+  ["How high is Chamser Kangri, and who climbed it first?", "Chamser Kangri is 6,622 m (21,726 ft). Its first ascent is unrecorded: Kapadia's team found a Survey of India cairn on the summit on 14 July 1995, and logged their climb as the second ascent."],
+  ["How many days does it take?", "About 10–15 days from Leh, including acclimatisation; longer if you trek in rather than drive to Korzok. The 1995 team took 13 days from Korzok to both summits."],
+  ["When is the best time to climb Lungser Kangri?", "July and August, within a June–September window. All the dated ascents we found were in July or August."]
+ ],
+ "sources": [
+  ["Himalayan Journal 52 (1996) — Nangpas are Flying, Changpas are Smiling (Harish Kapadia)", "https://www.himalayanclub.org/hj/52/12/nangpas-are-flying-changpas-are-smiling/"],
+  ["Wikipedia — Lungser Kangri", "https://en.wikipedia.org/wiki/Lungser_Kangri"],
+  ["Wikipedia — List of mountain peaks of Ladakh", "https://en.wikipedia.org/wiki/List_of_mountain_peaks_of_Ladakh"],
+  ["Wikipedia — Tso Moriri", "https://en.wikipedia.org/wiki/Tso_Moriri"],
+  ["Indian Mountaineering Foundation — Peak fees", "https://www.indmount.org/IMF/peakfee"],
+  ["LAHDC Leh — Protected area permit circuits", "https://www.lahdclehpermit.in/circuits"],
+  ["PIB — NIMAS expedition flagged in, first ascents in Ladakh (Sep 2026)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314793&reg=3&lang=1"],
+  ["Kashmir Reader — JIM&WS team scales two high peaks in Ladakh (Jul 2024)", "https://kashmirreader.com/2024/07/30/jimws-team-scales-two-high-peaks-in-ladakh-creates-history-after-14-years/"],
+  ["The Statesman — Mountaineering institute scales high peaks in Ladakh (2024)", "https://www.thestatesman.com/sports/mountaineering-institute-creates-record-by-scaling-high-peaks-in-ladakh-in-14-years-1503325802.html"],
+  ["SSBCrack — Corps of Signals team summits three peaks in Ladakh (Sep 2026)", "https://news.ssbcrack.com/indian-armys-corps-of-signals-completes-high-altitude-expedition-summits-three-peaks-in-ladakh/"],
+  ["Outlook Traveller — Worthy of worship (Chamser Kangri, 2014)", "https://www.outlooktraveller.com/explore/features/worthy-of-worship"],
+  ["SummitPost — Lungser Kangri", "https://www.summitpost.org/lungser-kangri/816479"],
+  ["SummitPost — Mentok Kangri trip report (2016)", "https://www.summitpost.org/mentok-kangri-2/993166"]
+ ],
+ "sameAs": ["https://en.wikipedia.org/wiki/Lungser_Kangri"]
+}
