@@ -1091,5 +1091,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "kasol-taxi-service": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@56ab99cb5a0c1140a1f26a5f9e96797e143ab86f/cab-kit/media/kasol-taxi-service/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@56ab99cb5a0c1140a1f26a5f9e96797e143ab86f/cab-kit/media/kasol-taxi-service/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@56ab99cb5a0c1140a1f26a5f9e96797e143ab86f/cab-kit/media/kasol-taxi-service/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
