@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(circle at 70% 20%, #16324f 0%, #0b1f33 60%); }
+      .k { position: absolute; left: 110px; top: 70px; color: #d4a24c; font-weight: 800; font-size: 34px; letter-spacing: 0.14em; white-space: nowrap; }
+      .h { position: absolute; left: 110px; top: 118px; color: #fff; font-weight: 800; font-size: 76px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 80px; top: 250px; width: 1760px; height: 380px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .stats { position: absolute; left: 110px; top: 640px; width: 1700px; height: 110px; }
+      .st { position: absolute; top: 0; height: 100px; padding: 0 30px; border: 3px solid #d4a24c; border-radius: 18px; background: rgba(11,31,51,0.9); color: #fff; font-weight: 800; font-size: 44px; display: flex; align-items: center; white-space: nowrap; }
+      .st b { color: #d4a24c; margin-right: 14px; }
+      .months { position: absolute; left: 110px; top: 790px; width: 1700px; height: 130px; }
+      .m { position: absolute; top: 0; width: 132px; height: 64px; border-radius: 10px; color: #0b1f33; font-weight: 800; font-size: 28px; display: flex; align-items: center; justify-content: center; }
+      .leg { position: absolute; top: 82px; color: #fff; font-weight: 500; font-size: 28px; white-space: nowrap; }
+      .dotl { display: inline-block; width: 20px; height: 20px; border-radius: 5px; margin-right: 10px; vertical-align: -2px; }
+      .end { position: absolute; left: 110px; top: 976px; color: #fff; font-weight: 800; font-size: 36px; white-space: nowrap; }
+      .end b { color: #d4a24c; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="k">ANJANI MAHADEV · SOLANG, MANALI</div>
+        <div class="h">How the ice shivling walk works</div>
+        <svg class="map" viewBox="0 0 1760 380">
+          <path d="M 60 320 L 520 290 L 1080 230 L 1640 60" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+          <path id="cab" d="M 60 320 L 520 290 L 1080 230" fill="none" stroke="#d4a24c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+          <path id="walk" d="M 1080 230 L 1640 60" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 20" />
+          <circle cx="60" cy="320" r="14" fill="#fff" /><text x="60" y="372" text-anchor="middle" style="font-size:30px">Manali</text><text x="60" y="280" text-anchor="middle" style="font-size:24px;fill:rgba(255,255,255,0.8)">~2,050 m</text>
+          <circle cx="520" cy="290" r="11" fill="#fff" /><text x="520" y="346" text-anchor="middle" style="font-size:28px">Palchan</text>
+          <circle cx="1080" cy="230" r="15" fill="#fff" /><text x="1080" y="290" text-anchor="middle" style="font-size:30px">Solang road-end</text><text x="1060" y="205" text-anchor="end" style="font-size:24px;fill:rgba(255,255,255,0.8)">~2,500 m</text>
+          <text x="760" y="235" text-anchor="middle" style="font-size:26px;fill:#d4a24c;letter-spacing:3px">BY CAB</text>
+          <text x="1450" y="205" text-anchor="middle" style="font-size:26px;fill:#fff;letter-spacing:3px">ON FOOT / PONY</text>
+          <g id="lingam"><path d="M 1620 4 L 1660 4 L 1652 58 L 1640 78 L 1628 58 Z" fill="#cfe8f5" stroke="#d4a24c" stroke-width="5" stroke-linejoin="round" /></g>
+          <text x="1640" y="124" text-anchor="middle" style="font-size:32px;fill:#d4a24c">Shrine</text>
+          <g id="mv"><circle r="15" fill="#d4a24c" stroke="#fff" stroke-width="4" /></g>
+        </svg>
+        <div class="stats">
+          <div class="st" id="s1" style="left:0"><b>~14 km</b>by cab</div>
+          <div class="st" id="s2" style="left:470px"><b>~2 km</b>walk up</div>
+          <div class="st" id="s3" style="left:940px"><b>30–60 min</b>up</div>
+        </div>
+        <div id="months" class="months"></div>
+        <div class="end" id="end">Ice changes every year · <b>Get Quote:</b> cab + Manali stay + snow boots</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+      const C = { ice: "#cfe8f5", maybe: "#8fb8d0", green: "#7fbf7a", flood: "#e0675a", ok: "#d4a24c" };
+      const kind = ["ice","ice","maybe","green","green","green","flood","flood","ok","ok","ok","ice"];
+      const box = document.getElementById("months");
+      M.forEach((m, i) => {
+        const d = document.createElement("div");
+        d.className = "m"; d.id = "m" + i;
+        d.style.left = (i * 142) + "px"; d.style.background = C[kind[i]];
+        d.textContent = m; box.appendChild(d);
+      });
+      const leg = document.createElement("div");
+      leg.className = "leg"; leg.id = "leg"; leg.style.left = "0px";
+      leg.innerHTML = '<span class="dotl" style="background:#cfe8f5"></span>Ice shivling (roughly Dec–Feb) &nbsp; <span class="dotl" style="background:#8fb8d0"></span>Ice may last &nbsp; <span class="dotl" style="background:#7fbf7a"></span>Green walk &nbsp; <span class="dotl" style="background:#e0675a"></span>Flash-flood risk &nbsp; <span class="dotl" style="background:#d4a24c"></span>Good walking';
+      box.appendChild(leg);
+      const cab = document.getElementById("cab");
+      const walk = document.getElementById("walk");
+      const cl = cab.getTotalLength();
+      const wl = walk.getTotalLength();
+      const mv = document.getElementById("mv");
+      function at(t) {
+        const p = t < 0.5 ? cab.getPointAtLength(cl * t * 2) : walk.getPointAtLength(wl * (t - 0.5) * 2);
+        mv.setAttribute("transform", "translate(" + p.x.toFixed(2) + "," + p.y.toFixed(2) + ")");
+      }
+      at(0);
+      tl.fromTo(cab, { strokeDasharray: cl, strokeDashoffset: cl }, { strokeDashoffset: 0, duration: 2.2, ease: "power1.inOut" }, 0.4);
+      tl.fromTo(walk, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "none" }, 2.5);
+      const p = { t: 0 };
+      tl.fromTo(p, { t: 0 }, { t: 1, duration: 4.0, ease: "sine.inOut", immediateRender: false, onUpdate: () => at(p.t) }, 0.4);
+      tl.fromTo("#lingam", { opacity: 0.25 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 4.2);
+      ["#s1", "#s2", "#s3"].forEach((s, i) => {
+        tl.fromTo(s, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 1.6 + i * 1.2);
+      });
+      M.forEach((m, i) => {
+        tl.fromTo("#m" + i, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 5.6 + i * 0.12);
+      });
+      tl.fromTo("#leg", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "none" }, 7.2);
+      tl.fromTo(["#m0", "#m1", "#m11"], { scale: 1 }, { scale: 1.1, duration: 0.35, yoyo: true, repeat: 1, ease: "sine.inOut" }, 8.0);
+      tl.fromTo(["#m6", "#m7"], { scale: 1 }, { scale: 1.1, duration: 0.35, yoyo: true, repeat: 1, ease: "sine.inOut" }, 8.9);
+      tl.fromTo("#end", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 9.4);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
