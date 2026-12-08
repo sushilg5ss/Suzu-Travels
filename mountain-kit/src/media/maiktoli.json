@@ -1,0 +1,20 @@
+{
+ "_note": "Media for /mountains-of-india/maiktoli/ — altitudes from research/pages/maiktoli.md (Shipton 1934 line from inside the Sanctuary, AJ 47). No profile (no full camp ladder). Generic photos only (no verified Maiktoli photo).",
+ "hero": {
+  "kicker": "MAIKTOLI · SUNDERDHUNGA",
+  "scenes": [
+   {"img": "px-38930225.jpg", "kind": "land", "h": 1188, "t": [0, 4.0], "from": {"scale": 1.04, "x": 40}, "to": {"scale": 1.12, "x": -30}},
+   {"img": "px-92081.jpg", "kind": "land", "h": 1408, "t": [3.4, 7.6], "from": {"scale": 1.06, "x": -120}, "to": {"scale": 1.12, "x": -170, "y": 20}},
+   {"img": "px-38468349.jpg", "kind": "land", "h": 1406, "t": [7.0, 10.8], "from": {"scale": 1.04, "x": 40}, "to": {"scale": 1.1, "x": -20}, "mirror": true},
+   {"img": "px-37358046.jpg", "kind": "tilt", "h": 2880, "t": [10.2, 14.0], "from": {"y": 750}, "to": {"y": 1150}}
+  ],
+  "steps": [[4270, "SANCTUARY BASE"], [6100, "NORTH-FACE CAMP"], [6803, "MAIKTOLI"]]
+ },
+ "ladder": {
+  "kicker": "NANDA DEVI SANCTUARY RIM",
+  "title": "Maiktoli and its Sanctuary neighbours, at true height",
+  "peaks": ["maiktoli", "mrigthuni", "trisul-i", "nanda-devi"],
+  "subs": {"maiktoli": "First climbed 1934", "mrigthuni": "First climbed 1958", "trisul-i": "First 7,000 m, 1907", "nanda-devi": "Closed since 1983"},
+  "end": "Shipton's 1934 climb went from inside the Sanctuary"
+ }
+}
