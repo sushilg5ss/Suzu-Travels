@@ -161,6 +161,7 @@ def build():
              ("jammu-airport-taxi", "Jammu airport taxi", "IXJ arrivals pickup with flight tracking; drops to Katra, Patnitop, Srinagar, Pathankot & Amritsar."),
              ("katra-taxi-service", "Katra taxi service", "Hotel & SVDK station pickups after darshan; Shiv Khori, Patnitop, Jammu airport, Srinagar & Delhi."),
              ("pathankot-taxi-service", "Pathankot taxi service", "Junction, Chakki Bank & airport pickups; drops to Dalhousie, Dharamshala, Jammu, Katra & Amritsar."),
+             ("kasol-taxi-service", "Kasol taxi service", "Hotel pickups for Manikaran, Barshaini–Tosh & Malana days; drops to Bhuntar airport, Manali, Chandigarh & Delhi."),
              ("dalhousie-taxi-service", "Dalhousie taxi service", "Hotel pickups for Khajjiar, Kalatop & Chamba days; drops to Pathankot, Dharamshala, Amritsar & Delhi."),
              ("haridwar-taxi-service", "Haridwar taxi service", "Station & ghat pickups, Rishikesh and Neelkanth trips; drops to Delhi, Sonprayag & Badrinath."),
              ("rishikesh-taxi-service", "Rishikesh taxi service", "Jolly Grant airport, station & rafting-camp pickups, Neelkanth trips; drops to Chopta, Sonprayag, Badrinath & Delhi."),
