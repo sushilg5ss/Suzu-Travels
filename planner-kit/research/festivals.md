@@ -68,3 +68,8 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Protected area; tourist permits issued through registered tour operators at Gangtok; trips run on Sikkim tour taxis with route timings — India Today NE, 6 Sep 2025: https://www.indiatodayne.in/sikkim/story/travel-permits-to-sikkims-lachung-to-resume-from-september-8-tour-operators-directed-to-follow-route-timings-1273570-2025-09-06
 - North Sikkim tourism closed about four months after the June 2025 landslides, resumed 8 Sep 2025 — All India Radio News, 7 Sep 2025: https://www.newsonair.gov.in/tourism-in-north-sikkim-to-resume-tomorrow-after-four-month-closure
 - Drive time: OSRM Gangtok–Lachung 116 km / 121 min; operator norm 5–6 h → ROUGH factor 2.8 (≈ 5.5 h). Zero Point ≈ 23 km beyond Yumthang (same road) → paired with Yumthang on one day.
+
+## 2026-12-08 — Kerala closures (v4.2)
+- Mattancherry Palace museum (ASI), Kochi: closed Fridays → CLOSED_DAYS [5]; Paradesi Synagogue (Jew Town) closed Fridays & Saturdays (note).
+- Tata Tea Museum (KDHP), Nallathanni, Munnar: closed Mondays → CLOSED_DAYS [1].
+- Eravikulam National Park: closed every year about 1 Feb – 31 Mar for Nilgiri tahr calving (dates set yearly by Kerala Forest Dept) → sight months Apr–Jan.

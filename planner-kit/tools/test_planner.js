@@ -257,6 +257,21 @@ const { chromium, devices } = require('playwright');
       r.nsk.hi.ok = r.nsk.hi.warn2 && !r.nsk.hi.englishLeft.length && !r.nsk.hi.overflow;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v4.2: Kerala (Kochi 1N → Munnar 2N → Thekkady 1N → Alleppey houseboat 1N → Kochi), EN + HI, Mattancherry closed Fridays
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('kerala-classic')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 600)));
+      r.kerala = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.kerala.ok = days.length === 6 && /Kochi/.test(days[0]) && /Eravikulam National Park/.test(days.join(' ')) && /Periyar Lake boat ride/.test(days.join(' ')) && /Backwater houseboat cruise/.test(days[4] || '') && /Kochi/.test(days[5] || '') && !r.kerala.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4p-kerala.png`, fullPage: true });
+      const st = { v: 1, s: 'kochi', e: 'kochi', d: '2027-01-15', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['kochi', 1], ['munnar', 2], ['thekkady', 1], ['alleppey', 1]], x: [], tp: 'kerala-classic', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 600)));
+      r.kerala.hi = { days: hd, friNoPalace: !/मट्टनचेरी/.test(hd[0] || ''), englishLeft: hd.join(' ').match(/Fort Kochi|Mattancherry|Eravikulam|Mattupetty|Tea Museum|Periyar Lake|houseboat cruise|Cochin International|Kumily|Check-in about/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.kerala.hi.ok = r.kerala.hi.friNoPalace && !r.kerala.hi.englishLeft.length && !r.kerala.hi.overflow;
+      r.kerala.ok = r.kerala.ok && r.kerala.hi.ok;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v2.0 golden-hour slots: sunrise sights first, sunset/aarti last, with IST times (EN + HI)
       const gl = async (l) => { const st = { v: 1, s: 'delhi', e: 'delhi', d: '2026-12-10', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['agra', 1], ['jaipur', 2]], x: [], tp: '' }; if (l) st.l = l;
         await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });

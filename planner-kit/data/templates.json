@@ -1200,5 +1200,35 @@
    "family",
    "snow"
   ]
+ },
+ {
+  "id": "kerala-classic",
+  "cat": "honeymoon",
+  "name": "Kerala — Kochi, Munnar, Thekkady & Alleppey houseboat",
+  "hi": "केरल — कोच्चि, मुन्नार, थेक्कडी और अलेप्पी हाउसबोट",
+  "start": "kochi",
+  "end": "kochi",
+  "stops": [
+   [
+    "kochi",
+    1
+   ],
+   [
+    "munnar",
+    2
+   ],
+   [
+    "thekkady",
+    1
+   ],
+   [
+    "alleppey",
+    1
+   ]
+  ],
+  "tags": [
+   "couple",
+   "family"
+  ]
  }
 ]

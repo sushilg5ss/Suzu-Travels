@@ -28,7 +28,9 @@
       "kashmir":      {"label": "Kashmir (Srinagar)",      "deluxe": 8650},
       "kashmir_resort": {"label": "Kashmir resort town (Gulmarg / Pahalgam / Sonamarg)", "deluxe": 6800},
       "ladakh":       {"label": "Ladakh",                  "deluxe": 4300},
-      "rajasthan":    {"label": "Rajasthan city / heritage", "deluxe": 6200}
+      "rajasthan":    {"label": "Rajasthan city / heritage", "deluxe": 6200},
+      "kerala":       {"label": "Kerala hill resort (Munnar / Thekkady)", "deluxe": 4800},
+      "houseboat":    {"label": "Alleppey houseboat (private 1-bedroom AC, all meals)", "deluxe": 13500}
     },
     "tiers": [
       {"id": "standard", "name": "Standard (2★ / homestay)", "hi": "स्टैंडर्ड", "f": 0.7},

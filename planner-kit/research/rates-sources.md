@@ -133,3 +133,8 @@ Public metasearch, 1 night, 2 adults, 3★+ (cheapest room, mostly with breakfas
 
 Result: `kashmir` 8,650 confirmed on the higher side; Kashmir stepping finished. Next audit: Char Dham yatra window when 2027 rates publish (Apr 2027); Rajasthan/Kashmir re-check next season.
 Source: https://slicktrip.com/hotels?key=Srinagar,-Jammu-and-Kashmir%3B2027-01-15%3B2027-01-16%3B2%3B0&hotel_class=3,4,5 and …%3B2027-05-15%3B2027-05-16%3B2%3B0&hotel_class=3,4,5
+
+## 2026-12-08 — Kerala (v4.2)
+- Munnar 3★ (TravelTriangle 3-star list, Dec travel month, 2 guests, room-only): 9 hotels ₹1,300–₹4,836/night; median range ₹2,200–₹3,190 → with MAP ≈ ₹4,400 → class `kerala` 4,800 (higher side; Thekkady same class). https://traveltriangle.com/3-star-hotels/munnar-kl
+- Alleppey houseboat 2026 overnight tariff (12 noon–9 AM, meals on board), 2 pax: 1-BR private Deluxe ₹12,500 / Premium ₹16,000 / Luxury ₹25,000; shared Deluxe ₹7,500 → class `houseboat` 13,500 (tiers: standard 9,450, super 19,575, luxury 35,100 — all ≥ public). https://kayaktip.vercel.app/blog/alleppey-houseboat-price-rate-guide/ (third-party guide; re-check against MakeMyTrip listings next audit)
+- Kerala uses the default peak windows (Christmas–New Year peak applies); base set at Kerala high-season (Nov–Feb) level so off-peak months stay on the higher side.

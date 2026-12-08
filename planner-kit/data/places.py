@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat
 """
 
 P = []
@@ -324,6 +324,27 @@ add("lachung", "Lachung (Yumthang Valley)", "लाचुंग (युमथा
      ("Lachung Monastery", 4)],
     tip="Lachung is about 2,700 m — homestays and simple hotels, cash only; North Sikkim permit through a registered agent at Gangtok (photo ID + 2 photos)")
 
+# v4.2 (8 Dec 2026): Kerala — Kochi hub (Cochin airport / Ernakulam Jn), Munnar, Thekkady (Periyar), Alleppey houseboat night
+add("kochi", "Kochi (Cochin)", "कोच्चि (कोचीन)", 9.9658, 76.2421, "kerala", "hub", "metro",
+    [("Fort Kochi Chinese fishing nets & St Francis Church", 12), ("Mattancherry Palace & Jew Town (closed Fridays)", 10, "Paradesi Synagogue is closed on Fridays and Saturdays"),
+     ("Marine Drive walk", 8), ("Kathakali show in Fort Kochi", 12, "Evening show — tickets price on request")],
+    tip="Cochin International Airport is about 40 km / 1½ hours from Fort Kochi; Ernakulam Junction railway station pickup")
+
+add("munnar", "Munnar", "मुन्नार", 10.0889, 77.0595, "kerala", "stay", "kerala",
+    [("Eravikulam National Park (Rajamalai)", 30, "Closed about February–March for the Nilgiri tahr calving season; park bus from the gate — go early", [4, 5, 6, 7, 8, 9, 10, 11, 12, 1]),
+     ("Mattupetty Dam & Echo Point", 26), ("Tata Tea Museum (closed Mondays)", 4), ("Top Station viewpoint", 64), ("Attukad Falls & tea gardens", 18)],
+    tip="Munnar is about 1,600 m — nights are cool from November to February; the Kochi–Munnar ghat road takes about 4 hours")
+
+add("thekkady", "Thekkady (Periyar)", "थेक्कडी (पेरियार)", 9.6031, 77.1615, "kerala", "stay", "kerala",
+    [("Periyar Lake boat ride", 8, "Forest department boats — tickets at the boat landing, morning slots fill fast"),
+     ("Spice plantation walk", 10), ("Kathakali & Kalaripayattu show", 4, "Evening show — tickets price on request")],
+    tip="Kumily town is the base; jungle walks and bamboo rafting inside Periyar Tiger Reserve are price on request")
+
+add("alleppey", "Alleppey (Alappuzha) houseboat", "अलेप्पी (अलाप्पुझा) हाउसबोट", 9.4981, 76.3388, "kerala", "stay", "houseboat",
+    [("Backwater houseboat cruise", 0, "Check-in about 12 noon, cruise till sunset, overnight anchored, check-out about 9 AM; lunch, dinner and breakfast on board"),
+     ("Alappuzha beach & lighthouse", 6), ("Shikara canoe ride in village canals", 8, "Price on request")],
+    tip="The houseboat night is a private 1-bedroom AC boat with all meals; boats stop cruising after sunset and anchor for the night")
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -335,6 +356,8 @@ CLOSED_DAYS = {
     "Bihar Museum (closed Mondays)": [1],              # biharmuseum.org/visit: Tue–Sun, closed Mondays
     "Nathu La Pass (closed Mondays & Tuesdays)": [1, 2],   # Sikkim Tourism / East Sikkim permits: Nathu La open Wed–Sun for Indian nationals
     "Padmaja Naidu Zoo & Himalayan Mountaineering Institute (closed Thursdays)": [4],  # pnhzp.gov.in: zoo + HMI closed on Thursdays
+    "Mattancherry Palace & Jew Town (closed Fridays)": [5],   # ASI Mattancherry Palace museum closed Fridays (research/festivals.md, 8 Dec 2026)
+    "Tata Tea Museum (closed Mondays)": [1],           # KDHP Tea Museum, Nallathanni: closed Mondays
 }
 for _p in P:
     for _s in _p["sights"]:
