@@ -1,0 +1,25 @@
+{
+ "_note": "Media for /india-tours/sundarbans/ (guide). Made by the Page Builder (day) 8 Dec 2026 per page-builder.md Step 1.3 (row researched, no media). Only ONE free photo tagged Indian Sundarbans (West Bengal) found on Unsplash/Pexels (all other Sundarbans photos were Bangladesh-tagged, untagged, or Unsplash+) → hero = that mangrove photo (opening + closing scene, different crops) + 2 Howrah Bridge (Kolkata) photos. No tiger photo on purpose (sightings rare; no licensed Sundarbans tiger). Route: fact-pack Media notes coords. No cost ladder (price on request).",
+ "hero": {
+  "kicker": "SUNDARBANS · WEST BENGAL",
+  "scenes": [
+   {"img": "us-nZ2cEh8Qzcg.jpg", "kind": "land", "from": {"scale": 1.04, "x": 30, "y": 0}, "to": {"scale": 1.12, "x": -30, "y": 10}},
+   {"img": "us-KucspYX1Ft0.jpg", "kind": "land", "from": {"scale": 1.05, "x": -20, "y": 0}, "to": {"scale": 1.12, "x": 30, "y": 10}},
+   {"img": "us-P-aHFOj4sXg.jpg", "kind": "land", "from": {"scale": 1.04, "x": 20, "y": 0}, "to": {"scale": 1.1, "x": -20, "y": 0}},
+   {"img": "us-nZ2cEh8Qzcg.jpg", "kind": "land", "from": {"scale": 1.18, "x": -40, "y": 20}, "to": {"scale": 1.26, "x": 20, "y": 30}}
+  ],
+  "steps": ["SUNDARBANS, INDIA", "FROM KOLKATA", "GANGES DELTA", "MANGROVE FOREST"]
+ },
+ "route": {
+  "title": "KOLKATA TO THE SUNDARBANS",
+  "sub": "By road to the jetty, then by boat",
+  "bounds": "auto",
+  "dur": 11,
+  "stops": [
+   {"name": "Kolkata", "sub": "airport & city", "day": "Day 1", "lat": 22.5726, "lon": 88.3639},
+   {"name": "Canning", "sub": "by road", "day": "Day 1", "lat": 22.3150, "lon": 88.6650},
+   {"name": "Sonakhali", "sub": "board the boat", "day": "Day 1", "lat": 22.1660, "lon": 88.8070},
+   {"name": "Sajnekhali", "sub": "tiger reserve", "day": "Day 2", "lat": 22.1250, "lon": 88.8290}
+  ]
+ }
+}
