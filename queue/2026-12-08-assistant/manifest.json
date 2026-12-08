@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-08-assistant",
+ "agent": "Suzu Assistant",
+ "summary": "Suzu v1.13: closed panel a11y fix, Christmas/New Year + East/South/Uttarakhand guide links, 4 new cab pages",
+ "files": [
+  {
+   "target": "suzu-assistant.js",
+   "source": "suzu-assistant.js",
+   "sha256": "3087ddfb78bc20adf68bd28fd89f4ec01d84ed68c21b6a42c845e67db453b7ed",
+   "base_sha256": "862201bd5ac1d61ed693d9145311adc5cf2b39fc402ebab5b1ec611373492fa3",
+   "backup": "suzu-assistant-previous.js",
+   "url": "https://suzutravels.com/suzu-assistant.js",
+   "bytes": 101323
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "b48df6cb12b48772352c7042e7f3b39837defc6b9295b20a40ed8f07f65a70e2",
+   "base_sha256": "4131fc6527eb9fa880f697965a197ac48e9ea641ea6c21e1f6479a1b87f189da",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 914812
+  }
+ ]
+}
