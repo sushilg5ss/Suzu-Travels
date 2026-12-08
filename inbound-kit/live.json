@@ -592,5 +592,14 @@
   "blurb": "Quiet beaches, a temple town and the cliff trail, 3 hours from Goa",
   "added": "2026-12-07",
   "focus": "gokarna"
+ },
+ "sundarbans": {
+  "id": 28539,
+  "path": "/india-tours/sundarbans/",
+  "kind": "guide",
+  "label": "Sundarbans",
+  "blurb": "Mangrove tiger reserve by boat, a short drive from Kolkata",
+  "added": "2026-12-08",
+  "focus": "sundarbans"
  }
 }

@@ -1,0 +1,75 @@
+{
+ "path": "/india-tours/sundarbans/",
+ "parent": 11411,
+ "kind": "guide",
+ "title": "The Sundarbans, India: A Guide for International Travellers",
+ "seo_title": "Sundarbans, India: Mangrove Tiger Reserve Guide from Kolkata",
+ "seo_desc": "The Indian Sundarbans for foreign visitors: the special permit, getting there from Kolkata, boat-only travel, honest tiger odds and the best months.",
+ "focus": "sundarbans",
+ "label": "Sundarbans",
+ "blurb": "Mangrove tiger reserve by boat, a short drive from Kolkata",
+ "kicker": "Sundarbans · West Bengal · East India",
+ "tag": "The mangrove delta of tigers, reached by boat from Kolkata.",
+ "sub": "An honest guide to the Indian side of the Sundarbans for travellers from the US, UK, Europe, Australia and Canada: the special permit foreigners need, how you get there from Kolkata, why you see it all from a boat, what wildlife to expect — and when the reserve is closed.",
+ "hero_alt": "Mangrove trees standing in green tidal water in the Sundarbans, West Bengal, India",
+ "cta1": "See how to get there",
+ "talk": true,
+ "chips": [["1–2 nights", "on the water or at a camp"], ["64–105 km", "about 40–65 mi from Kolkata to the jetties"], ["Oct–Mar", "the best months"], ["Boat only", "inside the tiger reserve"]],
+ "q": "Can I visit the Sundarbans from Kolkata, and will I see a tiger?",
+ "answer": "Yes. The Indian Sundarbans — Sundarban Tiger Reserve in West Bengal, a UNESCO World Heritage Site — is reached from Kolkata by road to a jetty such as Canning or Sonakhali (about 64–105 km, 40–65 mi), then only by boat. Foreigners need a special permit, which we arrange. Go October to March and stay 1–2 nights. Tigers live here, but sightings are rare. Price on request.",
+ "facts": [["Special permit", "needed by foreign visitors"], ["Boat only", "the way to travel inside the reserve"], ["Oct–Mar", "best months, per the Department of Sundarban Affairs"], ["~112 km", "from Kolkata airport (CCU) to the Sundarbans"]],
+ "sections": [
+  {"id": "what", "nav": "What it is", "h2": "What the Sundarbans is — and which side this guide covers", "kind": "prose", "paras": [
+   "The Sundarbans is a vast mangrove delta where the rivers of the Ganges system meet the Bay of Bengal. It is <b>shared by India and Bangladesh</b>, and each side is a separate UNESCO World Heritage Site: <i>Sundarbans National Park</i> in India and <i>The Sundarbans</i> in Bangladesh. This guide covers the <b>Indian side</b>, in the South 24 Parganas district of West Bengal, reached from Kolkata.",
+   "On the Indian side the protected forest is the <b>Sundarban Tiger Reserve</b>, run by the West Bengal Forest Department. The district describes it as \"the home of Royal Bengal Tigers\" and \"the world's largest estuarine forest\". It is one of the world's largest mangrove forests: a maze of tidal rivers, creeks and muddy islands covered in mangrove trees.",
+   "It is not a jeep safari park. You travel by boat along the channels, stop at official watchtowers and camps, and watch the banks. Come for the mangroves, the birds, the crocodiles, the deer and the river life — and treat a tiger as a bonus."]},
+  {"id": "permit", "nav": "Permits", "h2": "Permits for foreign visitors", "kind": "steps", "style": "alt", "lead": "Rules from the official Sundarban Tiger Reserve website (as of 7 Dec 2026).", "items": [
+   ["Special permit for foreigners", "Foreign nationals need a special permit from the West Bengal Forest Department in Kolkata, in addition to the normal entry permit."],
+   ["Entry permit", "Issued by the Field Director's office in Canning, and at Sonakhali, Bagna and Sajnekhali, on payment of entry, boat and camera fees."],
+   ["We handle the paperwork", "Foreign visitors need a special permit from the West Bengal Forest Department as well as the normal entry permit for the Sundarban Tiger Reserve. We arrange both with your passport details before the trip; rules can change, so we confirm them when you book."],
+   ["Fees", "Entry, boat and camera fees are set by the Forest Department and can change — we include the current ones in your quote."]]},
+  {"id": "route", "nav": "Getting there", "h2": "Getting to the Sundarbans from Kolkata", "kind": "table", "lead": "Every trip starts in Kolkata: by road to a boat jetty on the edge of the delta, then by boat.", "video": "route", "video_caption": "Our plan by private car: Kolkata, by road through Canning to the Sonakhali jetty, then by boat into the tiger reserve.", "head": ["How", "Details"], "rows": [
+   ["Fly in", "Kolkata's Netaji Subhash Chandra Bose International Airport (CCU) is about 112 km (70 mi) from the Sundarbans. Your driver meets you at arrivals."],
+   ["By road to the jetty", "From Kolkata, approximately: Canning 64 km (40 mi), Raidighi 76 km, Najat 92 km, Sonakhali 100 km, Namkhana 105 km (65 mi). Boats leave from these points into the delta."],
+   ["By train", "The nearest railway station is Canning, on the local line from Sealdah in Kolkata."],
+   ["Inside the reserve", "Inside the reserve you travel only by licensed boat and stay on board except at official stops."],
+   ["Organised cruises", "Conducted tours are run by private tour operators and by the West Bengal Tourism Development Corporation; the reserve also has an official online boat booking site."]]},
+  {"id": "wildlife", "nav": "Wildlife", "h2": "What you can see — an honest picture", "kind": "cards", "style": "alt", "items": [
+   ["Royal Bengal tigers", "The Sundarbans is a mangrove forest seen from a boat. Tigers live here, but sightings are rare — come for the mangroves, birds, crocodiles and river life, and treat a tiger as a bonus. No one can promise a sighting."],
+   ["The mangroves", "Mangrove trees, their tangled roots and the narrow tidal creeks between the islands are the real show."],
+   ["Crocodiles and deer", "Saltwater crocodiles and spotted deer also live in the reserve — watch the mud banks and the forest edge."],
+   ["Birds", "Hundreds of bird species have been recorded in the reserve — bring binoculars for the channels."]]},
+  {"id": "when", "nav": "When to go", "h2": "When to go — and when it is closed", "kind": "cards", "items": [
+   ["October to March", "The best time, according to West Bengal's Department of Sundarban Affairs — and the season now."],
+   ["April to early June", "Hot and humid in the delta. If you are sensitive to heat, ask your doctor; see CDC or NHS Fit for Travel."],
+   ["Monsoon closure", "The tiger reserve closes to tourists for about three months in the monsoon (roughly mid-June to mid-September). The Forest Department sets the dates each year — we check before you book."],
+   ["How long", "One night is the minimum; two nights give you more time on the water and a better chance of wildlife."]]},
+  {"id": "safety", "nav": "Safety & visa", "h2": "Safety, visa and health", "kind": "callout", "style": "dark", "text": "<b>On the water:</b> Inside the reserve you travel only by licensed boat and stay on board except at official stops — this is a wild tiger habitat, and the rules are there for your safety. <b>Visa:</b> Apply only at the official site indianvisaonline.gov.in — beware look-alike sites that charge extra. We are not a visa agency. <b>Health:</b> The delta is hot and humid. For vaccines and malaria advice, consult your doctor; see CDC or NHS Fit for Travel."},
+  {"id": "how", "nav": "How we arrange it", "h2": "How we arrange your Sundarbans trip", "kind": "steps", "lead": "West Bengal is not our home region — we arrange it for you, plan the whole trip from our office in Himachal and stay your single point of contact.", "items": [
+   ["Tell us your plan", "Your dates, how many of you and your passport country — and whether the Sundarbans is a short trip from Kolkata or part of a longer East India trip with Darjeeling, Sikkim or Kaziranga."],
+   ["Get a day-by-day plan", "Private car and driver from Kolkata to the jetty and back, a licensed boat inside the reserve, 1–2 nights at your comfort level and the permits, with a US-dollar quote."],
+   ["Lock it with a 20% deposit", "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."],
+   ["Before the trip", "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."]]}
+ ],
+ "prices": {"h2": "Prices", "lead": "The Sundarbans is quoted on request — the number of nights, the type of boat and stay, the month and the size of your group change the total. You get a day-by-day plan with a US-dollar total and what it covers before you pay anything.", "rows": [
+  ["Kolkata → Sundarbans → Kolkata, 2–3 days", "on request", "Private car and driver from Kolkata to the jetty and back, licensed boat inside the reserve, 1–2 nights, permits arranged; excludes flights, meals not listed and tips"],
+  ["Sundarbans as part of an East India trip", "on request", "Combined with Kolkata, Darjeeling and Sikkim, or Kaziranga"]]},
+ "faqs": [
+  ["Can you see tigers in the Sundarbans?", "Tigers live here — recent surveys reported in the press put around 100 on the Indian side — but sightings are rare. You see the forest from a boat, and the mangroves, birds, crocodiles and deer are the reason to go. No one can promise a tiger."],
+  ["How do I get to the Sundarbans from Kolkata?", "By road to a boat jetty — Canning is about 64 km (40 mi) from Kolkata, Sonakhali about 100 km (62 mi) — then by boat. Kolkata airport (CCU) is about 112 km (70 mi) away. We drive you from the airport or your hotel by private car."],
+  ["Do foreigners need a permit for the Sundarbans?", "Yes. Foreign visitors need a special permit from the West Bengal Forest Department as well as the normal entry permit for the Sundarban Tiger Reserve. We arrange both with your passport details before the trip; rules can change, so we confirm them when you book."],
+  ["What is the best time to visit the Sundarbans?", "October to March. The tiger reserve closes to tourists for about three months in the monsoon (roughly mid-June to mid-September); the Forest Department sets the dates each year, and we check before you book."],
+  ["Is the Sundarbans in India or Bangladesh?", "Both. The delta is shared, and each side is a separate UNESCO World Heritage Site. This guide covers the Indian side — the Sundarban Tiger Reserve in West Bengal, reached from Kolkata."],
+  ["How many days do I need?", "Two days and one night is the minimum; three days and two nights gives you more time on the water."],
+  ["Is the Sundarbans safe for tourists?", "Yes, when you follow the rules: inside the reserve you travel only by licensed boat and stay on board except at official stops. For general India travel advice, read your government's advisory before you go."],
+  ["Can I combine the Sundarbans with Darjeeling or Kaziranga?", "Yes — Kolkata is the hub. Many visitors add the Sundarbans to a trip to Darjeeling and Sikkim or to Kaziranga in Assam. We plan the whole route with one private driver per region."]],
+ "sources": [
+  ["Sundarban Tiger Reserve — Government of West Bengal (official)", "https://sundarbantigerreserve.org/?tab=Bbook"],
+  ["South 24 Parganas district — Sundarban", "https://s24pgs.gov.in/tourist-place/sundarban"],
+  ["Department of Sundarban Affairs, West Bengal — How to reach", "https://www.sundarbanaffairswb.in/home/howto_reach_sundarban"],
+  ["UNESCO World Heritage Centre — Sundarbans National Park", "https://whc.unesco.org/en/list/452"],
+  ["Government of India — e-Visa (official site)", "https://indianvisaonline.gov.in/"]],
+ "verified": "8 Dec 2026",
+ "cta": {"h2": "Add the Sundarbans to your India trip", "text": "Tell us your dates, how many of you and your passport country. We reply with a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).", "wa": "Hello Suzu Travels, I'm planning a trip to the Sundarbans from Kolkata. Dates: ___ , travellers: ___ , country: ___"},
+ "links": ["tiger-safari-india", "kaziranga-national-park", "darjeeling-sikkim-tour", "private-driver-india"]
+}
