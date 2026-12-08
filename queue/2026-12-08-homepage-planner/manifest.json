@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-08-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "Trip Planner v4.2: Kerala (Kochi, Munnar, Thekkady, Alleppey houseboat) + kerala-classic template; homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "b9593e9594dfd4bba8128c35e67b7f7ab6d76847b430125c0f91b3922db1d209",
+   "base_sha256": "fd1957b227ab0367a3b0b3212de59ec83bc3fcc38e50a8918f0a962d974ac145",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 493179
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "ce932d495c8e753d36c45d2ea83d2e1dcc8f9c3e6f967881f95eafd767ae5a60",
+   "base_sha256": "db4d0e9c1e8ccc31b9023f89f2c68395c0ede13f5b1ba7224a4558e241e72740",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 654297
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "4131fc6527eb9fa880f697965a197ac48e9ea641ea6c21e1f6479a1b87f189da",
+   "base_sha256": "3276aff08dbd6522f044e0711f7a5676b43c70cd8fdfacbb6b5976440c0939c0",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 914812
+  }
+ ]
+}
