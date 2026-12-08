@@ -657,5 +657,15 @@
   "added": "2026-12-07",
   "peak_id": "lungser-kangri",
   "commercial": false
+ },
+ "bandarpunch": {
+  "id": 28580,
+  "path": "/mountains-of-india/bandarpunch/",
+  "kind": "peak",
+  "label": "Bandarpunch",
+  "blurb": "6,316 m · the Monkey's Tail above Yamunotri, Tenzing's 1950 summit",
+  "added": "2026-12-08",
+  "peak_id": "bandarpunch",
+  "commercial": false
  }
 }
