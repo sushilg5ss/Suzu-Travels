@@ -14,8 +14,8 @@
     ],
     "suv_only_regions": ["remote_route"],
     "suv_places": ["kaza", "tabo", "nako", "chandratal", "jispa", "sarchu", "leh", "nubra", "pangong", "kargil", "chitkul", "tsomoriri", "lamayuru", "auli", "chopta", "gunji"],
-    "local_union_factor": {"kashmir": 1.25, "ladakh": 1.35},
-    "local_union_note": "In Kashmir and Ladakh sightseeing runs on local union taxis; the estimate already includes their higher rates."
+    "local_union_factor": {"kashmir": 1.25, "ladakh": 1.35, "goa": 1.25},
+    "local_union_note": "In Kashmir, Ladakh and Goa sightseeing runs on local union / tourist taxis; the estimate already includes their higher rates."
   },
   "hotel": {
     "classes": {
@@ -30,7 +30,8 @@
       "ladakh":       {"label": "Ladakh",                  "deluxe": 4300},
       "rajasthan":    {"label": "Rajasthan city / heritage", "deluxe": 6200},
       "kerala":       {"label": "Kerala hill resort (Munnar / Thekkady)", "deluxe": 4800},
-      "houseboat":    {"label": "Alleppey houseboat (private 1-bedroom AC, all meals)", "deluxe": 13500}
+      "houseboat":    {"label": "Alleppey houseboat (private 1-bedroom AC, all meals)", "deluxe": 13500},
+      "goa":          {"label": "Goa beach hotel (North / South Goa)", "deluxe": 7000}
     },
     "tiers": [
       {"id": "standard", "name": "Standard (2★ / homestay)", "hi": "स्टैंडर्ड", "f": 0.7},

@@ -1230,5 +1230,28 @@
    "couple",
    "family"
   ]
+ },
+ {
+  "id": "goa-beaches",
+  "cat": "honeymoon",
+  "name": "Goa — North & South Goa beaches",
+  "hi": "गोवा — उत्तर और दक्षिण गोवा के समुद्र तट",
+  "start": "goa",
+  "end": "goa",
+  "stops": [
+   [
+    "goa",
+    3
+   ],
+   [
+    "southgoa",
+    2
+   ]
+  ],
+  "tags": [
+   "couple",
+   "family",
+   "friends"
+  ]
  }
 ]

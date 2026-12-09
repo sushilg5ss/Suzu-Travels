@@ -272,6 +272,22 @@ const { chromium, devices } = require('playwright');
       r.kerala.ok = r.kerala.ok && r.kerala.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v4.3: Goa (North Goa 3N → South Goa 2N → North Goa), EN + HI; Dudhsagar only Oct–May, union/tourist-taxi note
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('goa-beaches')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 600)));
+      const bw = await p3.evaluate(() => document.body.innerText);
+      r.goa = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.goa.ok = days.length === 6 && /North Goa/.test(days[0]) && /Fort Aguada/.test(days.join(' ')) && /South Goa/.test(days.join(' ')) && /Palolem beach|Colva/.test(days.join(' ')) && /Kashmir, Ladakh and Goa/.test(bw) && !r.goa.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4p-goa.png`, fullPage: true });
+      const st = { v: 1, s: 'goa', e: 'goa', d: '2027-07-10', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['goa', 3], ['southgoa', 2]], x: [], tp: 'goa-beaches', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 600)));
+      r.goa.hi = { days: hd, noDudhsagarJuly: !/दूधसागर/.test(hd.join(' ')), englishLeft: hd.join(' ').match(/Aguada|Calangute|Baga|Chapora|Fontainhas|Old Goa|Dudhsagar|Colva|Palolem|Cabo de Rama|Mangueshi|Spice plantation|North Goa|South Goa/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.goa.hi.ok = r.goa.hi.noDudhsagarJuly && !r.goa.hi.englishLeft.length && !r.goa.hi.overflow;
+      r.goa.ok = r.goa.ok && r.goa.hi.ok;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v2.0 golden-hour slots: sunrise sights first, sunset/aarti last, with IST times (EN + HI)
       const gl = async (l) => { const st = { v: 1, s: 'delhi', e: 'delhi', d: '2026-12-10', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['agra', 1], ['jaipur', 2]], x: [], tp: '' }; if (l) st.l = l;
         await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });

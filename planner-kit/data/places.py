@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa
 """
 
 P = []
@@ -344,6 +344,20 @@ add("alleppey", "Alleppey (Alappuzha) houseboat", "अलेप्पी (अल
     [("Backwater houseboat cruise", 0, "Check-in about 12 noon, cruise till sunset, overnight anchored, check-out about 9 AM; lunch, dinner and breakfast on board"),
      ("Alappuzha beach & lighthouse", 6), ("Shikara canoe ride in village canals", 8, "Price on request")],
     tip="The houseboat night is a private 1-bedroom AC boat with all meals; boats stop cruising after sunset and anchor for the night")
+
+# v4.3 (9 Dec 2026): Goa — North Goa base (Calangute / Candolim; Mopa & Dabolim airports, Thivim / Madgaon rail) + South Goa base (Colva / Benaulim)
+add("goa", "North Goa (Calangute / Candolim)", "उत्तर गोवा (कलंगुट / कैंडोलिम)", 15.5439, 73.7553, "goa", "hub", "goa",
+    [("Fort Aguada & Sinquerim beach", 14), ("Calangute, Baga & Anjuna beaches", 12), ("Chapora Fort & Vagator sunset", 22),
+     ("Panjim Fontainhas walk & Mandovi river cruise", 34, "Evening cruise tickets price on request"),
+     ("Old Goa churches — Basilica of Bom Jesus & Se Cathedral", 50, "Dress modestly — shoulders and knees covered"),
+     ("Dudhsagar Falls jeep safari", 150, "Forest-department jeeps from Collem; closed in the monsoon (about June–September) — price on request", [10, 11, 12, 1, 2, 3, 4, 5])],
+    tip="Mopa (GOX) and Dabolim (GOI) airports are each about 1 hour from Calangute; Thivim and Madgaon railway pickup", local_km=50)
+
+add("southgoa", "South Goa (Colva / Benaulim)", "दक्षिण गोवा (कोलवा / बेनौलिम)", 15.2650, 73.9250, "goa", "stay", "goa",
+    [("Colva & Benaulim beaches", 6), ("Palolem beach", 80), ("Cabo de Rama Fort", 50),
+     ("Mangueshi & Shantadurga temples, Ponda", 60, "Dress modestly; temples close for a few hours in the afternoon"),
+     ("Spice plantation, Ponda", 70, "Guided walk with Goan lunch — price on request")],
+    tip="South Goa is quieter, with long clean beaches; Dabolim airport and Madgaon railway station are about 30 minutes away", local_km=50)
 
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.

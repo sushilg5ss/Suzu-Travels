@@ -138,3 +138,12 @@ Source: https://slicktrip.com/hotels?key=Srinagar,-Jammu-and-Kashmir%3B2027-01-1
 - Munnar 3★ (TravelTriangle 3-star list, Dec travel month, 2 guests, room-only): 9 hotels ₹1,300–₹4,836/night; median range ₹2,200–₹3,190 → with MAP ≈ ₹4,400 → class `kerala` 4,800 (higher side; Thekkady same class). https://traveltriangle.com/3-star-hotels/munnar-kl
 - Alleppey houseboat 2026 overnight tariff (12 noon–9 AM, meals on board), 2 pax: 1-BR private Deluxe ₹12,500 / Premium ₹16,000 / Luxury ₹25,000; shared Deluxe ₹7,500 → class `houseboat` 13,500 (tiers: standard 9,450, super 19,575, luxury 35,100 — all ≥ public). https://kayaktip.vercel.app/blog/alleppey-houseboat-price-rate-guide/ (third-party guide; re-check against MakeMyTrip listings next audit)
 - Kerala uses the default peak windows (Christmas–New Year peak applies); base set at Kerala high-season (Nov–Feb) level so off-peak months stay on the higher side.
+
+## 2026-12-09 — Goa (v4.3)
+Public metasearch (SlickTrip), Calangute, 1 night, 2 adults, 3★+ cheapest room (mostly with breakfast), searched 9 Dec 2026.
+| Date | 3–4★ prices ₹/night | Approx. median | Our deluxe (MAP) | Verdict |
+|---|---|---|---|---|
+| 15 Jan 27 (high season) | 4,711, 4,711, 5,543, 6,467, 6,744, 6,836, 11,178 (5★ 5,912–13,580) | ≈ 6,500 (≈ 7,300 with MAP) | 7,000 (off-peak in our windows) | ≈ market → higher side kept by setting base at season level |
+| 15 Jun 27 (monsoon) | 4,434, 4,988, 5,450, 10,162, 11,732 (5★ 5,820–12,379) | ≈ 5,000 (≈ 5,800 with MAP) | 7,000 × 1.25 = 8,750 (Mar 15–Jun 30 default peak) | above market |
+→ new class `goa` 7,000; Christmas–New Year Goa week is far above any multiplier (team confirms). Car: Goa tourist taxis (outside cabs restricted) → local_union_factor goa 1.25.
+Sources: https://slicktrip.com/hotels?key=Calangute,-Goa%3B2027-01-15%3B2027-01-16%3B2%3B0&hotel_class=3,4,5 and https://slicktrip.com/hotels?key=Calangute,-Goa%3B2027-06-15%3B2027-06-16%3B2%3B0&hotel_class=3,4,5
