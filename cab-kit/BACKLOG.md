@@ -81,7 +81,7 @@ Re-ranked 2026-10-01 by Cab SEO/QA (Keyword Planner IN/English, 1 Oct; head-term
 | 65 | [x] srinagar-to-gulmarg-taxi — LIVE 2026-12-06 https://suzutravels.com/cabs/srinagar-to-gulmarg-taxi/ (ID 28069) | srinagar to gulmarg taxi | 320 (MEDIUM; peak 590) | NEW 1 Dec. Kashmir local runs = J&K union taxis — page must say so (like srinagar-taxi-service); + srinagar to pahalgam 140 |
 | 66 | [x] jammu-airport-taxi — LIVE 2026-12-07 https://suzutravels.com/cabs/jammu-airport-taxi/ (ID 28287) | jammu airport taxi | 260 (LOW) | NEW 1 Dec. IXJ pickups → Katra, Patnitop, Srinagar; links jammu-taxi-service, jammu-to-katra |
 | 67 | [x] kasol-taxi-service — LIVE 2026-12-08 https://suzutravels.com/cabs/kasol-taxi-service/ (ID 28531) | kasol taxi service | 260 (LOW; peak 480) | NEW 1 Dec. City page: Manikaran/Tosh/Malana road-end locals + drops to Bhuntar, Manali, Chandigarh, Delhi |
-| 68 | [ ] shimla-to-delhi-taxi | shimla to delhi taxi | 260 (MEDIUM; peak 480) | NEW 1 Dec. Reverse of delhi-to-shimla; same km/f; + shimla to chandigarh 170 |
+| 68 | [x] shimla-to-delhi-taxi — LIVE 2026-12-09 https://suzutravels.com/cabs/shimla-to-delhi-taxi/ (ID 28756) | shimla to delhi taxi | 260 (MEDIUM; peak 480) | NEW 1 Dec. Reverse of delhi-to-shimla; same km/f; + shimla to chandigarh 170 |
 | 69 | [ ] srinagar-to-leh-taxi | srinagar to leh taxi | 210 (LOW; peak 390 May–Jun) | NEW 29 Oct. Season Jun–Oct, Zojila — build before spring |
 | 70 | [ ] kashmir-taxi-package | kashmir taxi package | 210 (MEDIUM) | NEW 29 Oct. Multi-stop package page (per-day price) |
 | 71 | [ ] delhi-to-lansdowne-taxi | delhi to lansdowne taxi | 170 (MEDIUM) | NEW 1 Nov. Weekend hill drive, ~260 km |
