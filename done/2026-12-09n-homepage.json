@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-09n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "+27 Explore links (7-9 Dec pages, CEO list) + Kashmir compare card AA contrast",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "758491a40cdf52308d808da42c59442477d385aa53917bed1a0e8326bb7deb56",
+   "base_sha256": "b2b4cd7479f5a11f4c305b545883d2a2e778ea8a5c8766ba545b036bc062c7c9",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-09T17:52:05Z",
+ "status": "failed",
+ "error": "index.html: live SHA 94932a663615 != base b2b4cd7479f5 \u2014 someone changed it; rebuild on the new live file and queue again"
+}
