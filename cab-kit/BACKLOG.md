@@ -82,10 +82,20 @@ Re-ranked 2026-10-01 by Cab SEO/QA (Keyword Planner IN/English, 1 Oct; head-term
 | 66 | [x] jammu-airport-taxi — LIVE 2026-12-07 https://suzutravels.com/cabs/jammu-airport-taxi/ (ID 28287) | jammu airport taxi | 260 (LOW) | NEW 1 Dec. IXJ pickups → Katra, Patnitop, Srinagar; links jammu-taxi-service, jammu-to-katra |
 | 67 | [x] kasol-taxi-service — LIVE 2026-12-08 https://suzutravels.com/cabs/kasol-taxi-service/ (ID 28531) | kasol taxi service | 260 (LOW; peak 480) | NEW 1 Dec. City page: Manikaran/Tosh/Malana road-end locals + drops to Bhuntar, Manali, Chandigarh, Delhi |
 | 68 | [x] shimla-to-delhi-taxi — LIVE 2026-12-09 https://suzutravels.com/cabs/shimla-to-delhi-taxi/ (ID 28756) | shimla to delhi taxi | 260 (MEDIUM; peak 480) | NEW 1 Dec. Reverse of delhi-to-shimla; same km/f; + shimla to chandigarh 170 |
-| 69 | [ ] srinagar-to-leh-taxi | srinagar to leh taxi | 210 (LOW; peak 390 May–Jun) | NEW 29 Oct. Season Jun–Oct, Zojila — build before spring |
-| 70 | [ ] kashmir-taxi-package | kashmir taxi package | 210 (MEDIUM) | NEW 29 Oct. Multi-stop package page (per-day price) |
-| 71 | [ ] delhi-to-lansdowne-taxi | delhi to lansdowne taxi | 170 (MEDIUM) | NEW 1 Nov. Weekend hill drive, ~260 km |
-| 72 | [ ] manali-to-spiti-taxi | manali to spiti taxi | 10 (HIGH) | (was 34) Kunzum season, Kaza — low volume now |
+| 69 | [ ] dehradun-to-delhi-taxi | dehradun to delhi taxi | 1,900 (MEDIUM; peak 2,900 Oct) | NEW 9 Dec. Reverse of delhi-to-dehradun (same km/f); Expressway; + haridwar to delhi taxi 170 |
+| 70 | [ ] srinagar-to-pahalgam-taxi | srinagar to pahalgam taxi fare | 720 (MEDIUM; + srinagar to pahalgam taxi 140) | NEW 9 Dec. Kashmir local run = J&K union taxis — page must say so (like srinagar-to-gulmarg); Pahalgam local valleys by Pahalgam union |
+| 71 | [ ] amritsar-to-delhi-taxi | amritsar to delhi taxi | 480 (MEDIUM; peak 880 Oct) | NEW 9 Dec. Reverse of delhi-to-amritsar (same km/f) |
+| 72 | [ ] rishikesh-to-delhi-taxi | rishikesh to delhi taxi | 590 (HIGH; peak 1,000 Jun–Jul) | NEW 9 Dec. Reverse of delhi-to-rishikesh (same km/f) |
+| 73 | [ ] jammu-to-delhi-taxi | jammu to delhi taxi | 260 (MEDIUM; peak 720 Feb) | NEW 9 Dec. Reverse of delhi-to-jammu (same km/f) |
+| 74 | [ ] shimla-to-chandigarh-taxi | shimla to chandigarh cab | 320 (HIGH) + shimla to chandigarh taxi 170 (MEDIUM) | NEW 9 Dec. Reverse of chandigarh-to-shimla (same km/f); IXC airport + Tricity drops |
+| 75 | [ ] srinagar-to-leh-taxi | srinagar to leh taxi | 210 (LOW; peak 390 May–Jun) | NEW 29 Oct. Season Jun–Oct, Zojila — build before spring |
+| 76 | [ ] kashmir-taxi-package | kashmir taxi package | 210 (MEDIUM) | NEW 29 Oct. Multi-stop package page (per-day price) |
+| 77 | [ ] srinagar-airport-taxi | srinagar airport taxi | 170 (LOW) | NEW 9 Dec. SXR pickups → city/houseboats, Gulmarg, Pahalgam, Sonamarg (union-taxi rules); links srinagar-taxi-service |
+| 78 | [ ] kullu-taxi-service | kullu taxi service | 170 (LOW) | NEW 9 Dec. Bhuntar airport + Kullu/Naggar/Kasol/Manali drops; keep distinct from manali-taxi-service |
+| 79 | [ ] delhi-to-lansdowne-taxi | delhi to lansdowne taxi | 170 (MEDIUM) | NEW 1 Nov. Weekend hill drive, ~260 km |
+| 80 | [ ] haridwar-to-dehradun-taxi | haridwar to dehradun taxi | 210 (HIGH) | NEW 9 Dec. Short transfer ~55 km; links haridwar-taxi-service, dehradun-taxi-service |
+| 81 | [ ] manali-to-spiti-taxi | manali to spiti taxi | 10 (HIGH) | (was 34) Kunzum season, Kaza — low volume now |
+| — | Re-ranked 2026-12-09 by Cab SEO/QA (only 4 unticked rows left). Keyword Planner IN/English 9 Dec, 60 keywords appended to research/kw_all.csv. Value = volume × winnability (LOW ×1.2, MEDIUM ×1.0, HIGH ×0.8); SERP log 1 Oct–9 Dec = aggregators everywhere, suzutravels.com in none. Not added: kathgodam taxi service 1,300 (→ kathgodam-to-nainital-taxi), himachal taxi service 480 (overlaps the hub /cabs/ title — hub keyword), haridwar to delhi 170 (put on dehradun-to-delhi/delhi-to-haridwar), rishikesh to kedarnath 140 / delhi to kedarnath 170 (seasonal May–Oct; char-dham + haridwar-to-kedarnath cover), delhi to kasauli 140, manali to kasol 140, chandigarh to jammu 140, rest ≤110. | | | |
 
 <!-- Re-ranked 2026-11-20 by Cab SEO/QA: Keyword Planner IN/EN 52 kw (research/kw_all.csv); value = volume × winnability (LOW comp ×1.2; every cab SERP so far = aggregators, so low-competition city/reverse pages first). Not added: delhi to ludhiana 880 (plains, off-focus), delhi to mathura 590 (covered by delhi-to-vrindavan). -->
 
