@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-09n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "+27 Explore links (7-9 Dec pages, CEO list) + Kashmir compare card AA contrast",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "758491a40cdf52308d808da42c59442477d385aa53917bed1a0e8326bb7deb56",
+   "base_sha256": "b2b4cd7479f5a11f4c305b545883d2a2e778ea8a5c8766ba545b036bc062c7c9",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 917879
+  }
+ ]
+}
