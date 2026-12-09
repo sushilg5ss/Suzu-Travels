@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-09-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v4.3 Goa (North Goa + South Goa, goa-beaches template) + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "46fb0c4c3732718c725773afcceaf187b897352174853d4fd72e0b128552c1f3",
+   "base_sha256": "b9593e9594dfd4bba8128c35e67b7f7ab6d76847b430125c0f91b3922db1d209",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "353434753596b01c669eac62b083f24011a7773d1f059c8f296faf084965e8c4",
+   "base_sha256": "ce932d495c8e753d36c45d2ea83d2e1dcc8f9c3e6f967881f95eafd767ae5a60",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "b2b4cd7479f5a11f4c305b545883d2a2e778ea8a5c8766ba545b036bc062c7c9",
+   "base_sha256": "251fbde3e39ad87aa9e5d2224ce64cb861ce2cdb7503d8d15de3449eeca2024c",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-09T06:33:07Z",
+ "status": "deployed"
+}
