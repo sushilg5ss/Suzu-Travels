@@ -1,0 +1,4499 @@
+{
+ "pulled": "2026-12-09",
+ "customer": "1172710099",
+ "language": "en",
+ "source": "Pipeboard Google Ads Keyword Planner (banded volumes)",
+ "note": "Research 9 Dec: no todo rows -> fresh discovery pull. Ranges cluster found (new page type: range guides).",
+ "worldwide_12mo_avg": {
+  "pir panjal range": 14800,
+  "pir panjal": 14800,
+  "pir panjal pass": 2900,
+  "pir panjal tunnel": 1300,
+  "pir panjal range map": 720,
+  "pir panjal mountains": 170,
+  "pir panjal range is located in": 110,
+  "pir panjal range highest peak": 90,
+  "pir panjal range in himachal": 90,
+  "pir panjal range peaks": 10,
+  "mountain ranges of india": 12100,
+  "himalayan ranges": 14800,
+  "oldest mountain range in india": 4400,
+  "highest mountain range in india": 1900,
+  "major mountain ranges of india": 720,
+  "himalaya range in india": 480,
+  "mountain ranges of india map": 260,
+  "list of mountain ranges in india": 140,
+  "dhauladhar": 9900,
+  "dhauladhar range": 6600,
+  "dhauladhar mountains": 480,
+  "dhauladhar range highest peak": 110,
+  "karakoram range": 12100,
+  "karakoram": 49500,
+  "karakoram range in india": 140,
+  "shivalik range": 8100,
+  "great himalayas": 3600,
+  "zanskar range": 2400,
+  "purvanchal range": 1600,
+  "ladakh range": 1300,
+  "himadri himachal shivalik": 590,
+  "great himalayan range": 480,
+  "aravalli range": 135000,
+  "western ghats": 74000,
+  "shahi kangri": 880,
+  "machoi peak": 110,
+  "nanda khat": 90,
+  "sunset peak kashmir": 170,
+  "pandim peak": 50,
+  "mt pandim": 1300,
+  "jaonli peak": 50,
+  "gauri parbat": 50,
+  "frey peak": 50,
+  "leo pargial": 40,
+  "jopuno": 40,
+  "rimo peak": 30,
+  "devtoli": 30,
+  "kalanka peak": 20,
+  "sri kailash peak": 10,
+  "kangchenjau": null,
+  "chomiomo": null,
+  "saraswati parbat": null,
+  "tinchenkhang": null,
+  "pangarchulla trek": 8100,
+  "pangarchulla peak": 1600,
+  "manimahesh kailash peak": 3600,
+  "kedarnath peak": 2900,
+  "om parvat height": 390,
+  "bhrigupanth": 260,
+  "kun peak": 170,
+  "mount gya": 70,
+  "highest mountain pass in india": 320
+ },
+ "india_12mo_avg": {
+  "pir panjal range": 14800,
+  "pir panjal pass": 2900,
+  "pir panjal range map": 720,
+  "pir panjal tunnel": 1300,
+  "mountain ranges of india": 12100,
+  "major mountain ranges of india": 720,
+  "highest mountain range in india": 1900,
+  "oldest mountain range in india": 4400,
+  "himalayan ranges": 12100,
+  "dhauladhar range": 6600,
+  "dhauladhar": 9900,
+  "dhauladhar mountains": 390,
+  "dhauladhar range highest peak": 110,
+  "karakoram range": 8100,
+  "zanskar range": 1900,
+  "great himalayas": 2400,
+  "ladakh range": 1000,
+  "shivalik range": 6600,
+  "purvanchal range": 1600,
+  "himadri himachal shivalik": 590,
+  "shahi kangri": 390,
+  "machoi peak": 90
+ },
+ "intl_US_GB_AU_IL_DE_FR_12mo_avg": {
+  "pir panjal range": 480,
+  "pir panjal pass": 20,
+  "mountain ranges of india": 1300,
+  "highest mountain range in india": 40,
+  "oldest mountain range in india": 30,
+  "himalayan ranges": 880,
+  "dhauladhar range": 170,
+  "dhauladhar": 320,
+  "karakoram range": 2900,
+  "zanskar range": 50,
+  "great himalayas": 480,
+  "shivalik range": 140,
+  "shahi kangri": 140,
+  "ladakh range": 50
+ },
+ "notes": {
+  "mt pandim": "CPC US$2.9-11.4 = hotel intent (Pelling), not the peak; 'pandim peak' 50",
+  "shahi kangri": "steady 590-1,000 ww; 390 IN / 140 intl - check SERP intent before building",
+  "pangarchulla / manimahesh kailash / kedarnath peak": "trek / yatra / temple intent - other lanes; H2 only",
+  "aravalli range / western ghats": "huge but non-Himalayan GK + news; covered as rows of mountain-ranges-of-india only"
+ },
+ "raw_ideas_batch2": [
+  {
+   "text": "mountain ranges of india",
+   "avg_monthly_searches": 12100,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 18100
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 14800
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 14800
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 14800
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 9900
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "pir panjal range",
+   "avg_monthly_searches": 14800,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 14800
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 18100
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 18100
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 14800
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 18100
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 18100
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 18100
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 14800
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 14800
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 14800
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 12100
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar range",
+   "avg_monthly_searches": 6600,
+   "competition": "LOW",
+   "competition_index": 2,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 6600
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 6600
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 5400
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 8100
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 9900
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 9900
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 9900
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 5400
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 5400
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 6600
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "zanskar range",
+   "avg_monthly_searches": 2400,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 1600
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram range",
+   "avg_monthly_searches": 12100,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 9900
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 9900
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 14800
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 22200
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 12100
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "great himalayan range",
+   "avg_monthly_searches": 480,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 480
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "mount gya",
+   "avg_monthly_searches": 70,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 90
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "kun peak",
+   "avg_monthly_searches": 170,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 170
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 170
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 390
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "pangarchulla peak",
+   "avg_monthly_searches": 1600,
+   "competition": "LOW",
+   "competition_index": 1,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 1000
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 1300
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 880
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 1000
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 1000
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 1600
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "kedarnath peak",
+   "avg_monthly_searches": 2900,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 9900
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 2400
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "bhrigupanth",
+   "avg_monthly_searches": 260,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 320
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "sudarshan parbat",
+   "avg_monthly_searches": 40,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 70
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "highest mountain pass in india",
+   "avg_monthly_searches": 320,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 320
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "black peak uttarakhand",
+   "avg_monthly_searches": 40,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 50
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "manimahesh kailash peak",
+   "avg_monthly_searches": 3600,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 5400
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 5400
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 8100
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 2400
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "om parvat height",
+   "avg_monthly_searches": 390,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 720
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 1000
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 390
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram",
+   "avg_monthly_searches": 49500,
+   "competition": "LOW",
+   "competition_index": 1,
+   "low_top_of_page_bid_micros": 4535324,
+   "high_top_of_page_bid_micros": 65485231,
+   "low_top_of_page_bid": 4.535324,
+   "high_top_of_page_bid": 65.485231,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 49500
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 49500
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 49500
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 40500
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 40500
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 40500
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 49500
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 49500
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 60500
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 74000
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 49500
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 49500
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "pangarchulla trek",
+   "avg_monthly_searches": 8100,
+   "competition": "LOW",
+   "competition_index": 1,
+   "low_top_of_page_bid_micros": 1420839,
+   "high_top_of_page_bid_micros": 11031822,
+   "low_top_of_page_bid": 1.420839,
+   "high_top_of_page_bid": 11.031822,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 5400
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 9900
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 8100
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 12100
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 6600
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 8100
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "pangarchulla peak trek",
+   "avg_monthly_searches": 3600,
+   "competition": "LOW",
+   "competition_index": 3,
+   "low_top_of_page_bid_micros": 4783142,
+   "high_top_of_page_bid_micros": 22209300,
+   "low_top_of_page_bid": 4.783142,
+   "high_top_of_page_bid": 22.2093,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 5400
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 5400
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 1000
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 3600
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "amazing dhauladhar mountain view",
+   "avg_monthly_searches": 20,
+   "competition": "LOW",
+   "competition_index": 1,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 50
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "best time for pangarchulla trek",
+   "avg_monthly_searches": 20,
+   "competition": "LOW",
+   "competition_index": 3,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 40
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "best time to do pangarchulla trek",
+   "avg_monthly_searches": 20,
+   "competition": "LOW",
+   "competition_index": 1,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 30
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "bikat pangarchulla",
+   "avg_monthly_searches": 20,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 0
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 50
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar circuit",
+   "avg_monthly_searches": 10,
+   "competition": "LOW",
+   "competition_index": 14,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 10
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar heights",
+   "avg_monthly_searches": 480,
+   "competition": "LOW",
+   "competition_index": 11,
+   "low_top_of_page_bid_micros": 3843411,
+   "high_top_of_page_bid_micros": 20444123,
+   "low_top_of_page_bid": 3.843411,
+   "high_top_of_page_bid": 20.444123,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 880
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 720
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 720
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar hills",
+   "avg_monthly_searches": 170,
+   "competition": "LOW",
+   "competition_index": 17,
+   "low_top_of_page_bid_micros": 2924039,
+   "high_top_of_page_bid_micros": 46757887,
+   "low_top_of_page_bid": 2.924039,
+   "high_top_of_page_bid": 46.757887,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 210
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar hills home stay",
+   "avg_monthly_searches": 10,
+   "competition": "LOW",
+   "competition_index": 17,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 10
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar hills homestay",
+   "avg_monthly_searches": 480,
+   "competition": "LOW",
+   "competition_index": 4,
+   "low_top_of_page_bid_micros": 3218127,
+   "high_top_of_page_bid_micros": 16191320,
+   "low_top_of_page_bid": 3.218127,
+   "high_top_of_page_bid": 16.19132,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 880
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 1000
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 480
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar hills resort",
+   "avg_monthly_searches": 720,
+   "competition": "MEDIUM",
+   "competition_index": 39,
+   "low_top_of_page_bid_micros": 2144400,
+   "high_top_of_page_bid_micros": 10512309,
+   "low_top_of_page_bid": 2.1444,
+   "high_top_of_page_bid": 10.512309,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 1000
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 720
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 720
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 1300
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 480
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar hotel",
+   "avg_monthly_searches": 90,
+   "competition": "LOW",
+   "competition_index": 27,
+   "low_top_of_page_bid_micros": 4385411,
+   "high_top_of_page_bid_micros": 40436657,
+   "low_top_of_page_bid": 4.385411,
+   "high_top_of_page_bid": 40.436657,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 170
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 90
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar house",
+   "avg_monthly_searches": 40,
+   "competition": "LOW",
+   "competition_index": 3,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 40
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar resort",
+   "avg_monthly_searches": 50,
+   "competition": "LOW",
+   "competition_index": 23,
+   "low_top_of_page_bid_micros": 2928388,
+   "high_top_of_page_bid_micros": 9737760,
+   "low_top_of_page_bid": 2.928388,
+   "high_top_of_page_bid": 9.73776,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 90
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar view",
+   "avg_monthly_searches": 480,
+   "competition": "LOW",
+   "competition_index": 2,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 880
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 880
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 480
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar village",
+   "avg_monthly_searches": 20,
+   "competition": "LOW",
+   "competition_index": 16,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 10
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "dhauladhar village resort",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM",
+   "competition_index": 54,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 0
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 10
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "garhwal himalayas upsc",
+   "avg_monthly_searches": 90,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 170
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 30
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "great himalayas",
+   "avg_monthly_searches": 3600,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 2400
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "hill ranges in india upsc",
+   "avg_monthly_searches": 10,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 10
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "himalaya hindu kush karakoram",
+   "avg_monthly_searches": 20,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 20
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "himalaya karakoram",
+   "avg_monthly_searches": 480,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 1000
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 480
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "himalaya mountain india",
+   "avg_monthly_searches": 1600,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 1300
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 1300
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 1300
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "himalaya range in india",
+   "avg_monthly_searches": 480,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 720
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 390
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "hindu kush karakoram himalaya",
+   "avg_monthly_searches": 70,
+   "competition": "LOW",
+   "competition_index": 1,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 70
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "important mountain ranges in india upsc",
+   "avg_monthly_searches": 10,
+   "competition": "LOW",
+   "competition_index": 1,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 10
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "important mountains in india upsc",
+   "avg_monthly_searches": 10,
+   "competition": null,
+   "competition_index": null,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 0
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 0
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 0
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "indiahikes pangarchulla",
+   "avg_monthly_searches": 70,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 20
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "indian mountain ranges upsc",
+   "avg_monthly_searches": 10,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 10
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "indian mountain upsc",
+   "avg_monthly_searches": 10,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 10
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "k2 karakoram mountain range",
+   "avg_monthly_searches": 480,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 590
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 720
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 390
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "k2 karakoram range",
+   "avg_monthly_searches": 320,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 720
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 720
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 170
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 170
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "k4 karakoram",
+   "avg_monthly_searches": 10,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 0
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 0
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 0
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 10
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram expeditions",
+   "avg_monthly_searches": 50,
+   "competition": "LOW",
+   "competition_index": 10,
+   "low_top_of_page_bid_micros": 25710411,
+   "high_top_of_page_bid_micros": 163937207,
+   "low_top_of_page_bid": 25.710411,
+   "high_top_of_page_bid": 163.937207,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 50
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 70
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram himalaya and hindukush",
+   "avg_monthly_searches": 10,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 10
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram india",
+   "avg_monthly_searches": 110,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 70
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 170
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 110
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram maps",
+   "avg_monthly_searches": 1900,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 2400
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 1600
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 1300
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 1000
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 1900
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 2900
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 2400
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram mountain",
+   "avg_monthly_searches": 4400,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": 44793104,
+   "high_top_of_page_bid_micros": 379843251,
+   "low_top_of_page_bid": 44.793104,
+   "high_top_of_page_bid": 379.843251,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 8100
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 3600
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram peak",
+   "avg_monthly_searches": 4400,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": 44793104,
+   "high_top_of_page_bid_micros": 379843251,
+   "low_top_of_page_bid": 44.793104,
+   "high_top_of_page_bid": 379.843251,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 3600
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 8100
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 4400
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 3600
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram peak 8611 m",
+   "avg_monthly_searches": 30,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 10
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 20
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 30
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 40
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 30
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram range k2",
+   "avg_monthly_searches": 320,
+   "competition": "LOW",
+   "competition_index": 0,
+   "low_top_of_page_bid_micros": null,
+   "high_top_of_page_bid_micros": null,
+   "low_top_of_page_bid": null,
+   "high_top_of_page_bid": null,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 110
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 720
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 720
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 390
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 170
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 170
+    }
+   ],
+   "close_variants": []
+  },
+  {
+   "text": "karakoram trek",
+   "avg_monthly_searches": 210,
+   "competition": "LOW",
+   "competition_index": 20,
+   "low_top_of_page_bid_micros": 47477005,
+   "high_top_of_page_bid_micros": 162985724,
+   "low_top_of_page_bid": 47.477005,
+   "high_top_of_page_bid": 162.985724,
+   "monthly_search_volumes": [
+    {
+     "year": "2025",
+     "month": "NOVEMBER",
+     "monthly_searches": 210
+    },
+    {
+     "year": "2025",
+     "month": "DECEMBER",
+     "monthly_searches": 170
+    },
+    {
+     "year": "2026",
+     "month": "JANUARY",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "FEBRUARY",
+     "monthly_searches": 260
+    },
+    {
+     "year": "2026",
+     "month": "MARCH",
+     "monthly_searches": 90
+    },
+    {
+     "year": "2026",
+     "month": "APRIL",
+     "monthly_searches": 320
+    },
+    {
+     "year": "2026",
+     "month": "MAY",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "JUNE",
+     "monthly_searches": 140
+    },
+    {
+     "year": "2026",
+     "month": "JULY",
+     "monthly_searches": 170
+    },
+    {
+     "year": "2026",
+     "month": "AUGUST",
+     "monthly_searches": 480
+    },
+    {
+     "year": "2026",
+     "month": "SEPTEMBER",
+     "monthly_searches": 170
+    },
+    {
+     "year": "2026",
+     "month": "OCTOBER",
+     "monthly_searches": 260
+    }
+   ],
+   "close_variants": []
+  }
+ ]
+}
