@@ -601,5 +601,14 @@
   "blurb": "Mangrove tiger reserve by boat, a short drive from Kolkata",
   "added": "2026-12-08",
   "focus": "sundarbans"
+ },
+ "odisha": {
+  "id": 28766,
+  "path": "/india-tours/odisha/",
+  "kind": "guide",
+  "label": "Odisha",
+  "blurb": "Temple city, Konark Sun Temple, Puri and Chilika in 3–4 days",
+  "added": "2026-12-09",
+  "focus": "odisha"
  }
 }

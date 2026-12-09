@@ -1,0 +1,316 @@
+{
+ "path": "/india-tours/odisha/",
+ "parent": 11411,
+ "kind": "guide",
+ "title": "Odisha, India: A Travel Guide for International Visitors",
+ "seo_title": "Odisha Travel Guide: Bhubaneswar, Puri, Konark & Chilika",
+ "seo_desc": "Odisha for foreign visitors: Bhubaneswar's temples, the Konark Sun Temple, Puri and Chilika Lake, temple rules for non-Hindus, distances, a 3–4 day plan.",
+ "focus": "odisha",
+ "label": "Odisha",
+ "blurb": "Temple city, Konark Sun Temple, Puri and Chilika in 3–4 days",
+ "kicker": "Odisha · East India",
+ "tag": "Medieval temples, Konark and the east coast — without the crowds.",
+ "sub": "An honest guide to Odisha for travellers from the US, UK, Europe, Australia and Canada: what to see in Bhubaneswar, Konark, Puri and Chilika Lake, which temples you can and cannot enter as a non-Hindu, how far apart everything is, and how to see it in 3–4 days by private car.",
+ "hero_alt": "The Konark Sun Temple in Odisha, India, in morning light, framed by leaves",
+ "cta1": "See the 3–4 day plan",
+ "talk": true,
+ "chips": [
+  [
+   "3–4 days",
+   "Bhubaneswar, Konark, Puri (+ Chilika)"
+  ],
+  [
+   "35–65 km",
+   "about 22–40 mi between the three towns"
+  ],
+  [
+   "1–5 Dec",
+   "Konark Festival of classical dance"
+  ],
+  [
+   "BBI",
+   "fly into Bhubaneswar"
+  ]
+ ],
+ "q": "Is Odisha worth visiting, and what can a non-Hindu visitor see?",
+ "answer": "Yes, if you love temple architecture. Odisha, on India's east coast, has Bhubaneswar's medieval temples, the Konark Sun Temple (a UNESCO World Heritage Site) and the pilgrim town of Puri — all within about 35–65 km (22–40 mi) of each other, so 3–4 days by private car covers them. Non-Hindus cannot enter the Jagannath or Lingaraj temples but can see Lingaraj from a viewing platform. Price on request.",
+ "facts": [
+  [
+   "UNESCO",
+   "the Konark Sun Temple is a World Heritage Site"
+  ],
+  [
+   "7,000",
+   "temples Bhubaneswar once had, per Incredible India"
+  ],
+  [
+   "480+ km",
+   "of coastline (about 300 mi)"
+  ],
+  [
+   "1–5 Dec",
+   "Konark Festival, every year"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "nav": "Why go",
+   "h2": "Why Odisha belongs on an India trip",
+   "kind": "prose",
+   "paras": [
+    "Odisha is a state on India's east coast, on the Bay of Bengal, with a coastline of over 480 km (about 300 mi). For a foreign visitor it is above all a place of <b>stone temples</b>: Bhubaneswar, the state capital, is called the \"Temple City of India\" and, according to Incredible India, once had over 7,000 temples.",
+    "Three places sit close together on the coast: <b>Bhubaneswar</b> with its old temples and rock-cut caves, <b>Konark</b> with its Sun Temple, carved as a giant chariot with stone wheels, and <b>Puri</b>, one of Hinduism's great pilgrim towns. Chilika Lake, which Incredible India calls Asia's largest coastal lagoon, is a day trip further south.",
+    "It works best as an add-on after the Golden Triangle or <a href=\"/india-tours/varanasi-trip-guide/\">Varanasi</a>: fly into Bhubaneswar, spend 3–4 days by private car, and fly on. If you liked the carvings of <a href=\"/india-tours/khajuraho-temples/\">Khajuraho</a>, Odisha is the other great school of Indian temple building — with far fewer tour groups."
+   ]
+  },
+  {
+   "id": "temples",
+   "nav": "Temple rules",
+   "h2": "Which temples you can enter — the honest answer",
+   "kind": "table",
+   "style": "alt",
+   "lead": "This is the question most foreign visitors ask, and most guides skip it. Sources: Incredible India and the Government of India's religious-sites advisory.",
+   "head": [
+    "Temple",
+    "Can non-Hindus go inside?"
+   ],
+   "rows": [
+    [
+     "Konark Sun Temple",
+     "Yes — open to everyone. A monument, not a working temple."
+    ],
+    [
+     "Mukteswara and Rajarani, Bhubaneswar",
+     "Yes — Bhubaneswar's other old temples such as these are open to all visitors."
+    ],
+    [
+     "Lingaraj Temple, Bhubaneswar",
+     "No. Entry is restricted to Hindus; non-Hindu visitors can see the whole temple complex from a designated elevated platform outside. Open 07:00–19:00."
+    ],
+    [
+     "Jagannath Temple, Puri",
+     "No. Only Hindus may enter; visitors of other faiths see it from outside. Our <a href=\"/pilgrimage-tours/jagannath-puri/\">Jagannath Puri pilgrimage page</a> explains the temple."
+    ],
+    [
+     "What to wear and carry",
+     "Dress modestly and remove your shoes. At the Jagannath Temple, leather items, umbrellas, mobile phones and electronic gadgets are not allowed inside; mobile phones are not allowed in the Lingaraj Temple."
+    ]
+   ],
+   "note": "Only Hindus may enter the Jagannath Temple in Puri and the Lingaraj Temple in Bhubaneswar. Visitors of other faiths can view Lingaraj from a viewing platform outside, and the Konark Sun Temple and Bhubaneswar's other old temples such as Mukteswara and Rajarani are open to everyone. Dress modestly, remove shoes and leave leather items and phones where asked."
+  },
+  {
+   "id": "see",
+   "nav": "What to see",
+   "h2": "What to see in Bhubaneswar, Konark, Puri and Chilika",
+   "kind": "cards",
+   "items": [
+    [
+     "Bhubaneswar's Old Town temples",
+     "Lingaraj (11th century, built under King Jajati Keshari, its tower about 180 ft / 55 m high, with around 150 smaller shrines), Mukteswara (10th century), Rajarani (11th century), Parashurameshvara (7th–8th century) and Baitala Deula (8th century)."
+    ],
+    [
+     "Udayagiri and Khandagiri caves",
+     "Rock-cut caves dating back to the 2nd century BCE — 18 at Udayagiri and 15 sculpted caves at Khandagiri, about 7 km (4 mi) from Bhubaneswar."
+    ],
+    [
+     "Dhauli",
+     "The site of the Emperor Ashoka's rock edicts, from around 260 BCE, just outside Bhubaneswar. Nearby at Hirapur is the 9th-century Chausath Yogini temple."
+    ],
+    [
+     "Konark Sun Temple",
+     "The Sun Temple, built in the 13th century under King Narasimhadeva I (some state sources say 12th), is carved as the Sun god's chariot, with huge stone wheels. A UNESCO World Heritage Site."
+    ],
+    [
+     "Puri",
+     "One of India's most important pilgrim towns, home of the Jagannath Temple — which, says Incredible India, boasts the world's largest kitchen. The beach is a pilgrim beach for walking at sunrise; swim only where lifeguards say it's safe. Our <a href=\"/places-to-visit-in-puri/\">places to visit in Puri</a> guide lists more sights."
+    ],
+    [
+     "Chilika Lake",
+     "Incredible India calls it Asia's largest coastal lagoon. A boat trip on the lake is an easy optional day from Puri or Bhubaneswar."
+    ]
+   ]
+  },
+  {
+   "id": "loop",
+   "nav": "3–4 day plan",
+   "h2": "A 3–4 day plan by private car",
+   "kind": "table",
+   "style": "alt",
+   "lead": "Distances from the Odisha Reference Annual (Government of Odisha). Puri, Konark and Bhubaneswar form a triangle, so nothing is far.",
+   "video": "route",
+   "video_caption": "Our plan by private car: two days in Bhubaneswar, then Konark and Puri, with an optional day at Chilika Lake.",
+   "head": [
+    "Day",
+    "Plan"
+   ],
+   "rows": [
+    [
+     "Day 1",
+     "Fly into Bhubaneswar's Biju Patnaik International Airport (BBI); your driver meets you. Afternoon in the Old Town temples."
+    ],
+    [
+     "Day 2",
+     "Udayagiri and Khandagiri caves, Dhauli, and the Lingaraj viewing platform."
+    ],
+    [
+     "Day 3",
+     "Drive to Konark — about 65 km (40 mi) from Bhubaneswar — for the Sun Temple, then on to Puri, about 35 km (22 mi), for the night."
+    ],
+    [
+     "Day 4 (optional)",
+     "Chilika Lake — about 105 km (65 mi) from Bhubaneswar — then back to Bhubaneswar airport. Puri itself is about 60 km (37 mi) from Bhubaneswar."
+    ]
+   ]
+  },
+  {
+   "id": "when",
+   "nav": "When to go",
+   "h2": "When to go",
+   "kind": "cards",
+   "items": [
+    [
+     "October to March",
+     "Our planning advice: these months are cooler and drier — see our <a href=\"/india-tours/best-time-to-visit-india/\">best time to visit India</a> guide for the month-by-month picture."
+    ],
+    [
+     "Konark Festival, 1–5 December",
+     "The Konark Festival of classical dance is held every year from 1 to 5 December at the open-air auditorium beside the Sun Temple; we confirm the programme when you book."
+    ],
+    [
+     "Rath Yatra, June/July",
+     "Puri's chariot festival, when Lord Jagannath comes out onto the street and people of every faith can see the procession. Very crowded — plan well ahead."
+    ],
+    [
+     "Heat and cyclones",
+     "The coast is hot and humid for much of the year and can be hit by cyclones (mainly in the post-monsoon months) — we watch the weather with you."
+    ]
+   ]
+  },
+  {
+   "id": "safety",
+   "nav": "Visa & health",
+   "h2": "Visa, health and getting there",
+   "kind": "callout",
+   "style": "dark",
+   "text": "<b>Getting there:</b> Fly into Bhubaneswar (BBI) from Delhi, Mumbai or Kolkata — Odisha combines well with Varanasi, Kolkata and the Sundarbans. <b>Visa:</b> Apply only at the official site indianvisaonline.gov.in — beware look-alike sites that charge extra. We are not a visa agency. <b>Health:</b> The coast is hot and humid for much of the year and can be hit by cyclones (mainly in the post-monsoon months) — we watch the weather with you. For vaccines and malaria advice, consult your doctor; see CDC or NHS Fit for Travel."
+  },
+  {
+   "id": "how",
+   "nav": "How we arrange it",
+   "h2": "How we arrange your Odisha trip",
+   "kind": "steps",
+   "lead": "Odisha is not our home region — we arrange it for you, plan the whole trip from our office in Himachal and stay your single point of contact.",
+   "items": [
+    [
+     "Tell us your plan",
+     "Your dates, how many of you and your passport country — and whether Odisha is a short add-on or part of a longer trip with Varanasi, Kolkata or the Sundarbans."
+    ],
+    [
+     "Get a day-by-day plan",
+     "Private car and driver from Bhubaneswar airport, hotels at your comfort level and an optional Chilika boat trip, with a US-dollar quote."
+    ],
+    [
+     "Lock it with a 20% deposit",
+     "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."
+    ],
+    [
+     "Before the trip",
+     "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."
+    ]
+   ]
+  }
+ ],
+ "prices": {
+  "h2": "Prices",
+  "lead": "Odisha is quoted on request — the number of days, your hotels, the month and the size of your group change the total. You get a day-by-day plan with a US-dollar total and what it covers before you pay anything.",
+  "rows": [
+   [
+    "Bhubaneswar, Konark and Puri, 3–4 days",
+    "on request",
+    "Private car and driver from Bhubaneswar airport and back, hotels, optional Chilika day; excludes flights, monument tickets, meals not listed and tips"
+   ],
+   [
+    "Odisha as part of an East India trip",
+    "on request",
+    "Combined with Varanasi, Kolkata or the Sundarbans"
+   ]
+  ]
+ },
+ "faqs": [
+  [
+   "Can non-Hindus enter the Jagannath Temple in Puri?",
+   "No. Only Hindus may enter the Jagannath Temple; visitors of other faiths see it from outside. You can still walk the streets around it and, during the Rath Yatra in June/July, watch the chariot procession, which is open to everyone."
+  ],
+  [
+   "Can foreigners visit the Lingaraj Temple in Bhubaneswar?",
+   "Not inside — entry is restricted to Hindus. Non-Hindu visitors can see the whole complex from a designated elevated platform outside. Bhubaneswar's other old temples, such as Mukteswara and Rajarani, are open to everyone."
+  ],
+  [
+   "How far is Konark from Puri and Bhubaneswar?",
+   "Konark is about 35 km (22 mi) from Puri and about 65 km (40 mi) from Bhubaneswar; Puri is about 60 km (37 mi) from Bhubaneswar. All three fit into an easy loop by car."
+  ],
+  [
+   "How many days do you need in Odisha?",
+   "Three days covers Bhubaneswar, Konark and Puri; four days lets you add a boat trip on Chilika Lake."
+  ],
+  [
+   "When is the Konark Dance Festival?",
+   "Every year from 1 to 5 December, at the open-air auditorium beside the Sun Temple. We confirm the programme when you book."
+  ],
+  [
+   "What is the best time to visit Odisha?",
+   "October to March is cooler and drier, which is our planning advice. The coast is hot and humid for much of the year and can be hit by cyclones, mainly in the post-monsoon months — confirm before travel."
+  ],
+  [
+   "How do I get to Odisha?",
+   "Fly into Bhubaneswar's Biju Patnaik International Airport (BBI) from Delhi, Mumbai or Kolkata. Many visitors combine Odisha with Varanasi, Kolkata or the Sundarbans; we plan the whole route with a private driver."
+  ],
+  [
+   "Is Odisha worth visiting on a first India trip?",
+   "It is best as an add-on after the Golden Triangle or Varanasi, for temple architecture and fewer crowds. If you have only 10 days, start with the classics; if you have two weeks and love old temples, Odisha is a rewarding extra."
+  ]
+ ],
+ "sources": [
+  [
+   "Incredible India — Odisha",
+   "https://incredibleindia.gov.in/en/odisha"
+  ],
+  [
+   "Incredible India — Lingaraj Temple",
+   "https://incredibleindia.gov.in/en/odisha/bhubaneswar/lingaraj-temple"
+  ],
+  [
+   "Incredible India — Konark Festival 2026",
+   "https://www.incredibleindia.gov.in/en/festivals-and-events/odisha/konark-festival-2026"
+  ],
+  [
+   "Odisha Tourism — Heritage Sites of Odisha (PDF)",
+   "https://odishatourism.gov.in/content/dam/tourism/odishatourismbrochures/HeritageSitesofOdisha.pdf"
+  ],
+  [
+   "Government of India — Religious sites advisory (Pravasi Bharatiya Divas)",
+   "https://pbdindia.gov.in/religious-sites-advisory"
+  ],
+  [
+   "Government of Odisha — Odisha Reference Annual (distances)",
+   "https://magazines.odisha.gov.in/orissaannualreference/ORA-2017/pdf/page-297-299.pdf"
+  ],
+  [
+   "Government of India — e-Visa (official site)",
+   "https://indianvisaonline.gov.in/"
+  ]
+ ],
+ "verified": "9 Dec 2026",
+ "cta": {
+  "h2": "Add Odisha to your India trip",
+  "text": "Tell us your dates, how many of you and your passport country. We reply with a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).",
+  "wa": "Hello Suzu Travels, I'm planning a trip to Odisha (Bhubaneswar, Konark, Puri). Dates: ___ , travellers: ___ , country: ___"
+ },
+ "links": [
+  "varanasi-trip-guide",
+  "khajuraho-temples",
+  "sundarbans",
+  "private-driver-india"
+ ]
+}
