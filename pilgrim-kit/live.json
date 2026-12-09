@@ -57,5 +57,6 @@
  "kalighat": {"id": 27900, "path": "/pilgrimage-tours/kalighat/", "kind": "temple", "label": "Kalighat Kali Temple, Kolkata", "blurb": "Kolkata's Shakti Peeth on the old Ganga", "added": "2026-12-05", "shrine": "kalighat-kolkata"},
  "belur-math": {"id": 28151, "path": "/pilgrimage-tours/belur-math/", "kind": "temple", "label": "Belur Math, Howrah", "blurb": "Ramakrishna Mission's riverside home on the Ganga", "added": "2026-12-06"},
  "nathdwara": {"id": 28405, "path": "/pilgrimage-tours/nathdwara/", "kind": "temple", "label": "Shrinathji, Nathdwara", "blurb": "Child Krishna lifting Govardhan, in his haveli near Udaipur", "added": "2026-12-07"},
- "mahalaxmi-kolhapur": {"id": 28627, "path": "/pilgrimage-tours/mahalaxmi-kolhapur/", "kind": "temple", "label": "Mahalaxmi, Kolhapur", "blurb": "Ambabai, the Mother of Kolhapur — and the sun that bows to her", "added": "2026-12-08", "shrine": "mahalakshmi-kolhapur"}
+ "mahalaxmi-kolhapur": {"id": 28627, "path": "/pilgrimage-tours/mahalaxmi-kolhapur/", "kind": "temple", "label": "Mahalaxmi, Kolhapur", "blurb": "Ambabai, the Mother of Kolhapur — and the sun that bows to her", "added": "2026-12-08", "shrine": "mahalakshmi-kolhapur"},
+ "himachal-temples": {"id": 28851, "path": "/pilgrimage-tours/himachal-temples/", "kind": "guide", "label": "Temples of Himachal", "blurb": "Devbhoomi's Devi, Shiva and high-yatra shrines", "added": "2026-12-09"}
 }
