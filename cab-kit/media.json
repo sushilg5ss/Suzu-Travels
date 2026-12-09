@@ -1100,5 +1100,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "shimla-to-delhi-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@525d41786224fd96d61c296a88d1bd796747cd0a/cab-kit/media/shimla-to-delhi-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@525d41786224fd96d61c296a88d1bd796747cd0a/cab-kit/media/shimla-to-delhi-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@525d41786224fd96d61c296a88d1bd796747cd0a/cab-kit/media/shimla-to-delhi-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
