@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: #0b1f33; }
+      .kick { position: absolute; left: 90px; top: 64px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.16em; white-space: nowrap; }
+      .title { position: absolute; left: 90px; top: 108px; color: #fff; font-weight: 800; font-size: 68px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.wheel { position: absolute; left: 90px; top: 250px; width: 720px; height: 720px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .ph { position: absolute; left: 250px; top: 560px; width: 400px; text-align: center; color: #fff; font-weight: 800; }
+      .ph b { display: block; color: #d4a24c; font-size: 40px; }
+      .ph span { display: block; font-size: 30px; line-height: 1.2; margin-top: 6px; }
+      .stripT { position: absolute; left: 980px; top: 262px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.16em; white-space: nowrap; }
+      .line { position: absolute; left: 1013px; top: 340px; width: 6px; height: 520px; background: rgba(212,162,76,0.35); border-radius: 3px; }
+      .lineF { position: absolute; left: 1013px; top: 340px; width: 6px; height: 520px; background: #d4a24c; border-radius: 3px; transform-origin: 50% 0; }
+      .st { position: absolute; left: 980px; height: 72px; width: 820px; }
+      .st i { position: absolute; left: 0; top: 0; width: 72px; height: 72px; border-radius: 36px; background: #d4a24c; color: #0b1f33; font-style: normal; font-weight: 800; font-size: 34px; line-height: 72px; text-align: center; }
+      .st em { position: absolute; left: 100px; top: 6px; font-style: normal; color: #fff; font-weight: 800; font-size: 48px; white-space: nowrap; }
+      .foot { position: absolute; left: 90px; top: 1000px; width: 1740px; color: rgba(255,255,255,0.9); font-weight: 500; font-size: 30px; white-space: nowrap; }
+      .foot b { color: #d4a24c; font-weight: 800; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="all" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick">PALAMPUR TEA GARDENS · KANGRA</div>
+        <div class="title">When to go &amp; what you'll see</div>
+        <svg class="wheel" viewBox="0 0 720 720" id="wsvg"></svg>
+        <div class="ph" id="ph"><b id="phm">Mar–Apr</b><span id="pht">First flush,<br />fresh green rows</span></div>
+        <div class="stripT">LEAF TO CUP · ON AN ESTATE TOUR</div>
+        <div class="line"></div>
+        <div class="lineF" id="lineF"></div>
+        <div class="st" id="s1" style="top:320px"><i>1</i><em>Pluck</em></div>
+        <div class="st" id="s2" style="top:398px"><i>2</i><em>Wither</em></div>
+        <div class="st" id="s3" style="top:476px"><i>3</i><em>Roll</em></div>
+        <div class="st" id="s4" style="top:554px"><i>4</i><em>Ferment</em></div>
+        <div class="st" id="s5" style="top:632px"><i>5</i><em>Dry</em></div>
+        <div class="st" id="s6" style="top:710px"><i>6</i><em>Sort</em></div>
+        <div class="st" id="s7" style="top:788px"><i>7</i><em style="color:#d4a24c">Taste</em></div>
+        <div class="foot"><b>Factories run when the estate allows</b> · we confirm the day before · Get Quote: cab + stay + tour</div>
+      </div>
+    </div>
+    <script>
+      const NS = "http://www.w3.org/2000/svg";
+      const svg = document.getElementById("wsvg");
+      const cx = 360, cy = 360, R = 300, r = 220;
+      const months = ["J","F","M","A","M","J","J","A","S","O","N","D"];
+      const col = (m) => (m === 2 || m === 3) ? "#8be36a" : (m >= 4 && m <= 9) ? "#3f9b4b" : "#8fb3d4";
+      const pt = (rad, a) => [cx + rad * Math.sin(a), cy - rad * Math.cos(a)];
+      const segs = []; const lets = [];
+      for (let m = 0; m < 12; m++) {
+        const a0 = (m / 12) * 6.2832 + 0.02, a1 = ((m + 1) / 12) * 6.2832 - 0.02;
+        const [x0, y0] = pt(R, a0), [x1, y1] = pt(R, a1), [x2, y2] = pt(r, a1), [x3, y3] = pt(r, a0);
+        const p = document.createElementNS(NS, "path");
+        p.setAttribute("d", `M ${x0} ${y0} A ${R} ${R} 0 0 1 ${x1} ${y1} L ${x2} ${y2} A ${r} ${r} 0 0 0 ${x3} ${y3} Z`);
+        p.setAttribute("fill", col(m));
+        p.setAttribute("opacity", "0.35");
+        svg.appendChild(p); segs.push(p);
+        const [tx, ty] = pt((R + r) / 2, (a0 + a1) / 2);
+        const t = document.createElementNS(NS, "text");
+        t.setAttribute("x", tx.toFixed(1)); t.setAttribute("y", (ty + 12).toFixed(1));
+        t.setAttribute("text-anchor", "middle"); t.setAttribute("font-size", "34");
+        t.setAttribute("fill", "#0b1f33"); t.textContent = months[m];
+        svg.appendChild(t); lets.push(t);
+      }
+      const needle = document.createElementNS(NS, "g");
+      needle.innerHTML = '<path d="M 360 44 L 344 14 L 376 14 Z" fill="#d4a24c" stroke="#fff" stroke-width="3"/><path d="M 360 136 L 346 166 L 374 166 Z" fill="#d4a24c"/>';
+      svg.appendChild(needle);
+      const phm = document.getElementById("phm"), pht = document.getElementById("pht");
+      const phases = [
+        [2, 4, "Mar–Apr", "First flush,<br>fresh green rows"],
+        [4, 10, "May–Oct", "Plucking season,<br>monsoon in Jul–Aug"],
+        [10, 14, "Nov–Feb", "Pruning, quiet walks,<br>snow on the Dhauladhar"]
+      ];
+      let last = "";
+      function wheel(mf) {
+        // mf: month position 2..14 (Mar .. end of Feb)
+        needle.setAttribute("transform", `rotate(${((mf % 12) / 12 * 360).toFixed(2)} 360 360)`);
+        const mi = Math.floor(mf) % 12;
+        segs.forEach((s, i) => s.setAttribute("opacity", i === mi ? "1" : "0.35")); lets.forEach((t, i) => t.setAttribute("fill", i === mi ? "#0b1f33" : "#ffffff"));
+        const ph = phases.find((p) => mf >= p[0] && mf < p[1]) || phases[2];
+        if (ph[2] !== last) { phm.textContent = ph[2]; pht.innerHTML = ph[3]; last = ph[2]; }
+      }
+      wheel(2.01);
+      const tl = gsap.timeline({ paused: true });
+      tl.from([".kick", ".title"], { opacity: 0, y: 24, duration: 0.5, stagger: 0.1, ease: "power3.out" }, 0);
+      tl.from("#wsvg", { opacity: 0, scale: 0.9, transformOrigin: "50% 50%", duration: 0.6, ease: "power3.out" }, 0.2);
+      const w = { m: 2.01 };
+      tl.fromTo(w, { m: 2.01 }, { m: 13.99, duration: 9.5, ease: "none", immediateRender: false, onUpdate: () => wheel(w.m) }, 0.9);
+      tl.from(".stripT", { opacity: 0, x: 30, duration: 0.4 }, 0.6);
+      tl.fromTo("#lineF", { scaleY: 0 }, { scaleY: 1, duration: 8.2, ease: "none" }, 1.1);
+      ["#s1","#s2","#s3","#s4","#s5","#s6","#s7"].forEach((s, i) => {
+        tl.from(s, { opacity: 0, x: 40, duration: 0.45, ease: "power3.out" }, 1.0 + i * 1.2);
+      });
+      tl.from(".foot", { opacity: 0, y: 20, duration: 0.5 }, 9.8);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
