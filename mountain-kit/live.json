@@ -667,5 +667,15 @@
   "added": "2026-12-08",
   "peak_id": "bandarpunch",
   "commercial": false
+ },
+ "bhagirathi-peaks": {
+  "id": 28802,
+  "path": "/mountains-of-india/bhagirathi-peaks/",
+  "kind": "peak",
+  "label": "Bhagirathi Peaks",
+  "blurb": "6,856 m · the Gangotri trio of Bhagirathi I, II and III above Gaumukh",
+  "added": "2026-12-09",
+  "peak_id": "bhagirathi-parbat-i",
+  "commercial": false
  }
 }
