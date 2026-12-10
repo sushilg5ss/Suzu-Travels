@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-10-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v4.4 South Kerala: Trivandrum hub, Kovalam, Varkala + kerala-south template; homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "329b3cde1491d0d46b79660cf61bdef3ba27fb95f45e2b5351d8d84ed7b162b5",
+   "base_sha256": "46fb0c4c3732718c725773afcceaf187b897352174853d4fd72e0b128552c1f3",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 519538
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "e08f9f31cebef52dd4d8fb8a61139e141f753443a8251d611d507d5964ede7b6",
+   "base_sha256": "353434753596b01c669eac62b083f24011a7773d1f059c8f296faf084965e8c4",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 691320
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "bb7fb9a6938072c14264ded87b38caece6482696c2f34364c81e9f00c6f1efac",
+   "base_sha256": "c743cd7847fd5d1709fe1619864d3cbd5f320e4bee865f3bb52b1aae247c239b",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 918249
+  }
+ ]
+}
