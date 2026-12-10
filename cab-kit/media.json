@@ -1109,5 +1109,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "dehradun-to-delhi-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@d0660c355fbe3a26bcd5b17f78ccbf1dc27680ea/cab-kit/media/dehradun-to-delhi-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@d0660c355fbe3a26bcd5b17f78ccbf1dc27680ea/cab-kit/media/dehradun-to-delhi-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@d0660c355fbe3a26bcd5b17f78ccbf1dc27680ea/cab-kit/media/dehradun-to-delhi-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
