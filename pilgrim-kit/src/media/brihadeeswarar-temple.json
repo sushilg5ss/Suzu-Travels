@@ -1,0 +1,39 @@
+{
+ "hero": {
+  "arch": "gopuram",
+  "sky": "dusk",
+  "deva": "बृहदीश्वर",
+  "kicker": "Big Temple · Thanjavur",
+  "beats": [
+   "Rajaraja Chola builds a temple for Shiva",
+   "Granite rises, 1003 to 1010 CE",
+   "About 80 tonnes of stone on top",
+   "A thousand years of living worship"
+  ]
+ },
+ "story": {
+  "title": "The story of the Big Temple",
+  "beats": [
+   {
+    "arch": "pillar",
+    "sky": "night",
+    "line": "Chola emperor Rajaraja I raises a temple for Shiva"
+   },
+   {
+    "arch": "gopuram",
+    "sky": "dawn",
+    "line": "Granite rises, storey upon storey, from 1003 to 1010 CE"
+   },
+   {
+    "arch": "gopuram",
+    "sky": "saffron",
+    "line": "A capstone of about 80 tonnes crowns the tower"
+   },
+   {
+    "arch": "gopuram",
+    "sky": "night",
+    "line": "A thousand years on, the lamps are still lit for Shiva"
+   }
+  ]
+ }
+}

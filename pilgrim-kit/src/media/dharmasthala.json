@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "kerala",
+  "sky": "dusk",
+  "deva": "धर्मस्थल",
+  "kicker": "Manjunatha · Dakshina Kannada",
+  "beats": [
+   "A Jain chieftain welcomes divine guests",
+   "Dharma's guardians ask for his home",
+   "A Shiva linga comes from Kadri",
+   "Vadiraja names it the abode of dharma"
+  ]
+ },
+ "story": {
+  "title": "The legend of Dharmasthala",
+  "beats": [
+   {"arch": "hills", "sky": "dusk", "line": "At Kuduma, a Jain chieftain and his wife welcome every guest"},
+   {"arch": "pillar", "sky": "night", "line": "In a dream, Dharma's guardians ask for his home"},
+   {"arch": "hills", "sky": "dawn", "line": "Tradition says a Shiva linga was brought from Kadri"},
+   {"arch": "kerala", "sky": "saffron", "line": "Vadiraja names the place Dharmasthala, the abode of dharma"}
+  ]
+ }
+}
