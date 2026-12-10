@@ -610,5 +610,14 @@
   "blurb": "Temple city, Konark Sun Temple, Puri and Chilika in 3–4 days",
   "added": "2026-12-09",
   "focus": "odisha"
+ },
+ "bodh-gaya": {
+  "id": 29045,
+  "path": "/india-tours/bodh-gaya/",
+  "kind": "guide",
+  "label": "Bodh Gaya",
+  "blurb": "Mahabodhi Temple, monasteries and the Buddhist circuit in 2–5 days",
+  "added": "2026-12-10",
+  "focus": "bodh gaya"
  }
 }
