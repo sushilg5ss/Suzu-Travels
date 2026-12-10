@@ -1,0 +1,340 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/apsarasas-kangri/",
+ "peak_id": "apsarasas-kangri-i",
+ "title": "Apsarasas Kangri (7,245 m): Siachen's Place of the Fairies",
+ "seo_title": "Apsarasas Kangri (7,245 m): Summits, First Ascent & Access",
+ "seo_desc": "Apsarasas Kangri in the Siachen Muztagh: its three summits and the height dispute, the 1976 first ascent camp by camp, Teram Kangri and access today.",
+ "focus": "apsarasas kangri",
+ "commercial": false,
+ "label": "Apsarasas Kangri",
+ "blurb": "7,245 m · Siachen's 'place of the fairies', with Teram Kangri",
+ "verified": "10 Dec 2026",
+ "kicker": "Ladakh · Siachen Muztagh, East Karakoram · 7,245 m",
+ "tag": "Three near-equal summits, and an open question: which one is highest?",
+ "sub": "Apsarasas Kangri is a three-summit seven-thousander on the northern rim of the Siachen glacier system. Here is how high it is and why sources disagree on its highest point, what the name means, how an Osaka University team made the first ascent in 1976, the two Indian Army ascents that followed, its neighbour Teram Kangri, and what access looks like in 2026.",
+ "chips": [
+  [
+   "7,245 m",
+   "23,770 ft"
+  ],
+  [
+   "7 Aug 1976",
+   "first ascent, west ridge"
+  ],
+  [
+   "3 ascents",
+   "1976, 1980, 1988"
+  ],
+  [
+   "II and III",
+   "no recorded ascent"
+  ],
+  [
+   "Restricted",
+   "Siachen military zone"
+  ]
+ ],
+ "hero_alt": "Snowfields, a high camp at night and corniced ridges (generic stock footage, not Apsarasas Kangri itself) with an altitude read-out rising from the Teram Shehr base camp at about 5,200 m past Camp 1 on the west ridge at 5,700 m, Camp 3 at 6,700 m and the south peak at about 7,120 m to the 7,245 m summit climbed in 1976",
+ "profile_alt": "Animated altitude profile of the 1976 first-ascent camps on Apsarasas Kangri, approximate: base camp 5,200 m on 26 June, Camp 1 5,700 m, Camp 2 6,200 m, Camp 3 6,700 m, Camp 4 7,010 m on 4 August and the 7,245 m summit on 7 August 1976",
+ "q": "How high is Apsarasas Kangri, and where is it?",
+ "answer": "<b>Apsarasas Kangri</b> is 7,245 m (23,770 ft), a three-summit massif in the Siachen Muztagh of the East Karakoram, north of the Teram Shehr glacier in the Siachen area of Ladakh. Only its western summit has been climbed: first on 7 August 1976, then by Indian Army teams in 1980 and 1988. Compare it on our <a href=\"/mountains-of-india/7000m-peaks/\">7,000 m peaks list</a> and our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India's highest peaks</a>.",
+ "facts": [
+  [
+   "Height",
+   "7,245 m / 23,770 ft (Apsarasas I); its three summits are all within a few metres of each other"
+  ],
+  [
+   "Location",
+   "Siachen Muztagh, East Karakoram, north of the Teram Shehr glacier; about 35.54° N, 77.15° E, on the line between India-held Siachen (Ladakh) and China-held territory"
+  ],
+  [
+   "Name",
+   "'Place of the fairies' (apsara + sas), given by surveyor Grant Peterkin of the 1911–12 Workman expedition"
+  ],
+  [
+   "Summits",
+   "Three main summits, I–III, west to east over about 5 km; II and III have no recorded ascent"
+  ],
+  [
+   "First ascent",
+   "7 August 1976, Yoshio Inagaki, Katsuhisa Yabuta and Takamasa Miyomoto (Osaka University), by the west ridge"
+  ],
+  [
+   "Later ascents",
+   "Indian Army, 18 September 1980 (16 climbers) and 20 and 22 July 1988 (six climbers); none found since"
+  ],
+  [
+   "Parent peak",
+   "Teram Kangri I, 7,462 m / 24,482 ft, about 7.8 km west-north-west"
+  ],
+  [
+   "Status 2026",
+   "Restricted: inside the Siachen military zone; not open for civilian or foreign expeditions as far as we could find"
+  ]
+ ],
+ "intro": [
+  "<b>Status, checked December 2026: restricted, not a peak you can book.</b> Apsarasas Kangri lies inside the Siachen military zone. Every ascent after 1976 was made by the Indian Army, and we found no ascent of any kind after 1988 and no notice opening the peak to civilian or foreign teams. The Siachen tourism route the government opened in October 2019 runs only from Siachen Base Camp to Kumar Post and does not reach it. Suzu does not sell this climb; see the Himachal alternatives in the <a href=\"#difficulty\">difficulty section</a>.",
+  "<b>A rim of the Siachen.</b> The Siachen Muztagh is the range bounded by the Shaksgam River to the north and the Siachen, Teram Shehr and Rimo glaciers to the south. Its highest peak is Teram Kangri I (7,462 m); Apsarasas Kangri, its second big massif, rises about 8 km to the east-south-east, above the Teram Shehr glacier. It ranks 18th in our dataset of India's peaks and is among the 100 highest mountains on Earth. The neighbours you may already know, <a href=\"/mountains-of-india/saser-kangri/\">Saser Kangri</a> and <a href=\"/mountains-of-india/mamostong-kangri/\">Mamostong Kangri</a>, are other East Karakoram giants in the same Ladakh corner of the range.",
+  "<b>Place of the fairies.</b> The name joins <i>apsara</i>, a celestial nymph or fairy, with <i>sas</i>, place. It was given by Grant Peterkin, the surveyor of the Workman expedition to the Siachen in 1911–12 (some sources wrongly date it to 1908). For the wider picture, start with our <a href=\"/mountains-of-india/\">Indian Himalaya guide</a> or our page on the <a href=\"/mountains-of-india/ladakh/\">peaks of Ladakh</a>."
+ ],
+ "route_h2": "The 1976 first-ascent route, camp by camp",
+ "route_text": [
+  "<b>From the west, over the Bilafond La.</b> The only climb with published camp heights is the first ascent. Hideo Misawa's eight-member Osaka University team set out on 24 May 1976 and marched in from Khapalu by the Bilafond glacier, over the Bilafond La and down the Lolofond, Siachen and Teram Shehr glaciers to base camp at about 5,200 m (17,060 ft) on 26 June. This is history, not a route anyone can use today.",
+  "<b>The west ridge.</b> Camp 1 went in at about 5,700 m (18,700 ft) at the foot of the west ridge, a narrow snow ridge low down and a steep ice wall higher up. The team fixed about 500 m (1,650 ft) of rope to Camp 2, dug into a crevasse on a hanging glacier at about 6,200 m (20,350 ft), then placed Camp 3 at about 6,700 m (22,000 ft) below the south peak. Bad weather pinned all eight climbers at Camps 2 and 3. They then crossed the south peak, about 7,120 m (23,350 ft), set Camp 4 at about 7,010 m (23,000 ft) on 4 August, and three climbers reached the summit at 9 a.m. on 7 August: about eleven weeks after leaving Khapalu, six weeks from base camp. The heights are converted from the feet in the leader's report and rounded."
+ ],
+ "route": [
+  {
+   "name": "Base camp, Teram Shehr side",
+   "m": 5200,
+   "note": "Reached 26 June 1976 over the Bilafond La; porters left on 8 July"
+  },
+  {
+   "name": "Camp 1",
+   "m": 5700,
+   "note": "Foot of the west ridge, 3 July"
+  },
+  {
+   "name": "Camp 2",
+   "m": 6200,
+   "note": "In a crevasse on the hanging glacier, 20 July; about 500 m of fixed rope from Camp 1"
+  },
+  {
+   "name": "Camp 3",
+   "m": 6700,
+   "note": "Below the south peak, 26 July"
+  },
+  {
+   "name": "South peak",
+   "m": 7120,
+   "note": "Crossed on the way to Camp 4; higher than Camp 4"
+  },
+  {
+   "name": "Camp 4",
+   "m": 7010,
+   "note": "Beyond the south peak, 4 August; four climbers stayed"
+  },
+  {
+   "name": "Apsarasas I summit",
+   "m": 7245,
+   "note": "7 August 1976, 9 a.m.: Inagaki, Yabuta and Miyomoto"
+  }
+ ],
+ "itinerary_h2": "How the 1976 first ascent unfolded",
+ "itinerary": [
+  [
+   "24 May",
+   "The march in",
+   "The Osaka University team leaves Khapalu and heads up the Bilafond glacier towards the Bilafond La."
+  ],
+  [
+   "26 June",
+   "Base camp",
+   "Base camp at about 5,200 m on the Teram Shehr side, after crossing the Bilafond La and the Lolofond, Siachen and Teram Shehr glaciers. The porters leave on 8 July."
+  ],
+  [
+   "3–20 July",
+   "The west ridge",
+   "Camp 1 at about 5,700 m at the foot of the west ridge, then about 500 m of fixed rope to Camp 2, in a crevasse at about 6,200 m."
+  ],
+  [
+   "26 July–4 August",
+   "Below and over the south peak",
+   "Camp 3 at about 6,700 m; storms hold all eight climbers at Camps 2 and 3. Then over the south peak (about 7,120 m) to Camp 4 at about 7,010 m."
+  ],
+  [
+   "7 August",
+   "Summit",
+   "Yoshio Inagaki, Katsuhisa Yabuta and Takamasa Miyomoto reach the top at 9 a.m., the first ascent of Apsarasas Kangri."
+  ]
+ ],
+ "difficulty_h2": "How hard is Apsarasas Kangri?",
+ "difficulty": [
+  "Apsarasas Kangri is a remote, technical seven-thousander. The 1976 west-ridge route needed fixed rope, a snow ridge, a steep ice wall and a traverse over a subsidiary summit above 7,000 m, and the team spent about six weeks above base camp. The 1980 Army team rejected the western ridge and took a south-eastern approach instead, with twelve camps in all from the Nubra valley. On top of the climbing come the Siachen's scale, its weather and the fact that, today, only military logistics reach this part of the glacier.",
+  "Want a big Himalayan summit you can actually book? Climb in Himachal: <a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> (6,001 m) above Manali and <a href=\"/mountains-of-india/cb-13/\">CB-13</a> in Lahaul are glaciated climbs open to guided teams, and <a href=\"/mountains-of-india/reo-purgyil/\">Reo Purgyil</a> tells the story of Himachal's highest peak. Our <a href=\"/adventure/himalayan-peak-expeditions/\">guided Himalayan peak expeditions</a> page is where to start."
+ ],
+ "skills": [
+  [
+   "Experience",
+   "Several earlier expeditions above 6,500 m, including technical snow and ice."
+  ],
+  [
+   "Technique",
+   "Fixed-rope work, steep ice, crevasse rescue and long ridge traverses."
+  ],
+  [
+   "Endurance",
+   "Weeks of load-carrying and waiting out storms above 6,000 m."
+  ],
+  [
+   "Access",
+   "Military permission and logistics: every ascent since 1976 was by the Indian Army."
+  ]
+ ],
+ "months": {
+  "Jan": "no",
+  "Feb": "no",
+  "Mar": "no",
+  "Apr": "no",
+  "May": "no",
+  "Jun": "no",
+  "Jul": "good",
+  "Aug": "good",
+  "Sep": "good",
+  "Oct": "no",
+  "Nov": "no",
+  "Dec": "no"
+ },
+ "season_h2": "When was Apsarasas Kangri climbed?",
+ "season_text": [
+  "<b>July to September.</b> All three recorded ascents fall in this window: 7 August 1976, 18 September 1980 and 20–22 July 1988. The 1976 team spent late May and June on the long march in before climbing in July and August.",
+  "Our <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a> guide compares the seasons region by region."
+ ],
+ "permits_h2": "Access, permits and the Siachen",
+ "permits": [
+  "<b>Status first.</b> A permit does not open a closed area. Apsarasas Kangri stands in the Siachen military zone, on the line between India-held Siachen and China-held territory. We found no IMF or Army notice opening it, and no civilian or foreign ascent since 1976 (as of December 2026).",
+  "<b>Siachen tourism is not climbing.</b> On 21 October 2019 the defence minister announced that the route from Siachen Base Camp, at about 12,000 ft (3,660 m) and roughly six hours' drive north of Leh, to Kumar Post, at about 15,000 ft (4,570 m), would open to tourists. It is an Army-run trek and stops far short of the Teram Shehr junction and the peaks beyond it, Apsarasas included.",
+  "<b>If it ever opens.</b> At 7,245 m the peak would fall in the IMF's band above 7,000 m: base fee <b>US$1,000</b> for a team of two, plus US$500 for liaison-officer equipment; per-member charges apply (IMF peak-fee page, as of 1 Oct 2026). This is information only, not a sign that the peak is open. In the East Karakoram the IMF permits foreign climbers only on joint expeditions with Indian climbers; foreigners also need a Protected Area Permit for Nubra, and a restricted area needs the X (mountaineering) visa, so always confirm with the Indian mission. More in our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a> and <a href=\"/mountains-of-india/mountaineering-in-india/\">mountaineering in India for foreign climbers</a>."
+ ],
+ "gear_h2": "What a seven-thousander like this demands",
+ "gear": [
+  "High-altitude double boots with crampons",
+  "Ice axe and a second technical tool for steep ice",
+  "Helmet, harness, ascender, descender and slings",
+  "Fixed rope, snow and ice anchors and crevasse-rescue kit",
+  "Expedition down suit or down jacket and trousers",
+  "Sleeping bag for −25 °C or colder",
+  "Expedition mittens plus liner gloves",
+  "Glacier sunglasses and goggles (UV400), sunscreen and lip balm",
+  "Headlamp with spare batteries and a full expedition first-aid kit"
+ ],
+ "history_h2": "Climbing history of Apsarasas Kangri",
+ "history": [
+  "<b>1909–1912, names on the map.</b> Longstaff, Neve and Slingsby named the Teram Shehr glacier, 'the destroyed city', in 1909. On the Workman expedition of 1911–12 the surveyor Grant Peterkin named both Apsarasas and Teram Kangri.",
+  "<b>1975–1976, the Japanese approach from the west.</b> In 1975 a Shizuoka University team crossed the Bilafond La and climbed Teram Kangri II and I; Kazuo Kodaka and Yasunori Kobayashi reached the main summit on 12 August 1975. The next summer Hideo Misawa's Osaka University team followed the same approach to the Teram Shehr glacier, and on 7 August 1976 Yoshio Inagaki, Katsuhisa Yabuta and Takamasa Miyomoto made the first ascent of Apsarasas Kangri by the west ridge, over the south peak.",
+  "<b>1980, the Indian Army from the Nubra.</b> A team led by Brigadier K. N. Thadani left Leh on 25 July 1980, crossed the Khardung La, went up the Nubra valley to the Siachen snout and placed an advance base where the Siachen, Teram Shehr and Lolofond glaciers meet. Rejecting the western ridge, they climbed from the south-east and on 18 September 1980 put 16 climbers on the summit in two parties, seven at 11:12 a.m. and nine in the afternoon (Himalayan Journal 38).",
+  "<b>1988 and after.</b> Six members of another Army team reached the top on 20 and 22 July 1988; the leader and route were never published. We found no ascent since. Apsarasas II and III have no recorded ascent: the Indian Mountaineering Foundation once listed them among its 'virgin peaks' of the East Karakoram. In 2002 the Kapadia–Sakai expedition explored the Teram Shehr ice plateau to its head. Since 2023 the peak has featured in 'highest unclimbed mountain' stories, and after Karjiang's first ascent on 13 August 2024 its eastern summit is one of only three unclimbed main summits higher than Karjiang on Eberhard Jurgalski's list; see our <a href=\"/mountains-of-india/unclimbed-peaks/\">unclimbed peaks of India</a> page."
+ ],
+ "extra_sections": [
+  {
+   "id": "summits",
+   "label": "Summits",
+   "kicker": "Three summits",
+   "h2": "Apsarasas I, II and III: which summit is highest?",
+   "html": "<p>Apsarasas Kangri has at least three main summits of near-equal height, strung west to east over about 5 km; the eastern one is separated by a saddle just above 6,800 m (22,300 ft). Its prominence is about 600 m (2,000 ft). Sources give slightly different heights, and they do not agree on which summit is the highest.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:600px\"><thead><tr><th>Source</th><th>Apsarasas I</th><th>Apsarasas II</th><th>Apsarasas III</th><th>Highest</th></tr></thead><tbody><tr><td>Himalayan Journal 38 (1982)</td><td class=\"n\">7,245 m</td><td class=\"n\">7,240 m</td><td class=\"n\">7,230 m</td><td>I, the climbed western summit</td></tr><tr><td>Wikipedia, PeakVisor (and our dataset)</td><td class=\"n\">7,245 m</td><td class=\"n\">7,239 m</td><td>–</td><td>I, the climbed western summit</td></tr><tr><td>PeakBook</td><td class=\"n\">7,245 m</td><td>–</td><td class=\"n\">7,236 m</td><td>–</td></tr><tr><td>Eberhard Jurgalski (8000ers.com, via ExplorersWeb 2023)</td><td>East summit, 7,243 m, unclimbed</td><td>West summit, 7,241 m, climbed 1976</td><td>–</td><td>The unclimbed eastern summit, by about 2 m</td></tr></tbody></table></div><div class=\"szm-call\"><p><b>In short:</b> most sources call the western summit, the one climbed in 1976, 1980 and 1988, Apsarasas I and the highest point. A more recent analysis of survey data puts the unclimbed eastern summit a couple of metres higher and relabels the climbed one 'Apsarasas Kangri II'. So whether the very highest point of Apsarasas has been climbed depends on which data you trust.</p></div>"
+  },
+  {
+   "id": "teram-kangri",
+   "label": "Teram Kangri",
+   "kicker": "The neighbour",
+   "h2": "Teram Kangri, the parent peak next door",
+   "html": "<p>Teram Kangri is the highest massif of the Siachen Muztagh and Apsarasas Kangri's parent peak, about 7.8 km to the west-north-west. Its name comes from a Yarkandi legend of a great town at the Teram Shehr glacier, the 'destroyed city' below both peaks.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:520px\"><thead><tr><th>Peak</th><th>Height</th><th>First ascent</th></tr></thead><tbody><tr><td>Teram Kangri I</td><td class=\"n\">7,462 m / 24,482 ft</td><td>12 Aug 1975, Kazuo Kodaka and Yasunori Kobayashi (Shizuoka University); Indian Army again in 1992</td></tr><tr><td>Teram Kangri II</td><td class=\"n\">7,407 m / 24,301 ft</td><td>1975, the same Shizuoka team; Indian Army (Col Narendra Kumar) in 1978</td></tr><tr><td>Teram Kangri III</td><td class=\"n\">7,382 m / 24,219 ft</td><td>1979, a Japanese team led by S. Hanada</td></tr><tr><td>Apsarasas Kangri I</td><td class=\"n\">7,245 m / 23,770 ft</td><td>7 Aug 1976, Osaka University</td></tr></tbody></table></div><div class=\"szm-call\"><p><b>Why 1978 matters:</b> the Indian Army's 1978 climb of Teram Kangri II from the Nubra side is often described as India's first move to assert its claim to the Siachen. Like Apsarasas, all three Teram Kangri summits lie in the restricted military zone today.</p></div>"
+  }
+ ],
+ "quote_h2": "Dreaming of a big Himalayan summit? Climb in Himachal",
+ "quote_text": "Suzu arranges climbs in Himachal only, and Apsarasas Kangri is closed inside the Siachen military zone, so we do not sell it. If a glaciated Himalayan summit is your goal, Himachal has the steps: Friendship Peak first, then Deo Tibba above Manali or CB-13 in Lahaul. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Apsarasas Kangri: questions people ask",
+ "faqs": [
+  [
+   "How high is Apsarasas Kangri?",
+   "7,245 m (23,770 ft) for the main western summit in most sources. Its three summits are all about 7,230–7,245 m, and sources differ by a few metres."
+  ],
+  [
+   "Is Apsarasas Kangri unclimbed?",
+   "Not entirely. The western summit was climbed in 1976, 1980 and 1988. Summits II and III have no recorded ascent, and one analysis of survey data puts the unclimbed eastern summit a couple of metres higher than the climbed one."
+  ],
+  [
+   "Where is Apsarasas Kangri?",
+   "In the Siachen Muztagh of the East Karakoram, north of the Teram Shehr glacier, on the line between India-held Siachen in Ladakh and China-held territory."
+  ],
+  [
+   "What does Apsarasas mean?",
+   "'Place of the fairies', from apsara (a fairy or celestial nymph) and sas (place). The surveyor Grant Peterkin of the 1911–12 Workman expedition gave the name."
+  ],
+  [
+   "Who first climbed Apsarasas Kangri?",
+   "Yoshio Inagaki, Katsuhisa Yabuta and Takamasa Miyomoto of Osaka University, led by Hideo Misawa, on 7 August 1976, by the west ridge over the south peak."
+  ],
+  [
+   "Can you climb Apsarasas Kangri?",
+   "Not as a normal expedition. It sits in the Siachen military zone; every ascent after 1976 was by the Indian Army, none is recorded after 1988, and we found no notice opening it to civilians (as of December 2026)."
+  ],
+  [
+   "Can tourists go to the Siachen glacier?",
+   "Since October 2019 an Army-run route from Siachen Base Camp to Kumar Post has been open to tourists. The peaks beyond it, including Apsarasas Kangri, are not part of it."
+  ],
+  [
+   "How is Apsarasas Kangri related to Teram Kangri?",
+   "Teram Kangri I (7,462 m), about 7.8 km west-north-west, is its parent peak and the highest of the Siachen Muztagh."
+  ]
+ ],
+ "sources": [
+  [
+   "American Alpine Journal 1977 — Apsarasas (Hideo Misawa), Asia section PDF",
+   "http://c498469.r69.cf2.rackcdn.com/1977/asia1977_236-284.pdf"
+  ],
+  [
+   "Himalayan Journal 38 (1982) — The Ascent of Apsarasas I in the Karakoram (Brig K. N. Thadani)",
+   "https://www.himalayanclub.org/hj/38/19/the-ascent-of-apsarasas-i-in-the-karakoram/"
+  ],
+  [
+   "American Alpine Journal 1981 — Asia, Pakistan, Apsarasas",
+   "https://publications.americanalpineclub.org/articles/12198129802/Asia-Pakistan-Apsarasas"
+  ],
+  [
+   "American Alpine Journal 1989 — Eastern Karakoram: Apsarasas, Mamostong and Saser Kangri",
+   "https://publications.americanalpineclub.org/articles/12198924001/Asia-IndiaEastern-Karakoram-Apsarasas-Mamostong-and-Saser-Kangri-I-and-IV"
+  ],
+  [
+   "American Alpine Journal 1976 — Asia, Pakistan, Teram Kangri",
+   "https://publications.americanalpineclub.org/articles/12197654203"
+  ],
+  [
+   "American Alpine Journal — Karjiang, first ascent (2024)",
+   "https://publications.americanalpineclub.org/articles/13201217147"
+  ],
+  [
+   "Harish Kapadia — Exploring Teram Shehr Plateau",
+   "https://www.harishkapadia.com/?p=8424"
+  ],
+  [
+   "ExplorersWeb — Five highest unclimbed mountains: Apsarasas Kangri I (Sep 2023)",
+   "https://explorersweb.com/five-highest-unclimbed-mountains-apsarasas-kangri-i/"
+  ],
+  [
+   "Wikipedia — Apsarasas Kangri",
+   "https://en.wikipedia.org/wiki/Apsarasas_Kangri"
+  ],
+  [
+   "Wikipedia — Siachen Muztagh",
+   "https://en.wikipedia.org/wiki/Siachen_Muztagh"
+  ],
+  [
+   "Wikipedia — Teram Kangri",
+   "https://en.wikipedia.org/wiki/Teram_Kangri"
+  ],
+  [
+   "Wikipedia — Siachen Base Camp (India)",
+   "https://en.wikipedia.org/wiki/Siachen_Base_Camp_(India)"
+  ],
+  [
+   "PeakVisor — Apsarasas Kangri I",
+   "https://peakvisor.com/peak/apsarasas-kangri-i.html"
+  ],
+  [
+   "PeakBook — Apsarasas III",
+   "https://peakbook.org/peakbook-element/105194/Apsarasas+III.html"
+  ],
+  [
+   "ThePrint — Siachen area now open to tourists (21 Oct 2019)",
+   "https://theprint.in/india/siachen-area-worlds-highest-battlefield-now-open-to-tourists-rajnath-singh/309161"
+  ],
+  [
+   "Indian Mountaineering Foundation — Peak fees",
+   "https://www.indmount.org/IMF/peakfee"
+  ]
+ ],
+ "sameAs": [
+  "https://en.wikipedia.org/wiki/Apsarasas_Kangri"
+ ]
+}

@@ -677,5 +677,15 @@
   "added": "2026-12-09",
   "peak_id": "bhagirathi-parbat-i",
   "commercial": false
+ },
+ "apsarasas-kangri": {
+  "id": 29078,
+  "path": "/mountains-of-india/apsarasas-kangri/",
+  "kind": "peak",
+  "label": "Apsarasas Kangri",
+  "blurb": "7,245 m · Siachen's 'place of the fairies', with Teram Kangri",
+  "added": "2026-12-10",
+  "peak_id": "apsarasas-kangri-i",
+  "commercial": false
  }
 }
