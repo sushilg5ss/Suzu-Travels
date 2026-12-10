@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-11-homepage-nav-v2b",
+ "agent": "Interactive",
+ "summary": "Homepage header v2 follow-up: phone drawer link text wraps inside cards",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "f6b3a4cb0178db12d5e6807e1b4df7c268f5c8baa2cfb5dc698dde5a6d9fb997",
+   "base_sha256": "cea4909d57359826419e4dc22feef8a0d70dc668046fb41f855d62bbde47f9f8",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 930447
+  }
+ ]
+}
