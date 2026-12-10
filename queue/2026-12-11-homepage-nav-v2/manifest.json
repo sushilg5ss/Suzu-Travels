@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-11-homepage-nav-v2",
+ "agent": "Interactive",
+ "summary": "Homepage header v2: 7 top items (Destinations, Devotional, Adventure, International, Cabs, Blogs, About), mega panels with Jain links, new phone drawer with Call/WhatsApp/Quote",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "cea4909d57359826419e4dc22feef8a0d70dc668046fb41f855d62bbde47f9f8",
+   "base_sha256": "f12b47fd4d83843c3589b1cc6901c7206f28037292ade63319b6749d42e688e5",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 930395
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "3948ec6feb481e3ab43812f42714a5bda560f66b4daeba19873cb23c02af04ff",
+   "base_sha256": "3e7920e9880d84b33b115534830e279c376985e91d432dd1d095b1058988b796",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 15957
+  }
+ ]
+}
