@@ -272,6 +272,21 @@ const { chromium, devices } = require('playwright');
       r.kerala.ok = r.kerala.ok && r.kerala.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v4.4: South Kerala (Kochi 1N → Munnar 2N → Thekkady 1N → Alleppey 1N → Varkala 1N → Kovalam 2N → Trivandrum), EN + HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('kerala-south')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      r.keralaSouth = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.keralaSouth.ok = days.length === 9 && /Kochi/.test(days[0]) && /Varkala/.test(days.join(' ')) && /Kovalam/.test(days.join(' ')) && /Trivandrum/.test(days[8] || '') && !r.keralaSouth.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4p-kerala-south.png`, fullPage: true });
+      const st = { v: 1, s: 'kochi', e: 'trivandrum', d: '2027-01-18', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['kochi', 1], ['munnar', 2], ['thekkady', 1], ['alleppey', 1], ['varkala', 1], ['kovalam', 2]], x: [], tp: 'kerala-south', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      r.keralaSouth.hi = { days: hd, englishLeft: hd.join(' ').match(/Varkala|Kovalam|Trivandrum|Padmanabhaswamy|Napier|Vizhinjam|Poovar|Kanyakumari|Papanasam|Sivagiri|Kappil|Janardhana|Hawa beach/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.keralaSouth.hi.ok = hd.length === 9 && !r.keralaSouth.hi.englishLeft.length && !r.keralaSouth.hi.overflow;
+      r.keralaSouth.ok = r.keralaSouth.ok && r.keralaSouth.hi.ok;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v4.3: Goa (North Goa 3N → South Goa 2N → North Goa), EN + HI; Dudhsagar only Oct–May, union/tourist-taxi note
       await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
       await p3.evaluate(() => SuzuTripPlanner.load('goa-beaches')); await p3.waitForTimeout(1200);

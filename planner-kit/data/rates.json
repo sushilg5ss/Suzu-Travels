@@ -31,7 +31,8 @@
       "rajasthan":    {"label": "Rajasthan city / heritage", "deluxe": 6200},
       "kerala":       {"label": "Kerala hill resort (Munnar / Thekkady)", "deluxe": 4800},
       "houseboat":    {"label": "Alleppey houseboat (private 1-bedroom AC, all meals)", "deluxe": 13500},
-      "goa":          {"label": "Goa beach hotel (North / South Goa)", "deluxe": 7000}
+      "goa":          {"label": "Goa beach hotel (North / South Goa)", "deluxe": 7000},
+      "kerala_beach": {"label": "Kerala beach resort (Kovalam / Varkala)", "deluxe": 5600}
     },
     "tiers": [
       {"id": "standard", "name": "Standard (2★ / homestay)", "hi": "स्टैंडर्ड", "f": 0.7},

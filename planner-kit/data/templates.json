@@ -1232,6 +1232,44 @@
   ]
  },
  {
+  "id": "kerala-south",
+  "cat": "honeymoon",
+  "name": "Kerala with Varkala & Kovalam beaches — Kochi to Trivandrum",
+  "hi": "केरल, वर्कला और कोवलम बीच के साथ — कोच्चि से त्रिवेंद्रम",
+  "start": "kochi",
+  "end": "trivandrum",
+  "stops": [
+   [
+    "kochi",
+    1
+   ],
+   [
+    "munnar",
+    2
+   ],
+   [
+    "thekkady",
+    1
+   ],
+   [
+    "alleppey",
+    1
+   ],
+   [
+    "varkala",
+    1
+   ],
+   [
+    "kovalam",
+    2
+   ]
+  ],
+  "tags": [
+   "couple",
+   "family"
+  ]
+ },
+ {
   "id": "goa-beaches",
   "cat": "honeymoon",
   "name": "Goa — North & South Goa beaches",

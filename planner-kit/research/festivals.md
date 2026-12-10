@@ -73,3 +73,7 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Mattancherry Palace museum (ASI), Kochi: closed Fridays → CLOSED_DAYS [5]; Paradesi Synagogue (Jew Town) closed Fridays & Saturdays (note).
 - Tata Tea Museum (KDHP), Nallathanni, Munnar: closed Mondays → CLOSED_DAYS [1].
 - Eravikulam National Park: closed every year about 1 Feb – 31 Mar for Nilgiri tahr calving (dates set yearly by Kerala Forest Dept) → sight months Apr–Jan.
+
+## South Kerala (10 Dec 2026, v4.4)
+- Napier Museum, Thiruvananthapuram: 'Timings (Monday Holiday)', 10:00 AM–4:45 PM, Wednesday 1:00–4:45 PM — https://www.keralatourism.org/destination/napier-museum-thiruvananthapuram/327/
+- Sree Padmanabhaswamy Temple: only Hindus permitted inside; darshan slots 3:30 AM–12 noon and 4:30–7:20 PM (change on festivals) — https://www.keralatourism.org/destination/padmanabha-swamy-temple-thiruvananthapuram/13/ ; dress code men mundu/dhoti no shirt, women sari / set-mundu / skirt-and-blouse, dhotis on rent — https://www.keralatourism.org/faq/is-there-any-dress-code-for-padmanabha-swamy-temple

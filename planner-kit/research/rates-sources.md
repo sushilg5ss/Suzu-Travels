@@ -147,3 +147,10 @@ Public metasearch (SlickTrip), Calangute, 1 night, 2 adults, 3★+ cheapest room
 | 15 Jun 27 (monsoon) | 4,434, 4,988, 5,450, 10,162, 11,732 (5★ 5,820–12,379) | ≈ 5,000 (≈ 5,800 with MAP) | 7,000 × 1.25 = 8,750 (Mar 15–Jun 30 default peak) | above market |
 → new class `goa` 7,000; Christmas–New Year Goa week is far above any multiplier (team confirms). Car: Goa tourist taxis (outside cabs restricted) → local_union_factor goa 1.25.
 Sources: https://slicktrip.com/hotels?key=Calangute,-Goa%3B2027-01-15%3B2027-01-16%3B2%3B0&hotel_class=3,4,5 and https://slicktrip.com/hotels?key=Calangute,-Goa%3B2027-06-15%3B2027-06-16%3B2%3B0&hotel_class=3,4,5
+
+## Kerala beach class (10 Dec 2026, v4.4) — kerala_beach 5,600
+| date checked | stay date | place | public 3★ range (2 adults, 1 night) | 4★+ | source |
+|---|---|---|---|---|---|
+| 2026-12-10 | 15 Jan 2027 | Kovalam | ₹3,614–5,190 (median ≈ ₹4,600) | ₹7,507 (4★), ₹7,785 (5★) | SlickTrip hotel search (Google Hotels data) |
+| 2026-12-10 | 15 Jan 2027 | Varkala | ₹2,039–7,878 (median ≈ ₹4,800) | — | SlickTrip hotel search |
+Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's own windows.

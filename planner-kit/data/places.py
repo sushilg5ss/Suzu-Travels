@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach
 """
 
 P = []
@@ -359,6 +359,24 @@ add("southgoa", "South Goa (Colva / Benaulim)", "दक्षिण गोवा
      ("Spice plantation, Ponda", 70, "Guided walk with Goan lunch — price on request")],
     tip="South Goa is quieter, with long clean beaches; Dabolim airport and Madgaon railway station are about 30 minutes away", local_km=50)
 
+# v4.4 (10 Dec 2026): South Kerala — Thiruvananthapuram (Trivandrum) hub, Kovalam and Varkala beaches (Kerala Tourism timings in research/festivals.md)
+add("trivandrum", "Thiruvananthapuram (Trivandrum)", "तिरुवनंतपुरम (त्रिवेंद्रम)", 8.5241, 76.9366, "kerala", "hub", "metro",
+    [("Sree Padmanabhaswamy Temple", 6, "Only Hindus are allowed inside; men wear mundu or dhoti and no shirt, women a sari or set-mundu — dhotis on rent at the gate"),
+     ("Napier Museum & Art Gallery (closed Mondays)", 6, "Open 10 AM to 4:45 PM; on Wednesdays it opens only at 1 PM"),
+     ("Shanghumukham beach", 16)],
+    tip="Trivandrum International Airport is about 6 km from the city and 15 km from Kovalam; Thiruvananthapuram Central railway station pickup", local_km=40)
+
+add("kovalam", "Kovalam", "कोवलम", 8.3988, 76.9784, "kerala", "stay", "kerala_beach",
+    [("Lighthouse beach & Vizhinjam lighthouse", 4), ("Hawa beach sunset", 4),
+     ("Poovar backwater & estuary boat ride", 36, "Boat price on request"),
+     ("Kanyakumari day trip — Vivekananda Rock & Thiruvalluvar statue", 176, "About 2½ hours each way; the ferry to Vivekananda Rock runs about 8 AM to 4 PM — leave early")],
+    tip="Kovalam is a crescent of three beaches; swim only between the lifeguard flags — the sea is rough from June to September", local_km=40)
+
+add("varkala", "Varkala", "वर्कला", 8.7379, 76.7163, "kerala", "stay", "kerala_beach",
+    [("Varkala North Cliff & Papanasam beach", 4), ("Janardhana Swamy Temple", 4, "Traditional dress inside; non-Hindus may see the temple from outside"),
+     ("Sivagiri Mutt (Sree Narayana Guru)", 8), ("Kappil beach & backwater", 18)],
+    tip="Cliff-top cafés and Ayurveda centres; the cliff path has no railings in places — take care after dark", local_km=40)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -372,6 +390,7 @@ CLOSED_DAYS = {
     "Padmaja Naidu Zoo & Himalayan Mountaineering Institute (closed Thursdays)": [4],  # pnhzp.gov.in: zoo + HMI closed on Thursdays
     "Mattancherry Palace & Jew Town (closed Fridays)": [5],   # ASI Mattancherry Palace museum closed Fridays (research/festivals.md, 8 Dec 2026)
     "Tata Tea Museum (closed Mondays)": [1],           # KDHP Tea Museum, Nallathanni: closed Mondays
+    "Napier Museum & Art Gallery (closed Mondays)": [1],  # keralatourism.org/destination/napier-museum-thiruvananthapuram/327: Monday holiday; Wed opens 1 PM
 }
 for _p in P:
     for _s in _p["sights"]:
