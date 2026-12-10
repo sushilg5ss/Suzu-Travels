@@ -1,0 +1,94 @@
+{
+ "_note": "Media for /india-tours/bodh-gaya/ (guide). Made by the Page Builder (day) 10 Dec 2026 per page-builder.md Step 1.3 (row researched, no media). 3 new Unsplash photos (CREDITS.md): Mahabodhi Temple tower (opening, tilt), golden seated Buddha statue in the Mahabodhi Temple grounds (cropped so the text sits beside it), large stone Buddha statue (cropped); + existing px-30984692 Dhamek Stupa, Sarnath. Route: fact-pack Media notes coords. No cost ladder (price on request).",
+ "hero": {
+  "kicker": "BODH GAYA · BIHAR",
+  "scenes": [
+   {
+    "img": "us-_RstDhmP2dU.jpg",
+    "kind": "tilt",
+    "from": {
+     "y": 1250
+    },
+    "to": {
+     "y": 850
+    }
+   },
+   {
+    "img": "us-PepsloMrpcU.jpg",
+    "kind": "tilt",
+    "from": {
+     "y": 900
+    },
+    "to": {
+     "y": 1300
+    }
+   },
+   {
+    "img": "us-0DZOkSqiFdY.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 420
+    },
+    "to": {
+     "scale": 1.04,
+     "x": -20,
+     "y": 400
+    }
+   },
+   {
+    "img": "px-30984692.jpg",
+    "kind": "tilt",
+    "from": {
+     "y": 1250
+    },
+    "to": {
+     "y": 950
+    }
+   }
+  ],
+  "steps": [
+   "MAHABODHI TEMPLE",
+   "WHERE BUDDHA WOKE",
+   "MONASTERY TRAIL",
+   "SARNATH"
+  ]
+ },
+ "route": {
+  "title": "THE BUDDHIST LOOP",
+  "sub": "Varanasi to Patna in 5 days by private car",
+  "bounds": "auto",
+  "dur": 11,
+  "stops": [
+   {
+    "name": "Varanasi",
+    "sub": "the ghats & Sarnath",
+    "day": "Day 1",
+    "lat": 25.3176,
+    "lon": 82.9739
+   },
+   {
+    "name": "Bodh Gaya",
+    "sub": "Mahabodhi Temple",
+    "day": "Day 2–3",
+    "lat": 24.6961,
+    "lon": 84.987
+   },
+   {
+    "name": "Rajgir & Nalanda",
+    "sub": "hills & ancient ruins",
+    "day": "Day 4",
+    "lat": 25.0829,
+    "lon": 85.4319
+   },
+   {
+    "name": "Patna",
+    "sub": "fly out",
+    "day": "Day 5",
+    "lat": 25.5941,
+    "lon": 85.1376
+   }
+  ]
+ }
+}
