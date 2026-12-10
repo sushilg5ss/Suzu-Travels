@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 20%, #16324f 0%, #0b1f33 70%); }
+      .kick { position: absolute; left: 80px; top: 54px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 80px; top: 92px; color: #fff; font-weight: 800; font-size: 60px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .card { position: absolute; top: 640px; width: 640px; height: 150px; border-radius: 20px; padding: 24px 28px; background: rgba(255,255,255,0.06); border: 3px solid; }
+      .card h3 { color: #fff; font-weight: 800; font-size: 34px; line-height: 1.1; white-space: nowrap; }
+      .card p { margin-top: 12px; color: rgba(255,255,255,0.88); font-weight: 500; font-size: 26px; line-height: 1.25; white-space: nowrap; }
+      .foot { position: absolute; left: 80px; top: 830px; color: rgba(255,255,255,0.78); font-weight: 500; font-size: 24px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick" id="kick">MANALI SNOW DAY · HOW IT WORKS</div>
+        <div class="ttl" id="ttl">Nehru Kund on the Solang road</div>
+        <svg class="map" viewBox="0 0 1600 900">
+          <defs><clipPath id="cp"><rect id="cpr" x="0" y="380" width="0" height="200" /></clipPath></defs>
+          <path d="M 120 470 L 1480 470" stroke="rgba(255,255,255,0.14)" stroke-width="14" stroke-linecap="round" />
+          <g clip-path="url(#cp)">
+            <path d="M 120 470 L 470 470" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+            <path d="M 470 470 L 1480 470" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="6 18" />
+          </g>
+          <g id="bh" opacity="0">
+            <path d="M 470 452 C 500 360, 560 290, 640 236" fill="none" stroke="#9fd3f0" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round" />
+            <circle cx="652" cy="228" r="16" fill="#9fd3f0" />
+            <text x="680" y="226" style="font-size:28px">Bhrigu Lake</text>
+            <text x="680" y="258" style="font-size:22px;fill:#9fd3f0">local belief: the spring's source</text>
+          </g>
+          <g id="n1"><circle cx="120" cy="470" r="14" fill="#fff" /><text x="120" y="530" text-anchor="middle" style="font-size:28px">Manali</text></g>
+          <g id="n2"><circle cx="470" cy="470" r="18" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="470" y="530" text-anchor="middle" style="font-size:30px;fill:#d4a24c">Nehru Kund</text></g>
+          <g id="n3"><circle cx="760" cy="470" r="11" fill="#fff" /><text x="760" y="530" text-anchor="middle" style="font-size:24px">Palchan</text></g>
+          <g id="n4"><circle cx="1060" cy="470" r="14" fill="#fff" /><text x="1060" y="530" text-anchor="middle" style="font-size:28px">Solang</text></g>
+          <g id="n5"><circle cx="1440" cy="470" r="14" fill="#fff" /><text x="1440" y="530" text-anchor="middle" style="font-size:26px">Atal Tunnel</text><text x="1440" y="562" text-anchor="middle" style="font-size:26px">– Sissu</text></g>
+          <g id="km"><text x="295" y="440" text-anchor="middle" style="font-size:30px">about 5–6 km</text></g>
+          <g id="stop" opacity="0">
+            <circle id="sring" cx="470" cy="470" r="34" fill="none" stroke="#e5484d" stroke-width="5" />
+            <rect x="250" y="566" width="440" height="48" rx="24" fill="#e5484d" />
+            <text x="470" y="598" text-anchor="middle" style="font-size:22px">Police stop point after heavy snow</text>
+          </g>
+        </svg>
+        <div class="card" id="cg" style="left:80px;border-color:#3fbf7f"><h3><span style="color:#3fbf7f">●</span> Road open</h3><p>Carry on to Solang or the Atal Tunnel</p></div>
+        <div class="card" id="ca" style="left:760px;border-color:#e8a33a"><h3><span style="color:#e8a33a">●</span> Traffic stopped</h3><p>We switch to the nearest open snow spot</p></div>
+        <div class="foot" id="foot">We check the forecast and road status before you leave · snow is never promised on a date</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kick", "#ttl"], { opacity: 0, y: 24, duration: 0.5, stagger: 0.12, ease: "power3.out" }, 0.1);
+      tl.fromTo("#cpr", { attr: { width: 0 } }, { attr: { width: 1600 }, duration: 2.6, ease: "power1.inOut" }, 0.6);
+      [["#n1", 0.6], ["#n2", 1.3], ["#n3", 1.9], ["#n4", 2.4], ["#n5", 3.0]].forEach(([id, t]) => {
+        tl.from(id, { opacity: 0, y: 14, duration: 0.4, ease: "back.out(2)" }, t);
+      });
+      tl.from("#km", { opacity: 0, duration: 0.4 }, 1.4);
+      tl.to("#bh", { opacity: 1, duration: 0.6, ease: "power2.out" }, 3.5);
+      tl.to("#stop", { opacity: 1, duration: 0.4, ease: "power2.out" }, 4.8);
+      tl.fromTo("#sring", { scale: 1, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 1.0, repeat: 5, ease: "sine.out", svgOrigin: "470 470", immediateRender: false }, 5.0);
+      tl.from("#cg", { opacity: 0, y: 30, duration: 0.5, ease: "power3.out" }, 6.4);
+      tl.from("#ca", { opacity: 0, y: 30, duration: 0.5, ease: "power3.out" }, 7.0);
+      tl.from("#foot", { opacity: 0, duration: 0.5 }, 7.8);
+      tl.set("#sring", { scale: 1, opacity: 1 }, 11.5);
+      tl.to({}, { duration: 0.01 }, 11.99);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
