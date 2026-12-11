@@ -1118,5 +1118,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "srinagar-to-pahalgam-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@1806da0aa247fce2a939da647804f55c7eada933/cab-kit/media/srinagar-to-pahalgam-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@1806da0aa247fce2a939da647804f55c7eada933/cab-kit/media/srinagar-to-pahalgam-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@1806da0aa247fce2a939da647804f55c7eada933/cab-kit/media/srinagar-to-pahalgam-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
