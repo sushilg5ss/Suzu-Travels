@@ -1,0 +1,151 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/dunagiri/",
+ "peak_id": "dunagiri",
+ "title": "Dunagiri Peak (7,066 m): History, Route & the Dronagiri Legend",
+ "seo_title": "Dunagiri Peak (7,066 m): History, Route & Dronagiri Legend",
+ "seo_desc": "Dunagiri mountain (7,066 m), Chamoli: the 1939 Swiss ascent, attempts since 1883, today's Bagini approach, permits and the 'three Dunagiris' explained.",
+ "focus": "dunagiri mountain",
+ "commercial": false,
+ "label": "Dunagiri",
+ "blurb": "7,066 m · the Sanctuary's north-west corner, first climbed 1939",
+ "verified": "11 Dec 2026",
+ "kicker": "Uttarakhand · Garhwal Himalaya · 7,066 m",
+ "tag": "The north-west corner of Nanda Devi's ring.",
+ "sub": "Dunagiri is the seven-thousander that guards the north-west corner of the Nanda Devi Sanctuary. Here is where it stands, how the 1939 Swiss team finally climbed it after 56 years of attempts, how climbers approach it today, its permit status, and why it is not the Dunagiri temple or simply Hanuman's Dronagiri.",
+ "chips": [
+  ["7,066 m", "23,182 ft"],
+  ["5 Jul 1939", "first ascent, SW ridge"],
+  ["Technical", "rock, snow and ice"],
+  ["May–Jun", "Sep–Oct"],
+  ["2019", "opened to foreign teams"]
+ ],
+ "hero_alt": "Snow ridges, a night tent and a summit push by headlamp (generic stock footage, not Dunagiri itself) with an altitude read-out rising from the Jumma road-head at 2,500 m past Dronagiri village at 3,615 m and the Bagini base at 4,550 m to the 1939 arête camp at 5,940 m and the 7,066 m summit",
+ "profile_alt": "Animated altitude profile of the 1939 Swiss first-ascent line on Dunagiri, approximate and converted from feet: Rhamani glacier base about 5,000 m, south-west arête camp about 5,940 m and the 7,066 m summit reached on 5 July 1939",
+ "q": "How high is Dunagiri mountain, and where is it?",
+ "answer": "<b>Dunagiri</b> is 7,066 m (23,182 ft) high, in the Garhwal Himalaya, Chamoli district, Uttarakhand, on the north-west corner of the ring of peaks around <a href=\"/mountains-of-india/nanda-devi/\">Nanda Devi</a>. Swiss climbers André Roch, Fritz Steuri and David Zogg made the first ascent on 5 July 1939 by the south-west ridge. It is a technical climb on rock, snow and ice. Compare it with other <a href=\"/mountains-of-india/7000m-peaks/\">7,000 m peaks in India</a>.",
+ "facts": [
+  ["Height", "7,066 m / 23,182 ft (the 1939 report gave 23,184 ft)"],
+  ["Location", "Garhwal Himalaya (Nanda Devi group), Chamoli district, Uttarakhand; about 30°31′57″ N, 79°50′02″ E"],
+  ["Position", "The north-west corner of the Sanctuary wall, the ring of peaks around Nanda Devi"],
+  ["Prominence", "About 1,200 m (approximate)"],
+  ["Other spellings", "Doonagiri, Drongiri; the village below is Dronagiri (Dunagiri)"],
+  ["Grade", "Technical: rock, snow and ice on the south-west ridge, the easiest route"],
+  ["First ascent", "5 July 1939, André Roch, Fritz Steuri and David Zogg (Swiss), by the south-west ridge"],
+  ["Approach today", "Joshimath → Jumma road-head (2,500 m) → Dronagiri village (3,615 m) → Bagini glacier meadows (about 4,550 m)"],
+  ["Best months", "May–Jun, Sep–Oct"],
+  ["Status 2026", "Opened to foreign teams in 2019; not named in the Feb 2026 reports we found, so confirm on UKMPS"]
+ ],
+ "intro": [
+  "<b>Status, checked 11 December 2026: confirm before you plan.</b> Dunagiri was among the 137 peaks the IMF opened to foreign teams in 2019. The February 2026 reports on Uttarakhand's list of 83 open peaks that we could find do not name it, and none of them prints the full list. So check its current status on Uttarakhand's UKMPS portal, or with the IMF if you are a foreign climber, before you plan an expedition.",
+  "<b>Who climbs it.</b> Dunagiri has few recorded ascents, and every one of them needed technical skill: the first party turned back once before it reached the top, and Eric Shipton's 1936 attempt stopped about 1,000 ft (300 m) short. It is a goal for experienced Himalayan climbers. If you are building towards a peak like this, start with technical Himachal climbs such as <a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> and <a href=\"/mountains-of-india/indrasan/\">Indrasan</a>.",
+  "Dunagiri shares its northern valley with <a href=\"/mountains-of-india/changabang/\">Changabang</a>, and its older southern approach leads into the Nanda Devi Sanctuary. For the wider picture, see our guide to the <a href=\"/mountains-of-india/\">mountains of India</a> and the full <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India's highest peaks</a>."
+ ],
+ "route_h2": "Dunagiri's routes: the 1939 line and today's approach",
+ "route_text": [
+  "<b>The 1939 line.</b> The Swiss team walked in over the Kuari pass, through Lata and up the Rishi gorge to the last meadow of the <b>Rhamani glacier</b>, at about 16,400–16,500 ft (about 5,000 m). Their high camp sat \"in a depression on the south-west arête\" at about 19,500 ft (about 5,940 m). The heights in the table are converted from the feet in Roch's Himalayan Journal report, so treat them as approximate. That approach enters the Nanda Devi Sanctuary area, whose core has been closed since 1983, so it is not a route you can plan today.",
+  "<b>Today's northern approach.</b> Modern teams come in from the Niti valley side, as they do for Changabang: by road from <b>Joshimath</b> (1,442 m) to the road-head at <b>Jumma</b> (2,500 m), on foot to <b>Dronagiri village</b> (3,615 m), the last village, then up to the meadows of the <b>Bagini glacier</b> at about 4,550 m. These heights come from a 1997 Mount Everest Foundation report. No neutral source gives a day count from there to the summit, so this page gives no day-by-day plan."
+ ],
+ "route": [
+  {"name": "Rhamani glacier base (1939)", "m": 5000, "note": "Last meadow of the Rhamani glacier; about 16,400 ft"},
+  {"name": "South-west arête camp (1939)", "m": 5940, "note": "In a depression on the ridge; about 19,500 ft"},
+  {"name": "Dunagiri summit", "m": 7066, "note": "Reached at noon on 5 July 1939"}
+ ],
+ "itinerary_h2": "How the 1939 and 1975 ascents unfolded",
+ "itinerary": [
+  ["1939", "The walk in", "The Swiss Garhwal expedition, with Sherpas as carriers under sirdar Ang Dawa, reaches the Rhamani glacier over the Kuari pass, Lata and the Rishi gorge."],
+  ["24 June 1939", "First try", "Roch, Steuri and Zogg reach the watershed ridge but turn back at about 2 p.m."],
+  ["5 July 1939", "Summit", "From the camp on the south-west arête the three reach the top at noon: the first ascent of Dunagiri."],
+  ["3 October 1975", "Alpine-style start", "Joe Tasker and Dick Renshaw, a team of two with no fixed camps, start up a direct line on the south side from a base at about 15,000 ft (4,570 m)."],
+  ["8 October 1975", "Summit and descent", "They reach the top at midday, then need five days to get down; Renshaw is frostbitten."]
+ ],
+ "difficulty_h2": "How hard is Dunagiri?",
+ "difficulty": [
+  "Our dataset grades Dunagiri <b>technical</b>. The easiest route, the south-west ridge, mixes rock, snow and ice, and it is long: in 1939 even a strong Swiss team needed two tries, turning back on the watershed ridge at about 2 p.m. on 24 June before it summited on 5 July. Earlier parties, from W. W. Graham in 1883 to Shipton in 1936, all turned back below the top.",
+  "The 1975 Tasker–Renshaw climb shows the other side of the mountain: a two-man, alpine-style line on the south side, five days up and five days down, with frostbite at the end. Arrive with several Himalayan summits and solid skills on mixed ground, and read our <a href=\"/mountains-of-india/altitude-sickness/\">altitude sickness guide</a> too."
+ ],
+ "skills": [
+  ["Experience", "Several Himalayan summits, including at least one technical peak above 6,000 m."],
+  ["Technique", "Moving roped on rock, snow and ice, fixing and using rope on a long ridge."],
+  ["Self-reliance", "Few teams go there, so plan for a self-contained expedition with spare days for weather."],
+  ["Acclimatisation", "Time on the glacier before any summit push; the summit is above 7,000 m."],
+  ["Training", "Basic and Advanced Mountaineering Courses as a minimum; Indian teams also follow IMF team rules."]
+ ],
+ "months": {"Jan": "no", "Feb": "no", "Mar": "no", "Apr": "maybe", "May": "good", "Jun": "good", "Jul": "no", "Aug": "no", "Sep": "good", "Oct": "good", "Nov": "no", "Dec": "no"},
+ "season_h2": "Best time to climb Dunagiri",
+ "season_text": [
+  "<b>May to June and September to October.</b> The record fits that window: the 1939 Swiss team summited on 5 July, at its very end, and Tasker and Renshaw reached the top on 8 October 1975.",
+  "July and August are monsoon months in Garhwal and are not climbing season. Build spare days for weather into any plan."
+ ],
+ "permits_h2": "Permits for Dunagiri",
+ "permits": [
+  "<b>Status first.</b> Dunagiri was among the peaks opened to foreign teams in 2019; check its current status on Uttarakhand's UKMPS portal before you plan. It is not named in the February 2026 reports on the state's list of 83 open peaks that we found.",
+  "<b>Indian climbers</b> apply on the UKMPS portal; Uttarakhand waived its state fees for Indian climbers in 2026, and IMF rules for Indian teams still apply.",
+  "<b>Foreign nationals</b> need IMF permission, with a liaison officer and insurance. For peaks above 7,000 m the IMF base fee is <b>US$1,000 for a team of two</b>, plus US$500 for liaison-officer equipment, and per-member charges apply (IMF peak-fee page, as of 1 Oct 2026). A tourist visa covers open areas, and the X (mountaineering) visa is for restricted ones: confirm with the Indian mission. More in our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a> and <a href=\"/mountains-of-india/mountaineering-in-india/\">mountaineering in India for foreign climbers</a>.",
+  "<b>Border area.</b> The Niti valley and Jumma side lies in the border belt. Border-area permits are arranged with the expedition; confirm them with the Chamoli district administration when you apply."
+ ],
+ "gear_h2": "What a seven-thousander like this demands",
+ "gear": [
+  "High-altitude double boots with crampons",
+  "Ice axe and a second technical tool for steep ice",
+  "Helmet, harness, ascender, descender and slings",
+  "Rock protection, fixed rope and snow and ice anchors",
+  "Expedition down suit or down jacket and trousers",
+  "Sleeping bag for −25 °C or colder",
+  "Expedition mittens plus liner gloves",
+  "Glacier sunglasses and goggles (UV400), sunscreen and lip balm",
+  "Headlamp with spare batteries and a full expedition first-aid kit"
+ ],
+ "history_h2": "Climbing history of Dunagiri",
+ "history": [
+  "<b>1883: the first attempt.</b> W. W. Graham, with Emil Boss, tried Dunagiri and estimated that he reached about 22,700 ft (about 6,920 m).",
+  "<b>1905–1937: the approaches.</b> Tom Longstaff's parties studied the mountain between 1905 and 1907; Oliver and Campbell tried it from the west in 1933; Eric Shipton and Ang Tharkay turned back about 1,000 ft below the summit in 1936; Frank Smythe and Oliver tried in 1937.",
+  "<b>5 July 1939: first ascent.</b> André Roch, Fritz Steuri and David Zogg of the Swiss Garhwal expedition reached the top at noon by the south-west ridge from the Rhamani glacier, on their second try.",
+  "<b>8 October 1975.</b> Joe Tasker and Dick Renshaw climbed a direct line on the south side in alpine style, just the two of them, and took five days to descend; Renshaw was frostbitten. Sources name the line differently, as the south rib or the south-east buttress.",
+  "<b>1978.</b> The first Australian Himalayan expedition, from the ANU Mountaineering Club, made the fourth ascent by the south-west ridge; Tim Macartney-Snape was among the summiters. For more landmarks, see our <a href=\"/mountains-of-india/records/\">timeline of first ascents</a>."
+ ],
+ "extra_sections": [
+  {
+   "id": "three-dunagiris",
+   "label": "Three Dunagiris",
+   "kicker": "Name check",
+   "h2": "The three Dunagiris: peak, village and temple",
+   "html": "<p>Search for \"Dunagiri\" and you find three different places. Only one of them is the 7,066 m mountain on this page.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:560px\"><thead><tr><th>Name</th><th>What it is</th><th>Where</th></tr></thead><tbody><tr><td>Dunagiri peak</td><td>The 7,066 m mountain, first climbed in 1939</td><td>Chamoli district, Garhwal, on the north-west corner of the Nanda Devi Sanctuary wall</td></tr><tr><td>Dronagiri (Dunagiri) village and trek</td><td>The last village, at 3,615 m, on the northern approach; GMVN runs a \"mild\" Dronagiri trek, 8 days from Rishikesh, via Jumma and Ruing to the Bagini glacier meadows</td><td>Below the peak's north side, off the Joshimath–Malari road</td></tr><tr><td>Dunagiri Devi temple</td><td>A hill shrine of Kumaon</td><td>Near Dwarahat, Almora district, far from the peak</td></tr></tbody></table></div><p>Next to the peak stands a fourth name you may meet: <b>Purbi (East) Dunagiri</b>, 6,489 m (21,289 ft), a separate peak in the heart of the Bagini glacier. An Indian team attempted it in 1987 and turned back because of rockfall.</p><div class=\"szm-call\"><p><b>In short:</b> the trek reaches the base-camp meadows below Dunagiri; the summit is a technical expedition. The temple near Dwarahat is a different place altogether.</p></div>"
+  },
+  {
+   "id": "dronagiri-legend",
+   "label": "Legend",
+   "kicker": "Ramayana",
+   "h2": "Is Dunagiri the Dronagiri Parvat of the Ramayana?",
+   "html": "<p>Tradition at Dronagiri village, below the peak's north side, links the area with Hanuman and the Sanjeevani herb that he fetched for Lakshmana; GMVN tells the story on its Dronagiri trek page. Other traditions place the herb mountain elsewhere: Wikipedia notes identifications with the Valley of Flowers and with Gandhamardan. So tradition links Dunagiri with the Dronagiri Parvat story, and the mountain itself is not identified with certainty.</p>"
+  }
+ ],
+ "quote_h2": "Building towards a peak like Dunagiri? Start in Himachal",
+ "quote_text": "Suzu arranges climbs in Himachal only, so we do not sell Dunagiri. If a technical Himalayan summit is your goal, Himachal has the steps: Friendship Peak first, then Deo Tibba above Manali, then Indrasan. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Dunagiri: questions people ask",
+ "faqs": [
+  ["How high is Dunagiri?", "7,066 m (23,182 ft). The 1939 first-ascent report gave 23,184 ft."],
+  ["Where is Dunagiri peak?", "In the Garhwal Himalaya, Chamoli district, Uttarakhand, on the north-west corner of the ring of peaks around Nanda Devi."],
+  ["Who first climbed Dunagiri?", "André Roch, Fritz Steuri and David Zogg of a Swiss expedition, on 5 July 1939, by the south-west ridge."],
+  ["Is Dunagiri the same as Dronagiri Parvat of the Ramayana?", "Tradition at Dronagiri village, below the peak's north side, links the area with Hanuman and the Sanjeevani herb. Other traditions place the herb mountain elsewhere, such as the Valley of Flowers or Gandhamardan."],
+  ["Is Dunagiri peak the same as the Dunagiri temple?", "No. The Dunagiri Devi temple is a Kumaon hill shrine near Dwarahat, in Almora district, far from the 7,066 m peak in Chamoli."],
+  ["Can you trek to Dunagiri base?", "Yes. The Dronagiri village – Bagini glacier trek, which GMVN calls a mild trek of 8 days from Rishikesh, reaches the base-camp meadows. The summit itself is a technical expedition."],
+  ["How hard is Dunagiri to climb?", "It is technical: rock, snow and ice on the south-west ridge, the easiest route. It has few recorded ascents, and parties from 1883 to 1937 all turned back."],
+  ["Can foreigners climb Dunagiri?", "It was on the 2019 list of peaks opened to foreign teams. Foreign teams go through the IMF with a liaison officer; confirm its current status before you plan."]
+ ],
+ "sources": [
+  ["Wikipedia — Dunagiri (mountain)", "https://en.wikipedia.org/wiki/Dunagiri_(mountain)"],
+  ["Himalayan Journal 12 — A. Roch, Dunagiri, Gauri Parbat, Rataban and Chaukhamba, 1939", "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"],
+  ["Himalayan Journal 34 — J. Tasker, Dunagiri, 1975", "https://www.himalayanclub.org/hj/34/35/dunagiri-1975/"],
+  ["American Alpine Journal 1940 — Asia, Himalayas (Swiss Garhwal expedition 1939)", "https://publications.americanalpineclub.org/articles/12194014302"],
+  ["Himalayan Journal 45 — Purbi Dunagiri, 1987", "https://www.himalayanclub.org/hj/45/10/purbi-dunagiri-1987/"],
+  ["Mount Everest Foundation — 1997 Changabang report (MEF 97/14), approach heights", "https://www.mef.org.uk/uploads/uploads/MEF-97-14.pdf"],
+  ["GMVN — Dronagiri trek", "https://gmvnonline.com/dronagiri-trek"],
+  ["UIAA (2019) — IMF confirms opening of 137 Himalayan peaks", "https://www.theuiaa.org/imf-confirms-opening-of-137-himalayan-peaks/"],
+  ["Lokmat Times / ANI (Feb 2026) — Uttarakhand opens 83 Himalayan peaks", "https://www.lokmattimes.com/national/uttarakhand-government-opens-83-major-himalayan-peaks-for-mountaineering-expeditions/"],
+  ["Indian Mountaineering Foundation — peak fees for foreign expeditions", "https://www.indmount.org/IMF/peakfee"]
+ ],
+ "sameAs": [
+  "https://en.wikipedia.org/wiki/Dunagiri_(mountain)"
+ ]
+}

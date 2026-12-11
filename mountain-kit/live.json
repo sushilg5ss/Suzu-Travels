@@ -687,5 +687,15 @@
   "added": "2026-12-10",
   "peak_id": "apsarasas-kangri-i",
   "commercial": false
+ },
+ "dunagiri": {
+  "id": 29466,
+  "path": "/mountains-of-india/dunagiri/",
+  "kind": "peak",
+  "label": "Dunagiri",
+  "blurb": "7,066 m · the Sanctuary's north-west corner, first climbed 1939",
+  "added": "2026-12-11",
+  "peak_id": "dunagiri",
+  "commercial": false
  }
 }
