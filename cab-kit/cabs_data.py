@@ -130,6 +130,7 @@ PLACES = {
     "Palampur": (32.11, 76.54), "Bir": (32.05, 76.73), "Baijnath": (32.05, 76.65), "Bhagsu": (32.25, 76.33),
     "Gulmarg": (34.05, 74.38), "Tangmarg": (34.06, 74.43), "Sonamarg": (34.30, 75.29), "Pahalgam": (34.02, 75.32),
     "Narbal": (34.12, 74.72), "Magam": (34.09, 74.59), "Srinagar Airport": (33.99, 74.77), "Doodhpathri": (33.87, 74.56), "Yusmarg": (33.83, 74.66), "Baramulla": (34.20, 74.34), "Kargil": (34.56, 76.13),
+    "Awantipora": (33.92, 75.01), "Bijbehara": (33.79, 75.11), "Aishmuqam": (33.87, 75.28),
     "Batala": (31.82, 75.20), "Gurdaspur": (32.04, 75.40),
     "Ghaziabad": (28.67, 77.44), "Hapur": (28.73, 77.78), "Garhmukteshwar": (28.79, 78.10), "Gajraula": (28.85, 78.24),
     "Moradabad": (28.84, 78.77), "Rampur": (28.81, 79.03), "Rudrapur": (28.98, 79.40), "Haldwani": (29.22, 79.51),
@@ -245,6 +246,7 @@ ROUTES = [
     dict(slug="srinagar-to-gulmarg-taxi", a="Srinagar", b="Gulmarg", km=50, t="1.5–2 hrs", f=1.7),   # 6 Dec 2026: page live; Srinagar–Narbal–Magam–Tangmarg–Gulmarg road (Triveni upd. 26 Nov 2026 50 km 1.5–2 h, CabBazar 50 km, HurryUp upd. 10 Nov 2026 ~51 km via Narbal–Magam–Tangmarg, Savaari 51 km); same km/f as the srinagar-taxi-service Gulmarg row; every class at its minimum fare
     dict(slug="shimla-to-delhi-taxi", a="Shimla", b="Delhi", km=345, t="7–8 hrs", f=1.0),   # 9 Dec 2026: page live; reverse of delhi-to-shimla (same km/f so fares agree); NH5 via Shoghi–Kandaghat–Solan–Dharampur–Parwanoo–Kalka, Pinjore–Zirakpur, then NH44 via Ambala–Kurukshetra–Karnal–Panipat–Murthal (MMT 343–345 km, CabBazar 342, Triveni upd. 26 Nov 2026 350 km 7–8 h)
     dict(slug="dehradun-to-delhi-taxi", a="Dehradun", b="Delhi", km=240, t="4–5 hrs", f=0.85),   # 10 Dec 2026: page live; reverse of delhi-to-dehradun (same km/f so fares agree); Delhi–Dehradun Expressway (inaugurated 14 Apr 2026, ~210–213 km Akshardham–Dehradun) via Asharodi–Daat Kali tunnel–Rajaji 12 km elevated corridor–Ganeshpur–Saharanpur bypass–Shamli–Baraut–Baghpat–Loni (Uber avg 246 km 5 h, Triveni 255 km old NH-334, EMT 227 km, oneway.cab 262 km)
+    dict(slug="srinagar-to-pahalgam-taxi", a="Srinagar", b="Pahalgam", km=95, t="2.5–3 hrs", f=1.7),   # 11 Dec 2026: page live; NH44 Pampore–Awantipora–Bijbehara–Anantnag (Khanabal), then NH501 up the Lidder via Aishmuqam (Triveni upd. 26 Nov 2026 95 km 2–3 h; Savaari 6 Jul 2026 ~91 km; viakashmir ~90 km 2–2.5 h); same km/f as the srinagar-taxi-service Pahalgam row
 ]
 ROUTE_BY_SLUG = {r["slug"]: r for r in ROUTES if r["slug"]}
 
