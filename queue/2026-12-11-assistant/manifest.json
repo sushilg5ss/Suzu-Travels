@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-11-assistant",
+ "agent": "Suzu Assistant",
+ "summary": "Suzu v1.14: Gulmarg/Pahalgam/Sonamarg place boost, 82/82 cab pages, contact/address, hotel-flight honest reply, group trips, cheapest-price asks",
+ "files": [
+  {
+   "target": "suzu-assistant.js",
+   "source": "suzu-assistant.js",
+   "sha256": "622e410efebb661f3101a495e7db6d54e88969f792f5d308f420d3abc7782f10",
+   "base_sha256": "3087ddfb78bc20adf68bd28fd89f4ec01d84ed68c21b6a42c845e67db453b7ed",
+   "backup": "suzu-assistant-previous.js",
+   "url": "https://suzutravels.com/suzu-assistant.js",
+   "bytes": 107155
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "a6539eefd7c91347e7a2a0aa0182fc92e9517aa83c0b054d6f3b444b3c999322",
+   "base_sha256": "d90a46d1d34c15994df0c1b651b50846557dff8ad188de3e6a081aad766ed434",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 929620
+  }
+ ]
+}
