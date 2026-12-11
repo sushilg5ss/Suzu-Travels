@@ -1,6 +1,7 @@
 # Marketplace listing draft — Shimla, Manali & Dharamshala 8-day private tour (Viator / GetYourGuide)
 
 Drafted 23 Oct 2026 by Inbound Research (Friday marketplace copy). **For Sushil's team to paste — agents never create accounts or list.** No prices here: Sushil sets them on the platform. Facts from `research/pages/india-2-week-itinerary.md` (Himachal leg, facts 5–10) — sourced to hpshimla.nic.in, himachaltourism.gov.in, UNESCO, Incredible India. Itinerary = the Himachal part of the live page https://suzutravels.com/india-tours/india-2-week-itinerary/ .
+**Refreshed 11 Dec 2026 (Friday marketplace copy):** toy-train line fixed (guests book the IRCTC Foreign Tourist Quota seat themselves — agents cannot, per `shimla-toy-train.md`); cancellation line aligned with the other drafts (48 h before start, platform setting); winter note added for Dec–Feb listings.
 
 ## Title (≤80 chars)
 Himalaya Private Tour: Shimla, Manali & Dharamshala in 8 Days from Chandigarh
@@ -27,7 +28,7 @@ Hill roads are slow. We plan short driving days and no night driving. In winter 
 Your driver's name, photo and car number are shared with you before the trip. Suzu Travels is an HP Tourism registered travel agent (Reg. No. DTO-MND-11-243/2022).
 
 ### Sample day plan
-- Day 1: Chandigarh/Kalka → Shimla (toy train or car); evening on the Ridge
+- Day 1: Chandigarh/Kalka → Shimla (toy train if you hold a ticket, or car); evening on the Ridge
 - Day 2: Shimla — Mall Road, Christ Church, Jakhu, optional Kufri
 - Day 3: Shimla → Manali via the Kullu valley (full day)
 - Day 4: Manali — Hadimba temple, Old Manali, Vashisht
@@ -43,7 +44,7 @@ Your driver's name, photo and car number are shared with you before the trip. Su
 - Trip planning and phone/WhatsApp support from our Himachal office before and during your trip
 
 ## Exclusions
-- Flights and train tickets (Kalka–Shimla toy train seat can be booked on request)
+- Flights and train tickets (the Kalka–Shimla toy-train seat is booked by you on IRCTC — agents cannot book the Foreign Tourist Quota; we plan the car around your train)
 - Entry tickets, local guides and activities (paragliding, snow activities, ropeways)
 - Meals other than hotel breakfast
 - Rohtang Pass permit and any other permit fees
@@ -54,7 +55,12 @@ Your driver's name, photo and car number are shared with you before the trip. Su
 Your hotel or Chandigarh airport / railway station, or Kalka railway station (time agreed at booking).
 
 ## Cancellation
-Free cancellation up to 48 hours after booking (full refund). [Team: set the platform's standard free-cancellation option to 48 h; match the platform's wording.]
+Free cancellation up to 48 hours before the start (platform setting). No refund is due for road closures ordered by authorities — we offer an alternative plan.
+
+## Important information
+- December–February: heavy winter clothing and shoes with grip are essential; snow is never guaranteed and can close or slow roads (Solang day trip depends on road conditions).
+- Rohtang Pass needs a permit and opens only in season.
+- Check your own government's travel advice before you go.
 
 ## Notes for the team
 - Price: set on the platform by Sushil (none in data/prices.json for this trip).
