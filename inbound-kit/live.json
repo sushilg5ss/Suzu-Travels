@@ -619,5 +619,14 @@
   "blurb": "Mahabodhi Temple, monasteries and the Buddhist circuit in 2–5 days",
   "added": "2026-12-10",
   "focus": "bodh gaya"
+ },
+ "kolkata": {
+  "id": 29411,
+  "path": "/india-tours/kolkata/",
+  "kind": "guide",
+  "label": "Kolkata",
+  "blurb": "Victoria Memorial, Howrah Bridge and the gateway to East India in 2–3 days",
+  "added": "2026-12-11",
+  "focus": "kolkata"
  }
 }
