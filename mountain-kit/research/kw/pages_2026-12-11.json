@@ -1,0 +1,175 @@
+{
+ "pulled": "2026-12-11",
+ "customer": "1172710099",
+ "language": "en",
+ "source": "Pipeboard Google Ads Keyword Planner (banded 12-mo averages; ideas pull, 16 seeds ww + 12 seeds IN / US+GB+AU+IL+DE+FR)",
+ "note": "Research 11 Dec: no todo rows -> promoted karakoram-range, zanskar-range, shahi-kangri (rows 94-96) from the 9 Dec proposals.",
+ "columns": [
+  "worldwide",
+  "india",
+  "intl_US_GB_AU_IL_DE_FR"
+ ],
+ "metrics": {
+  "karakoram range": [
+   12100,
+   8100,
+   2900
+  ],
+  "karakoram mountains": [
+   4400,
+   1000,
+   1900
+  ],
+  "karakoram": [
+   49500,
+   18100,
+   9900
+  ],
+  "karakoram peak": [
+   4400,
+   null,
+   null
+  ],
+  "karakoram maps": [
+   1900,
+   null,
+   null
+  ],
+  "karakoram in india map": [
+   390,
+   390,
+   10
+  ],
+  "karakoram range in india": [
+   140,
+   140,
+   10
+  ],
+  "karakoram india": [
+   110,
+   null,
+   null
+  ],
+  "k2 karakoram mountain range": [
+   480,
+   null,
+   null
+  ],
+  "himalaya karakoram": [
+   480,
+   null,
+   null
+  ],
+  "the karakoram range": [
+   260,
+   null,
+   null
+  ],
+  "karakoram trek": [
+   260,
+   null,
+   null
+  ],
+  "karakoram range peaks": [
+   50,
+   null,
+   null
+  ],
+  "peaks of karakoram range": [
+   70,
+   null,
+   null
+  ],
+  "highest peak of karakoram range in india": [
+   40,
+   null,
+   null
+  ],
+  "masherbrum mountain": [
+   5400,
+   null,
+   null
+  ],
+  "zanskar range": [
+   2400,
+   1900,
+   50
+  ],
+  "zanskar mountains": [
+   720,
+   590,
+   70
+  ],
+  "zanskar range highest peak": [
+   170,
+   null,
+   null
+  ],
+  "zanskar range peaks": [
+   20,
+   null,
+   null
+  ],
+  "shahi kangri": [
+   880,
+   390,
+   140
+  ],
+  "shahi kangri peak": [
+   null,
+   null,
+   null
+  ],
+  "saltoro range": [
+   880,
+   720,
+   70
+  ],
+  "ladakh range": [
+   1300,
+   1000,
+   50
+  ],
+  "himadri range": [
+   1600,
+   1600,
+   10
+  ],
+  "great himalayas": [
+   2900,
+   2400,
+   390
+  ],
+  "the great himalayas": [
+   880,
+   null,
+   null
+  ],
+  "great himalayan range": [
+   390,
+   null,
+   null
+  ],
+  "great himalayan trail": [
+   null,
+   4400,
+   12100
+  ],
+  "east karakoram": [
+   null,
+   null,
+   null
+  ]
+ },
+ "trends": {
+  "karakoram range": "ww steady 12,100, Aug 2026 22,200 spike",
+  "zanskar range": "ww 1,600-2,900, Jan-Feb peak (exam season)",
+  "shahi kangri": "ww 590-1,000 steady, Aug 1,000",
+  "zanskar mountains": "intl Jul 2026 320 spike"
+ },
+ "notes": [
+  "karakoram peak / karakoram mountains carry CPC US$99-592 = bike/product noise (Karakoram = also a product name); not targeted",
+  "great himalayan trail = Nepal trail (intl 12,100) - not ours",
+  "masherbrum mountain 5,400 = Pakistan peak - not ours"
+ ]
+}

@@ -1642,9 +1642,9 @@
   "range": "Karakoram (eastern) / Ladakh Range",
   "area": "Shyok (Sub-Sector North), Leh",
   "fa": 2022,
-  "fa_by": "Indian Army team (Brig. Saurabh Singh Shekhawat)",
+  "fa_by": "Indian Army expedition led by Col. Shivesh Singh, mentored by Brig. Saurabh Singh Shekhawat (15 Jun 2022)",
   "status": "climbed",
-  "status_note": "Military border area near Aksai Chin.",
+  "status_note": "Military border area south-west of the Depsang plains, near Aksai Chin; no civilian ascent recorded.",
   "grade": "technical",
   "grade_note": "Remote high peak",
   "season": "Jun–Aug",
@@ -1654,6 +1654,9 @@
   "notable": "Unclimbed until June 2022 (with neighbouring Silver Peak).",
   "sources": [
    "https://en.wikipedia.org/wiki/Shahi_Kangri",
+   "https://www.himalayanclub.org/event/the-first-ascent-of-shahi-kangri-6934m-and-silver-peak-6871m/",
+   "https://www.tribuneindia.com/news/india/army-team-scales-karakoram-peaks-honours-galwan-heroes",
+   "https://www.theweek.in/news/defence/2025/06/20/indian-army-mountaineers-scale-twin-peaks-in-ladakh-to-honour-galwan-martyrs.html",
    "https://iicdelhi.in/programmes/first-ascent-shahi-kangri-6934-m-and-silver-peak-6871-m",
    "https://en.wikipedia.org/wiki/List_of_mountains_in_India"
   ]
