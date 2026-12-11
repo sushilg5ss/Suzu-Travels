@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,51,0) 0%, rgba(11,31,51,0.15) 38%, rgba(11,31,51,0.82) 54%, rgba(11,31,51,0.95) 100%); }
+      .panel { position: absolute; left: 1020px; top: 0; width: 860px; height: 1080px; }
+      .kicker { position: absolute; left: 0; top: 96px; color: #d4a24c; font-weight: 800; font-size: 32px; letter-spacing: 0.14em; white-space: nowrap; }
+      .t1 { position: absolute; left: 0; top: 146px; color: #fff; font-weight: 800; font-size: 112px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t2 { position: absolute; left: 0; top: 278px; color: #d4a24c; font-weight: 800; font-size: 54px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.prof { position: absolute; left: 0; top: 392px; width: 840px; height: 480px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; font-size: 28px; }
+      .bar { position: absolute; left: 0; top: 900px; width: 120px; height: 8px; background: #d4a24c; border-radius: 4px; }
+      .facts { position: absolute; left: 0; top: 926px; width: 860px; height: 80px; }
+      .fact { position: absolute; left: 0; top: 0; width: 860px; color: #fff; font-weight: 800; font-size: 46px; white-space: nowrap; }
+      #snow { position: absolute; inset: 0; pointer-events: none; }
+      .fl { position: absolute; left: 0; top: 0; border-radius: 50%; background: #fff; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.2" data-track-index="0"><img id="im1" src="assets/steam.jpg" alt="" /></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="2.6" data-duration="3.2" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" src="assets/temple.jpg" alt="" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="5.2" data-duration="3.2" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/solang.jpg" alt="" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="7.8" data-duration="3.2" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" src="assets/jogini.jpg" alt="" /></div></div>
+      <div id="sc5" class="scene clip" data-layout-allow-overflow data-start="10.6" data-duration="1.4" data-track-index="4"><div id="fd5" style="position:absolute;inset:0"><img id="im5" src="assets/steam.jpg" alt="" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="5" style="position:absolute;inset:0">
+        <div class="shade"></div>
+        <div id="snow"></div>
+        <div class="panel">
+          <div class="kicker">MANALI · VASHISHT VILLAGE</div>
+          <div class="t1">Vashisht</div>
+          <div class="t2">Hot springs by the Beas</div>
+          <svg class="prof" viewBox="0 0 840 480">
+            <g id="steamg"></g>
+                        <rect x="40" y="110" width="680" height="64" rx="32" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.4)" stroke-width="3" />
+            <rect id="fill" x="46" y="116" width="52" height="52" rx="26" fill="#d4a24c" />
+            <circle cx="760" cy="142" r="40" fill="#d4a24c" />
+            <text x="760" y="152" text-anchor="middle" style="font-size:30px;fill:#0b1f33">°C</text>
+            <text x="40" y="236" style="font-size:24px;fill:#d4a24c;letter-spacing:3px">SPRING WATER · REPORTED</text>
+                        <text id="deg" x="40" y="340" style="font-size:96px">40–50 °C</text>
+            <text x="40" y="400" style="font-size:28px;fill:rgba(255,255,255,0.85)">Snow outside, warm water in the stone tanks</text>
+          </svg>
+          <div style="position:absolute;left:0;top:1024px;color:rgba(255,255,255,0.75);font-weight:500;font-size:22px;white-space:nowrap">Solang &amp; Jogini: Commons, CC BY-SA · steam pool &amp; temple: representative</div>
+          <div class="bar"></div>
+          <div class="facts">
+            <div class="fact" id="f1">About 3 km from Manali</div>
+            <div class="fact" id="f2">Separate tanks for men &amp; women</div>
+            <div class="fact" id="f3">Best on cold Dec–Feb mornings</div>
+            <div class="fact" id="f4">Add the Jogini Falls walk</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#im1", { scale: 1, x: 0 }, { scale: 1.07, x: -30, duration: 3.2, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.06, y: 0 }, { scale: 1, y: -30, duration: 3.2, ease: "none" }, 2.6);
+      tl.fromTo("#im3", { scale: 1, x: 0 }, { scale: 1.07, x: 30, duration: 3.2, ease: "none" }, 5.2);
+      tl.fromTo("#im4", { scale: 1.07, y: 10 }, { scale: 1, y: -10, duration: 3.2, ease: "none" }, 7.8);
+      tl.fromTo("#im5", { scale: 1, x: 0 }, { scale: 1, x: 0, duration: 1.4, ease: "none" }, 10.6);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 2.6);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 5.2);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 7.8);
+      tl.fromTo("#fd5", { opacity: 0 }, { opacity: 1, duration: 1.35, ease: "sine.inOut" }, 10.6);
+      const snow = document.getElementById("snow");
+      const flakes = [];
+      let seed = 11;
+      const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+      for (let i = 0; i < 60; i++) {
+        const d = document.createElement("div");
+        d.className = "fl";
+        const s = 4 + Math.round(rnd() * 7);
+        d.style.width = s + "px"; d.style.height = s + "px";
+        d.style.opacity = (0.4 + rnd() * 0.5).toFixed(2);
+        snow.appendChild(d);
+        flakes.push({ el: d, x: rnd() * 1920, y0: rnd() * 1160, laps: 1 + Math.floor(rnd() * 3), sway: 10 + rnd() * 24, ph: rnd() * 6.283 });
+      }
+      const sg = document.getElementById("steamg");
+      const wisps = [];
+      for (let i = 0; i < 7; i++) {
+        const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+        p.setAttribute("fill", "none"); p.setAttribute("stroke", "#fff"); p.setAttribute("stroke-width", "5"); p.setAttribute("stroke-linecap", "round");
+        sg.appendChild(p);
+        wisps.push({ el: p, x: 120 + i * 85, ph: i / 7 });
+      }
+      function snowAt(t) {
+        flakes.forEach((f) => {
+          const y = ((f.y0 + (1160 * f.laps * t) / 12) % 1160) - 60;
+          const x = f.x + f.sway * Math.sin(f.ph + (6.283 * t) / 6);
+          f.el.style.transform = "translate(" + x.toFixed(1) + "px," + y.toFixed(1) + "px)";
+        });
+        wisps.forEach((w) => {
+          const k = ((t / 3) + w.ph) % 1;
+          const y0 = 100 - k * 90, x0 = w.x + 10 * Math.sin(6.283 * k * 2);
+          w.el.setAttribute("d", "M " + x0.toFixed(1) + " " + y0.toFixed(1) + " q 14 -18 0 -36 q -14 -18 0 -36");
+          w.el.setAttribute("opacity", (0.55 * Math.sin(Math.PI * k)).toFixed(3));
+        });
+      }
+      snowAt(0);
+      const sn = { t: 0 };
+      tl.fromTo(sn, { t: 0 }, { t: 12, duration: 12, ease: "none", immediateRender: false, onUpdate: () => snowAt(sn.t) }, 0);
+      const fill = document.getElementById("fill");
+      const deg = document.getElementById("deg");
+      function heat(t) {
+        fill.setAttribute("width", (52 + (622 - 52) * t * 0.83).toFixed(1));
+        
+      }
+      heat(0);
+      const st = { t: 0 };
+      tl.fromTo(st, { t: 0 }, { t: 1, duration: 4.5, ease: "sine.inOut", immediateRender: false, onUpdate: () => heat(st.t) }, 0.6);
+      tl.to(["#fill"], { opacity: 0, duration: 0.4, ease: "power1.in" }, 10.5);
+      const rs = { t: 1 };
+      tl.fromTo(rs, { t: 1 }, { t: 0, duration: 0.01, immediateRender: false, onUpdate: () => heat(rs.t) }, 11.0);
+      tl.to(["#fill"], { opacity: 1, duration: 0.55, ease: "power1.out" }, 11.3);
+      tl.set(["#f2", "#f3", "#f4"], { opacity: 0 }, 0);
+      const seq = [["#f1", "#f2", 2.7], ["#f2", "#f3", 5.3], ["#f3", "#f4", 7.9], ["#f4", "#f1", 11.1]];
+      seq.forEach(([a, b, t]) => {
+        tl.to(a, { opacity: 0, y: -20, duration: 0.35, ease: "power2.in" }, t);
+        tl.fromTo(b, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.35);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

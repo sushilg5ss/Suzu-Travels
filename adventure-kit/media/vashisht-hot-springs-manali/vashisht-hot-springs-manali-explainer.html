@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 20%, #16324f 0%, #0b1f33 70%); }
+      .kick { position: absolute; left: 80px; top: 54px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 80px; top: 92px; color: #fff; font-weight: 800; font-size: 60px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .card { position: absolute; top: 640px; width: 640px; height: 150px; border-radius: 20px; padding: 24px 28px; background: rgba(255,255,255,0.06); border: 3px solid; }
+      .card h3 { color: #fff; font-weight: 800; font-size: 34px; line-height: 1.1; white-space: nowrap; }
+      .card p { margin-top: 12px; color: rgba(255,255,255,0.88); font-weight: 500; font-size: 26px; line-height: 1.25; white-space: nowrap; }
+      .foot { position: absolute; left: 80px; top: 830px; color: rgba(255,255,255,0.78); font-weight: 500; font-size: 24px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick" id="kick">MANALI LOCAL DAY · HOW IT WORKS</div>
+        <div class="ttl" id="ttl">Vashisht hot springs, step by step</div>
+        <svg class="map" viewBox="0 0 1600 900">
+          <defs><clipPath id="cp"><rect id="cpr" x="0" y="300" width="0" height="200" /></clipPath></defs>
+          <path id="river" d="M 380 230 C 350 300, 410 360, 380 420 S 350 520, 380 590" fill="none" stroke="#5fb4e6" stroke-width="22" stroke-linecap="round" opacity="0.85" />
+          <text x="410" y="260" style="font-size:24px;fill:#9fd3f0">Beas river</text>
+          <path d="M 140 400 L 1400 400" stroke="rgba(255,255,255,0.14)" stroke-width="14" stroke-linecap="round" />
+          <g clip-path="url(#cp)">
+            <path d="M 140 400 L 700 400" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+            <path d="M 700 400 L 1400 400" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="6 18" />
+          </g>
+          <g id="n1"><circle cx="140" cy="400" r="14" fill="#fff" /><text x="140" y="460" text-anchor="middle" style="font-size:28px">Manali</text></g>
+          <g id="n2"><circle cx="700" cy="400" r="20" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="700" y="460" text-anchor="middle" style="font-size:32px;fill:#d4a24c">Vashisht</text><text x="700" y="494" text-anchor="middle" style="font-size:22px">temple + hot-spring baths</text></g>
+          <g id="n3"><circle cx="1400" cy="400" r="14" fill="#fff" /><text x="1400" y="460" text-anchor="middle" style="font-size:28px">Jogini Falls</text></g>
+          <g id="k1"><text x="660" y="372" text-anchor="end" style="font-size:26px">about 3 km by cab</text></g>
+          <g id="k2"><text x="1050" y="368" text-anchor="middle" style="font-size:30px">3–4 km walk, optional</text></g>
+          <g id="steam" opacity="0">
+            <path d="M 680 370 q 12 -16 0 -32 q -12 -16 0 -32" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" />
+            <path d="M 700 362 q 12 -16 0 -32 q -12 -16 0 -32" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" />
+            <path d="M 720 370 q 12 -16 0 -32 q -12 -16 0 -32" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" />
+          </g>
+        </svg>
+        <div class="card" id="cg" style="left:80px;border-color:#d4a24c"><h3><span style="color:#d4a24c">●</span> Men's tank · Women's tank</h3><p>Separate stone baths · water about 40–50 °C</p></div>
+        <div class="card" id="ca" style="left:760px;border-color:#5fb4e6"><h3><span style="color:#5fb4e6">●</span> Baths 7–1 &amp; 2–9</h3><p>Reported timings · go before 10 am</p></div>
+        <div class="foot" id="foot">Timings and heat are reported, not official · no soap in the tanks · confirm locally</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kick", "#ttl"], { opacity: 0, y: 20, duration: 0.6, stagger: 0.15, ease: "power2.out" }, 0.1);
+      tl.from("#river", { opacity: 0, duration: 0.8, ease: "sine.out" }, 0.4);
+      tl.from("#n1", { opacity: 0, scale: 0.6, svgOrigin: "140 400", duration: 0.4, ease: "back.out(2)" }, 0.6);
+      tl.to("#cpr", { attr: { width: 700 }, duration: 2.2, ease: "sine.inOut" }, 0.9);
+      tl.from("#k1", { opacity: 0, y: 10, duration: 0.4, ease: "power2.out" }, 1.8);
+      tl.from("#n2", { opacity: 0, scale: 0.6, svgOrigin: "700 400", duration: 0.5, ease: "back.out(2)" }, 2.9);
+      tl.to("#steam", { opacity: 1, duration: 0.5 }, 3.3);
+      tl.fromTo("#steam", { y: 6 }, { y: -6, duration: 1.2, repeat: 6, yoyo: true, ease: "sine.inOut", immediateRender: false }, 3.3);
+      tl.to("#cpr", { attr: { width: 1440 }, duration: 2.0, ease: "sine.inOut" }, 3.8);
+      tl.from("#k2", { opacity: 0, y: 10, duration: 0.4, ease: "power2.out" }, 4.6);
+      tl.from("#n3", { opacity: 0, scale: 0.6, svgOrigin: "1400 400", duration: 0.4, ease: "back.out(2)" }, 5.7);
+      tl.from("#cg", { opacity: 0, y: 30, duration: 0.5, ease: "power2.out" }, 6.4);
+      tl.from("#ca", { opacity: 0, y: 30, duration: 0.5, ease: "power2.out" }, 7.2);
+      tl.from("#foot", { opacity: 0, duration: 0.5, ease: "power1.out" }, 8.2);
+      tl.to("#ov", { opacity: 1, duration: 0.01 }, 11.99);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
