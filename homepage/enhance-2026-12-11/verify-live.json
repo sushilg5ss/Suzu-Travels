@@ -1,0 +1,133 @@
+{
+ "desktop": {
+  "h1": 1,
+  "overflow": 0,
+  "tp": {
+   "top": 463,
+   "vis": true
+  },
+  "planner": "/plan-your-trip/?embed=1&from=chandigarh&date=2027-01-01&ad=2&tpl=shimla-manali",
+  "book": true,
+  "ladakh": 6,
+  "sheet": {
+   "open": true,
+   "wa": 1,
+   "hash": "#trip-glimpses-ladakh",
+   "prm": true,
+   "prmText": "Permits & paperwork for this trip (2)Indian citizens: no Inner Line Permit, pay the Ladakh tourist feeLeh district collects an environment (green) fee, Red Cross Fund and wildlife fee for Nubra, Pangong, Khardung La and the other listed circuits. Pay online on the official portal and carry the printed slips with a photo ID, or ask us to arrange it.LAHDC Leh portal ↗Our Ladakh permit guide 2026-27 ",
+   "prmLinks": [
+    44,
+    44,
+    44
+   ],
+   "rd": false
+  },
+  "deep": {
+   "winter-spiti": {
+    "open": true,
+    "prm": "Permits & paperwork for this trip (1)Foreign nationals: Inner Line PermitNeeded beyond the Inner Line: Pooh block in Kinnaur (incl. Nako) and Tabo, Dhankar and Sumdo in Spiti. Given to groups of two or more sponsored by a recognised Indian travel agency; fee ₹200 per person at the e-Governance Centre. Indian citizens need no permit, only a valid photo ID.Kinnaur district tourist guidelines ↗High altitude (above 3,000"
+   }
+  },
+  "links": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "popNew": true,
+  "popSmall": 0,
+  "pop2": {
+   "n": 6,
+   "cols": 3,
+   "minH": 96,
+   "pr": [
+    "Price on request"
+   ],
+   "spiti": "from ₹28,500",
+   "intro": "checked 11 Dec 2026",
+   "secH": 1674
+  },
+  "fold": {
+   "sum": "North, West & Central India city guides (21)",
+   "n": 21,
+   "minH": 44
+  },
+  "ksColor": "rgb(8, 119, 109)",
+  "overflow2": 0,
+  "errors": [],
+  "console": [
+   "Access to script at 'https://embed.tawk.to/6ae9c3c433799b3c3725940c/1k6gi9ebs' from origin 'https://suzutravels.com' has been blocked by COR",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "leadPosts": [
+   "| \"action\"  suzu_track_click |-- "
+  ]
+ },
+ "mobile": {
+  "h1": 1,
+  "overflow": 0,
+  "tp": {
+   "top": 292,
+   "vis": true
+  },
+  "planner": "/plan-your-trip/?embed=1&from=chandigarh&date=2027-01-01&ad=2&tpl=shimla-manali",
+  "book": true,
+  "ladakh": 6,
+  "sheet": {
+   "open": true,
+   "wa": 1,
+   "hash": "#trip-glimpses-ladakh",
+   "prm": true,
+   "prmText": "Permits & paperwork for this trip (2)Indian citizens: no Inner Line Permit, pay the Ladakh tourist feeLeh district collects an environment (green) fee, Red Cross Fund and wildlife fee for Nubra, Pangong, Khardung La and the other listed circuits. Pay online on the official portal and carry the printed slips with a photo ID, or ask us to arrange it.LAHDC Leh portal ↗Our Ladakh permit guide 2026-27 ",
+   "prmLinks": [
+    44,
+    44,
+    44
+   ],
+   "rd": false
+  },
+  "deep": {
+   "winter-spiti": {
+    "open": true,
+    "prm": "Permits & paperwork for this trip (1)Foreign nationals: Inner Line PermitNeeded beyond the Inner Line: Pooh block in Kinnaur (incl. Nako) and Tabo, Dhankar and Sumdo in Spiti. Given to groups of two or more sponsored by a recognised Indian travel agency; fee ₹200 per person at the e-Governance Centre. Indian citizens need no permit, only a valid photo ID.Kinnaur district tourist guidelines ↗High altitude (above 3,000"
+   }
+  },
+  "links": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "popNew": true,
+  "popSmall": 0,
+  "pop2": {
+   "n": 6,
+   "cols": 2,
+   "minH": 98,
+   "pr": [
+    "Price on request"
+   ],
+   "spiti": "from ₹28,500",
+   "intro": "checked 11 Dec 2026",
+   "secH": 1778
+  },
+  "fold": {
+   "sum": "North, West & Central India city guides (21)",
+   "n": 21,
+   "minH": 44
+  },
+  "ksColor": "rgb(8, 119, 109)",
+  "overflow2": 0,
+  "errors": [],
+  "console": [],
+  "leadPosts": [
+   "| \"action\"  suzu_track_click |-- "
+  ]
+ }
+}
