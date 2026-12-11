@@ -59,5 +59,6 @@
  "nathdwara": {"id": 28405, "path": "/pilgrimage-tours/nathdwara/", "kind": "temple", "label": "Shrinathji, Nathdwara", "blurb": "Child Krishna lifting Govardhan, in his haveli near Udaipur", "added": "2026-12-07"},
  "mahalaxmi-kolhapur": {"id": 28627, "path": "/pilgrimage-tours/mahalaxmi-kolhapur/", "kind": "temple", "label": "Mahalaxmi, Kolhapur", "blurb": "Ambabai, the Mother of Kolhapur — and the sun that bows to her", "added": "2026-12-08", "shrine": "mahalakshmi-kolhapur"},
  "himachal-temples": {"id": 28851, "path": "/pilgrimage-tours/himachal-temples/", "kind": "guide", "label": "Temples of Himachal", "blurb": "Devbhoomi's Devi, Shiva and high-yatra shrines", "added": "2026-12-09"},
- "srirangam": {"id": 29127, "path": "/pilgrimage-tours/srirangam/", "kind": "temple", "label": "Srirangam, Trichy", "blurb": "Ranganatha reclines on the Kaveri island, facing Lanka", "added": "2026-12-10"}
+ "srirangam": {"id": 29127, "path": "/pilgrimage-tours/srirangam/", "kind": "temple", "label": "Srirangam, Trichy", "blurb": "Ranganatha reclines on the Kaveri island, facing Lanka", "added": "2026-12-10"},
+ "kailash-mansarovar-yatra": {"id": 29518, "path": "/pilgrimage-tours/kailash-mansarovar-yatra/", "kind": "yatra", "label": "Kailash Mansarovar Yatra", "blurb": "Mount Kailash and Lake Mansarovar in Tibet — the MEA yatra explained", "added": "2026-12-11"}
 }

@@ -851,7 +851,7 @@ def content_page(slug):
     if c.get("place"):
         p = c["place"]
         graph.append({"@type": p.get("type", "HinduTemple"), "name": p["name"], "alternateName": p.get("alt"),
-                      "address": {"@type": "PostalAddress", "addressLocality": p["town"], "addressRegion": p["state"], "addressCountry": "IN"},
+                      "address": {"@type": "PostalAddress", "addressLocality": p["town"], "addressRegion": p["state"], "addressCountry": p.get("country", "IN")},
                       **({"geo": {"@type": "GeoCoordinates", "latitude": p["lat"], "longitude": p["lon"]}} if p.get("lat") else {}),
                       **({"sameAs": p["sameAs"]} if p.get("sameAs") else {})})
     if c.get("trip_name"):
