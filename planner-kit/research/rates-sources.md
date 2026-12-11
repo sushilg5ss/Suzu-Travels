@@ -154,3 +154,6 @@ Sources: https://slicktrip.com/hotels?key=Calangute,-Goa%3B2027-01-15%3B2027-01-
 | 2026-12-10 | 15 Jan 2027 | Kovalam | ₹3,614–5,190 (median ≈ ₹4,600) | ₹7,507 (4★), ₹7,785 (5★) | SlickTrip hotel search (Google Hotels data) |
 | 2026-12-10 | 15 Jan 2027 | Varkala | ₹2,039–7,878 (median ≈ ₹4,800) | — | SlickTrip hotel search |
 Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's own windows.
+
+| 2026-12-11 | 15 Jan 2027 | Kanyakumari | ₹1,758–3,516 (median ≈ ₹2,100) | — | SlickTrip hotel search → class pilgrim_city 4,000 (higher side) |
+| 2026-12-11 | 15 Jan 2027 | Kumarakom | ₹4,630–4,723 | ₹7,131 (4★), lake resorts ₹21k–43k (5★) | SlickTrip hotel search → class kerala_beach 5,600 (between 3★ and 4★; luxury tier ×2.6 ≈ ₹14.6k) |

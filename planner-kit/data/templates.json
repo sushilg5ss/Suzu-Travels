@@ -1270,6 +1270,44 @@
   ]
  },
  {
+  "id": "kerala-kanyakumari",
+  "cat": "honeymoon",
+  "name": "Kerala backwaters to Kanyakumari — Kochi to Trivandrum",
+  "hi": "केरल बैकवॉटर से कन्याकुमारी — कोच्चि से त्रिवेंद्रम",
+  "start": "kochi",
+  "end": "trivandrum",
+  "stops": [
+   [
+    "kochi",
+    1
+   ],
+   [
+    "kumarakom",
+    1
+   ],
+   [
+    "alleppey",
+    1
+   ],
+   [
+    "varkala",
+    1
+   ],
+   [
+    "kovalam",
+    1
+   ],
+   [
+    "kanyakumari",
+    1
+   ]
+  ],
+  "tags": [
+   "couple",
+   "family"
+  ]
+ },
+ {
   "id": "goa-beaches",
   "cat": "honeymoon",
   "name": "Goa — North & South Goa beaches",

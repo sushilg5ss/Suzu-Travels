@@ -79,7 +79,7 @@
   var WP = { summer: [6, 7, 8, 9, 10], zojilaShut: [1, 2, 3], zojilaRisk: [12, 4], spiti: { kaza: 1, tabo: 1 }, ladakh: { leh: 1, nubra: 1, pangong: 1, tsomoriri: 1, lamayuru: 1, kargil: 1 } };
   function km(a, b) { if (a === b) return 0; return ROADS.km[IDX[a]][IDX[b]] || 0; }
   var EUP = { varanasi: 1, prayagraj: 1, ayodhya: 1, bodhgaya: 1, rajgir: 1, patna: 1 };  /* v1.8: east-UP highways run through towns — OSRM ~84 km/h is far too fast (Google ~45–50 km/h, 29 Oct 2026) */
-  var ROUGH = { gunji: 3.6, dharchula: 1.6, jageshwar: 1.6, gangtok: 2.7, darjeeling: 2.8, pelling: 2.9, lachung: 2.8, kochi: 1.5, alleppey: 1.5, munnar: 1.75, thekkady: 1.8, goa: 1.6, southgoa: 1.6, trivandrum: 1.5, kovalam: 1.5, varkala: 1.6 };  /* v4.4: South Kerala — NH66 traffic: Alleppey–Kovalam 160 km ≈ 4–4½ h, Kochi–Trivandrum 210 km ≈ 5 h */  /* v4.3: Goa — Calangute–Colva 49 km ≈ 1½ h through Panjim / Margao traffic (OSRM ~1.6× too fast) */  /* v4.2: Kerala ghat & town roads — Kochi–Munnar 133 km ≈ 4 h, Munnar–Thekkady 83 km ≈ 2¾ h, Kochi–Alleppey 56 km ≈ 1½ h (OSRM ~1.7× too fast) */  /* v4.1: Gangtok–Lachung 116 km ≈ 5½ h on the North Sikkim road */  /* v3.9: Sikkim / Darjeeling hill roads — Siliguri–Gangtok 114 km ≈ 4 h, Siliguri–Darjeeling 65 km ≈ 2½ h, Gangtok–Pelling ≈ 4½–5 h (OSRM is ~3× too fast here) */  /* v3.8: Pithoragarh border roads — Dharchula–Gunji (80 km) is a 4–5 h mountain track; Kumaon interior roads ~1.6× OSRM */
+  var ROUGH = { gunji: 3.6, dharchula: 1.6, jageshwar: 1.6, gangtok: 2.7, darjeeling: 2.8, pelling: 2.9, lachung: 2.8, kochi: 1.5, alleppey: 1.5, munnar: 1.75, thekkady: 1.8, goa: 1.6, southgoa: 1.6, trivandrum: 1.5, kovalam: 1.5, varkala: 1.6, kanyakumari: 1.5, kumarakom: 1.5 };  /* v4.4: South Kerala — NH66 traffic: Alleppey–Kovalam 160 km ≈ 4–4½ h, Kochi–Trivandrum 210 km ≈ 5 h */  /* v4.3: Goa — Calangute–Colva 49 km ≈ 1½ h through Panjim / Margao traffic (OSRM ~1.6× too fast) */  /* v4.2: Kerala ghat & town roads — Kochi–Munnar 133 km ≈ 4 h, Munnar–Thekkady 83 km ≈ 2¾ h, Kochi–Alleppey 56 km ≈ 1½ h (OSRM ~1.7× too fast) */  /* v4.1: Gangtok–Lachung 116 km ≈ 5½ h on the North Sikkim road */  /* v3.9: Sikkim / Darjeeling hill roads — Siliguri–Gangtok 114 km ≈ 4 h, Siliguri–Darjeeling 65 km ≈ 2½ h, Gangtok–Pelling ≈ 4½–5 h (OSRM is ~3× too fast here) */  /* v3.8: Pithoragarh border roads — Dharchula–Gunji (80 km) is a 4–5 h mountain track; Kumaon interior roads ~1.6× OSRM */
   function hillF(a, b) { var r = Math.max(ROUGH[a] || 0, ROUGH[b] || 0); if (r) return r; return (HILL[PL[a].region] || HILL[PL[b].region]) ? 1.3 : (EUP[a] || EUP[b]) ? 1.6 : 1.1; }
   function mins(a, b) { if (a === b) return 0;
     if ((a === 'gunji' || b === 'gunji') && a !== 'dharchula' && b !== 'dharchula' && PL.dharchula) { var o = a === 'gunji' ? b : a; return mins('gunji', 'dharchula') + mins('dharchula', o); }  /* the only road to Gunji runs through Dharchula */
@@ -287,6 +287,11 @@
       if (pending.min <= 270 || pending.km === 0) {
         var short = takeOpen(st.id, date, function (s) { return s.km <= 15; });
         if (short) { day.sights.push(short); lk += short.km; }
+        /* v4.5: a sunrise sight is done next morning — the arrival afternoon still gets one short sight (e.g. Kanyakumari: Vivekananda Rock today, sunrise tomorrow) */
+        if (short && slotOf(short) === 1 && pending.km > 0) {
+          var short2 = takeOpen(st.id, date, function (s) { return s.km <= 15 && slotOf(s) !== 1; });
+          if (short2) { day.sights.push(short2); lk += short2.km; }
+        }
       }
       kmDrive += pending.km; kmLocal += lk; day.localKm = lk;
       if (pending.min > 600 && !amarTrek) out.warn.push({ r: 0, t: 'Day ' + dayNo + ': ' + PL[day.from].name + ' → ' + p.name + ' is a long drive (' + hrs(pending.min) + '). Consider a night halt on the way.' });
@@ -499,7 +504,7 @@
   }
 
   /* ---------------- search (destinations + ideas) ---------------- */
-  var KEYS = { mata: 'mata devi shakti peeth darshan naina chintpurni jwala kangra chamunda vaishno navratri माता देवी', pilgrim: 'yatra char dham kedarnath badrinath gangotri yamunotri amarnath baltal chandanwari sheshnag pahalgam route pilgrimage golden temple kashi varanasi banaras vishwanath ayodhya ram mandir prayagraj allahabad sangam lucknow bodh gaya bodhgaya gaya pind daan buddha buddhist mahabodhi sarnath bihar rajgir nalanda patna pawapuri jain buddhist circuit adi kailash om parvat gunji dharchula jageshwar jolingkong parvati kund pithoragarh आदि कैलाश ॐ पर्वत जागेश्वर धारचूला गुंजी राजगीर नालंदा पटना तीर्थ धाम अमरनाथ काशी वाराणसी अयोध्या प्रयागराज लखनऊ बोधगया गया पिंडदान', honeymoon: 'honeymoon couple romantic sikkim gangtok darjeeling pelling siliguri bagdogra njp north east northeast north sikkim lachung yumthang zero point tsomgo changu nathula nathu la kanchenjunga toy train tiger hill kerala kochi cochin munnar thekkady periyar alleppey alappuzha houseboat backwaters gods own country trivandrum thiruvananthapuram kovalam varkala kanyakumari padmanabhaswamy south kerala goa north goa south goa calangute baga candolim anjuna vagator colva benaulim palolem beach beaches dudhsagar गोवा बीच केरल कोच्चि मुन्नार त्रिवेंद्रम तिरुवनंतपुरम कोवलम वर्कला कन्याकुमारी थेक्कडी अलेप्पी हाउसबोट हनीमून सिक्किम गंगटोक दार्जिलिंग पेलिंग लाचुंग युमथांग', kashmir: 'kashmir srinagar gulmarg pahalgam कश्मीर', ladakh: 'ladakh leh pangong nubra bike लद्दाख', himachal: 'himachal shimla manali spiti kinnaur dharamshala हिमाचल', uttarakhand: 'uttarakhand rishikesh mussoorie nainital corbett kumaon auli chopta kainchi उत्तराखंड', rajasthan: 'rajasthan jaipur jodhpur jaisalmer udaipur agra taj mahal golden triangle mathura vrindavan desert heritage राजस्थान आगरा' };
+  var KEYS = { mata: 'mata devi shakti peeth darshan naina chintpurni jwala kangra chamunda vaishno navratri माता देवी', pilgrim: 'yatra char dham kedarnath badrinath gangotri yamunotri amarnath baltal chandanwari sheshnag pahalgam route pilgrimage golden temple kashi varanasi banaras vishwanath ayodhya ram mandir prayagraj allahabad sangam lucknow bodh gaya bodhgaya gaya pind daan buddha buddhist mahabodhi sarnath bihar rajgir nalanda patna pawapuri jain buddhist circuit adi kailash om parvat gunji dharchula jageshwar jolingkong parvati kund pithoragarh आदि कैलाश ॐ पर्वत जागेश्वर धारचूला गुंजी राजगीर नालंदा पटना तीर्थ धाम अमरनाथ काशी वाराणसी अयोध्या प्रयागराज लखनऊ बोधगया गया पिंडदान', honeymoon: 'honeymoon couple romantic sikkim gangtok darjeeling pelling siliguri bagdogra njp north east northeast north sikkim lachung yumthang zero point tsomgo changu nathula nathu la kanchenjunga toy train tiger hill kerala kochi cochin munnar thekkady periyar alleppey alappuzha houseboat backwaters gods own country trivandrum thiruvananthapuram kovalam varkala kanyakumari kumarakom vembanad cape comorin padmanabhaswamy south kerala goa north goa south goa calangute baga candolim anjuna vagator colva benaulim palolem beach beaches dudhsagar गोवा बीच केरल कोच्चि मुन्नार त्रिवेंद्रम तिरुवनंतपुरम कोवलम वर्कला कन्याकुमारी कुमारकोम थेक्कडी अलेप्पी हाउसबोट हनीमून सिक्किम गंगटोक दार्जिलिंग पेलिंग लाचुंग युमथांग', kashmir: 'kashmir srinagar gulmarg pahalgam कश्मीर', ladakh: 'ladakh leh pangong nubra bike लद्दाख', himachal: 'himachal shimla manali spiti kinnaur dharamshala हिमाचल', uttarakhand: 'uttarakhand rishikesh mussoorie nainital corbett kumaon auli chopta kainchi उत्तराखंड', rajasthan: 'rajasthan jaipur jodhpur jaisalmer udaipur agra taj mahal golden triangle mathura vrindavan desert heritage राजस्थान आगरा' };
   function search(q, onlyPlaces) {
     q = q.trim().toLowerCase();
     var res = [];
@@ -639,9 +644,9 @@
     var mnLa = Math.min.apply(0, la), mxLa = Math.max.apply(0, la), mnLo = Math.min.apply(0, lo), mxLo = Math.max.apply(0, lo);
     var cLa = (mnLa + mxLa) / 2, cos = Math.cos(cLa * Math.PI / 180);
     var spLa = Math.max(mxLa - mnLa, 0.9), spLo = Math.max((mxLo - mnLo) * cos, 0.9);
-    var sc = Math.min((Wd * 0.8) / spLo, (Ht * 0.74) / spLa);
+    var sc = Math.min((Wd * 0.8) / spLo, (Ht * 0.68) / spLa);  /* v4.5: more room above the bottom chips (Kanyakumari pin was hidden) */
     var cx = (mnLo + mxLo) / 2;
-    function P(lat, lon) { return [Wd / 2 + (lon - cx) * cos * sc, Ht / 2 - (lat - cLa) * sc + 8]; }
+    function P(lat, lon) { return [Wd / 2 + (lon - cx) * cos * sc, Ht / 2 - (lat - cLa) * sc - 10]; }
     function inView(x, y) { return x > -20 && x < Wd + 20 && y > -20 && y < Ht + 20; }
     var h = '<defs><pattern id="hx" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 11h22" stroke="#dfeae3" stroke-width="1"/></pattern>' +
       '<radialGradient id="glow"><stop offset="0" stop-color="#c9962b" stop-opacity=".5"/><stop offset="1" stop-color="#c9962b" stop-opacity="0"/></radialGradient></defs>' +
@@ -785,7 +790,7 @@
       var sl = sun ? slotOf(s) : 2, local = dy.type === 'local' || dy.to === 'chandanwari', txt = s.n + (s.note ? ' (' + s.note + ')' : '') + '.';
       if (sl === 1) L.push(local ? '🌅 Sunrise about ' + clk(sun.rise) + ': ' + txt : '🌅 Next morning, sunrise about ' + clk(nxt.rise) + ': ' + txt);
       else if (sl === 3) L.push('🌇 Sunset about ' + clk(sun.set) + ': ' + txt);
-      else L.push((local ? '' : 'Evening: ') + txt);
+      else L.push((local ? '' : dy.min && dy.min <= 180 ? 'Afternoon: ' : 'Evening: ') + txt);  /* v4.5: short drive → you arrive by lunch */
     });
     if (dy.type === 'arrive' && PL[dy.to].tip) L.push(PL[dy.to].tip + '.');
     if (dy.type === 'travel' && !dy.trek && PL[dy.to].tip) L.push('Tip: ' + PL[dy.to].tip + '.');
@@ -1096,7 +1101,7 @@
     'nainital-corbett': [11, 12, 1, 2, 3, 4, 5, 6], 'golden-triangle': [10, 11, 12, 1, 2, 3], 'agra-mathura': [10, 11, 12, 1, 2, 3], 'rajasthan-royal': [10, 11, 12, 1, 2, 3],
     'udaipur-mountabu': [10, 11, 12, 1, 2, 3], 'kumaon-kainchi': [3, 4, 5, 6, 10, 11], 'kumaon-grand': [3, 4, 5, 6, 10, 11], 'auli-chopta': [12, 1, 2, 3, 4, 5, 10, 11],
     'mussoorie-dhanaulti': [10, 11, 12, 1, 2, 3, 4, 5, 6], 'vaishno-patnitop': [9, 10, 11, 12, 1, 2, 3, 4, 5, 6], 'dalhousie-khajjiar': [10, 11, 12, 1, 2, 3, 4, 5, 6],
-    'ladakh-grand': [6, 7, 8, 9], 'kashi-ayodhya': [10, 11, 12, 1, 2, 3], 'lucknow-ayodhya-kashi': [10, 11, 12, 1, 2, 3], 'kashi-bodhgaya': [10, 11, 12, 1, 2, 3], 'sikkim-darjeeling': [3, 4, 5, 10, 11, 12], 'sikkim-north': [3, 4, 5, 10, 11], 'kerala-classic': [9, 10, 11, 12, 1, 2, 3], 'kerala-south': [9, 10, 11, 12, 1, 2, 3], 'goa-beaches': [10, 11, 12, 1, 2, 3], 'adi-kailash': [5, 6, 9, 10], 'buddhist-circuit': [10, 11, 12, 1, 2, 3]
+    'ladakh-grand': [6, 7, 8, 9], 'kashi-ayodhya': [10, 11, 12, 1, 2, 3], 'lucknow-ayodhya-kashi': [10, 11, 12, 1, 2, 3], 'kashi-bodhgaya': [10, 11, 12, 1, 2, 3], 'sikkim-darjeeling': [3, 4, 5, 10, 11, 12], 'sikkim-north': [3, 4, 5, 10, 11], 'kerala-classic': [9, 10, 11, 12, 1, 2, 3], 'kerala-south': [9, 10, 11, 12, 1, 2, 3], 'kerala-kanyakumari': [9, 10, 11, 12, 1, 2, 3], 'goa-beaches': [10, 11, 12, 1, 2, 3], 'adi-kailash': [5, 6, 9, 10], 'buddhist-circuit': [10, 11, 12, 1, 2, 3]
   };
   var MFULLEN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   function bestMonth() { var q = $('#q-date'), d = (q && parseD(q.value)) || parseD(S.d) || today; return d.getMonth() + 1; }

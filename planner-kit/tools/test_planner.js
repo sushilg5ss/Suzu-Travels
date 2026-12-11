@@ -287,6 +287,22 @@ const { chromium, devices } = require('playwright');
       r.keralaSouth.ok = r.keralaSouth.ok && r.keralaSouth.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v4.5: Kerala backwaters to Kanyakumari (Kochi → Kumarakom → Alleppey → Varkala → Kovalam → Kanyakumari → Trivandrum), sunrise slot, palace never on Monday, HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('kerala-kanyakumari')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      r.kanyakumari = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.kanyakumari.ok = days.length === 7 && /Kochi/.test(days[0]) && /Kumarakom/.test(days[1] || '') && /Sunset about .*Vembanad/.test(days[1] || '') && /Kanyakumari/.test(days.join(' ')) && /Vivekananda Rock Memorial/.test((days[5] || '').split('Also possible')[0]) && /sunrise/i.test(days[5] || '') && /Afternoon: Vivekananda/.test(days[5] || '') && /Trivandrum/.test(days[6] || '') && !r.kanyakumari.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4q-kanyakumari.png`, fullPage: true });
+      // Sun 17 Jan 27 start → Kanyakumari night = Fri 22, drop day Sat 23 (palace open); Mon 18 Jan 27 start → drop day Sun 24; Tue 12 Jan 27 start → drop day Mon 18 → no palace on Monday
+      const st = { v: 1, s: 'kochi', e: 'trivandrum', d: '2027-01-12', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['kochi', 1], ['kumarakom', 1], ['alleppey', 1], ['varkala', 1], ['kovalam', 1], ['kanyakumari', 1]], x: [], tp: 'kerala-kanyakumari', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      r.kanyakumari.hi = { days: hd, monNoPalace: !/पद्मनाभपुरम/.test(hd[6] || ''), englishLeft: hd.join(' ').match(/Afternoon|Evening|Ferry|Kanyakumari|Kumarakom|Vivekananda|Thiruvalluvar|Padmanabhapuram|Triveni|Gandhi Mandapam|Vembanad|Pathiramanal|Bird Sanctuary/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.kanyakumari.hi.ok = hd.length === 7 && r.kanyakumari.hi.monNoPalace && !r.kanyakumari.hi.englishLeft.length && !r.kanyakumari.hi.overflow;
+      r.kanyakumari.ok = r.kanyakumari.ok && r.kanyakumari.hi.ok;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v4.3: Goa (North Goa 3N → South Goa 2N → North Goa), EN + HI; Dudhsagar only Oct–May, union/tourist-taxi note
       await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
       await p3.evaluate(() => SuzuTripPlanner.load('goa-beaches')); await p3.waitForTimeout(1200);

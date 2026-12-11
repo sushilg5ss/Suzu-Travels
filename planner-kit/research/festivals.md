@@ -77,3 +77,7 @@ Taj Mahal Friday keeps its own warning (unchanged).
 ## South Kerala (10 Dec 2026, v4.4)
 - Napier Museum, Thiruvananthapuram: 'Timings (Monday Holiday)', 10:00 AM–4:45 PM, Wednesday 1:00–4:45 PM — https://www.keralatourism.org/destination/napier-museum-thiruvananthapuram/327/
 - Sree Padmanabhaswamy Temple: only Hindus permitted inside; darshan slots 3:30 AM–12 noon and 4:30–7:20 PM (change on festivals) — https://www.keralatourism.org/destination/padmanabha-swamy-temple-thiruvananthapuram/13/ ; dress code men mundu/dhoti no shirt, women sari / set-mundu / skirt-and-blouse, dhotis on rent — https://www.keralatourism.org/faq/is-there-any-dress-code-for-padmanabha-swamy-temple
+
+## Kanyakumari & Kumarakom (11 Dec 2026, v4.5)
+- Padmanabhapuram Palace: "Visiting Hours: 9:00 - 12:30 hrs, 2:00 - 4:30 hrs (All days except Mondays)" — https://keralatourism.org/destination/padmanabhapuram-palace/244 ; "09.00 AM to 01.00 PM and 02.00 P.M to 04.30 P.M. Every Monday Holiday" — https://kanniyakumari.nic.in/tourist-place/padmanabapuram-palace/ → CLOSED_DAYS [1].
+- Vivekananda Rock Memorial: "Timings: 8:00 a.m. to 4:00 p.m." — https://kanniyakumari.nic.in/tspot_vrm/ ; ferry (Poompuhar Shipping) extended to 7 am–5 pm in the May 2025 rush — https://www.dtnext.in/news/tamilnadu/boat-rides-in-kanniyakumariextended-by-two-hours-due-to-rise-in-tourist-footfall-834133 → note says "roughly 8 AM to 4 PM (longer in the busy season)".

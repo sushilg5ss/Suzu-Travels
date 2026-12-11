@@ -377,6 +377,21 @@ add("varkala", "Varkala", "वर्कला", 8.7379, 76.7163, "kerala", "stay
      ("Sivagiri Mutt (Sree Narayana Guru)", 8), ("Kappil beach & backwater", 18)],
     tip="Cliff-top cafés and Ayurveda centres; the cliff path has no railings in places — take care after dark", local_km=40)
 
+# v4.5 (11 Dec 2026): Kanyakumari (Tamil Nadu, India's southern tip) and Kumarakom (Vembanad lake) — timings in research/festivals.md
+add("kanyakumari", "Kanyakumari", "कन्याकुमारी", 8.0883, 77.5385, "kerala", "stay", "pilgrim_city",
+    [("Sunrise at Triveni Sangam, land's end", 2, "Three seas meet here; reach the shore by about 6 AM"),
+     ("Vivekananda Rock Memorial & Thiruvalluvar statue", 4, "Ferry roughly 8 AM to 4 PM, longer in the busy season; a glass bridge joins the two rocks — reach the jetty by 3 PM"),
+     ("Kumari Amman (Bhagavathy) Temple", 2, "Men remove shirts inside; traditional dress, no phones"),
+     ("Padmanabhapuram Palace (closed Mondays)", 70, "Wooden palace of the Travancore kings, 35 km towards Trivandrum; open 9 AM to 1 PM and 2 to 4:30 PM"),
+     ("Sunset point & Gandhi Mandapam", 6)],
+    tip="Kanyakumari is in Tamil Nadu, about 90 km (2½ hours) from Trivandrum airport; one night lets you see both sunrise and sunset over the sea", local_km=40)
+
+add("kumarakom", "Kumarakom", "कुमारकोम", 9.6175, 76.4301, "kerala", "stay", "kerala_beach",
+    [("Vembanad lake sunset shikara ride", 4, "Boat price on request"),
+     ("Kumarakom Bird Sanctuary walk", 6, "Best 6 to 8 AM; migratory birds November to February"),
+     ("Pathiramanal island boat trip", 20, "Boat price on request")],
+    tip="Lake-side resorts on Vembanad lake; Kottayam railway station is 16 km and Kochi airport about 2½ hours away", local_km=40)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -390,7 +405,8 @@ CLOSED_DAYS = {
     "Padmaja Naidu Zoo & Himalayan Mountaineering Institute (closed Thursdays)": [4],  # pnhzp.gov.in: zoo + HMI closed on Thursdays
     "Mattancherry Palace & Jew Town (closed Fridays)": [5],   # ASI Mattancherry Palace museum closed Fridays (research/festivals.md, 8 Dec 2026)
     "Tata Tea Museum (closed Mondays)": [1],           # KDHP Tea Museum, Nallathanni: closed Mondays
-    "Napier Museum & Art Gallery (closed Mondays)": [1],  # keralatourism.org/destination/napier-museum-thiruvananthapuram/327: Monday holiday; Wed opens 1 PM
+    "Napier Museum & Art Gallery (closed Mondays)": [1],
+    "Padmanabhapuram Palace (closed Mondays)": [1],    # keralatourism.org / Kerala Archaeology: palace closed on Mondays  # keralatourism.org/destination/napier-museum-thiruvananthapuram/327: Monday holiday; Wed opens 1 PM
 }
 for _p in P:
     for _s in _p["sights"]:
