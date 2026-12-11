@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-11-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v4.5 Kanyakumari + Kumarakom, kerala-kanyakumari template, arrival-afternoon sight + map margin; homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "770ae972903663fb2bd63558a9163405f1d4ab11d401b0712275b3b71042b67f",
+   "base_sha256": "329b3cde1491d0d46b79660cf61bdef3ba27fb95f45e2b5351d8d84ed7b162b5",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 530429
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "0b0c5c5894e88d55ca558e46d7406c92f5f1e6259ab2d2071501258df86a5874",
+   "base_sha256": "e08f9f31cebef52dd4d8fb8a61139e141f753443a8251d611d507d5964ede7b6",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 700603
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "d90a46d1d34c15994df0c1b651b50846557dff8ad188de3e6a081aad766ed434",
+   "base_sha256": "a0a8391e42dd665db62157a4cb90e597f8fece4d47b35ab0c447ed8d7d0f5d99",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 929620
+  }
+ ]
+}
