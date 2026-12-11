@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-11n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "nz-pop: New package guides row (Andaman, Lakshadweep, Darjeeling, Sundarbans, Rajasthan couple, Auli) + Spiti rate fix; +75 Explore links incl. North/West/Central city guides fold",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "355ff3d35c0c635eeb5da28559366bc02311117e419258066a22e999a2e3999a",
+   "base_sha256": "f0bd4156868085a77802cf4b985cf20363de8d8ca51420f4347a7c309ff3a023",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 753625
+  }
+ ]
+}
