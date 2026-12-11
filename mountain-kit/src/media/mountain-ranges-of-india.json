@@ -1,0 +1,112 @@
+{
+ "hero": {
+  "kicker": "MOUNTAIN RANGES · INDIA",
+  "size": 110,
+  "words": [
+   [
+    "15 RANGES",
+    "ONE LIST."
+   ],
+   [
+    "HIMALAYA:",
+    "HIGHEST."
+   ],
+   [
+    "ABOUT",
+    "2,400 KM."
+   ],
+   [
+    "GHATS:",
+    "1,600 KM."
+   ]
+  ],
+  "scenes": [
+   {
+    "img": "px-92081.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     0,
+     3.8
+    ],
+    "from": {
+     "scale": 1.08,
+     "x": -150
+    },
+    "to": {
+     "scale": 1.12,
+     "x": -175
+    }
+   },
+   {
+    "img": "px-14100743.jpg",
+    "kind": "tilt",
+    "h": 2560,
+    "t": [
+     3.2,
+     7.0
+    ],
+    "from": {
+     "y": 350
+    },
+    "to": {
+     "y": 850,
+     "scale": 1.04
+    }
+   },
+   {
+    "img": "px-10555794.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     6.4,
+     10.2
+    ],
+    "from": {
+     "scale": 1.04,
+     "x": -80
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -120
+    }
+   },
+   {
+    "img": "px-28617624.jpg",
+    "kind": "tilt",
+    "h": 2560,
+    "t": [
+     9.6,
+     13.0
+    ],
+    "from": {
+     "y": 150
+    },
+    "to": {
+     "y": 600
+    }
+   }
+  ]
+ },
+ "ladder": {
+  "kicker": "HIMALAYAN RANGES · HIGH POINTS",
+  "title": "Summits of India's Himalayan ranges, side by side",
+  "peaks": [
+   "hanuman-tibba",
+   "indrasan",
+   "saltoro-kangri",
+   "kamet",
+   "nanda-devi",
+   "kangchenjunga"
+  ],
+  "subs": {
+   "hanuman-tibba": "Dhauladhar",
+   "indrasan": "Pir Panjal",
+   "saltoro-kangri": "Karakoram (India)",
+   "kamet": "Garhwal · Kamet group",
+   "nanda-devi": "Closed since 1983",
+   "kangchenjunga": "Great Himalaya"
+  },
+  "end": "Peninsular ranges top out at Anamudi, 2,695 m"
+ }
+}

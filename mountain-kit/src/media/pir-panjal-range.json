@@ -1,0 +1,20 @@
+{
+ "hero": {
+  "kicker": "PIR PANJAL RANGE · HIMACHAL & J&K",
+  "size": 110,
+  "words": [["OVER 320", "KM LONG."], ["INDRASAN", "6,220 M."], ["ROHTANG", "3,978 M."], ["START IN", "MANALI."]],
+  "scenes": [
+   {"img": "px-17613105.jpg", "kind": "tilt", "h": 2880, "t": [0, 3.8], "from": {"y": 550}, "to": {"y": 250, "scale": 1.05}},
+   {"img": "px-28409954.jpg", "kind": "land", "h": 1399, "t": [3.2, 7.0], "from": {"scale": 1.06, "y": -190}, "to": {"scale": 1.12, "y": -200, "x": -30}},
+   {"img": "px-10254837.jpg", "kind": "land", "h": 1408, "t": [6.4, 10.2], "from": {"scale": 1.1, "x": -180}, "to": {"scale": 1.14, "x": -220}},
+   {"img": "px-38930225.jpg", "kind": "land", "h": 1188, "t": [9.6, 13.0], "from": {"scale": 1.0}, "to": {"scale": 1.08, "x": -30}}
+  ]
+ },
+ "ladder": {
+  "kicker": "PIR PANJAL SUMMITS",
+  "title": "The Pir Panjal, J&K to Himachal, side by side",
+  "peaks": ["apharwat", "tatakooti", "friendship-peak", "hanuman-tibba", "deo-tibba", "shikar-beh", "indrasan"],
+  "subs": {"apharwat": "Gulmarg · J&K", "tatakooti": "J&K", "friendship-peak": "Manali", "hanuman-tibba": "First climbed 1912", "deo-tibba": "First climbed 1952", "shikar-beh": "Lahaul", "indrasan": "Usually named highest"},
+  "end": "The Lesser Himalaya's largest range"
+ }
+}
