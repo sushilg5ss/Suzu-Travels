@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 20%, #16324f 0%, #0b1f33 70%); }
+      .kick { position: absolute; left: 80px; top: 48px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 80px; top: 84px; color: #fff; font-weight: 800; font-size: 56px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .grid { position: absolute; left: 80px; top: 560px; width: 1440px; height: 230px; }
+      .cell { position: absolute; height: 50px; color: #fff; font-weight: 800; font-size: 26px; line-height: 50px; white-space: nowrap; }
+      .hd { color: #d4a24c; font-size: 24px; letter-spacing: 0.08em; text-align: center; }
+      .mk { text-align: center; font-size: 34px; }
+      .y { color: #d4a24c; }
+      .m { color: #9fd3f0; }
+      .foot { position: absolute; left: 80px; top: 826px; color: rgba(255,255,255,0.8); font-weight: 500; font-size: 23px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick" id="kick">MANALI TOWN · HOW THE HALF-DAY WORKS</div>
+        <div class="ttl" id="ttl">Mall Road → Van Vihar → Club House</div>
+        <svg class="map" viewBox="0 0 1600 900">
+          <defs><clipPath id="cp"><rect id="cpr" x="0" y="200" width="0" height="320" /></clipPath></defs>
+          <path id="beas" d="M 80 500 C 300 485, 500 515, 720 498 S 900 485, 960 500" fill="none" stroke="#5fb4e6" stroke-width="14" stroke-linecap="round" opacity="0.8" />
+          <text x="980" y="508" style="font-size:22px;fill:#9fd3f0">Beas river</text>
+          <path id="manalsu" d="M 1110 200 C 1090 250, 1130 290, 1110 330" fill="none" stroke="#5fb4e6" stroke-width="12" stroke-linecap="round" opacity="0.8" />
+          <text x="1128" y="222" style="font-size:22px;fill:#9fd3f0">Manalsu stream</text>
+          <path d="M 120 380 L 340 380 L 600 380 C 760 380, 900 300, 1100 300" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="14" stroke-linecap="round" />
+          <g clip-path="url(#cp)">
+            <path d="M 120 380 L 340 380 L 600 380 C 760 380, 900 300, 1100 300" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+            <path d="M 1100 300 C 1220 300, 1300 250, 1420 250" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 16" />
+            <path d="M 1100 300 C 1220 300, 1300 350, 1420 350" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 16" />
+          </g>
+          <g id="n0"><circle cx="120" cy="380" r="13" fill="#fff" /><text x="120" y="434" text-anchor="middle" style="font-size:24px">Bus stand</text></g>
+          <g id="n1"><circle cx="340" cy="380" r="13" fill="#fff" /><text x="340" y="434" text-anchor="middle" style="font-size:24px">Mall Road</text></g>
+          <g id="n2"><circle cx="600" cy="380" r="20" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="600" y="342" text-anchor="middle" style="font-size:32px;fill:#d4a24c">Van Vihar</text><text x="600" y="436" text-anchor="middle" style="font-size:22px">deodar park + boating lake</text><text x="600" y="468" text-anchor="middle" style="font-size:22px">opposite the Tibetan market</text></g>
+          <g id="n3"><circle cx="1100" cy="300" r="20" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="1060" y="268" text-anchor="end" style="font-size:32px;fill:#d4a24c">Club House</text><text x="1100" y="356" text-anchor="middle" style="font-size:22px">games · river crossing · zipline</text></g>
+          <g id="n4"><circle cx="1420" cy="250" r="12" fill="#fff" /><text x="1442" y="258" style="font-size:24px">Hadimba</text></g>
+          <g id="n5"><circle cx="1420" cy="350" r="12" fill="#fff" /><text x="1442" y="358" style="font-size:24px">Vashisht</text></g>
+          <g id="k1"><text x="300" y="352" text-anchor="middle" style="font-size:24px">~750 m from the bus stand</text></g>
+          <g id="k2"><text x="820" y="300" text-anchor="middle" style="font-size:24px">~2 km up the Old Manali road</text></g>
+        </svg>
+        <div class="grid" id="grid">
+          <div class="cell hd" style="left:360px;width:250px;top:0">DEC–FEB</div>
+          <div class="cell hd" style="left:630px;width:250px;top:0">MAR–JUN</div>
+          <div class="cell hd" style="left:900px;width:250px;top:0">JUL–SEP</div>
+          <div class="cell hd" style="left:1170px;width:250px;top:0">OCT–NOV</div>
+          <div class="cell rw" id="r1" style="left:0;top:56px;width:340px">Boating</div>
+          <div class="cell rw" id="r2" style="left:0;top:112px;width:340px">River crossing</div>
+          <div class="cell rw" id="r3" style="left:0;top:168px;width:340px">Indoor games</div>
+          <div class="cell mk m" data-r="1" style="left:360px;width:250px;top:56px">~ ice</div>
+          <div class="cell mk y" data-r="1" style="left:630px;width:250px;top:56px">✓</div>
+          <div class="cell mk m" data-r="1" style="left:900px;width:250px;top:56px">~ rain</div>
+          <div class="cell mk y" data-r="1" style="left:1170px;width:250px;top:56px">✓</div>
+          <div class="cell mk m" data-r="2" style="left:360px;width:250px;top:112px">~ weather</div>
+          <div class="cell mk y" data-r="2" style="left:630px;width:250px;top:112px">✓</div>
+          <div class="cell mk m" data-r="2" style="left:900px;width:250px;top:112px">~ high water</div>
+          <div class="cell mk y" data-r="2" style="left:1170px;width:250px;top:112px">✓</div>
+          <div class="cell mk y" data-r="3" style="left:360px;width:250px;top:168px">✓</div>
+          <div class="cell mk y" data-r="3" style="left:630px;width:250px;top:168px">✓</div>
+          <div class="cell mk y" data-r="3" style="left:900px;width:250px;top:168px">✓</div>
+          <div class="cell mk y" data-r="3" style="left:1170px;width:250px;top:168px">✓</div>
+        </div>
+        <div class="foot" id="foot">✓ usually runs · ~ weather or water decides · timings reported, confirm locally</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kick", "#ttl"], { opacity: 0, y: 20, duration: 0.6, stagger: 0.15, ease: "power2.out" }, 0.1);
+      tl.from(["#beas", "#manalsu"], { opacity: 0, duration: 0.8, ease: "sine.out" }, 0.4);
+      tl.from(["#n0", "#n1"], { opacity: 0, duration: 0.4, stagger: 0.2, ease: "power2.out" }, 0.6);
+      tl.to("#cpr", { attr: { width: 620 }, duration: 1.8, ease: "sine.inOut" }, 0.9);
+      tl.from("#k1", { opacity: 0, y: 10, duration: 0.4, ease: "power2.out" }, 1.6);
+      tl.from("#n2", { opacity: 0, scale: 0.6, svgOrigin: "600 380", duration: 0.5, ease: "back.out(2)" }, 2.5);
+      tl.to("#cpr", { attr: { width: 1120 }, duration: 1.6, ease: "sine.inOut" }, 3.0);
+      tl.from("#k2", { opacity: 0, y: 10, duration: 0.4, ease: "power2.out" }, 3.6);
+      tl.from("#n3", { opacity: 0, scale: 0.6, svgOrigin: "1100 300", duration: 0.5, ease: "back.out(2)" }, 4.5);
+      tl.to("#cpr", { attr: { width: 1460 }, duration: 1.0, ease: "sine.inOut" }, 5.0);
+      tl.from(["#n4", "#n5"], { opacity: 0, x: -10, duration: 0.4, stagger: 0.15, ease: "power2.out" }, 5.8);
+      tl.from("#grid .hd", { opacity: 0, y: 12, duration: 0.4, stagger: 0.1, ease: "power2.out" }, 6.6);
+      [1, 2, 3].forEach((r, i) => {
+        tl.from("#r" + r, { opacity: 0, x: -20, duration: 0.4, ease: "power2.out" }, 7.2 + i * 0.9);
+        tl.from('#grid .mk[data-r="' + r + '"]', { opacity: 0, scale: 0.6, duration: 0.35, stagger: 0.12, ease: "back.out(2)" }, 7.4 + i * 0.9);
+      });
+      tl.from("#foot", { opacity: 0, duration: 0.5, ease: "power1.out" }, 10.0);
+      tl.to("#ov", { opacity: 1, duration: 0.01 }, 11.99);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
