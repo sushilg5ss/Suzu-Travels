@@ -99,7 +99,7 @@ def ld(*objs):
 
 def trust(verified=None):
     return (f'<div class="szi-trust"><span><a href="/certificates/">{REG}</a></span><span>Facts checked {e(verified or VERIFIED)}</span>'
-            f'<span>Sources listed below</span><span>Local office in Himachal, India · since 2019</span></div>')
+            f'<span>Sources listed below</span><span>Local office in Ghumarwin, Himachal Pradesh</span></div>')
 
 
 def talk(watxt):
