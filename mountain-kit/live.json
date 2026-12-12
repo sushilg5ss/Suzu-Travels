@@ -697,5 +697,15 @@
   "added": "2026-12-11",
   "peak_id": "dunagiri",
   "commercial": false
+ },
+ "saltoro-kangri": {
+  "id": 30177,
+  "path": "/mountains-of-india/saltoro-kangri/",
+  "kind": "peak",
+  "label": "Saltoro Kangri",
+  "blurb": "7,742 m · Ladakh's highest, on the Saltoro Ridge by the Siachen",
+  "added": "2026-12-12",
+  "peak_id": "saltoro-kangri",
+  "commercial": false
  }
 }
