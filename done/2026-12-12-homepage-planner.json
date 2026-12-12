@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-12-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v4.6 Tamil Nadu temple tour (Madurai, Rameswaram) + dropdown groups fix + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "e20733ad3af91f685b25b2f32a794dfe64313d5fab4f9748f6442d9a562c8821",
+   "base_sha256": "770ae972903663fb2bd63558a9163405f1d4ab11d401b0712275b3b71042b67f",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "88f20a4c3ee11e4315b28b1db6bae35a6dbccebb7d984648374f83a999155321",
+   "base_sha256": "0b0c5c5894e88d55ca558e46d7406c92f5f1e6259ab2d2071501258df86a5874",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "c4ac24a37745d98f34c89a7964b780138c5c8a3f71f6096f890df7972340d8f7",
+   "base_sha256": "355ff3d35c0c635eeb5da28559366bc02311117e419258066a22e999a2e3999a",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-12T06:44:35Z",
+ "status": "deployed"
+}
