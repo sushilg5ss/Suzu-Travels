@@ -378,7 +378,7 @@ add("varkala", "Varkala", "वर्कला", 8.7379, 76.7163, "kerala", "stay
     tip="Cliff-top cafés and Ayurveda centres; the cliff path has no railings in places — take care after dark", local_km=40)
 
 # v4.5 (11 Dec 2026): Kanyakumari (Tamil Nadu, India's southern tip) and Kumarakom (Vembanad lake) — timings in research/festivals.md
-add("kanyakumari", "Kanyakumari", "कन्याकुमारी", 8.0883, 77.5385, "kerala", "stay", "pilgrim_city",
+add("kanyakumari", "Kanyakumari", "कन्याकुमारी", 8.0883, 77.5385, "tamilnadu", "stay", "pilgrim_city",
     [("Sunrise at Triveni Sangam, land's end", 2, "Three seas meet here; reach the shore by about 6 AM"),
      ("Vivekananda Rock Memorial & Thiruvalluvar statue", 4, "Ferry roughly 8 AM to 4 PM, longer in the busy season; a glass bridge joins the two rocks — reach the jetty by 3 PM"),
      ("Kumari Amman (Bhagavathy) Temple", 2, "Men remove shirts inside; traditional dress, no phones"),
@@ -391,6 +391,21 @@ add("kumarakom", "Kumarakom", "कुमारकोम", 9.6175, 76.4301, "kera
      ("Kumarakom Bird Sanctuary walk", 6, "Best 6 to 8 AM; migratory birds November to February"),
      ("Pathiramanal island boat trip", 20, "Boat price on request")],
     tip="Lake-side resorts on Vembanad lake; Kottayam railway station is 16 km and Kochi airport about 2½ hours away", local_km=40)
+
+# v4.6 (12 Dec 2026): Tamil Nadu temple circuit — Madurai hub + Rameswaram (Jyotirlinga); Kanyakumari moved to region tamilnadu. Sources research/festivals.md
+add("madurai", "Madurai", "मदुरै", 9.9252, 78.1198, "tamilnadu", "hub", "metro",
+    [("Meenakshi Amman Temple", 4, "Phones and cameras are not allowed inside — deposit counters at the gates; traditional dress; the temple closes for a few hours in the afternoon"),
+     ("Thirumalai Nayakkar Mahal", 4, "Sound and light show in the evening"),
+     ("Gandhi Memorial Museum", 8), ("Vandiyur Mariamman Teppakulam", 10)],
+    tip="Madurai airport is about 12 km from the city; Madurai Junction railway station pickup", local_km=40)
+
+add("rameswaram", "Rameswaram", "रामेश्वरम", 9.2881, 79.3174, "tamilnadu", "temple", "pilgrim_city",
+    [("Sunrise holy dip at Agni Theertham", 2, "The sea beside the temple — devotees bathe here first; carry a change of clothes"),
+     ("Ramanathaswamy Temple & 22 theertham bath", 2, "Jyotirlinga; open about 5 AM to 1 PM and 3 PM to 9 PM; the 22-well bath runs in the morning and afternoon (small ticket); traditional dress is expected"),
+     ("Dhanushkodi & Arichal Munai", 40, "About 20 km each way along the sea; police stop entry when the sea is rough — go in the morning or early afternoon"),
+     ("Pamban bridge viewpoint", 25, "The road bridge looks over the sea and the new vertical-lift rail bridge, opened in 2025"),
+     ("Dr APJ Abdul Kalam National Memorial & House of Kalam", 12)],
+    tip="Rameswaram is an island joined by the Pamban bridge, about 170 km (3½–4 hours) from Madurai; one full day lets you do the temple, the 22-well bath and Dhanushkodi", local_km=40)
 
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.

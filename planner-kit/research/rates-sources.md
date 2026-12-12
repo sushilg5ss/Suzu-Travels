@@ -157,3 +157,6 @@ Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's 
 
 | 2026-12-11 | 15 Jan 2027 | Kanyakumari | ₹1,758–3,516 (median ≈ ₹2,100) | — | SlickTrip hotel search → class pilgrim_city 4,000 (higher side) |
 | 2026-12-11 | 15 Jan 2027 | Kumarakom | ₹4,630–4,723 | ₹7,131 (4★), lake resorts ₹21k–43k (5★) | SlickTrip hotel search → class kerala_beach 5,600 (between 3★ and 4★; luxury tier ×2.6 ≈ ₹14.6k) |
+
+| 2026-12-12 | Madurai 3★+ (SlickTrip, 15–16 Jan 2027, 2 adults) | ₹3,325–4,803 (3★), 4★ ₹14,224 | class metro 3,500 kept (higher side with ×1.25 peak) |
+| 2026-12-12 | Rameswaram 3★+ (SlickTrip, 15–16 Jan 2027, 2 adults) | ₹2,586–5,265 (3★), 5★ ₹10,714 | class pilgrim_city 4,000 |

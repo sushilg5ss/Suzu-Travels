@@ -1329,5 +1329,31 @@
    "family",
    "friends"
   ]
+ },
+ {
+  "id": "tn-rameswaram",
+  "cat": "pilgrim",
+  "name": "Madurai – Rameswaram – Kanyakumari temple tour, Madurai to Trivandrum",
+  "hi": "मदुरै – रामेश्वरम – कन्याकुमारी मंदिर यात्रा, मदुरै से त्रिवेंद्रम",
+  "start": "madurai",
+  "end": "trivandrum",
+  "stops": [
+   [
+    "madurai",
+    1
+   ],
+   [
+    "rameswaram",
+    2
+   ],
+   [
+    "kanyakumari",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
  }
 ]

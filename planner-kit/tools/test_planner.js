@@ -303,6 +303,23 @@ const { chromium, devices } = require('playwright');
       r.kanyakumari.ok = r.kanyakumari.ok && r.kanyakumari.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v4.6: Tamil Nadu temple tour (Madurai 1N → Rameswaram 2N → Kanyakumari 1N → Trivandrum), dropdown groups (Kerala/Goa/Sikkim/Bihar/TN places present), HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('tn-rameswaram')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      const opts = await p3.evaluate(() => ({ end: [...document.querySelectorAll('#b-end option')].map(o => o.value), hotel: [...document.querySelectorAll('#h-place option')].map(o => o.value), cab: [...document.querySelectorAll('#c-to option')].map(o => o.value), groups: [...document.querySelectorAll('#h-place optgroup')].map(g => g.label) }));
+      r.tamil = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, groups: opts.groups, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.tamil.dropdowns = ['munnar', 'kovalam', 'southgoa', 'gangtok', 'bodhgaya', 'rameswaram', 'kanyakumari'].every(id => opts.hotel.includes(id) && opts.cab.includes(id) && opts.end.includes(id));
+      r.tamil.ok = days.length === 5 && /Madurai/.test(days[0]) && /Meenakshi/.test(days[0] + days[1]) && /Rameswaram/.test(days[1] || '') && /Ramanathaswamy/.test(days.slice(1, 3).join(' ')) && /Dhanushkodi/.test(days.slice(1, 3).join(' ')) && /Kanyakumari/.test(days[3] || '') && /Trivandrum/.test(days[4] || '') && r.tamil.dropdowns && opts.groups.includes('Tamil Nadu') && !r.tamil.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4r-tamil.png`, fullPage: true });
+      const st = { v: 1, s: 'madurai', e: 'trivandrum', d: '2027-01-15', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['madurai', 1], ['rameswaram', 2], ['kanyakumari', 1]], x: [], tp: 'tn-rameswaram', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      r.tamil.hi = { days: hd, englishLeft: hd.join(' ').match(/Afternoon|Evening|Madurai|Rameswaram|Meenakshi|Ramanathaswamy|Dhanushkodi|Arichal|Pamban|Kalam|Agni|Theertham|Nayakkar|Teppakulam|Gandhi Memorial/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.tamil.hi.ok = hd.length === 5 && !r.tamil.hi.englishLeft.length && !r.tamil.hi.overflow;
+      r.tamil.ok = r.tamil.ok && r.tamil.hi.ok;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v4.3: Goa (North Goa 3N → South Goa 2N → North Goa), EN + HI; Dudhsagar only Oct–May, union/tourist-taxi note
       await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
       await p3.evaluate(() => SuzuTripPlanner.load('goa-beaches')); await p3.waitForTimeout(1200);
