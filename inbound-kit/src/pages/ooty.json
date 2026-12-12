@@ -1,0 +1,187 @@
+{
+ "path": "/india-tours/ooty/",
+ "parent": 11411,
+ "kind": "guide",
+ "title": "Ooty, India: A Guide for International Visitors — the Nilgiri Hills, the UNESCO Toy Train and the Nilgiris e-Pass",
+ "seo_title": "Ooty, India: Nilgiri Hills & Toy Train Guide for Visitors",
+ "seo_desc": "Ooty for foreign visitors: the UNESCO Nilgiri toy train and who books it, the Nilgiris vehicle e-pass, Doddabetta, best months and a car route.",
+ "focus": "ooty",
+ "label": "Ooty",
+ "blurb": "The Nilgiri Hills, the UNESCO toy train and the vehicle e-pass in 2–3 days",
+ "kicker": "Ooty · Tamil Nadu",
+ "tag": "The old hill station of the Nilgiris — and the slowest, loveliest train ride in South India.",
+ "sub": "An honest guide to Ooty (Udhagamandalam) for travellers from the US, UK, Europe, Australia and Canada: what to see, how the UNESCO-listed Nilgiri Mountain Railway works and who books the ticket, the Nilgiris vehicle e-pass, the best months, how many days you need, and how Ooty fits a South India trip by private car.",
+ "hero_alt": "Terraced fields, pine forest and houses on a hillside in Ooty, in India's Nilgiri Hills",
+ "cta1": "See what to do",
+ "talk": true,
+ "chips": [
+  ["2–3 days", "including the toy train"],
+  ["46 km", "29 mi of UNESCO mountain railway"],
+  ["e-Pass", "needed for tourist cars"],
+  ["Oct–Mar", "the peak season"]
+ ],
+ "q": "Is Ooty worth visiting, and how do international visitors plan it?",
+ "answer": "Yes. Ooty (Udhagamandalam), high in the Nilgiri Hills of Tamil Nadu, is a former British summer resort with a cool climate almost all year. Ride the UNESCO-listed Nilgiri Mountain Railway (book it yourself on IRCTC), see the Botanical Garden, Ooty Lake and Doddabetta. Fly into Coimbatore (CJB), allow 2–3 days; October to March is peak season. Private trips are priced on request.",
+ "facts": [
+  ["1908", "Nilgiri toy train built"],
+  ["2005", "added to UNESCO's Mountain Railways of India"],
+  ["~5 h", "uphill, Mettupalayam to Ooty"],
+  ["2,600 m+", "8,530 ft+ Doddabetta, Tamil Nadu's highest peak"]
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "nav": "Why go",
+   "h2": "Why Ooty is worth your time",
+   "kind": "prose",
+   "paras": [
+    "Tamil Nadu Tourism describes Udhagamandalam, \"popularly known as Ooty\", as <b>an erstwhile summer resort of the British Raj</b> with \"a cool and soothing climate almost all year round\". It sits high in the Nilgiri Hills, in the Nilgiris district of Tamil Nadu, among forests, lakes and tea country.",
+    "For most international visitors the highlight is the journey itself: the <b>Nilgiri Mountain Railway</b>, the little \"toy train\" that climbs from Mettupalayam through Coonoor to Ooty. It is part of UNESCO's World Heritage property \"Mountain Railways of India\", together with the Darjeeling line and our own <a href=\"/india-tours/shimla-toy-train/\">Kalka–Shimla toy train</a>.",
+    "Ooty fits naturally into a <a href=\"/india-tours/south-india-tour/\">South India trip</a> between <a href=\"/india-tours/mysore/\">Mysore</a> and <a href=\"/india-tours/kerala-tour/\">Kerala</a>. Give it two or three days and slow down — the hills are the point."
+   ]
+  },
+  {
+   "id": "see",
+   "nav": "What to see",
+   "h2": "What to see in Ooty",
+   "kind": "cards",
+   "style": "alt",
+   "items": [
+    ["Nilgiri Mountain Railway", "The toy train runs 46 km (29 mi) between Mettupalayam and Ooty via Coonoor, Wellington, Lovedale and Fern Hill. Operated by Southern Railway, it is the only operational rack railway in India."],
+    ["Government Botanical Garden", "55 acres (about 22 ha) of terraced lawns and plants. The flower show is held in May, during the summer festival."],
+    ["Ooty Lake", "Built by John Sullivan in 1824 — a gentle place for an evening walk."],
+    ["Doddabetta", "The highest peak in Tamil Nadu, at over 2,600 m (8,530 ft) — on a clear day, views across the Nilgiri Hills."],
+    ["Gardens, forests and lakes", "The Rose Garden, the Pine Forest, Avalanche Lake, Emerald Lake and Upper Bhavani — good half-day drives through the hills."],
+    ["Old Ooty and the valleys", "St Stephen's Church in town, and the views over Ketty Valley."]
+   ]
+  },
+  {
+   "id": "train",
+   "nav": "Toy train",
+   "h2": "The Ooty toy train: how it works and who books it",
+   "kind": "table",
+   "lead": "From Tamil Nadu Tourism and UNESCO. Timings and fares change — always check IRCTC.",
+   "head": ["Topic", "What to know"],
+   "rows": [
+    ["Route", "Mettupalayam (at the foot of the hills) to Ooty, 46 km (29 mi), via Coonoor, Wellington, Lovedale and Fern Hill."],
+    ["Journey time", "Nearly <b>5 hours uphill</b> and nearly <b>4 hours downhill</b> (Tamil Nadu Tourism)."],
+    ["Heritage", "A vintage line built in 1908; added in 2005 to UNESCO's World Heritage property \"Mountain Railways of India\" (Darjeeling 1999, Nilgiri 2005, Kalka–Shimla 2008)."],
+    ["Who books the ticket", "You book the toy-train ticket yourself on IRCTC; we plan the car around it. Seats sell out in season. Travel agents cannot book the Foreign Tourist Quota for you."],
+    ["Timings and fares", "Not printed here because they change and services can be suspended in the monsoon — check IRCTC for your date."],
+    ["Our tip", "Many guests take the train in one direction only and let the car meet them at the other end — you get the views without a full day on board."]
+   ],
+   "note": "Train facts from Tamil Nadu Tourism and UNESCO, checked 11 Dec 2026 — confirm on IRCTC before you travel. See also <a href=\"/india-tours/luxury-trains-india/\">India's luxury and heritage trains</a>."
+  },
+  {
+   "id": "epass",
+   "nav": "e-Pass",
+   "h2": "The Nilgiris e-pass: what it means for visitors",
+   "kind": "cards",
+   "items": [
+    ["Arriving by car", "If you arrive by car, the Nilgiris district requires an e-pass for tourist vehicles (apply at epass.tnega.org — foreigners register with an email address). Rules and daily limits change; we check the current rules for your dates when we plan your trip — confirm before travel."],
+    ["What the form asks", "The vehicle number, your travel dates and where you are staying. Indian visitors log in with a mobile number; foreigners log in with an email and a one-time password. Passes are given first come, first served, and daily vehicle limits apply."],
+    ["Train or bus", "Travellers arriving by public transport — train or bus — were exempted from the e-pass by the Madras High Court in March 2025."],
+    ["The Kalhatty road", "Since late November 2026 a separate e-pass option is needed for the Kalhatty ghat road (Masinagudi → Ooty), with a limited number of tourist vehicles allowed uphill between 10:00 and 16:00. Outstation vehicles may not use it downhill from Ooty to Masinagudi."]
+   ]
+  },
+  {
+   "id": "days",
+   "nav": "How many days",
+   "h2": "How many days in Ooty — and how it fits a South India route",
+   "kind": "table",
+   "style": "alt",
+   "lead": "Two or three days in Ooty is right for most travellers. A typical route comes up from Mysore by car and goes down to Coimbatore with the toy train.",
+   "video": "route",
+   "video_caption": "South by car and train: Mysuru to Ooty by car, down through Coonoor to Mettupalayam on the toy train, then Coimbatore airport.",
+   "head": ["Plan", "What it looks like"],
+   "rows": [
+    ["Day 1", "Drive up from Mysore through the hills to Ooty (tourist cars need the Nilgiris e-pass). Evening walk by Ooty Lake."],
+    ["Day 2", "Botanical Garden in the morning, Doddabetta for the views, the Rose Garden or Pine Forest in the afternoon."],
+    ["Day 3", "Avalanche or Emerald Lake by car, or a slow day in the hills and tea country."],
+    ["Day 4", "Toy train down through Coonoor to Mettupalayam; your car meets you at the station for Coimbatore airport (CJB) or onward to Kerala."],
+    ["Before or after", "<a href=\"/india-tours/mysore/\">Mysore</a> for the palace, <a href=\"/india-tours/kerala-tour/\">Kerala</a> for the backwaters, or the full <a href=\"/india-tours/south-india-tour/\">South India tour</a>."]
+   ]
+  },
+  {
+   "id": "when",
+   "nav": "When to go",
+   "h2": "When to visit Ooty",
+   "kind": "cards",
+   "items": [
+    ["October to March: peak season", "Incredible India calls October to March the peak season for tourists — and Ooty is pleasant to visit all year long."],
+    ["May: the flower show", "The Botanical Garden's flower show is held in May, during the summer festival — book early if you want to see it."],
+    ["Cool all year", "Tamil Nadu Tourism describes a cool and soothing climate almost all year round. Bring a warm layer for mornings and evenings in any month."],
+    ["Monsoon months", "Toy-train services can be suspended in heavy rain — keep a flexible day. For the whole country see <a href=\"/india-tours/best-time-to-visit-india/\">the best time to visit India</a>."]
+   ]
+  },
+  {
+   "id": "arrive",
+   "nav": "Getting there",
+   "h2": "Getting to Ooty and getting around",
+   "kind": "cards",
+   "style": "alt",
+   "items": [
+    ["By air", "The nearest airport is Coimbatore International (CJB). From there you drive up into the hills, or take the toy train from Mettupalayam."],
+    ["By train", "The toy train climbs from Mettupalayam, at the foot of the Nilgiris. Compare rail and air for the rest of your trip in <a href=\"/india-tours/trains-vs-flights-in-india/\">trains vs flights in India</a>."],
+    ["By car", "A private car and driver is the easiest way to link Mysore, Ooty, Coonoor and Kerala — see <a href=\"/india-tours/private-driver-india/\">private car with driver in India</a>. Tourist cars need the Nilgiris e-pass."],
+    ["Money", "Carry some cash and a card; see our guide to <a href=\"/india-tours/upi-and-money-in-india-for-tourists/\">UPI and money in India for tourists</a>."]
+   ]
+  },
+  {
+   "id": "safety",
+   "nav": "Visa, health & safety",
+   "h2": "Visa, health and safety",
+   "kind": "callout",
+   "style": "dark",
+   "text": "<b>Visa:</b> Apply only at the official site indianvisaonline.gov.in — beware look-alike sites that charge extra. We are not a visa agency. See our <a href=\"/india-tours/india-e-visa-guide/\">India e-Visa guide</a>. <b>Health:</b> For vaccines and other health advice, consult your doctor; see CDC or NHS Fit for Travel. <b>Safety:</b> Check your own government's travel advice (US State Dept, UK FCDO, Smartraveller) before you go. Hill roads are winding — travel with a driver who knows them."
+  },
+  {
+   "id": "how",
+   "nav": "How we arrange it",
+   "h2": "How we arrange your Ooty and South India trip",
+   "kind": "steps",
+   "lead": "South India is not our home region — we arrange it for you, plan the whole trip from our office in Himachal and stay your single point of contact.",
+   "items": [
+    ["Tell us your plan", "Your dates, how many of you and your passport country — and whether Ooty is a short stop or part of a longer South India trip."],
+    ["Get a day-by-day plan", "Private car and driver, hotels at your comfort level, and the toy-train leg planned around the ticket you book on IRCTC, with a US-dollar quote."],
+    ["Lock it with a 20% deposit", "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."],
+    ["Before the trip", "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."]
+   ]
+  }
+ ],
+ "prices": {
+  "h2": "Prices",
+  "lead": "Ooty and South India trips are quoted on request — the number of days, your hotels, the month and the size of your group change the total. You get a day-by-day plan with a US-dollar total and what it covers before you pay anything.",
+  "rows": [
+   ["Ooty, 2–3 days", "on request", "Private car and driver from Coimbatore or Mysore, hotels, the main sights; excludes flights, the toy-train ticket (you book it on IRCTC), entry tickets, meals not listed and tips"],
+   ["Mysore + Ooty + Kerala", "on request", "Ooty as part of a longer South India trip by private car, with the toy train on one leg"]
+  ]
+ },
+ "faqs": [
+  ["Is Ooty worth visiting?", "Yes, if you like cool hills, gardens and slow travel. Ooty is a former British summer resort high in the Nilgiri Hills, and the UNESCO-listed toy train up from Mettupalayam is one of India's great short rail journeys."],
+  ["How many days are enough for Ooty?", "Two to three days covers Ooty Lake, the Botanical Garden, Doddabetta and a lake drive. Add the toy train on your way in or out."],
+  ["What is the best time to visit Ooty?", "October to March is the peak season, and Ooty is pleasant all year. The flower show at the Botanical Garden is in May. Toy-train services can be suspended in heavy monsoon rain."],
+  ["Do I need an e-pass to visit Ooty?", "If you arrive by car, yes: the Nilgiris district requires an e-pass for tourist vehicles (epass.tnega.org — foreigners register with an email address). Travellers arriving by train or bus were exempted in 2025. Rules and daily limits change, so confirm before travel."],
+  ["How do I book the Ooty toy train?", "You book it yourself on IRCTC; travel agents cannot book the Foreign Tourist Quota for you. Seats sell out in season, so book early, and we plan your car around the train."],
+  ["How long is the toy train ride from Mettupalayam to Ooty?", "The line is 46 km (29 mi). It takes nearly 5 hours uphill and nearly 4 hours downhill, according to Tamil Nadu Tourism."],
+  ["What is the nearest airport to Ooty?", "Coimbatore International Airport (CJB). From there you drive up into the Nilgiris, or join the toy train at Mettupalayam."],
+  ["Can you arrange a car and driver for Ooty?", "Yes. We arrange a private car and driver for Ooty and South India, with your driver's name, photo and car number shared before the trip. Prices are on request."]
+ ],
+ "sources": [
+  ["Tamil Nadu Tourism — Ooty", "https://tamilnadutourism.tn.gov.in/destinations/ooty"],
+  ["Tamil Nadu Tourism — Nilgiri Mountain Railway", "https://tamilnadutourism.tn.gov.in/destinations/the-nilgiri-mountain-railway"],
+  ["UNESCO World Heritage — Mountain Railways of India", "https://whc.unesco.org/en/list/944/"],
+  ["Incredible India — Ooty", "https://www.incredibleindia.gov.in/en/tamil-nadu/ooty"],
+  ["Incredible India — Doddabetta Peak", "https://www.incredibleindia.gov.in/en/tamil-nadu/ooty/doddabetta-peak"],
+  ["Tamil Nadu e-pass portal (Nilgiris)", "https://epass.tnega.org"],
+  ["DT Next — separate e-pass for the Kalhatty road (1 Dec 2026)", "https://www.dtnext.in/news/tamilnadu/coimbatore-separate-e-pass-mandatory-for-tourists-going-through-kalhatty-road"],
+  ["Government of India — e-Visa (official site)", "https://indianvisaonline.gov.in/"]
+ ],
+ "verified": "12 Dec 2026",
+ "cta": {
+  "h2": "Plan your Ooty trip",
+  "text": "Tell us your dates, how many of you and your passport country. We reply with a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).",
+  "wa": "Hello Suzu Travels, I'm planning a trip to Ooty (and South India). Dates: ___ , travellers: ___ , country: ___"
+ },
+ "links": ["south-india-tour", "mysore", "kerala-tour", "shimla-toy-train"]
+}

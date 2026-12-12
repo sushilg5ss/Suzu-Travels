@@ -628,5 +628,14 @@
   "blurb": "Victoria Memorial, Howrah Bridge and the gateway to East India in 2–3 days",
   "added": "2026-12-11",
   "focus": "kolkata"
+ },
+ "ooty": {
+  "id": 30141,
+  "path": "/india-tours/ooty/",
+  "kind": "guide",
+  "label": "Ooty",
+  "blurb": "The Nilgiri Hills, the UNESCO toy train and the vehicle e-pass in 2–3 days",
+  "added": "2026-12-12",
+  "focus": "ooty"
  }
 }
