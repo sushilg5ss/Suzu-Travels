@@ -1127,5 +1127,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "amritsar-to-delhi-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@c24c04d84576361b8d4cbb4ac86c213c91fe6725/cab-kit/media/amritsar-to-delhi-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@c24c04d84576361b8d4cbb4ac86c213c91fe6725/cab-kit/media/amritsar-to-delhi-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@c24c04d84576361b8d4cbb4ac86c213c91fe6725/cab-kit/media/amritsar-to-delhi-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
