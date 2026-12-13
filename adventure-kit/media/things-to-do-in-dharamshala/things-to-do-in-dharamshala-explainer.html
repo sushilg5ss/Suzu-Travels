@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 20%, #16324f 0%, #0b1f33 70%); }
+      .kick { position: absolute; left: 80px; top: 44px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 80px; top: 80px; color: #fff; font-weight: 800; font-size: 52px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .grid { position: absolute; left: 80px; top: 520px; width: 1440px; height: 250px; }
+      .cell { position: absolute; height: 48px; color: #fff; font-weight: 800; font-size: 26px; line-height: 48px; white-space: nowrap; }
+      .hd { color: #d4a24c; font-size: 22px; letter-spacing: 0.08em; text-align: center; }
+      .mk { text-align: center; font-size: 28px; }
+      .y { color: #d4a24c; }
+      .m { color: #9fd3f0; font-size: 24px; }
+      .n { color: #ff9b8f; font-size: 24px; }
+      .badge { position: absolute; left: 80px; top: 790px; height: 56px; padding: 0 24px; border-radius: 28px; background: #c0392b; color: #fff; font-weight: 800; font-size: 26px; line-height: 56px; white-space: nowrap; }
+      .foot { position: absolute; left: 80px; top: 856px; color: rgba(255,255,255,0.75); font-weight: 500; font-size: 20px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick" id="kick">DHARAMSHALA · HOW IT FITS TOGETHER</div>
+        <div class="ttl" id="ttl">Town → Skyway → McLeodganj → Triund</div>
+        <svg class="map" viewBox="0 0 1600 900">
+          <defs><clipPath id="cp"><rect id="cpr" x="0" y="150" width="0" height="350" /></clipPath></defs>
+          <path d="M 120 400 L 420 400 L 720 330 L 960 330 L 1180 300 C 1300 280, 1360 230, 1440 210" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="14" stroke-linecap="round" />
+          <g clip-path="url(#cp)">
+            <path d="M 120 400 L 420 400" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+            <path d="M 420 400 L 720 330" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 14" />
+            <path d="M 720 330 L 960 330 L 1180 300 C 1300 280, 1360 230, 1440 210" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+          </g>
+          <g id="n0"><circle cx="120" cy="400" r="13" fill="#fff" /><text x="120" y="452" text-anchor="middle" style="font-size:24px">Kangra airport</text></g>
+          <g id="n1"><circle cx="420" cy="400" r="18" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="420" y="452" text-anchor="middle" style="font-size:26px">Lower Dharamshala</text></g>
+          <g id="k1"><text x="550" y="320" text-anchor="end" style="font-size:22px;fill:#9fd3f0">Skyway 1.8 km</text><text x="550" y="348" text-anchor="end" style="font-size:22px;fill:#9fd3f0">about 5 min</text></g>
+          <g id="n2"><circle cx="720" cy="330" r="18" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="720" y="296" text-anchor="middle" style="font-size:28px;fill:#d4a24c">McLeodganj</text></g>
+          <g id="n3"><circle cx="960" cy="330" r="12" fill="#fff" /><text x="960" y="380" text-anchor="middle" style="font-size:22px">Bhagsu · Dharamkot</text><text x="960" y="408" text-anchor="middle" style="font-size:20px;fill:rgba(255,255,255,0.8)">easy walks</text></g>
+          <g id="n4"><circle cx="1180" cy="300" r="12" fill="#fff" /><text x="1180" y="350" text-anchor="middle" style="font-size:22px">Gallu Devi</text><text x="1180" y="378" text-anchor="middle" style="font-size:20px;fill:rgba(255,255,255,0.8)">check post</text></g>
+          <g id="n5"><circle cx="1440" cy="210" r="20" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="1440" y="176" text-anchor="middle" style="font-size:30px;fill:#d4a24c">Triund</text><text x="1440" y="262" text-anchor="middle" style="font-size:22px">~2,850 m</text></g>
+          <g id="side"><text x="80" y="196" style="font-size:22px;fill:#9fd3f0">SIDE TRIPS</text><text x="80" y="228" style="font-size:24px">Indrunag take-off ~5 km above town · Kareri village ~25 km · Bir ~70 km</text></g>
+        </svg>
+        <div class="grid" id="grid">
+          <div class="cell hd" style="left:300px;width:270px;top:0">DEC–FEB</div>
+          <div class="cell hd" style="left:580px;width:270px;top:0">MAR–JUN</div>
+          <div class="cell hd" style="left:860px;width:270px;top:0">JUL–MID-SEP</div>
+          <div class="cell hd" style="left:1140px;width:270px;top:0">MID-SEP–NOV</div>
+          <div class="cell rw" id="r1" style="left:0;top:48px;width:290px">Paragliding</div>
+          <div class="cell rw" id="r2" style="left:0;top:96px;width:290px">Skyway</div>
+          <div class="cell rw" id="r3" style="left:0;top:144px;width:290px">Triund</div>
+          <div class="cell rw" id="r4" style="left:0;top:192px;width:290px">Kareri Lake</div>
+          <div class="cell mk m" data-r="1" style="left:300px;width:270px;top:48px">~ clear days</div>
+          <div class="cell mk y" data-r="1" style="left:580px;width:270px;top:48px">✓</div>
+          <div class="cell mk n" data-r="1" style="left:860px;width:270px;top:48px">✗ closed</div>
+          <div class="cell mk y" data-r="1" style="left:1140px;width:270px;top:48px">✓</div>
+          <div class="cell mk m" data-r="2" style="left:300px;width:270px;top:96px">~ pauses in storms</div>
+          <div class="cell mk y" data-r="2" style="left:580px;width:270px;top:96px">✓</div>
+          <div class="cell mk m" data-r="2" style="left:860px;width:270px;top:96px">~ can pause</div>
+          <div class="cell mk y" data-r="2" style="left:1140px;width:270px;top:96px">✓</div>
+          <div class="cell mk m" data-r="3" style="left:300px;width:270px;top:144px">~ permission only</div>
+          <div class="cell mk y" data-r="3" style="left:580px;width:270px;top:144px">✓</div>
+          <div class="cell mk n" data-r="3" style="left:860px;width:270px;top:144px">✗ avoid ridges</div>
+          <div class="cell mk y" data-r="3" style="left:1140px;width:270px;top:144px">✓</div>
+          <div class="cell mk n" data-r="4" style="left:300px;width:270px;top:192px">✗ frozen</div>
+          <div class="cell mk y" data-r="4" style="left:580px;width:270px;top:192px">✓ Apr–Jun</div>
+          <div class="cell mk n" data-r="4" style="left:860px;width:270px;top:192px">✗ monsoon</div>
+          <div class="cell mk y" data-r="4" style="left:1140px;width:270px;top:192px">✓</div>
+        </div>
+        <div class="badge" id="badge">From 20 Dec 2026: SP Kangra permission for Triund &amp; Kareri</div>
+        <div class="foot" id="foot">Schematic, distances approximate · we check weather and permissions for your dates</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kick", "#ttl"], { opacity: 0, y: 20, duration: 0.6, stagger: 0.15, ease: "power2.out" }, 0.1);
+      tl.from("#n0", { opacity: 0, duration: 0.4, ease: "power2.out" }, 0.5);
+      tl.to("#cpr", { attr: { width: 440 }, duration: 1.0, ease: "sine.inOut" }, 0.7);
+      tl.from("#n1", { opacity: 0, scale: 0.6, svgOrigin: "420 400", duration: 0.5, ease: "back.out(2)" }, 1.4);
+      tl.to("#cpr", { attr: { width: 740 }, duration: 1.0, ease: "sine.inOut" }, 1.9);
+      tl.from("#k1", { opacity: 0, y: 10, duration: 0.4, ease: "power2.out" }, 2.2);
+      tl.from("#n2", { opacity: 0, scale: 0.6, svgOrigin: "720 330", duration: 0.5, ease: "back.out(2)" }, 2.8);
+      tl.to("#cpr", { attr: { width: 1470 }, duration: 1.8, ease: "sine.inOut" }, 3.2);
+      tl.from(["#n3", "#n4"], { opacity: 0, y: 8, duration: 0.4, stagger: 0.5, ease: "power2.out" }, 3.5);
+      tl.from("#n5", { opacity: 0, scale: 0.6, svgOrigin: "1440 210", duration: 0.5, ease: "back.out(2)" }, 4.8);
+      tl.from("#side", { opacity: 0, duration: 0.5, ease: "power1.out" }, 5.3);
+      tl.from("#grid .hd", { opacity: 0, y: 12, duration: 0.4, stagger: 0.1, ease: "power2.out" }, 5.9);
+      [1, 2, 3, 4].forEach((r, i) => {
+        tl.from("#r" + r, { opacity: 0, x: -20, duration: 0.4, ease: "power2.out" }, 6.4 + i * 0.7);
+        tl.from('#grid .mk[data-r="' + r + '"]', { opacity: 0, scale: 0.6, duration: 0.35, stagger: 0.1, ease: "back.out(2)" }, 6.6 + i * 0.7);
+      });
+      tl.from("#badge", { opacity: 0, x: -30, duration: 0.5, ease: "power2.out" }, 9.6);
+      tl.from("#foot", { opacity: 0, duration: 0.5, ease: "power1.out" }, 10.2);
+      tl.to("#ov", { opacity: 1, duration: 0.01 }, 11.99);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
