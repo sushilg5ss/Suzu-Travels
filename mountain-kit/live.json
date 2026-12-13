@@ -707,5 +707,15 @@
   "added": "2026-12-12",
   "peak_id": "saltoro-kangri",
   "commercial": false
+ },
+ "hardeol": {
+  "id": 30397,
+  "path": "/mountains-of-india/hardeol/",
+  "kind": "peak",
+  "label": "Hardeol",
+  "blurb": "7,151 m · the 'Temple of God' above Milam, climbed only twice",
+  "added": "2026-12-13",
+  "peak_id": "hardeol",
+  "commercial": false
  }
 }
