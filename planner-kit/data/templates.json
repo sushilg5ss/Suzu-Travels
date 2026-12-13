@@ -1355,5 +1355,31 @@
    "pilgrimage",
    "family"
   ]
+ },
+ {
+  "id": "tn-kodai",
+  "cat": "honeymoon",
+  "name": "Madurai – Kodaikanal – Rameswaram, Madurai round trip",
+  "hi": "मदुरै – कोडाइकनाल – रामेश्वरम, मदुरै राउंड ट्रिप",
+  "start": "madurai",
+  "end": "madurai",
+  "stops": [
+   [
+    "madurai",
+    1
+   ],
+   [
+    "kodaikanal",
+    2
+   ],
+   [
+    "rameswaram",
+    2
+   ]
+  ],
+  "tags": [
+   "honeymoon",
+   "family"
+  ]
  }
 ]

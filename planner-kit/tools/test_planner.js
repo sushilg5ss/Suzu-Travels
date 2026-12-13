@@ -320,6 +320,21 @@ const { chromium, devices } = require('playwright');
       r.tamil.ok = r.tamil.ok && r.tamil.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v4.7: Kodaikanal — Madurai 1N → Kodaikanal 2N → Rameswaram 2N → Madurai, EN + HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('tn-kodai')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      r.kodai = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.kodai.ok = days.length === 6 && /Kodaikanal/.test(days[1] || '') && /Kodai Lake|Coaker|Pillar Rocks/.test(days.slice(1, 4).join(' ')) && /Rameswaram/.test(days[3] || '') && /Ramanathaswamy/.test(days.slice(3, 5).join(' ')) && /Madurai/.test(days[5] || '') && !r.kodai.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4s-kodai.png`, fullPage: true });
+      const st = { v: 1, s: 'madurai', e: 'madurai', d: '2027-01-15', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['madurai', 1], ['kodaikanal', 2], ['rameswaram', 2]], x: [], tp: 'tn-kodai', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      r.kodai.hi = { days: hd, englishLeft: hd.join(' ').match(/Afternoon|Evening|Kodaikanal|Kodai|Coaker|Bryant|Pillar|Guna|Pine Forest|Dolphin|Vattakanal|Silver Cascade|Kurinji|Madurai|Rameswaram/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.kodai.hi.ok = hd.length === 6 && !r.kodai.hi.englishLeft.length && !r.kodai.hi.overflow;
+      r.kodai.ok = r.kodai.ok && r.kodai.hi.ok;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v4.3: Goa (North Goa 3N → South Goa 2N → North Goa), EN + HI; Dudhsagar only Oct–May, union/tourist-taxi note
       await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
       await p3.evaluate(() => SuzuTripPlanner.load('goa-beaches')); await p3.waitForTimeout(1200);

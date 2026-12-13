@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai
 """
 
 P = []
@@ -406,6 +406,16 @@ add("rameswaram", "Rameswaram", "रामेश्वरम", 9.2881, 79.3174, 
      ("Pamban bridge viewpoint", 25, "The road bridge looks over the sea and the new vertical-lift rail bridge, opened in 2025"),
      ("Dr APJ Abdul Kalam National Memorial & House of Kalam", 12)],
     tip="Rameswaram is an island joined by the Pamban bridge, about 170 km (3½–4 hours) from Madurai; one full day lets you do the temple, the 22-well bath and Dhanushkodi", local_km=40)
+
+# v4.7 (13 Dec 2026): Kodaikanal hill station (Palani hills, 2,133 m) from Madurai — sources research/festivals.md + rates-sources.md
+add("kodaikanal", "Kodaikanal", "कोडाइकनाल", 10.2381, 77.4892, "tamilnadu", "stay", "kodai",
+    [("Kodai Lake boating & cycle ride", 3, "Rowing, pedal and shikara boats on the star-shaped lake; cycles for hire on the 5 km lake road"),
+     ("Coaker's Walk & Bryant Park", 3, "A 1 km paved walk on the cliff edge — the valley view is best on a clear morning"),
+     ("Pillar Rocks, Guna Caves & Pine Forest", 20, "Forest-department viewpoints on the Moir Point road; Pillar Rocks open about 9 AM to 4 PM; the caves are fenced and seen from outside"),
+     ("Dolphin's Nose & Vattakanal", 16, "Downhill walk of about 1 km each way from Vattakanal to the rock — wear good shoes"),
+     ("Silver Cascade Falls", 16, "On the ghat road about 8 km below the town — seen on the way up from Madurai"),
+     ("Kurinji Andavar Temple", 8)],
+    tip="Outstation cars need a Tamil Nadu e-pass to enter Kodaikanal (epass.tnega.org) — we apply with the car details; plastic water bottles under 5 litres are banned, carry a refillable bottle. Nights are cold from November to February", local_km=50)
 
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
