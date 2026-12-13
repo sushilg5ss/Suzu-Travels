@@ -22,8 +22,7 @@
    "url": "https://suzutravels.com/"
   }
  ],
- "attempts": 1,
- "finished_at": "2026-12-13T06:34:12Z",
- "status": "waiting",
- "last_error": "could not fetch live https://suzutravels.com/plan-your-trip/ (HTTP 403 b'<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"viewport\" content=\"width=device-widt')"
+ "attempts": 2,
+ "finished_at": "2026-12-13T07:21:10Z",
+ "status": "deployed"
 }
