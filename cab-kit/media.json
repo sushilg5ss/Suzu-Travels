@@ -1136,5 +1136,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "rishikesh-to-delhi-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@8330be71688990b4ff77a4c1c24f29c3cff0f84e/cab-kit/media/rishikesh-to-delhi-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@8330be71688990b4ff77a4c1c24f29c3cff0f84e/cab-kit/media/rishikesh-to-delhi-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@8330be71688990b4ff77a4c1c24f29c3cff0f84e/cab-kit/media/rishikesh-to-delhi-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
