@@ -2483,3 +2483,21 @@ amritsar to delhi tempo traveller,0,,,,[]
 amritsar to noida taxi,0,,,,[]
 amritsar to gurgaon taxi,0,,,,[]
 amritsar delhi taxi,0,,,,[]
+rishikesh to delhi taxi,590,MEDIUM,11.93,80.71,"[720, 480, 390, 720, 720, 1000, 1000, 390, 320, 320, 720, 720]"
+rishikesh to delhi cab,590,MEDIUM,11.93,80.71,"[720, 480, 390, 720, 720, 1000, 1000, 390, 320, 320, 720, 720]"
+rishikesh to delhi taxi service,320,MEDIUM,16.26,79.1,"[260, 210, 260, 260, 320, 480, 480, 260, 260, 260, 260, 320]"
+rishikesh to delhi cab fare,70,MEDIUM,5.2,15.8,"[40, 50, 30, 70, 70, 140, 110, 30, 50, 50, 70, 10]"
+rishikesh to delhi taxi fare,50,MEDIUM,3.67,32.2,"[30, 50, 30, 50, 50, 70, 70, 30, 30, 50, 70, 70]"
+rishikesh to delhi airport taxi,20,MEDIUM,17.9,100.46,"[20, 20, 10, 10, 20, 50, 10, 10, 20, 20, 30, 10]"
+rishikesh to delhi airport cab,20,MEDIUM,9.1,75.78,"[10, 40, 20, 20, 30, 40, 20, 10, 10, 10, 10, 20]"
+rishikesh to delhi taxi price,20,MEDIUM,7.31,50.81,"[10, 20, 20, 20, 30, 20, 20, 10, 10, 10, 10, 40]"
+rishikesh to delhi by road,40,LOW,,,"[40, 20, 40, 40, 70, 50, 50, 10, 20, 30, 50, 70]"
+rishikesh to delhi distance,12100,LOW,2.01,13.41,"[9900, 8100, 8100, 12100, 14800, 22200, 18100, 8100, 8100, 8100, 9900, 12100]"
+rishikesh to delhi distance by road,320,LOW,,,"[110, 110, 110, 260, 320, 590, 480, 260, 210, 320, 390, 480]"
+rishikesh to delhi travel time,10,LOW,,,"[10, 10, 10, 10, 10, 20, 20, 10, 10, 10, 20, 30]"
+rishikesh to delhi car rental,10,MEDIUM,5.5,23.05,"[10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]"
+rishikesh to delhi one way taxi,0,,,,[]
+rishikesh to delhi innova,0,,,,[]
+rishikesh to delhi tempo traveller,0,,,,[]
+rishikesh to noida taxi,0,,,,[]
+rishikesh to gurgaon taxi,0,,,,[]
