@@ -717,5 +717,15 @@
   "added": "2026-12-13",
   "peak_id": "hardeol",
   "commercial": false
+ },
+ "kalanag": {
+  "id": 30644,
+  "path": "/mountains-of-india/kalanag/",
+  "kind": "peak",
+  "label": "Kalanag (Black Peak)",
+  "blurb": "6,387 m · the 'Black Serpent', highest summit of the Bandarpunch massif",
+  "added": "2026-12-14",
+  "peak_id": "kalanag",
+  "commercial": false
  }
 }
