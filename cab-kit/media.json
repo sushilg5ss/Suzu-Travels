@@ -1145,5 +1145,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "jammu-to-delhi-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@babc8de49c09b74b418bef2a27cf6594d232e260/cab-kit/media/jammu-to-delhi-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@babc8de49c09b74b418bef2a27cf6594d232e260/cab-kit/media/jammu-to-delhi-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@babc8de49c09b74b418bef2a27cf6594d232e260/cab-kit/media/jammu-to-delhi-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
