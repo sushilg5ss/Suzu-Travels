@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-14n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "Phosphor icons self-hosted subset (-400 KB fonts, icons visible without interaction) + CDN fallback",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "5906bdb93b2e252a3140d76f15239fa6dd08ba5c724eb3e628d6ace66c923350",
+   "base_sha256": "70b84d043d290a4645efd491ca3846fa43491379796541f02795bffa768e82ab",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 766895
+  }
+ ]
+}
