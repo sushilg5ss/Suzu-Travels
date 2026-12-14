@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-14-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v4.8 Ooty (Nilgiris) + Coimbatore hub + Ooty & Kodaikanal template; homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "5ed49833763b87fc15f4f0fdac7965c1709b0e9f9738dccc9a4266d729527f37",
+   "base_sha256": "44c41848b64faa0a31458c2bf16e8fe52a2b3443b310080170d808ef0af593e2",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "e24cd6688769f71ac0175a7eea155e2afb3421f2a7ddbbbde21be089f8dbf622",
+   "base_sha256": "0376ab5bd1466535f2ce65b2ea29dafb30ee25540077d160f5064c5cbd4a3171",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "70b84d043d290a4645efd491ca3846fa43491379796541f02795bffa768e82ab",
+   "base_sha256": "4389c13f8de51f9d3fce1b890a332d6c3e601d30afb6f7ac54019571eecdc3b2",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-14T06:41:22Z",
+ "status": "deployed"
+}
