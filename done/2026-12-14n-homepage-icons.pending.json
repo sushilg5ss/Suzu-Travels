@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-14n-homepage-icons",
+ "agent": "Homepage Enhancement",
+ "summary": "Self-hosted Phosphor icon subset fonts (3 woff2, 29 KB) for homepage",
+ "files": [
+  {
+   "target": "nz/ph/Phosphor-Bold-sub.0ad42b20.woff2",
+   "sha256": "0ad42b20d13a68a27a54e9948b8bb54a2dd5135fd99c592f9fe0168cb13674f3",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/ph/Phosphor-Bold-sub.0ad42b20.woff2"
+  },
+  {
+   "target": "nz/ph/Phosphor-Fill-sub.2a2fc1c6.woff2",
+   "sha256": "2a2fc1c60fb099da06579b05932570814f90e32f7fe2ed0d5806dfe5ede56de4",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/ph/Phosphor-Fill-sub.2a2fc1c6.woff2"
+  },
+  {
+   "target": "nz/ph/Phosphor-sub.36311fb5.woff2",
+   "sha256": "36311fb56fa880ea04bc01f959c1b8533a591712b1cd9acb446b8aa3ed540623",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/ph/Phosphor-sub.36311fb5.woff2"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-14T17:56:49Z",
+ "status": "waiting",
+ "last_error": "could not fetch live https://suzutravels.com/nz/ph/Phosphor-Bold-sub.0ad42b20.woff2 (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+}

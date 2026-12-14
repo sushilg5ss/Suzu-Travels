@@ -1,0 +1,6 @@
+{
+ "attempts": 1,
+ "errors": [
+  "2026-12-14T18:01:20Z could not fetch live https://suzutravels.com/nz/ph/Phosphor-Bold-sub.0ad42b20.woff2 (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+ ]
+}
