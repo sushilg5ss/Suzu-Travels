@@ -335,6 +335,21 @@ const { chromium, devices } = require('playwright');
       r.kodai.ok = r.kodai.ok && r.kodai.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v4.8: Ooty — Coimbatore → Ooty 3N → Kodaikanal 2N → Madurai, EN + HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      await p3.evaluate(() => SuzuTripPlanner.load('tn-ooty-kodai')); await p3.waitForTimeout(1200);
+      const days = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      r.ooty = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.ooty.ok = days.length === 6 && /Coimbatore/.test(days[0]) && /Ooty/.test(days[0]) && /Botanical Garden|Doddabetta|Ooty Lake/.test(days.slice(0, 3).join(' ')) && /toy train|Coonoor|Pykara/.test(days.slice(1, 3).join(' ')) && /Kodaikanal/.test(days[3] || '') && /Kodai Lake|Coaker|Pillar Rocks/.test(days.slice(3, 5).join(' ')) && /Madurai/.test(days[5] || '') && !r.ooty.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4t-ooty.png`, fullPage: true });
+      const st = { v: 1, s: 'coimbatore', e: 'madurai', d: '2027-01-15', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['ooty', 3], ['kodaikanal', 2]], x: [], tp: 'tn-ooty-kodai', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      r.ooty.hi = { days: hd, englishLeft: hd.join(' ').match(/Afternoon|Evening|Ooty|Udhagamandalam|Coimbatore|Coonoor|Botanical|Doddabetta|Pykara|Rose Garden|toy train|Nilgiri|Adiyogi|Marudamalai|Kodaikanal|Kodai|Madurai/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.ooty.hi.ok = hd.length === 6 && !r.ooty.hi.englishLeft.length && !r.ooty.hi.overflow;
+      r.ooty.ok = r.ooty.ok && r.ooty.hi.ok;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v4.3: Goa (North Goa 3N → South Goa 2N → North Goa), EN + HI; Dudhsagar only Oct–May, union/tourist-taxi note
       await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
       await p3.evaluate(() => SuzuTripPlanner.load('goa-beaches')); await p3.waitForTimeout(1200);

@@ -33,7 +33,7 @@
       "houseboat":    {"label": "Alleppey houseboat (private 1-bedroom AC, all meals)", "deluxe": 13500},
       "goa":          {"label": "Goa beach hotel (North / South Goa)", "deluxe": 7000},
       "kerala_beach": {"label": "Kerala beach resort (Kovalam / Varkala)", "deluxe": 5600},
-      "kodai": {"label": "Kodaikanal hill resort", "deluxe": 6800}
+      "kodai": {"label": "Tamil Nadu hill resort (Kodaikanal / Ooty)", "deluxe": 6800}
     },
     "tiers": [
       {"id": "standard", "name": "Standard (2★ / homestay)", "hi": "स्टैंडर्ड", "f": 0.7},

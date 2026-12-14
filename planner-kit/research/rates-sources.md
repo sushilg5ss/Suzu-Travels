@@ -161,3 +161,5 @@ Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's 
 | 2026-12-12 | Madurai 3★+ (SlickTrip, 15–16 Jan 2027, 2 adults) | ₹3,325–4,803 (3★), 4★ ₹14,224 | class metro 3,500 kept (higher side with ×1.25 peak) |
 | 2026-12-12 | Rameswaram 3★+ (SlickTrip, 15–16 Jan 2027, 2 adults) | ₹2,586–5,265 (3★), 5★ ₹10,714 | class pilgrim_city 4,000 |
 | 2026-12-13 | Kodaikanal 3★+ (SlickTrip, 15–16 Jan 2027, 2 adults) | 3★ ₹5,997 / 6,089 / 8,856 / 11,439 / 11,624; 4★ ₹7,104–8,211; 5★ ₹8,580–19,189 | new class kodai 6,800 (≈ cheapest 4★; above the cheapest 3★s → higher side) |
+| 2026-12-14 | Ooty 3★+ (SlickTrip, 15–16 Jan 2027 and 14–15 May 2027, 2 adults) | Jan: 3★ ₹4,802 / 4,802 / 5,264 / 6,280 / 8,866, 4★ ₹8,497–11,914; May (peak): 3★ ₹4,618–8,035, 4★ ₹5,080–15,054 | Ooty uses class kodai 6,800 (label now 'Tamil Nadu hill resort (Kodaikanal / Ooty)'): above the cheapest 3★s room-only + MAP → higher side; peak ×1.25 in May |
+| 2026-12-14 | Coimbatore | — | class metro 3,500 (hub, usually no night) |

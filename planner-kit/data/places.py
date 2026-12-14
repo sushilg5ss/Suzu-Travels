@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty)
 """
 
 P = []
@@ -416,6 +416,23 @@ add("kodaikanal", "Kodaikanal", "कोडाइकनाल", 10.2381, 77.4892,
      ("Silver Cascade Falls", 16, "On the ghat road about 8 km below the town — seen on the way up from Madurai"),
      ("Kurinji Andavar Temple", 8)],
     tip="Outstation cars need a Tamil Nadu e-pass to enter Kodaikanal (epass.tnega.org) — we apply with the car details; plastic water bottles under 5 litres are banned, carry a refillable bottle. Nights are cold from November to February", local_km=50)
+
+# v4.8 (14 Dec 2026): Coimbatore hub — gateway to Ooty / the Nilgiris. Sources research/festivals.md + rates-sources.md
+add("coimbatore", "Coimbatore", "कोयंबटूर", 11.0168, 76.9558, "tamilnadu", "hub", "metro",
+    [("Adiyogi Shiva statue & Isha Yoga Center", 60, "About 30 km west of the city at Velliangiri foothills; the evening light show runs on some days — dress modestly"),
+     ("Marudamalai Murugan Temple", 30, "Hill temple 12 km from the city; road up to the top")],
+    tip="Coimbatore airport is about 10 km from the city; Coimbatore Junction railway station pickup — Ooty is about 3 hours away", local_km=40)
+
+# v4.8 (14 Dec 2026): Ooty (Udhagamandalam, Nilgiris, ~2,240 m) with Coonoor — sources research/festivals.md + rates-sources.md
+add("ooty", "Ooty (Udhagamandalam)", "ऊटी", 11.4102, 76.6950, "tamilnadu", "stay", "kodai",
+    [("Government Botanical Garden", 4, "Open about 7 AM to 6:30 PM; the flower show is held in May"),
+     ("Ooty Lake boating", 4, "Rowing, pedal and motor boats at the Tamil Nadu Tourism boat house"),
+     ("Doddabetta Peak & Tea Factory", 20, "Highest point of the Nilgiris at 2,637 m, 10 km from town; the tea factory and museum is on the same road — clear mornings are best"),
+     ("Government Rose Garden", 4, "Terraced garden with thousands of rose varieties; best March to June"),
+     ("Pykara Falls & Pykara Lake", 45, "About 20 km towards Mudumalai; boating on the lake with a small ticket"),
+     ("Nilgiri Mountain Railway toy train to Coonoor", 6, "UNESCO heritage line; seats sell out early — tickets on IRCTC, price on request; our car meets you at Coonoor"),
+     ("Coonoor — Sim's Park, Lamb's Rock & Dolphin's Nose", 60, "Coonoor is 19 km below Ooty; tea-garden viewpoints over the plains")],
+    tip="Outstation cars need a Tamil Nadu e-pass to enter the Nilgiris (epass.tnega.org) — we apply with the car details; single-use plastic is banned in the Nilgiris, carry a refillable bottle. From Coimbatore the Mettupalayam–Coonoor ghat road takes about 3 hours", local_km=50)
 
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.

@@ -1381,5 +1381,27 @@
    "honeymoon",
    "family"
   ]
+ },
+ {
+  "id": "tn-ooty-kodai",
+  "cat": "honeymoon",
+  "name": "Ooty & Kodaikanal hills, Coimbatore → Madurai",
+  "hi": "ऊटी और कोडाइकनाल हिल्स, कोयंबटूर → मदुरै",
+  "start": "coimbatore",
+  "end": "madurai",
+  "stops": [
+   [
+    "ooty",
+    3
+   ],
+   [
+    "kodaikanal",
+    2
+   ]
+  ],
+  "tags": [
+   "honeymoon",
+   "family"
+  ]
  }
 ]
