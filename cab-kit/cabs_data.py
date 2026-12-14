@@ -249,6 +249,7 @@ ROUTES = [
     dict(slug="srinagar-to-pahalgam-taxi", a="Srinagar", b="Pahalgam", km=95, t="2.5–3 hrs", f=1.7),   # 11 Dec 2026: page live; NH44 Pampore–Awantipora–Bijbehara–Anantnag (Khanabal), then NH501 up the Lidder via Aishmuqam (Triveni upd. 26 Nov 2026 95 km 2–3 h; Savaari 6 Jul 2026 ~91 km; viakashmir ~90 km 2–2.5 h); same km/f as the srinagar-taxi-service Pahalgam row
     dict(slug="amritsar-to-delhi-taxi", a="Amritsar", b="Delhi", km=460, t="7–8 hrs", f=0.85),   # 12 Dec 2026: page live; reverse of delhi-to-amritsar (same km/f so fares agree); NH44 (GT Road) via Beas–Jalandhar–Phagwara–Ludhiana–Khanna–Rajpura–Ambala–Karnal–Panipat (Triveni upd. 26 Nov 2026 450 km 7–8 h, oneway.cab ~453 km, CabBazar 450–470, Uber avg 474)
     dict(slug="rishikesh-to-delhi-taxi", a="Rishikesh", b="Delhi", km=240, t="5–6 hrs", f=0.85),   # 13 Dec 2026: page live; reverse of delhi-to-rishikesh (same km/f so fares agree); Haridwar bypass–Bahadarabad–Roorkee–Narsan–Muzaffarnagar–Khatauli–Meerut on NH-334, then Delhi–Meerut Expressway (Triveni upd. 26 Nov 2026 250 km 5–6 h, MMT 243 km, oneway.cab ~244 km 4 h 39 m)
+    dict(slug="jammu-to-delhi-taxi", a="Jammu", b="Delhi", km=590, t="10–11 hrs", f=0.85),   # 14 Dec 2026: page live; reverse of delhi-to-jammu (same km/f so fares agree); NH44 via Samba–Kathua–Lakhanpur–Pathankot–Mukerian–Dasuya–Jalandhar–Ludhiana–Ambala–Karnal–Panipat (CabBazar 590 km 10.5 h, oneway.cab ~598 km 10 h 46 m, EMT 614 km)
 ]
 ROUTE_BY_SLUG = {r["slug"]: r for r in ROUTES if r["slug"]}
 
