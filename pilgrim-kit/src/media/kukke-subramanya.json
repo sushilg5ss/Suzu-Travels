@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "kerala",
+  "sky": "dawn",
+  "deva": "कुक्के सुब्रह्मण्य",
+  "kicker": "Subrahmanya · Dakshina Kannada",
+  "beats": [
+   "Skanda defeats the demon Taraka",
+   "Indra gives Devasena in marriage",
+   "Vasuki prays, sheltering from Garuda",
+   "Subrahmanya stays with the serpent king"
+  ]
+ },
+ "story": {
+  "title": "The legend of Kukke Subramanya",
+  "beats": [
+   {"arch": "pillar", "sky": "night", "line": "Tradition says Subrahmanya defeats Taraka and comes to Kumara Parvatha"},
+   {"arch": "hills", "sky": "dawn", "line": "By the Kumaradhara, Indra gives him Devasena in marriage"},
+   {"arch": "hills", "sky": "dusk", "line": "Nearby, the serpent king Vasuki prays, sheltering from Garuda"},
+   {"arch": "kerala", "sky": "saffron", "line": "Subrahmanya promises to stay here forever with Vasuki"}
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "gopuram",
+  "sky": "dawn",
+  "deva": "चिदंबरम",
+  "kicker": "Nataraja · Cuddalore, Tamil Nadu",
+  "beats": [
+   "Two sages wait in the thillai forest",
+   "Shiva appears, dancing the dance of bliss",
+   "The sages ask him to stay forever",
+   "Nataraja dances on in boundless space"
+  ]
+ },
+ "story": {
+  "title": "The legend of Chidambaram",
+  "beats": [
+   {"arch": "hills", "sky": "dawn", "line": "Tradition says two sages waited in the thillai forest"},
+   {"arch": "pillar", "sky": "night", "line": "Shiva appears and dances the Ananda Tandava, the dance of bliss"},
+   {"arch": "gopuram", "sky": "saffron", "line": "The sages ask him to stay, and Nataraja is worshipped here"},
+   {"arch": "gopuram", "sky": "night", "line": "Behind a curtain, open space stands for the boundless sky"}
+  ]
+ }
+}
