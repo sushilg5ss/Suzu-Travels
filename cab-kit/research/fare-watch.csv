@@ -128,3 +128,21 @@ date,route,source_domain,url,sedan,crysta,note
 2026-12-07,Chandigarh to Shimla,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/chandigarh-to-shimla,3300,5400,115 km billed on 300 km min; engine 2499/4499
 2026-12-07,Chandigarh to Shimla,rajputanacabs.in,https://rajputanacabs.in/chandigarh/chandigarh-to-shimla-taxi/,2200,4000,one side Dzire / Crysta
 2026-12-07,Chandigarh to Shimla,easemytrip.com,https://www.easemytrip.com/cabs/chandigarh-to-shimla-cab-booking/,2622,7986,2495+127 / 7609+377; 118 km; Uber Sedan 2569 -> sedan median ~2596 (engine -4%, 23 Nov question now within range); Crysta median 5400 (engine -17%)
+2026-12-14,Delhi to Manali,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/delhi-to-manali,5940,9720,540 km @11/18 per km; unchanged; engine 6899/11999
+2026-12-14,Delhi to Manali,rajputanacabs.in,https://rajputanacabs.in/delhi/manali-taxi/fare/,6999,12999,one side Dzire / Crysta; unchanged
+2026-12-14,Delhi to Manali,easemytrip.com,https://www.easemytrip.com/cabs/delhi-to-manali-cab-booking/,7468,16703,EMT now shows fares 'after EMTCAB discount; taxes extra' -> sedan median 6999 (engine -1%); Crysta median 12999 (engine -8%)
+2026-12-14,Chandigarh to Manali,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/chandigarh-to-manali,3410,5580,unchanged; engine 4199/7199
+2026-12-14,Chandigarh to Manali,rajputanacabs.in,https://rajputanacabs.in/chandigarh/manali-taxi/fare/,4400,,sedan midpoint 4000-4800; no Crysta (Carens/old Innova 8000-8750)
+2026-12-14,Chandigarh to Manali,easemytrip.com,https://www.easemytrip.com/cabs/chandigarh-to-manali-cab-booking/,3820,10426,after discount; taxes extra; Uber Sedan Intercity 5105 (unchanged) -> sedan median ~4110 (engine +2%); Crysta 5580/10426 too spread - no conclusion
+2026-12-14,Delhi to Chandigarh,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/delhi-to-chandigarh,3300,5400,engine 3199/5599
+2026-12-14,Delhi to Chandigarh,easemytrip.com,https://www.easemytrip.com/cabs/delhi-to-chandigarh-cab-booking/,3439,7412,after discount; taxes extra
+2026-12-14,Delhi to Chandigarh,easemytrip.com,https://www.easemytrip.com/cabs/chandigarh-to-delhi-cab-booking/,3427,7422,reverse -> sedan median 3427 (engine -7%); Crysta only 2 sources (5400/7412) - no conclusion
+2026-12-14,Delhi to Dehradun,trivenicabs.in,https://www.trivenicabs.in/delhi-to-dehradun,3300,5400,engine 3099/5399
+2026-12-14,Delhi to Dehradun,easemytrip.com,https://www.easemytrip.com/cabs/delhi-to-dehradun-cab-booking/,3558,9283,after discount; taxes extra
+2026-12-14,Delhi to Dehradun,uber.com,https://www.uber.com/in/en/r/intercity/delhi-new-delhi-to-dehradun-uttarakhand/,3119,,Uber Sedan Intercity; Go 2800; XL 4142 -> sedan median 3300 (engine -6%)
+2026-12-14,Delhi to Haridwar,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/delhi-to-haridwar,3300,5400,engine 2899/4899
+2026-12-14,Delhi to Haridwar,easemytrip.com,https://www.easemytrip.com/cabs/delhi-to-haridwar-cab-booking/,2956,7787,after discount; taxes extra
+2026-12-14,Delhi to Haridwar,uber.com,https://www.uber.com/in/en/r/intercity/delhi-new-delhi-to-haridwar-uttarakhand/,3631,,Uber Sedan Intercity; Go 3385 -> sedan median 3300; engine 2899 = -12% (2nd week) -> QUESTION to Sushil repeated
+2026-12-14,Chandigarh to Shimla,trivenicabs.in,https://www.trivenicabs.in/one-way-cab/chandigarh-to-shimla,3300,5400,115 km billed on 300 km min; engine 2499/4499
+2026-12-14,Chandigarh to Shimla,rajputanacabs.in,https://rajputanacabs.in/chandigarh/chandigarh-to-shimla-taxi/,2200,4000,one side Dzire / Crysta; unchanged
+2026-12-14,Chandigarh to Shimla,easemytrip.com,https://www.easemytrip.com/cabs/chandigarh-to-shimla-cab-booking/,2402,6067,after discount; taxes extra -> sedan median 2402 (engine +4%); Crysta median 5400 (engine -17%; Triveni bills 300 km min)
