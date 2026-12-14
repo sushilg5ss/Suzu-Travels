@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 20%, #16324f 0%, #0b1f33 70%); }
+      .kick { position: absolute; left: 80px; top: 44px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 80px; top: 80px; color: #fff; font-weight: 800; font-size: 50px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .gate { position: absolute; left: 80px; top: 640px; width: 1440px; height: 120px; }
+      .glab { position: absolute; left: 0; top: 0; color: #d4a24c; font-weight: 800; font-size: 22px; letter-spacing: 0.1em; white-space: nowrap; }
+      .chip { position: absolute; top: 40px; height: 64px; width: 330px; border-radius: 32px; background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.25); color: #fff; font-weight: 800; font-size: 26px; line-height: 60px; text-align: center; white-space: nowrap; }
+      .ok { color: #8fe3a5; } .no { color: #ff9b8f; }
+      .badge { position: absolute; left: 80px; top: 784px; height: 54px; padding: 0 24px; border-radius: 27px; background: #c0392b; color: #fff; font-weight: 800; font-size: 25px; line-height: 54px; white-space: nowrap; }
+      .foot { position: absolute; left: 80px; top: 852px; color: rgba(255,255,255,0.75); font-weight: 500; font-size: 20px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick" id="kick">KASAULI · HOW A WEEKEND FITS TOGETHER</div>
+        <div class="ttl" id="ttl">Chandigarh → Dharampur → Kasauli</div>
+        <svg class="map" viewBox="0 0 1600 900">
+          <defs>
+            <clipPath id="cp"><rect id="cpr" x="0" y="150" width="0" height="250" /></clipPath>
+            <clipPath id="cp2"><rect id="cpr2" x="440" y="380" width="0" height="200" /></clipPath>
+          </defs>
+          <path d="M 120 380 L 460 380 L 700 320 L 940 270 L 1120 220" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="14" stroke-linecap="round" />
+          <path d="M 460 380 L 780 470 L 1120 470 L 1460 470" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="12" stroke-linecap="round" />
+          <g clip-path="url(#cp)"><path d="M 120 380 L 460 380 L 700 320 L 940 270 L 1120 220" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" /></g>
+          <g clip-path="url(#cp2)">
+            <path d="M 460 380 L 780 470 L 1120 470 L 1460 470" fill="none" stroke="#9fd3f0" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 14" />
+            <path d="M 1120 470 L 1300 370" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" />
+          </g>
+          <g id="n0"><circle cx="120" cy="380" r="13" fill="#fff" /><text x="120" y="432" text-anchor="middle" style="font-size:24px">Chandigarh</text></g>
+          <g id="k0"><text x="290" y="356" text-anchor="middle" style="font-size:21px;fill:rgba(255,255,255,0.8)">via Parwanoo</text></g>
+          <g id="n1"><circle cx="460" cy="380" r="18" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="460" y="346" text-anchor="middle" style="font-size:26px">Dharampur</text></g>
+          <g id="n2"><circle cx="700" cy="320" r="12" fill="#fff" /><text x="700" y="290" text-anchor="middle" style="font-size:22px">Garkhal</text></g>
+          <g id="n3"><circle cx="940" cy="270" r="20" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="940" y="236" text-anchor="middle" style="font-size:30px;fill:#d4a24c">Kasauli</text><text x="960" y="318" style="font-size:21px">~1,900 m · Gilbert Trail · Mall</text></g>
+          <g id="n4"><circle cx="1120" cy="220" r="14" fill="#fff" /><text x="1120" y="186" text-anchor="middle" style="font-size:24px">Monkey Point</text><text x="1145" y="228" style="font-size:21px">~1,950 m</text></g>
+          <g id="t1"><text x="560" y="470" style="font-size:20px;fill:#9fd3f0">TOY TRAIN</text><circle cx="780" cy="470" r="11" fill="#9fd3f0" /><text x="780" y="514" text-anchor="middle" style="font-size:22px">Barog tunnel</text></g>
+          <g id="t2"><circle cx="1120" cy="470" r="11" fill="#9fd3f0" /><text x="1120" y="514" text-anchor="middle" style="font-size:22px">Solan · Chambaghat</text></g>
+          <g id="t3"><circle cx="1460" cy="470" r="16" fill="#9fd3f0" stroke="#fff" stroke-width="4" /><text x="1460" y="514" text-anchor="middle" style="font-size:26px">Shimla</text></g>
+          <g id="kt"><circle cx="1300" cy="370" r="14" fill="#d4a24c" /><text x="1324" y="368" style="font-size:22px">Karol Tibba trek</text><text x="1324" y="396" style="font-size:20px">~2,240 m</text></g>
+          <g id="tn"><text x="460" y="576" style="font-size:22px;fill:#9fd3f0">One train each way: Dharampur ↔ Shimla via Barog · book on IRCTC</text></g>
+        </svg>
+        <div class="gate" id="gate">
+          <div class="glab">MONKEY POINT GATE (AIR FORCE STATION)</div>
+          <div class="chip" style="left:0"><span class="ok">✓</span> Original photo ID</div>
+          <div class="chip" style="left:370px"><span class="no">✗</span> Phones</div>
+          <div class="chip" style="left:740px"><span class="no">✗</span> Cameras &amp; bags</div>
+          <div class="chip" style="left:1110px"><span class="no">✗</span> After daylight</div>
+        </div>
+        <div class="badge" id="badge">Kalka–Dharampur toy trains cancelled till at least 31 Dec 2026</div>
+        <div class="foot" id="foot">Schematic, distances approximate · Chandigarh to Kasauli about 58–60 km · we check the train and roads for your dates</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kick", "#ttl"], { opacity: 0, y: 20, duration: 0.6, stagger: 0.15, ease: "power2.out" }, 0.1);
+      tl.from("#n0", { opacity: 0, duration: 0.4, ease: "power2.out" }, 0.5);
+      tl.to("#cpr", { attr: { width: 480 }, duration: 1.0, ease: "sine.inOut" }, 0.7);
+      tl.from("#k0", { opacity: 0, duration: 0.4 }, 1.0);
+      tl.from("#n1", { opacity: 0, scale: 0.6, svgOrigin: "460 380", duration: 0.5, ease: "back.out(2)" }, 1.5);
+      tl.to("#cpr", { attr: { width: 1160 }, duration: 1.6, ease: "sine.inOut" }, 1.9);
+      tl.from("#n2", { opacity: 0, y: 8, duration: 0.4, ease: "power2.out" }, 2.4);
+      tl.from("#n3", { opacity: 0, scale: 0.6, svgOrigin: "940 270", duration: 0.5, ease: "back.out(2)" }, 2.9);
+      tl.from("#n4", { opacity: 0, y: 8, duration: 0.4, ease: "power2.out" }, 3.4);
+      tl.to("#cpr2", { attr: { width: 1060 }, duration: 2.0, ease: "sine.inOut" }, 4.0);
+      tl.from("#t1", { opacity: 0, duration: 0.4 }, 4.4);
+      tl.from("#t2", { opacity: 0, duration: 0.4 }, 5.0);
+      tl.from("#kt", { opacity: 0, scale: 0.6, svgOrigin: "1300 370", duration: 0.5, ease: "back.out(2)" }, 5.5);
+      tl.from("#t3", { opacity: 0, scale: 0.6, svgOrigin: "1460 470", duration: 0.5, ease: "back.out(2)" }, 5.8);
+      tl.from("#tn", { opacity: 0, y: 10, duration: 0.5, ease: "power2.out" }, 6.3);
+      tl.from("#gate .glab", { opacity: 0, duration: 0.4 }, 7.0);
+      tl.from("#gate .chip", { opacity: 0, scale: 0.7, duration: 0.4, stagger: 0.35, ease: "back.out(2)" }, 7.3);
+      tl.from("#badge", { opacity: 0, x: -30, duration: 0.5, ease: "power2.out" }, 9.2);
+      tl.from("#foot", { opacity: 0, duration: 0.5, ease: "power1.out" }, 9.9);
+      tl.to("#ov", { opacity: 1, duration: 0.01 }, 11.99);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
