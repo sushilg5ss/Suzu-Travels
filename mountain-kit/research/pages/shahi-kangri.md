@@ -66,3 +66,7 @@ Suggested H1: "Shahi Kangri (6,934 m): Ladakh Peak, 2022 First Ascent & Silver P
 4. The Tribune — Army team scales Karakoram peaks, honours Galwan heroes (19 Jun 2025): https://www.tribuneindia.com/news/india/army-team-scales-karakoram-peaks-honours-galwan-heroes
 5. The Week — Indian Army mountaineers scale twin peaks in Ladakh (20 Jun 2025): https://www.theweek.in/news/defence/2025/06/20/indian-army-mountaineers-scale-twin-peaks-in-ladakh-to-honour-galwan-martyrs.html
 6. data/peaks.json (shahi-kangri; fa_by + status_note fixed 11 Dec 2026)
+
+
+## Update 14 Dec 2026 (status sweep)
+- Same Chang Chenmo area, Sep 2026: a West Bengal civilian team reported three first ascents (~6,274–6,420 m) and a new route on Chang Chenmo Kangri 6,536 m; proposed names not official; an Army ascent of Chang Chenmo Kangri on 10 Jun 2026 was reported (Outlook Traveller 19 Oct 2026, rules-records §4.1). Optional one-line 'recent climbs nearby' note; never say the area is open to civilians in general.

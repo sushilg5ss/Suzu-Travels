@@ -51,6 +51,7 @@ researched: 2026-12-09 · status: researched · Sell? **yes (soft)** — the Dha
 
 ## Season, access status and permits (dated)
 - **6 Jan 2026:** Kangra DDMA imposed a complete ban on trekking above 3,000 m for winter (no end date); Kareri, Triund and Adi Himani Chamunda need SP Kangra permission, cancelled on IMD warnings (Tribune, rules-records §1.6).
+- **NEW 14 Dec 2026 — use this, it supersedes the 6 Jan line for winter 2026–27:** DM Kangra banned trekking at **2,500 m and above** across the district **from 20 Dec 2026 until further orders**; Kareri, Triund, Adi Himani Chamunda need SP Kangra approval (UNI 10 Dec 2026, https://www.uniindia.com/north-india/himachal-kangra-trekking-ban/273362; rules-records §1.6).
 - **8 Jul–15 Oct 2026:** Kangra check-post registration compulsory on ten Dhauladhar routes incl. Indrahar and Jalsu (Tribune, rules-records §1.6) — write in the past tense: "look for a fresh order before you trek".
 - Best months for the high Dhauladhar: about **May–June and September–October**; July–August is the wettest (two monsoons on the southern face, Wikipedia) — use "usually".
 - Approved CTA line: "we pair you with a registered Himachal outfitter and certified guides".
