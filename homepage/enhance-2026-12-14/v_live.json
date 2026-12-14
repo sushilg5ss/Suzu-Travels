@@ -1,0 +1,119 @@
+{
+ "desktop": {
+  "clsLoad": 0.0054,
+  "h1": 1,
+  "overflow": 0,
+  "tp": {
+   "top": 463,
+   "vis": true
+  },
+  "iconsNoInteraction": {
+   "n": 168,
+   "visible": 120,
+   "noGlyph": [],
+   "zeroWidth": [],
+   "fonts": {
+    "Phosphor": "loaded",
+    "Phosphor-Bold": "loaded",
+    "Phosphor-Fill": "loaded"
+   }
+  },
+  "iconsAfterInteraction": {
+   "n": 162,
+   "visible": 114,
+   "noGlyph": [],
+   "zeroWidth": [],
+   "fonts": {
+    "Phosphor": "loaded",
+    "Phosphor-Bold": "loaded",
+    "Phosphor-Fill": "loaded"
+   }
+  },
+  "cdnRequests": [],
+  "subsetRequests": [
+   "Phosphor-sub.36311fb5.woff2",
+   "Phosphor-Bold-sub.0ad42b20.woff2",
+   "Phosphor-Fill-sub.2a2fc1c6.woff2"
+  ],
+  "fallbackCdn": [
+   "regular/style.css",
+   "fill/style.css",
+   "bold/style.css",
+   "fill/Phosphor-Fill.woff2",
+   "regular/Phosphor.woff2",
+   "bold/Phosphor-Bold.woff2"
+  ],
+  "planner": "/plan-your-trip/?embed=1&from=chandigarh&date=2027-01-04&ad=2&tpl=shimla-manali",
+  "book": true,
+  "ladakh": 6,
+  "sheet": {
+   "open": true,
+   "wa": 1,
+   "hash": "#trip-glimpses-ladakh"
+  },
+  "overflow2": 0,
+  "errors": [],
+  "console": [
+   "Access to script at 'https://embed.tawk.to/6ae9c3c433799b3c3725940c/1k6gi9ebs' from origin 'https://suzutravels.com' has been blocked by COR",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "leadPosts": 1
+ },
+ "mobile": {
+  "clsLoad": 0.0009,
+  "h1": 1,
+  "overflow": 0,
+  "tp": {
+   "top": 292,
+   "vis": true
+  },
+  "iconsNoInteraction": {
+   "n": 162,
+   "visible": 44,
+   "noGlyph": [],
+   "zeroWidth": [],
+   "fonts": {
+    "Phosphor": "loaded",
+    "Phosphor-Bold": "loaded",
+    "Phosphor-Fill": "loaded"
+   }
+  },
+  "iconsAfterInteraction": {
+   "n": 162,
+   "visible": 44,
+   "noGlyph": [],
+   "zeroWidth": [],
+   "fonts": {
+    "Phosphor": "loaded",
+    "Phosphor-Bold": "loaded",
+    "Phosphor-Fill": "loaded"
+   }
+  },
+  "cdnRequests": [],
+  "subsetRequests": [
+   "Phosphor-Fill-sub.2a2fc1c6.woff2",
+   "Phosphor-sub.36311fb5.woff2",
+   "Phosphor-Bold-sub.0ad42b20.woff2"
+  ],
+  "fallbackCdn": [
+   "regular/style.css",
+   "fill/style.css",
+   "bold/style.css",
+   "regular/Phosphor.woff2",
+   "bold/Phosphor-Bold.woff2",
+   "fill/Phosphor-Fill.woff2"
+  ],
+  "planner": "/plan-your-trip/?embed=1&from=chandigarh&date=2027-01-04&ad=2&tpl=shimla-manali",
+  "book": true,
+  "ladakh": 6,
+  "sheet": {
+   "open": true,
+   "wa": 1,
+   "hash": "#trip-glimpses-ladakh"
+  },
+  "overflow2": 0,
+  "errors": [],
+  "console": [],
+  "leadPosts": 1
+ }
+}
