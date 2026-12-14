@@ -113,5 +113,5 @@ date,keyword,market,our_url,our_position,top1,top2,top3,note
 2026-12-12,andaman islands,US (WebSearch),https://suzutravels.com/india-tours/andaman-islands/,-,wikipedia.org,ebsco.com,wikivoyage.org,not in top results; encyclopedic SERP; search-API SERP
 2026-12-13,gulmarg skiing,US (WebSearch),https://suzutravels.com/india-tours/gulmarg-ski-holiday/,-,outlookindia.com,wikipedia.org,incredibleindia.gov.in,not in top results; editorial + gov + OTA SERP; search-API SERP
 2026-12-13,e tourist visa india,US (WebSearch),https://suzutravels.com/india-tours/india-e-visa-guide/,-,cgisf.gov.in,india.gov.in,wikipedia.com,not in top results; consulate/gov SERP; search-API SERP
-2026-12-14,goa holiday,-,theculturetrip.com|expedia.co.uk|blog.barrheadtravel.co.uk,US WebSearch
-2026-12-14,india in january,-,ixigo.com|roughguides.com|traveltriangle.com,US WebSearch
+2026-12-14,goa holiday,US (WebSearch),https://suzutravels.com/india-tours/goa-holiday/,-,theculturetrip.com,expedia.co.uk,blog.barrheadtravel.co.uk,not in top results; UK operators + OTA + editorial SERP; search-API SERP
+2026-12-14,india in january,US (WebSearch),https://suzutravels.com/india-tours/india-in-january/,-,ixigo.com,roughguides.com,traveltriangle.com,not in top results; Indian OTA + guidebook SERP; search-API SERP
