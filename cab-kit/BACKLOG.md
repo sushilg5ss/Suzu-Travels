@@ -86,7 +86,7 @@ Re-ranked 2026-10-01 by Cab SEO/QA (Keyword Planner IN/English, 1 Oct; head-term
 | 70 | [x] srinagar-to-pahalgam-taxi — LIVE 2026-12-11 https://suzutravels.com/cabs/srinagar-to-pahalgam-taxi/ (ID 29387) | srinagar to pahalgam taxi fare | 720 (MEDIUM; + srinagar to pahalgam taxi 140) | NEW 9 Dec. Kashmir local run = J&K union taxis — page must say so (like srinagar-to-gulmarg); Pahalgam local valleys by Pahalgam union |
 | 71 | [x] amritsar-to-delhi-taxi — LIVE 2026-12-12 https://suzutravels.com/cabs/amritsar-to-delhi-taxi/ (ID 30117) | amritsar to delhi taxi | 480 (MEDIUM; peak 880 Oct) | NEW 9 Dec. Reverse of delhi-to-amritsar (same km/f) |
 | 72 | [x] rishikesh-to-delhi-taxi — LIVE 2026-12-13 https://suzutravels.com/cabs/rishikesh-to-delhi-taxi/ (ID 30355) | rishikesh to delhi taxi | 590 (HIGH; peak 1,000 Jun–Jul) | NEW 9 Dec. Reverse of delhi-to-rishikesh (same km/f) |
-| 73 | [ ] jammu-to-delhi-taxi | jammu to delhi taxi | 260 (MEDIUM; peak 720 Feb) | NEW 9 Dec. Reverse of delhi-to-jammu (same km/f) |
+| 73 | [x] jammu-to-delhi-taxi — LIVE 2026-12-14 https://suzutravels.com/cabs/jammu-to-delhi-taxi/ (ID 30578) | jammu to delhi taxi | 260 (MEDIUM; peak 720 Feb) | NEW 9 Dec. Reverse of delhi-to-jammu (same km/f) |
 | 74 | [ ] shimla-to-chandigarh-taxi | shimla to chandigarh cab | 320 (HIGH) + shimla to chandigarh taxi 170 (MEDIUM) | NEW 9 Dec. Reverse of chandigarh-to-shimla (same km/f); IXC airport + Tricity drops |
 | 75 | [ ] srinagar-to-leh-taxi | srinagar to leh taxi | 210 (LOW; peak 390 May–Jun) | NEW 29 Oct. Season Jun–Oct, Zojila — build before spring |
 | 76 | [ ] kashmir-taxi-package | kashmir taxi package | 210 (MEDIUM) | NEW 29 Oct. Multi-stop package page (per-day price) |
