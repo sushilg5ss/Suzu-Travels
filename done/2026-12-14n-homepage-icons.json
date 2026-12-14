@@ -22,8 +22,7 @@
    "url": "https://suzutravels.com/nz/ph/Phosphor-sub.36311fb5.woff2"
   }
  ],
- "attempts": 1,
- "finished_at": "2026-12-14T17:56:49Z",
- "status": "waiting",
- "last_error": "could not fetch live https://suzutravels.com/nz/ph/Phosphor-Bold-sub.0ad42b20.woff2 (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+ "attempts": 2,
+ "finished_at": "2026-12-14T18:07:21Z",
+ "status": "deployed"
 }
