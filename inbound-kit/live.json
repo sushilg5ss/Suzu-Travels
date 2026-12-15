@@ -637,5 +637,14 @@
   "blurb": "The Nilgiri Hills, the UNESCO toy train and the vehicle e-pass in 2–3 days",
   "added": "2026-12-12",
   "focus": "ooty"
+ },
+ "mussoorie": {
+  "id": 30904,
+  "path": "/india-tours/mussoorie/",
+  "kind": "guide",
+  "label": "Mussoorie",
+  "blurb": "Landour, the Winterline and the Dehradun road in 2–3 days",
+  "added": "2026-12-15",
+  "focus": "mussoorie"
  }
 }
