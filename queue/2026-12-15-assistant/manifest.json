@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-15-assistant",
+ "agent": "Suzu Assistant",
+ "summary": "Suzu v1.15: honest answers (discount, EMI, food, safety, permits, Rohtang, snow, weather, best time, packing), India+country tour pages, 87/87 cab pages, traveller/kids bugs",
+ "files": [
+  {
+   "target": "suzu-assistant.js",
+   "source": "suzu-assistant.js",
+   "sha256": "317c9ee26c7bcfed679ebab28c16e44ec259def609346f5047402eff3a135b52",
+   "base_sha256": "622e410efebb661f3101a495e7db6d54e88969f792f5d308f420d3abc7782f10",
+   "backup": "suzu-assistant-previous.js",
+   "url": "https://suzutravels.com/suzu-assistant.js",
+   "bytes": 136070
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "5dd0e60779fc5f2ceac36682a9eadbc4eaaab19454690be70317d0e47c8fd976",
+   "base_sha256": "69b8c8d935566131832cee080a478ca4e8c7062ec24533b686217b04aa46c87d",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 767341
+  }
+ ]
+}
