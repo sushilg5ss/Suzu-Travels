@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 20%, #16324f 0%, #0b1f33 70%); }
+      .kick { position: absolute; left: 80px; top: 40px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 80px; top: 76px; color: #fff; font-weight: 800; font-size: 48px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .grid { position: absolute; left: 80px; top: 590px; width: 1440px; height: 200px; }
+      .gh { position: absolute; top: 0; height: 36px; color: #d4a24c; font-weight: 800; font-size: 22px; letter-spacing: 0.08em; white-space: nowrap; text-align: center; width: 270px; }
+      .rl { position: absolute; left: 0; width: 300px; color: #fff; font-weight: 800; font-size: 26px; white-space: nowrap; }
+      .cell { position: absolute; width: 270px; height: 34px; border-radius: 17px; background: rgba(255,255,255,0.07); color: #fff; font-weight: 800; font-size: 21px; line-height: 34px; text-align: center; white-space: nowrap; }
+      .ok { color: #8fe3a5; } .no { color: #ff9b8f; } .mid { color: #f3d48c; }
+      .badge { position: absolute; left: 80px; top: 800px; height: 52px; padding: 0 24px; border-radius: 26px; background: #d4a24c; color: #0b1f33; font-weight: 800; font-size: 25px; line-height: 52px; white-space: nowrap; }
+      .foot { position: absolute; left: 80px; top: 864px; color: rgba(255,255,255,0.75); font-weight: 500; font-size: 19px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick" id="kick">DALHOUSIE · ONE ROAD, THREE TRIPS</div>
+        <div class="ttl" id="ttl">Pathankot → Dalhousie → up, down or to the lake</div>
+        <svg class="map" viewBox="0 0 1600 900">
+          <defs>
+            <clipPath id="cp0"><rect id="r0" x="0" y="300" width="0" height="300" /></clipPath>
+            <clipPath id="cpU"><rect id="rU" x="560" y="140" width="0" height="260" /></clipPath>
+            <clipPath id="cpD"><rect id="rD" x="560" y="360" width="0" height="200" /></clipPath>
+          </defs>
+          <path d="M 110 520 L 400 450 L 580 380" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="14" stroke-linecap="round" />
+          <path d="M 580 380 L 800 270 L 1180 250" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="12" stroke-linecap="round" />
+          <path d="M 580 380 L 640 470 L 760 520 M 580 380 L 980 520" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="10" stroke-linecap="round" />
+          <g clip-path="url(#cp0)"><path d="M 110 520 L 400 450 L 580 380" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" /></g>
+          <g clip-path="url(#cpU)">
+            <path d="M 580 380 L 800 270 L 1180 250" fill="none" stroke="#d4a24c" stroke-width="9" stroke-linecap="round" />
+            <path d="M 800 270 L 860 175 M 800 270 L 960 330" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" />
+          </g>
+          <g clip-path="url(#cpD)">
+            <path d="M 580 380 L 640 470 L 760 520" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" />
+            <path d="M 580 380 L 980 520" fill="none" stroke="#9fd3f0" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 14" />
+          </g>
+          <g id="n0"><circle cx="110" cy="520" r="13" fill="#fff" /><text x="110" y="568" text-anchor="middle" style="font-size:24px">Pathankot</text></g>
+          <g id="n1"><circle cx="400" cy="450" r="11" fill="#fff" /><text x="400" y="420" text-anchor="middle" style="font-size:22px">Banikhet</text></g>
+          <g id="n2"><circle cx="580" cy="380" r="20" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="560" y="348" text-anchor="end" style="font-size:30px;fill:#d4a24c">Dalhousie</text><text x="560" y="300" text-anchor="end" style="font-size:20px">Gandhi Chowk · ~1,970 m</text></g>
+          <g id="u1"><circle cx="800" cy="270" r="13" fill="#fff" /><text x="770" y="262" text-anchor="end" style="font-size:22px">Lakkar Mandi</text></g>
+          <g id="u2"><circle cx="860" cy="175" r="16" fill="#d4a24c" stroke="#fff" stroke-width="4" /><text x="884" y="172" style="font-size:24px">Dainkund 2,755 m</text><text x="884" y="200" style="font-size:19px;fill:rgba(255,255,255,0.8)">2–3 km paved path</text></g>
+          <g id="u3"><circle cx="960" cy="330" r="12" fill="#8fe3a5" /><text x="980" y="338" style="font-size:22px">Kalatop · 3 km forest road</text></g>
+          <g id="u4"><circle cx="1180" cy="250" r="18" fill="#d4a24c" stroke="#fff" stroke-width="4" /><text x="1180" y="214" text-anchor="middle" style="font-size:26px">Khajjiar ~1,920 m</text><text x="1180" y="296" text-anchor="middle" style="font-size:19px;fill:rgba(255,255,255,0.8)">24 km · flights · zorbing</text></g>
+          <g id="d1"><circle cx="640" cy="470" r="11" fill="#fff" /><text x="620" y="478" text-anchor="end" style="font-size:21px">Panchpula 3–4 km</text></g>
+          <g id="d2"><circle cx="760" cy="520" r="11" fill="#fff" /><text x="740" y="556" text-anchor="end" style="font-size:21px">Ganji Pahari ~5 km</text></g>
+          <g id="d3"><circle cx="980" cy="520" r="16" fill="#9fd3f0" stroke="#fff" stroke-width="4" /><text x="1004" y="514" style="font-size:24px">Chamera Lake ~25 km</text><text x="1004" y="542" style="font-size:19px;fill:#9fd3f0">~760 m · boats</text></g>
+          <g id="altg">
+            <text x="1440" y="150" text-anchor="middle" style="font-size:18px;fill:#d4a24c;letter-spacing:2px">ALTITUDE</text>
+            <rect x="1430" y="170" width="20" height="370" rx="10" fill="rgba(255,255,255,0.12)" />
+            <rect id="altfill" x="1430" y="170" width="20" height="370" rx="10" fill="#d4a24c" />
+            <g id="a1"><line x1="1418" y1="512" x2="1462" y2="512" stroke="#9fd3f0" stroke-width="4" /><text x="1472" y="520" style="font-size:20px">760 m</text></g>
+            <g id="a2"><line x1="1418" y1="294" x2="1462" y2="294" stroke="#fff" stroke-width="4" /><text x="1472" y="312" style="font-size:18px">1,920</text></g>
+            <g id="a3"><line x1="1418" y1="285" x2="1462" y2="285" stroke="#d4a24c" stroke-width="4" /><text x="1472" y="280" style="font-size:18px">1,970</text></g>
+            <g id="a4"><line x1="1418" y1="185" x2="1462" y2="185" stroke="#d4a24c" stroke-width="4" /><text x="1472" y="193" style="font-size:20px">2,755 m</text></g>
+          </g>
+        </svg>
+        <div class="grid" id="grid">
+          <div class="gh" style="left:300px">DEC–FEB</div>
+          <div class="gh" style="left:580px">MAR–JUN</div>
+          <div class="gh" style="left:860px">JUL–MID-SEP</div>
+          <div class="gh" style="left:1140px">MID-SEP–NOV</div>
+          <div id="g1"><div class="rl" style="top:40px">Snow play</div><div class="cell" style="left:300px;top:40px"><span class="ok">✓</span> most likely</div><div class="cell" style="left:580px;top:40px"><span class="no">✗</span></div><div class="cell" style="left:860px;top:40px"><span class="no">✗</span></div><div class="cell" style="left:1140px;top:40px"><span class="no">✗</span></div></div>
+          <div id="g2"><div class="rl" style="top:80px">Paragliding</div><div class="cell" style="left:300px;top:80px"><span class="mid">~</span> clear, calm days</div><div class="cell" style="left:580px;top:80px"><span class="ok">✓</span></div><div class="cell" style="left:860px;top:80px"><span class="no">✗</span> monsoon stop</div><div class="cell" style="left:1140px;top:80px"><span class="ok">✓</span></div></div>
+          <div id="g3"><div class="rl" style="top:120px">Hikes &amp; walks</div><div class="cell" style="left:300px;top:120px"><span class="ok">✓</span> buffer day</div><div class="cell" style="left:580px;top:120px"><span class="ok">✓</span></div><div class="cell" style="left:860px;top:120px"><span class="mid">~</span> dry spells</div><div class="cell" style="left:1140px;top:120px"><span class="ok">✓</span> best</div></div>
+          <div id="g4"><div class="rl" style="top:160px">Chamera boats</div><div class="cell" style="left:300px;top:160px"><span class="ok">✓</span></div><div class="cell" style="left:580px;top:160px"><span class="ok">✓</span></div><div class="cell" style="left:860px;top:160px"><span class="mid">~</span> water level</div><div class="cell" style="left:1140px;top:160px"><span class="ok">✓</span></div></div>
+        </div>
+        <div class="badge" id="badge">Dec–Feb: keep a buffer day — snow can shut the Khajjiar road</div>
+        <div class="foot" id="foot">Schematic, distances approximate · we check snow, the Lakkar Mandi–Khajjiar road and flying weather for your dates</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kick", "#ttl"], { opacity: 0, y: 20, duration: 0.6, stagger: 0.15, ease: "power2.out" }, 0.1);
+      tl.from("#n0", { opacity: 0, duration: 0.4, ease: "power2.out" }, 0.5);
+      tl.to("#r0", { attr: { width: 600 }, duration: 1.1, ease: "sine.inOut" }, 0.7);
+      tl.from("#n1", { opacity: 0, y: 8, duration: 0.4 }, 1.1);
+      tl.from("#n2", { opacity: 0, scale: 0.6, svgOrigin: "580 380", duration: 0.5, ease: "back.out(2)" }, 1.7);
+      tl.to("#rU", { attr: { width: 660 }, duration: 1.6, ease: "sine.inOut" }, 2.2);
+      tl.from("#u1", { opacity: 0, duration: 0.4 }, 2.6);
+      tl.from("#u2", { opacity: 0, scale: 0.6, svgOrigin: "860 175", duration: 0.5, ease: "back.out(2)" }, 3.0);
+      tl.from("#u3", { opacity: 0, x: -10, duration: 0.4 }, 3.3);
+      tl.from("#u4", { opacity: 0, scale: 0.6, svgOrigin: "1180 250", duration: 0.5, ease: "back.out(2)" }, 3.7);
+      tl.to("#rD", { attr: { width: 460 }, duration: 1.4, ease: "sine.inOut" }, 4.2);
+      tl.from("#d1", { opacity: 0, duration: 0.4 }, 4.5);
+      tl.from("#d2", { opacity: 0, duration: 0.4 }, 4.9);
+      tl.from("#d3", { opacity: 0, scale: 0.6, svgOrigin: "980 520", duration: 0.5, ease: "back.out(2)" }, 5.3);
+      tl.from("#altfill", { attr: { y: 540, height: 0 }, duration: 1.6, ease: "power2.out" }, 2.4);
+      tl.from(["#a1", "#a3", "#a2", "#a4"], { opacity: 0, x: 12, duration: 0.35, stagger: 0.3 }, 2.6);
+      tl.from("#grid .gh", { opacity: 0, y: 10, duration: 0.35, stagger: 0.12 }, 6.1);
+      tl.from(["#g1", "#g2", "#g3", "#g4"], { opacity: 0, x: -20, duration: 0.4, stagger: 0.4, ease: "power2.out" }, 6.6);
+      tl.from("#badge", { opacity: 0, x: -30, duration: 0.5, ease: "power2.out" }, 8.6);
+      tl.from("#foot", { opacity: 0, duration: 0.5, ease: "power1.out" }, 9.3);
+      tl.to("#ov", { opacity: 1, duration: 0.01 }, 11.99);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
