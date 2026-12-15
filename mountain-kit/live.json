@@ -727,5 +727,15 @@
   "added": "2026-12-14",
   "peak_id": "kalanag",
   "commercial": false
+ },
+ "kangto": {
+  "id": 31050,
+  "path": "/mountains-of-india/kangto/",
+  "kind": "peak",
+  "label": "Kangto",
+  "blurb": "7,090 m · Arunachal's highest, climbed from Tibet in 1988 and India in 2025",
+  "added": "2026-12-15",
+  "peak_id": "kangto",
+  "commercial": false
  }
 }

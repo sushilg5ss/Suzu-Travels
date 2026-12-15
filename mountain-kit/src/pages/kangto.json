@@ -1,0 +1,145 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/kangto/",
+ "peak_id": "kangto",
+ "title": "Kangto (7,090 m): Arunachal's Highest Peak, Climbed 1988 & 2025",
+ "seo_title": "Kangto Peak (7,090 m): Arunachal's Highest Mountain",
+ "seo_desc": "Kangto peak, 7,090 m, is the highest mountain in Arunachal Pradesh. Its height riddle, the 1988 climb from Tibet, the 2025 Army ascent and access rules.",
+ "focus": "kangto peak",
+ "commercial": false,
+ "label": "Kangto",
+ "blurb": "7,090 m · Arunachal's highest, climbed from Tibet in 1988 and India in 2025",
+ "verified": "23 Nov 2026",
+ "kicker": "Arunachal Pradesh · Eastern Himalaya · 7,090 m",
+ "tag": "One mountain, two first ascents: from Tibet in 1988, from India in 2025.",
+ "sub": "Kangto is the highest peak in Arunachal Pradesh, a remote 7,090 m summit on the India–Tibet border. This guide explains why its height is printed four different ways, who really climbed it first, why Indian teams needed decades just to reach its foot, and what the access rules say today.",
+ "chips": [
+  ["7,090 m", "23,261 ft"],
+  ["24 Mar 1988", "first ascent, from Tibet"],
+  ["26 Nov 2025", "first from India"],
+  ["Highest", "in Arunachal Pradesh"],
+  ["Restricted", "border area"]
+ ],
+ "hero_alt": "Ranges under cloud, a roped team on a glacier and high snow slopes (generic stock footage, not Kangto itself) with an altitude read-out rising through the 1988 Tibet-side camps, from base camp at 4,700 m to Camp 2 at 6,450 m and the 7,090 m summit of Kangto",
+ "profile_alt": "Animated altitude profile of the 1988 first-ascent route on Kangto from the Tibet side: base camp 4,700 m on 5 March, advanced base camp 5,300 m on 8 March, Camp 1 5,900 m on 15 March, Camp 2 6,450 m on 22 March and the summit, 7,090 m, on 24 March 1988",
+ "q": "How high is Kangto, and where is it?",
+ "answer": "<b>Kangto</b> is 7,090 m (23,261 ft) high and is the highest peak in Arunachal Pradesh, on the India–Tibet border in the Eastern Himalaya. A Japanese team first climbed it from Tibet on 24 March 1988; an Indian Army team made the first ascent from the Indian side on 26 November 2025. See where it ranks on our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India's highest peaks</a>.",
+ "facts": [
+  ["Height", "7,090 m / 23,261 ft; also published as 7,042 m, 7,055 m and 7,060 m"],
+  ["Location", "India–Tibet border, Lada circle, Bichom district, Arunachal Pradesh (many sources still say East Kameng); about 27°52′ N, 92°32′ E"],
+  ["Range", "Eastern (Assam) Himalaya"],
+  ["Other name", "Kanggardo Rize, used on Tibetan and Chinese maps"],
+  ["First ascent", "24 March 1988: Takafumi Miyazaki and Kosuke Takano, Doshisha University Alpine Club (Japan), north-west ridge from Tibet"],
+  ["First from India", "26 November 2025: an 18-member Indian Army team (4 Corps), southern route"],
+  ["River", "Source of the Pachuk river on the Indian side"],
+  ["Status 2026", "Restricted border area; no civilian expedition from the Indian side is on record"]
+ ],
+ "intro": [
+  "<b>Status, checked November 2026: restricted, not a peak you can book.</b> Kangto stands on the McMahon Line, in a border area that needs special permission, and we found no record of a civilian climb from the Indian side. Suzu does not sell this climb. For big summits that are open to guided teams, see the Himachal alternatives in the <a href=\"#difficulty\">difficulty section</a>.",
+  "<b>Was Kangto unclimbed until 2025?</b> No, although many news reports said so. A Japanese university team reached the top from Tibet in 1988, and both the Japanese Alpine News and the Himalayan Journal record it. What the Indian Army achieved in November 2025 was the first recorded ascent from the Indian side, by a different and far less known route. Both are true firsts, and both deserve their place.",
+  "<b>A lone giant in the east.</b> The Himalayan explorer Harish Kapadia described Kangto as the only 7,000 m-plus peak east of Bhutan. Its neighbour Nyegyi Kansang, about 15 km away, sits close to that line: some surveys put it just below 7,000 m and others at 7,047 m. Our page on the <a href=\"/mountains-of-india/arunachal-pradesh/\">peaks of Arunachal Pradesh</a> covers all five high summits of the state, and the <a href=\"/mountains-of-india/\">Indian Himalaya guide</a> sets them in the wider picture."
+ ],
+ "route_h2": "The 1988 first-ascent route, camp by camp",
+ "route_text": [
+  "<b>From the Tibet side.</b> The 1988 climb is the only ascent of Kangto with published camp heights. The Doshisha University team, led by Shinichi Naito, came in from the north with yaks and set up base camp at 4,700 m (15,420 ft) on 5 March. They climbed the north-west ridge over a north peak of 7,037 m, with the main summit about 800 m further on. This is history, not a route open from India.",
+  "<b>From the Indian side.</b> The 2025 Army team climbed by what it called the southern route, with several high-altitude camps and fixed ropes. No camp heights have been published, so we do not show any. The approach explored by earlier parties runs from Seppa to Lada (about 1,700 m) and Bisal (about 1,520 m), then into the Pachuk valley, where a 2017 team placed a base camp at about 3,020 m (9,920 ft)."
+ ],
+ "route": [
+  {"name": "Base camp (Tibet side)", "m": 4700, "note": "North Kangto glacier, reached with yaks on 5 March 1988"},
+  {"name": "Advanced base camp", "m": 5300, "note": "8 March"},
+  {"name": "Camp 1", "m": 5900, "note": "15 March"},
+  {"name": "Camp 2", "m": 6450, "note": "22 March"},
+  {"name": "North peak", "m": 7037, "note": "24 March, on the way to the main top about 800 m further on"},
+  {"name": "Kangto summit", "m": 7090, "note": "24 March 1988, 2.25 p.m. (the 1988 report gives 7,055 m)"}
+ ],
+ "itinerary_h2": "How the 2025 ascent from India unfolded",
+ "itinerary": [
+  ["3 Nov 2025", "Flag-off in Tawang", "An 18-member Indian Army expedition under 4 Corps is flagged off from the Khirmu helipad in Tawang."],
+  ["November", "Camps and fixed ropes", "The team works up the southern route through several high-altitude camps, fixing ropes on the way. Camp heights and day counts have not been published."],
+  ["26 Nov 2025", "The summit", "The team reaches the top: the first recorded ascent of Kangto from the Indian side."],
+  ["30 Nov 2025", "Flag-in at Dirang", "The expedition is formally flagged in at Dirang in West Kameng."],
+  ["8 Dec 2025", "The Governor's message", "The Governor of Arunachal Pradesh congratulates the team and says the state could now open its mountaineering routes to international climbers."]
+ ],
+ "difficulty_h2": "How hard is Kangto, and what can you climb instead?",
+ "difficulty": [
+  "Kangto is a technical, very remote expedition peak. From the Indian side the trouble starts long before the snow: the approach begins at only about 1,500 m in thick jungle, crosses the Pachuk river and has almost no trails. Several teams never found or reached the foot of the mountain. Above the forest come glaciers and steep ground where the 2025 team fixed ropes.",
+  "Want a big Himalayan summit you can actually book? Start in Himachal. <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft) above Manali is a good first snow summit, <a href=\"/mountains-of-india/yunam-peak/\">Yunam</a> in Lahaul is a classic first step above 6,000 m, and <a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> (6,001 m / 19,688 ft) is the technical next stage. Our guide to your <a href=\"/mountains-of-india/first-6000m-peak/\">first 6,000 m peak</a> helps you choose."
+ ],
+ "skills": [
+  ["Experience", "Earlier expeditions to technical peaks above 6,000 m."],
+  ["Jungle approach", "Load-carrying through trackless, wet forest before the climb even begins."],
+  ["Technique", "Glacier travel, fixed ropes, steep snow and crevasse rescue."],
+  ["Access", "Permission for a restricted border area on the McMahon Line."]
+ ],
+ "months": {"Jan": "no", "Feb": "no", "Mar": "maybe", "Apr": "no", "May": "no", "Jun": "no", "Jul": "no", "Aug": "no", "Sep": "no", "Oct": "good", "Nov": "good", "Dec": "no"},
+ "season_h2": "When has Kangto been climbed?",
+ "season_text": [
+  "<b>October and November</b>, after the monsoon, are the window in our dataset, and the Army reached the top on 26 November 2025. The 1988 climb from Tibet was in <b>March</b>. From June to September the monsoon closes the jungle approach on the Indian side. There is no official climbing season for the peak.",
+  "For peaks you can climb, our <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a> guide compares the seasons region by region."
+ ],
+ "permits_h2": "Permits and access in Arunachal Pradesh",
+ "permits": [
+  "<b>Entering the state.</b> Indian citizens need an Inner Line Permit, applied for online as an eILP. Foreign visitors need a Protected Area Permit (PAP) through an approved tour operator, plus a royalty of US$30 per person (state tourism site, checked October 2026). Neither document is a permit to climb Kangto.",
+  "<b>Climbing the peak.</b> A foreign expedition also needs permission from the Indian Mountaineering Foundation (IMF). Its base fee for a team of two above 7,000 m is US$1,000, plus US$500 for liaison-officer equipment, and per-member charges apply (IMF, checked 1 October 2026). We found no civilian or foreign permit for Kangto on record, so ask the IMF and the Arunachal Home Department before planning anything.",
+  "<b>Is Arunachal opening its peaks?</b> In December 2025 the Governor said the state could now open its mountaineering routes to international climbers. That was a hope, not a rule: we found no opening order as of November 2026. More in our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a> and <a href=\"/mountains-of-india/mountaineering-in-india/\">mountaineering in India for foreign climbers</a>."
+ ],
+ "gear_h2": "What a peak like this demands",
+ "gear": [
+  "High-altitude double boots with crampons",
+  "Ice axe, and a second tool for steep ice",
+  "Helmet, harness, ascender, descender and slings",
+  "Fixed rope, snow stakes and ice screws for the team",
+  "Crevasse-rescue kit: pulleys, prusiks and locking carabiners",
+  "Expedition down jacket and insulated trousers",
+  "Sleeping bag for −25 °C or colder",
+  "Waterproofs and dry bags for the forest approach",
+  "Glacier sunglasses and goggles (UV400), sunscreen and lip balm"
+ ],
+ "history_h2": "Climbing history of Kangto",
+ "history": [
+  "<b>1913 to 1939, the explorers.</b> A British–Indian party explored the region in 1913, and a British party came to look at the mountain in the 1930s. In 1939 H. W. Tilman entered the West Kameng hills; malaria struck his small team and a Sherpa died.",
+  "<b>1988, the first ascent.</b> On 24 March Takafumi Miyazaki and Kosuke Takano of Japan's Doshisha University Alpine Club reached the summit by the north-west ridge from Tibet. Two more members and a high-altitude porter followed on 26 March.",
+  "<b>1994 to 2017, searching for a way in from India.</b> A Himalayan Mountaineering Institute team under Dr P. M. Das could not find the approach in 1994 and climbed in the Gorichen group instead. In October 2010 Harish Kapadia's party turned back at a wire-rope crossing on the Pachuk river, and he titled his account 'The Riddle of Kangto'. On 21 October 2017 a joint ITBP and IMF team set up a base camp on the Pachuk at about 3,020 m.",
+  "<b>2025, the first ascent from India.</b> An 18-member Indian Army team climbed the southern route and reached the summit on 26 November. More milestones like this are on our <a href=\"/mountains-of-india/records/\">Indian mountaineering records</a> page."
+ ],
+ "extra_sections": [
+  {
+   "id": "two-ascents",
+   "label": "Two first ascents",
+   "kicker": "Who climbed it first?",
+   "h2": "Kangto's two first ascents, side by side",
+   "html": "<p>Search for Kangto and you will find two different answers. The table shows why both exist.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:560px\"><thead><tr><th></th><th>From Tibet, 1988</th><th>From India, 2025</th></tr></thead><tbody><tr><td><b>Summit date</b></td><td>24 March 1988</td><td>26 November 2025</td></tr><tr><td><b>Team</b></td><td>Doshisha University Alpine Club, Japan</td><td>Indian Army, 4 Corps, 18 members</td></tr><tr><td><b>Route</b></td><td>North-west ridge</td><td>Southern route</td></tr><tr><td><b>Camp heights</b></td><td>Published: 4,700 m to 6,450 m</td><td>Not published</td></tr><tr><td><b>What it was</b></td><td>First ascent of the mountain</td><td>First recorded ascent from the Indian side</td></tr></tbody></table></div><div class=\"szm-call\"><p><b>Exam quick facts:</b> Kangto, 7,090 m · highest peak in Arunachal Pradesh · India–Tibet border, Eastern Himalaya · first climbed 24 March 1988 from Tibet · first climbed from India 26 November 2025 by the Indian Army.</p></div>"
+  },
+  {
+   "id": "height",
+   "label": "Height",
+   "kicker": "The height riddle",
+   "h2": "Why is Kangto's height given as 7,042, 7,055, 7,060 and 7,090 m?",
+   "html": "<p>Remote border peaks are often measured by different surveys that never agreed on one figure. We use 7,090 m across this site and list the others here so you can match any source.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:480px\"><thead><tr><th>Height</th><th>Who uses it</th></tr></thead><tbody><tr><td class=\"n\">7,090 m / 23,261 ft</td><td>Our dataset and Wikipedia</td></tr><tr><td class=\"n\">7,060 m / 23,163 ft</td><td>Chinese maps and the Himalayan Journal (volume 71)</td></tr><tr><td class=\"n\">7,055 m / 23,146 ft</td><td>The 1988 Doshisha University report</td></tr><tr><td class=\"n\">7,042 m / 23,104 ft</td><td>Survey of India, and Indian news reports of the 2025 climb</td></tr></tbody></table></div><p>On every one of these figures Kangto stays above 7,000 m and remains the highest point in Arunachal Pradesh. It is also on our <a href=\"/mountains-of-india/7000m-peaks/\">list of India's 7,000 m peaks</a>.</p>"
+  }
+ ],
+ "quote_h2": "Inspired by Kangto? Climb your first big peak in Himachal",
+ "quote_text": "Suzu arranges climbs in Himachal only, and Kangto lies in a restricted border area, so we do not sell it. If a Himalayan summit is your goal, Himachal has the steps: Friendship Peak first, then Yunam or Deo Tibba. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Kangto peak: questions people ask",
+ "faqs": [
+  ["What is the height of Kangto?", "7,090 m (23,261 ft) in our dataset. Other published figures are 7,042 m (Survey of India), 7,055 m (the 1988 expedition) and 7,060 m (Chinese maps)."],
+  ["Which is the highest peak in Arunachal Pradesh?", "Kangto. It stands on the India–Tibet border in the Eastern Himalaya."],
+  ["Who first climbed Kangto?", "Takafumi Miyazaki and Kosuke Takano of the Doshisha University Alpine Club, Japan, on 24 March 1988, by the north-west ridge from Tibet."],
+  ["Did the Indian Army make the first ascent of Kangto in 2025?", "It made the first recorded ascent from the Indian side, by the southern route, on 26 November 2025. The mountain itself was first climbed from Tibet in 1988."],
+  ["Where is Kangto located?", "On the McMahon Line in the Lada circle of Bichom district, Arunachal Pradesh. Many sources still list it under East Kameng. Gorichen and Nyegyi Kansang are its best-known neighbours."],
+  ["Why is Kangto so hard to reach from India?", "The approach runs through thick jungle valleys with almost no trails and crosses the Pachuk river. Teams in 1994 and 2010 did not reach the foot of the mountain."],
+  ["Can foreigners climb Kangto?", "It is in a restricted border area. A foreign team would need a Protected Area Permit and IMF permission, and we found no civilian permit on record."],
+  ["Which river starts at Kangto?", "The Pachuk river rises on the Indian side of Kangto."]
+ ],
+ "sources": [
+  ["Governor of Arunachal Pradesh — Press release on the Mount Kangto expedition, 8 Dec 2025", "https://arunachalgovernor.gov.in/pr/2025/251208%20Governor%20congratulates%20Mount%20Kangto%20Expedition%20Team%20LB.pdf"],
+  ["Japanese Alpine News vol. 15 (2014), T. Nakamura — the 1988 Doshisha University ascent", "https://jac1.or.jp/english/images/vol15/JAPANESE%20ALPINE%20NEWS%20Vol15-84.pdf"],
+  ["Himalayan Journal 71 — Eastern Rim of Central Tibet, South Tibet and East Tibet", "https://www.himalayanclub.org/hj/71/14/eastern-rim-of-central-tibet-south-tibet-and-east-tibet/"],
+  ["Himalayan Journal 67 — The Riddle of Kangto (Harish Kapadia)", "https://www.himalayanclub.org/hj/67/8/the-riddle-of-kangto/"],
+  ["Free Press Journal, 6 Dec 2025 — Indian Army ascent of Mount Kangto", "https://www.freepressjournal.in/india/indian-army-mountaineers-make-historic-first-ascent-of-arunachal-pradeshs-mount-kangto"],
+  ["Arunachal Tourism — Protected Area Permit", "https://arunachaltourism.com/protected-area-permit/"],
+  ["Indian Mountaineering Foundation — Peak fees", "https://www.indmount.org/IMF/peakfee"],
+  ["Wikipedia — Kangto", "https://en.wikipedia.org/wiki/Kangto"]
+ ],
+ "sameAs": ["https://en.wikipedia.org/wiki/Kangto"]
+}
