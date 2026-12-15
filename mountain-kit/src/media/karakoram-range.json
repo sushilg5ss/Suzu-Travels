@@ -1,0 +1,115 @@
+{
+ "hero": {
+  "kicker": "THE KARAKORAM RANGE",
+  "size": 110,
+  "words": [
+   [
+    "“BLACK",
+    "GRAVEL”"
+   ],
+   [
+    "UNDER ICE:",
+    "28–50%."
+   ],
+   [
+    "25 PEAKS",
+    "LISTED."
+   ],
+   [
+    "THE PASS:",
+    "5,540 M."
+   ]
+  ],
+  "scenes": [
+   {
+    "img": "px-28409954.jpg",
+    "kind": "land",
+    "h": 1399,
+    "t": [
+     0,
+     3.8
+    ],
+    "from": {
+     "scale": 1.06,
+     "y": -190
+    },
+    "to": {
+     "scale": 1.12,
+     "y": -200,
+     "x": -30
+    }
+   },
+   {
+    "img": "px-2857081.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     3.2,
+     7.0
+    ],
+    "from": {
+     "y": 500
+    },
+    "to": {
+     "y": 1150
+    }
+   },
+   {
+    "img": "px-15148510.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     6.4,
+     10.2
+    ],
+    "from": {
+     "scale": 1.02
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -40
+    }
+   },
+   {
+    "img": "px-38468349.jpg",
+    "kind": "land",
+    "h": 1406,
+    "t": [
+     9.6,
+     13.0
+    ],
+    "from": {
+     "scale": 1.02
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -30
+    }
+   }
+  ]
+ },
+ "ladder": {
+  "kicker": "KARAKORAM · INDIAN SIDE",
+  "title": "India's Karakoram giants, side by side",
+  "peaks": [
+   "shahi-kangri",
+   "apsarasas-kangri-i",
+   "rimo-i",
+   "mamostong-kangri",
+   "saser-kangri-i",
+   "saltoro-kangri"
+  ],
+  "names": {
+   "apsarasas-kangri-i": "Apsarasas I"
+  },
+  "subs": {
+   "shahi-kangri": "First climbed 2022",
+   "apsarasas-kangri-i": "Siachen · restricted",
+   "rimo-i": "First climbed 1988",
+   "mamostong-kangri": "First climbed 1984",
+   "saser-kangri-i": "First climbed 1973",
+   "saltoro-kangri": "Restricted"
+  },
+  "end": "K2 (8,611 m) stands outside Indian-administered territory"
+ }
+}

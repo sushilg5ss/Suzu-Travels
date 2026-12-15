@@ -1,0 +1,109 @@
+{
+ "hero": {
+  "kicker": "DHAULADHAR RANGE · HIMACHAL",
+  "size": 110,
+  "words": [
+   [
+    "THE WHITE",
+    "RANGE."
+   ],
+   [
+    "3,500 TO",
+    "~6,000 M."
+   ],
+   [
+    "PASSES",
+    "& LAKES."
+   ],
+   [
+    "TREK IT",
+    "IN SEASON."
+   ]
+  ],
+  "scenes": [
+   {
+    "img": "px-36966952.jpg",
+    "kind": "tilt",
+    "h": 2560,
+    "t": [
+     0,
+     3.8
+    ],
+    "from": {
+     "y": 650
+    },
+    "to": {
+     "y": 860,
+     "scale": 1.04
+    }
+   },
+   {
+    "img": "px-38747545.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     3.2,
+     7.0
+    ],
+    "from": {
+     "scale": 1.02,
+     "x": 30,
+     "y": -60
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -30,
+     "y": -80
+    }
+   },
+   {
+    "img": "px-35905430.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     6.4,
+     10.2
+    ],
+    "from": {
+     "y": 450
+    },
+    "to": {
+     "y": 120
+    }
+   },
+   {
+    "img": "px-20809686.jpg",
+    "kind": "tilt",
+    "h": 2560,
+    "t": [
+     9.6,
+     13.0
+    ],
+    "from": {
+     "y": 820
+    },
+    "to": {
+     "y": 940,
+     "scale": 1.05
+    }
+   }
+  ]
+ },
+ "ladder": {
+  "kicker": "DHAULADHAR & PIR PANJAL",
+  "title": "Where the Dhauladhar meets the Pir Panjal",
+  "peaks": [
+   "manimahesh-kailash",
+   "hanuman-tibba",
+   "deo-tibba",
+   "indrasan"
+  ],
+  "subs": {
+   "manimahesh-kailash": "Chamba · sacred",
+   "hanuman-tibba": "Where the ranges meet",
+   "deo-tibba": "Pir Panjal",
+   "indrasan": "Pir Panjal"
+  },
+  "end": "Indrahar Pass, Kangra to Chamba: 4,342 m"
+ }
+}
