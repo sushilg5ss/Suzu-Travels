@@ -1154,5 +1154,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "shimla-to-chandigarh-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@2471049c115a9667774a168d2557ac502c536930/cab-kit/media/shimla-to-chandigarh-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@2471049c115a9667774a168d2557ac502c536930/cab-kit/media/shimla-to-chandigarh-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@2471049c115a9667774a168d2557ac502c536930/cab-kit/media/shimla-to-chandigarh-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
