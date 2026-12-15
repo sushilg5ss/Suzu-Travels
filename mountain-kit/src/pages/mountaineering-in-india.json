@@ -109,7 +109,7 @@
    "label": "State rules",
    "kicker": "State by state",
    "h2": "State rules on top of the IMF permit",
-   "html": "<div class=\"szm-cols\"><div class=\"szm-col\"><h3>Himachal Pradesh</h3><ul><li>Trekking and mountaineering operators and guides must be registered with HP Tourism; guides are 21 or older and first-aid certified, and difficult routes are led by qualified leaders (2021 adventure rules)</li><li>Every participant insured; GPS tracking and registration before the trek</li><li>Foreigners need a Protected Area Permit beyond Jangi in Kinnaur and near the Tibet border in Spiti</li><li>Kangra made check-post registration compulsory on ten Dhauladhar routes from 8 July to 15 October 2026; that window has ended, so check for a new order before a trek there</li></ul></div><div class=\"szm-col\"><h3>Uttarakhand</h3><ul><li>83 peaks opened on 4 February 2026</li><li>Applications on the state's UKMPS portal</li><li>Indians pay no state expedition fees; foreigners pay the IMF fees</li><li>Leave No Trace is mandatory</li></ul></div><div class=\"szm-col\"><h3>Ladakh</h3><ul><li>Stok Kangri closed (2023 administration order)</li><li>Foreigners need a Protected Area Permit for Nubra, Pangong, Tso Moriri and Hanle; not for Leh, the highways or Zanskar</li></ul></div><div class=\"szm-col\"><h3>Sikkim</h3><ul><li>Kangchenjunga is banned as a climbing objective</li><li>Few peaks are open; Protected Area Permits through registered Sikkim agents</li></ul></div></div>"
+   "html": "<div class=\"szm-cols\"><div class=\"szm-col\"><h3>Himachal Pradesh</h3><ul><li>Trekking and mountaineering operators and guides must be registered with HP Tourism; guides are 21 or older and first-aid certified, and difficult routes are led by qualified leaders (2021 adventure rules)</li><li>Every participant insured; GPS tracking and registration before the trek</li><li>Foreigners need a Protected Area Permit beyond Jangi in Kinnaur and near the Tibet border in Spiti</li><li>Kangra made check-post registration compulsory on ten Dhauladhar routes from 8 July to 15 October 2026; that window has ended. From 20 December 2026, trekking at 2,500 m and above is banned across Kangra until further orders</li></ul></div><div class=\"szm-col\"><h3>Uttarakhand</h3><ul><li>83 peaks opened on 4 February 2026</li><li>Applications on the state's UKMPS portal</li><li>Indians pay no state expedition fees; foreigners pay the IMF fees</li><li>Leave No Trace is mandatory</li></ul></div><div class=\"szm-col\"><h3>Ladakh</h3><ul><li>Stok Kangri closed (2023 administration order)</li><li>Foreigners need a Protected Area Permit for Nubra, Pangong, Tso Moriri and Hanle; not for Leh, the highways or Zanskar</li></ul></div><div class=\"szm-col\"><h3>Sikkim</h3><ul><li>Kangchenjunga is banned as a climbing objective</li><li>Few peaks are open; Protected Area Permits through registered Sikkim agents</li></ul></div></div>"
   },
   {
    "id": "seasons",
@@ -225,6 +225,10 @@
   [
    "HP Miscellaneous Adventure Activities (Amendment) Rules 2021",
    "https://www.legitquest.com/act/himachal-pradesh-miscellaneous-adventure-activities-amendment-rules-2021/A36F"
+  ],
+  [
+   "UNI — Kangra bans trekking above 2,500 m during winter (10 Dec 2026)",
+   "https://www.uniindia.com/north-india/himachal-kangra-trekking-ban/273362"
   ],
   [
    "The Tribune — Kangra makes registration compulsory for trekkers (Jul 2026)",

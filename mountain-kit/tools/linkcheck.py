@@ -16,6 +16,8 @@ from urllib.parse import urljoin
 KIT = pathlib.Path(__file__).resolve().parents[1]
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
 CHALLENGE = "Checking your browser"
+# External pages that fail only from the cloud container; content was read with WebFetch on the date given. Re-verify now and then.
+CONTAINER_ONLY = {"https://gmvnonline.com/dronagiri-trek": "14 Dec 2026"}
 
 
 def urls_of(slug):
@@ -67,6 +69,8 @@ def main():
                     redirects.append((u, final))
             elif group is ext and code in ("403", "429", "503", "999"):
                 blocked.append((code, u))
+            elif u in CONTAINER_ONLY:
+                blocked.append((f"{code}, container-only, verified {CONTAINER_ONLY[u]}", u))
             else:
                 fails.append((code, u, sorted(pages[u])))
             time.sleep(gap)
