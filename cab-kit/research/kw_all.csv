@@ -2519,3 +2519,21 @@ katra to delhi taxi,0,,,,[]
 jammu to delhi airport taxi,0,,,,[]
 jammu to delhi road trip,0,,,,[]
 jammu airport to delhi taxi,0,,,,[]
+shimla to chandigarh taxi,170,LOW,12.175333,98.024827,"[140, 140, 90, 170, 170, 210, 210, 140, 110, 260, 140, 260]"
+shimla to chandigarh cab,320,MEDIUM,11.595766,61.955694,"[390, 320, 260, 260, 320, 390, 480, 210, 210, 210, 210, 390]"
+shimla to chandigarh taxi fare,140,MEDIUM,4.632388,20.021752,"[170, 170, 110, 140, 170, 210, 210, 90, 110, 90, 90, 170]"
+shimla to chandigarh cab fare,50,MEDIUM,5.73953,20.080381,"[70, 70, 40, 50, 70, 90, 90, 50, 50, 40, 40, 70]"
+shimla to chandigarh taxi service,30,MEDIUM,9.856696,98.704415,"[20, 10, 30, 30, 30, 50, 30, 30, 30, 20, 20, 30]"
+shimla to chandigarh airport taxi,10,HIGH,,,"[10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]"
+shimla to chandigarh airport taxi fare,20,MEDIUM,3.664538,12.73591,"[10, 40, 30, 20, 40, 40, 20, 10, 10, 20, 20, 20]"
+shimla to chandigarh airport,110,LOW,7.075198,21.322667,"[90, 90, 90, 110, 140, 210, 140, 70, 70, 70, 90, 110]"
+shimla to chandigarh distance,12100,LOW,2.005853,13.182178,"[12100, 12100, 9900, 12100, 14800, 18100, 14800, 8100, 8100, 9900, 9900, 14800]"
+shimla to chandigarh by road,50,LOW,,,"[30, 40, 30, 50, 50, 90, 90, 50, 50, 90, 40, 70]"
+shimla to chandigarh by car,30,LOW,11.018043,67.508642,"[30, 30, 20, 30, 30, 30, 50, 20, 10, 20, 30, 30]"
+shimla to chandigarh travel time,10,LOW,3.526444,4.314258,"[10, 10, 10, 10, 10, 20, 10, 10, 10, 10, 10, 10]"
+shimla to chandigarh taxi sharing,20,MEDIUM,7.542207,34.696037,"[20, 20, 10, 10, 20, 10, 10, 20, 10, 10, 10, 30]"
+shimla to kalka taxi,50,MEDIUM,3.586088,19.457948,"[50, 90, 30, 40, 50, 70, 90, 30, 40, 50, 40, 40]"
+shimla to chandigarh one way taxi,0,,,,[]
+shimla to mohali taxi,0,,,,[]
+shimla to chandigarh innova,0,,,,[]
+shimla to chandigarh tempo traveller,0,,,,[]
