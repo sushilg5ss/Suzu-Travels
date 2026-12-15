@@ -53,7 +53,7 @@ def region(h):
 
 # Marked blocks that OTHER Suzu lanes add to section pages on purpose (accepted by the Reviewer, 12 Nov 2026).
 # They are not drift: removed before comparing and counted separately. Add a class here only after a Reviewer decision.
-EXTERNAL = ("sz-snowlink",)  # snow-tracker lane: '<!--sz-snowlink--><div class="sz-snowlink">…</div>' (no nested divs)
+EXTERNAL = ("sz-snowlink", "sz-whentogo")  # when-to-go link lane (Reviewer, 15 Dec 2026); snow-tracker lane: '<!--sz-snowlink--><div class="sz-snowlink">…</div>' (no nested divs)
 EXT_SEEN = {}
 
 
