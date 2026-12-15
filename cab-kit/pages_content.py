@@ -241,7 +241,7 @@ dict(slug="shimla-to-chandigarh-taxi", kind="route", route="shimla-to-chandigarh
  answer="A Shimla to Chandigarh taxi covers about <b>115 km in 3–3.5 hours</b>, down the NH5 through Shoghi, Solan, Dharampur and Parwanoo to Kalka, then past Pinjore and Panchkula. One-way cab fares start around <b>" + _S(115, 1.1) + " for a sedan</b>, <b>" + _O("ertiga", 115, 1.1) + " for an Ertiga</b> and <b>" + _O("crysta", 115, 1.1) + " for an Innova Crysta</b>; tolls and parking are extra at actuals.",
  facts=[("Distance","~115 km"),("Drive time","3–3.5 hrs"),("Route","NH5 via Solan"),("Altitude","2,205 m → ~350 m"),("Drop","IXC · station · Tricity"),("Sedan from",_S(115, 1.1) + " one-way")],
  stops=[("Shimla","Cars cannot enter the Mall and the Ridge, so the driver meets you at the nearest road point: the Lift on Cart Road, Victory Tunnel or Sanjauli. Hotels in Kufri, Mashobra, New Shimla and Chhota Shimla get a door pickup."),
-        ("Shoghi · Kaithlighat","The first hour is the slowest. Four-lane construction continues on the Kaithlighat–Dhalli section near Shimla, so some patches are single file."),
+        ("Shoghi · Kaithlighat","The first hour is the slowest. Four-lane construction continues on the Kaithlighat–Dhalli section near Shimla, so allow for a few slow patches."),
         ("Kandaghat · Solan","Solan, about 45 km down, is the natural tea or breakfast halt. The side road to Chail leaves from Kandaghat."),
         ("Barog · Dharampur","Pine slopes and roadside dhabas. The Kasauli road turns off at Dharampur, about 12 km from the hill town."),
         ("Sanwara · Parwanoo","The wide road drops past the toll plaza at Sanwara to Parwanoo, where Himachal ends."),
