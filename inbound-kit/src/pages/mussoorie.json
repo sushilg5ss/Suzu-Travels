@@ -11,7 +11,7 @@
  "kicker": "Mussoorie · Uttarakhand",
  "tag": "The Queen of the Hills — and Landour, its quiet neighbour above the crowds.",
  "sub": "An honest guide to Mussoorie for travellers from the US, UK, Europe, Australia and Canada: what to see, why many guests stay in Landour, the Winterline sky and the December carnival, what winter is really like, how the Delhi–Dehradun–Mussoorie journey works, how many days you need, and how to pair it with Rishikesh by private car.",
- "hero_alt": "Forested Himalayan foothills in Uttarakhand, India, the hill country around Mussoorie",
+ "hero_alt": "Mussoorie town on its ridge at dusk, with blue Himalayan foothills behind, Uttarakhand, India",
  "cta1": "See what to do",
  "talk": true,
  "chips": [
@@ -60,7 +60,7 @@
    "kind": "prose",
    "paras": [
     "Incredible India describes Mussoorie as a hill station in the Garhwal region of Uttarakhand, and Uttarakhand Tourism calls it <b>\"the Queen of Hills\"</b>. It grew up as a British summer retreat, and the colonial churches, cottages and long ridge walks are still the reason to come.",
-    "Mussoorie sits about 35 km (22 mi) above Dehradun — close enough to Delhi for a short break, high enough to feel the Himalayan foothills. On clear evenings in the cooler months you may see the <b>Winterline</b>, a sharp, glowing false horizon that Mussoorie is known for.",
+    "Mussoorie sits about 35 km (22 mi) above Dehradun — close enough to Delhi for a short break, high enough to feel the Himalayan foothills. On clear evenings in the cooler months you may see the <b>Winterline</b>, a sharp false horizon line that Mussoorie is known for.",
     "Uttarakhand is our own working region, so we plan and run these trips ourselves. Mussoorie pairs naturally with <a href=\"/india-tours/rishikesh-yoga-retreat-guide/\">Rishikesh</a> and Haridwar, and fits into a longer <a href=\"/india-tours/north-india-tour/\">North India tour</a>."
    ]
   },
@@ -93,7 +93,7 @@
     ],
     [
      "Benog Mountain Quail Sanctuary",
-     "Forest walks and birdlife on the quieter western side of Mussoorie."
+     "A wildlife sanctuary named after the mountain quail — a forest outing away from the shops."
     ]
    ]
   },
@@ -113,11 +113,11 @@
     ],
     [
      "Churches and bazaars",
-     "St Paul's Church, the Kellogg Memorial Church and Sisters' Bazaar — slow walking through deodar woods and old cottages."
+     "St Paul's Church, the Kellogg Memorial Church and Sisters' Bazaar — slow walking past old cottages and under tall conifers."
     ],
     [
      "Why stay here",
-     "Many international guests prefer a Landour base: quieter lanes, forest walks and less traffic than the Mall Road side, especially on Indian holiday weekends."
+     "We suggest a Landour base if you want quieter lanes and forest walks, away from the busy Mall Road side — especially on Indian holiday weekends."
     ]
    ]
   },
@@ -167,7 +167,7 @@
    "kind": "table",
    "lead": "Two or three nights is right for most travellers. A typical route: Delhi to Dehradun, up to Mussoorie, a Landour day, then down to Rishikesh.",
    "video": "route",
-   "video_caption": "Delhi to Dehradun, up to Mussoorie and Landour, an optional Dhanaulti day, then down to Rishikesh.",
+   "video_caption": "Delhi to Dehradun, up to Mussoorie and Landour, then down to Rishikesh.",
    "head": [
     "Plan",
     "What it looks like"
@@ -191,7 +191,7 @@
     ],
     [
      "Before or after",
-     "The <a href=\"/india-tours/golden-triangle-tour/\">Golden Triangle</a>, the Himalaya by the <a href=\"/india-tours/shimla-toy-train/\">Shimla toy train</a>, or the <a href=\"/india-tours/char-dham-yatra-for-nri/\">Char Dham Yatra</a> in season."
+     "The <a href=\"/golden-triangle-tour/\">Golden Triangle</a>, the Himalaya by the <a href=\"/india-tours/shimla-toy-train/\">Shimla toy train</a>, or the <a href=\"/char-dham-yatra-for-nri/\">Char Dham Yatra</a> in season."
     ]
    ]
   },
@@ -289,7 +289,7 @@
   ],
   [
    "What is the Winterline and when can I see it?",
-   "A sharp, glowing false horizon line in the sky at sunset, seen on clear evenings roughly from October to January. Mussoorie also holds a five-day Winterline Carnival in late December — confirm the dates before travel."
+   "A sharp false horizon line in the evening sky, seen on clear evenings roughly from October to January. Mussoorie also holds a five-day Winterline Carnival in late December — confirm the dates before travel."
   ],
   [
    "Mussoorie or Shimla?",
@@ -297,7 +297,7 @@
   ],
   [
    "Can I combine Mussoorie with Rishikesh and Haridwar?",
-   "Yes — it is the most popular pairing. Rishikesh is a drive down the hill via Dehradun, and the same car and driver can take you on to Haridwar."
+   "Yes, and it is the pairing we suggest most first-time visitors look at. Rishikesh is a drive down the hill via Dehradun, and the same car and driver can take you on to Haridwar."
   ],
   [
    "Is Mussoorie crowded at New Year?",
@@ -334,7 +334,7 @@
    "https://indianvisaonline.gov.in/"
   ]
  ],
- "verified": "14 Dec 2026",
+ "verified": "15 Dec 2026",
  "cta": {
   "h2": "Plan your Mussoorie trip",
   "text": "Tell us your dates, how many of you and your passport country. We reply with a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).",
