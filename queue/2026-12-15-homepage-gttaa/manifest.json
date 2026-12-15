@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-15-homepage-gttaa",
+ "agent": "Interactive (Sushil online)",
+ "summary": "Footer: GTTAA emblem + Allied Member line",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "a245904251121dafb566858c2a8e18da8e6cb93cc4c1d7e4320ce2b6d56f316e",
+   "base_sha256": "5dd0e60779fc5f2ceac36682a9eadbc4eaaab19454690be70317d0e47c8fd976",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 768156
+  }
+ ]
+}
