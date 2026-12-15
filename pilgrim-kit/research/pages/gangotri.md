@@ -56,7 +56,7 @@
 
 ## 6. Sources
 1. Uttarakhand Tourist Care — Char Dham registration portal (official) — https://registrationandtouristcare.uk.gov.in/
-2. GMVN — Gangotri–Bhojwasa–Gaumukh–Tapovan trek (official state corp.) — https://www.gmvnonline.com/gangotri-bhojwasa-gaumukh-tapovan-trek
+2. GMVN — Gangotri–Bhojwasa–Gaumukh–Tapovan trek (official state corp.) — https://www.gmvnonline.com/adventures/gangotri-bhojwasa-gaumukh-tapovan-trek (URL corrected 2026-12-15: 200, same facts — Gaumukh 18 km, 150 permits/day)
 3. News On AIR (22 Oct 2025) — Gangotri Dham closed for winter, idol moved to Mukhba — https://www.newsonair.gov.in/gangotri-dham-closed-for-winter-today-on-annakut-festival-idol-of-goddess-ganga-moved-to-mukhba
 4. Free Press Journal (22 Oct 2026) — Gangotri Dham to shut on 10 Nov — https://www.freepressjournal.in/lifestyle/gangotri-dham-to-shut-its-doors-on-november-10-as-winter-approaches-heres-what-you-should-know
 5. Outlook Traveller (4 Apr 2026) — Gangotri National Park reopens: dates & permits — https://www.outlooktraveller.com/News/gangotri-national-park-reopens-for-trek-date-permits-and-what-travellers-need-to-know

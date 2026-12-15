@@ -58,3 +58,7 @@
 5. LatestLY — trust name, live streaming, paid darshan regulated (31 Dec 2025) https://www.latestly.com/india/information/siddhivinayak-temple-celebrates-new-year-2026-iconic-mumbai-temple-gears-up-for-new-year-announces-special-darshan-timings-free-facilities-for-january-1-check-details-7258417.html
 6. The Hans India — dress code (30 Jan 2025) https://www.thehansindia.com/news/national/siddhivinayak-temple-treasurer-reveals-reason-behind-dress-code-directive-940928
 7. Google Ads Keyword Planner India-EN (2026-11-02); OpenStreetMap Nominatim + OSRM (2026-11-02)
+
+## 7. Update 15 Dec 2026 — main idol darshan closed 16–20 Dec 2026
+- **Main idol darshan is suspended Wed 16 Dec – Sun 20 Dec 2026** for the annual **Sindoor Lepan** (fresh sindoor on the idol, ahead of Maghi Ganesh Jayanti). Darshan of a **replica (pratimurti)** continues. Main idol darshan resumes **Mon 21 Dec 2026 from 1 pm**, after purification, naivedya and aarti — Free Press Journal, 12 Dec 2026, citing the temple trust: https://www.freepressjournal.in/mumbai/siddhivinayak-temples-main-idol-darshan-to-remain-closed-from-december-16-to-20-for-annual-sindoor-lepan-ritual ; also Curly Tales, 13 Dec 2026 (as_of 2026-12-15). No such notice was found on the trust's home, dates or schedule pages (read 15 Dec).
+- The trust's homepage **siddhivinayak.org carries injected casino/money-transfer spam links** (seen 15 Dec 2026). The temple-schedule, about and important-dates pages we cite still load. Keep those deep links; do not add new links to the homepage, and re-check.
