@@ -350,6 +350,26 @@ const { chromium, devices } = require('playwright');
       r.ooty.ok = r.ooty.ok && r.ooty.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v4.9: Karnataka — Bengaluru → Coorg 2N → Mysuru 1N → Ooty 2N → Coimbatore + Mysuru & Coorg round trip, dropdown group, HI (Tue 12 Jan 27: no zoo)
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 700)));
+      await p3.evaluate(() => SuzuTripPlanner.load('kar-mysuru-coorg')); await p3.waitForTimeout(1200);
+      const short = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.evaluate(() => SuzuTripPlanner.load('kar-coorg-ooty')); await p3.waitForTimeout(1200);
+      const days = await grab(), groups = await p3.$$eval('#h-place optgroup', x => x.map(g => g.label));
+      r.karnataka = { title: await p3.textContent('#m-title'), price: await p3.textContent('#price .big'), days, short, overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.karnataka.ok = short.days.length === 5 && /Chamundi|Brindavan/.test(short.days[1]) && /Mysuru Palace/.test(short.days.join(' ')) && /Coorg/.test(short.days[2]) && days.length === 6 && /Coorg/.test(days[0]) && /Abbey Falls|Dubare|Bylakuppe|Talakaveri/.test(days[1]) && /Mysuru/.test(days[2]) && /Mysuru Palace/.test(days[2] + days[3]) && /Ooty/.test(days[3]) && /Coimbatore/.test(days[5]) && groups.includes('Karnataka') && !r.karnataka.overflow;
+      r.karnataka.ctlInside = await p3.evaluate(() => [...document.querySelectorAll('.stop .ctl')].every(c => c.getBoundingClientRect().right <= c.closest('.stops').getBoundingClientRect().right + 1));
+      r.karnataka.ok = r.karnataka.ok && r.karnataka.ctlInside;
+      await p3.screenshot({ path: `${out}/${name}-4u-karnataka.png`, fullPage: true });
+      const st = { v: 1, s: 'bengaluru', e: 'bengaluru', d: '2027-01-12', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['mysuru', 2], ['coorg', 2]], x: [], tp: 'kar-mysuru-coorg', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await grab();
+      r.karnataka.hi = { days: hd, price: await p3.textContent('#price .big'), tueNoZoo: !/चिड़ियाघर/.test(hd[0]), englishLeft: hd.join(' ').match(/Afternoon|Evening|Kempegowda|Bangalore|Bengaluru|Mysuru|Coorg|Madikeri|Palace|Brindavan|Chamund|Srirangapatna|Philomena|Zoo|Raja|Abbey|Namdroling|Dubare|Talakaveri|Lalbagh|Cubbon/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.karnataka.hi.ok = hd.length === 5 && r.karnataka.hi.tueNoZoo && !r.karnataka.hi.englishLeft.length && !r.karnataka.hi.overflow;
+      r.karnataka.ok = r.karnataka.ok && r.karnataka.hi.ok;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v4.3: Goa (North Goa 3N → South Goa 2N → North Goa), EN + HI; Dudhsagar only Oct–May, union/tourist-taxi note
       await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
       await p3.evaluate(() => SuzuTripPlanner.load('goa-beaches')); await p3.waitForTimeout(1200);

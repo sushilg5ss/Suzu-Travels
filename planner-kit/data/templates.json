@@ -1403,5 +1403,53 @@
    "honeymoon",
    "family"
   ]
+ },
+ {
+  "id": "kar-mysuru-coorg",
+  "cat": "honeymoon",
+  "name": "Mysuru & Coorg, Bengaluru round trip",
+  "hi": "मैसूर और कूर्ग, बेंगलुरु राउंड ट्रिप",
+  "start": "bengaluru",
+  "end": "bengaluru",
+  "stops": [
+   [
+    "mysuru",
+    2
+   ],
+   [
+    "coorg",
+    2
+   ]
+  ],
+  "tags": [
+   "honeymoon",
+   "family"
+  ]
+ },
+ {
+  "id": "kar-coorg-ooty",
+  "cat": "honeymoon",
+  "name": "Coorg – Mysuru – Ooty, Bengaluru → Coimbatore",
+  "hi": "कूर्ग – मैसूर – ऊटी, बेंगलुरु → कोयंबटूर",
+  "start": "bengaluru",
+  "end": "coimbatore",
+  "stops": [
+   [
+    "coorg",
+    2
+   ],
+   [
+    "mysuru",
+    1
+   ],
+   [
+    "ooty",
+    2
+   ]
+  ],
+  "tags": [
+   "honeymoon",
+   "family"
+  ]
  }
 ]

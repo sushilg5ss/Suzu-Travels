@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty)
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg
 """
 
 P = []
@@ -434,6 +434,30 @@ add("ooty", "Ooty (Udhagamandalam)", "ऊटी", 11.4102, 76.6950, "tamilnadu",
      ("Coonoor — Sim's Park, Lamb's Rock & Dolphin's Nose", 60, "Coonoor is 19 km below Ooty; tea-garden viewpoints over the plains")],
     tip="Outstation cars need a Tamil Nadu e-pass to enter the Nilgiris (epass.tnega.org) — we apply with the car details; single-use plastic is banned in the Nilgiris, carry a refillable bottle. From Coimbatore the Mettupalayam–Coonoor ghat road takes about 3 hours", local_km=50)
 
+# v4.9 (15 Dec 2026): Karnataka — Bengaluru hub, Mysuru, Coorg. Sources research/festivals.md + rates-sources.md
+add("bengaluru", "Bengaluru (Bangalore)", "बेंगलुरु", 12.9716, 77.5946, "karnataka", "hub", "metro",
+    [("Lalbagh Botanical Garden", 12), ("Bangalore Palace", 12),
+     ("Cubbon Park & Vidhana Soudha", 8, "Vidhana Soudha is seen from outside")],
+    tip="Kempegowda airport is about 35 km north of the city; city railway station pickup — start early to beat the office traffic", local_km=50)
+
+add("mysuru", "Mysuru (Mysore)", "मैसूर", 12.3052, 76.6552, "karnataka", "stay", "mysuru",
+    [("Mysuru Palace", 5, "Open about 10 AM to 5:30 PM; no photography inside the halls; the palace is lit up on Sunday and public-holiday evenings"),
+     ("Chamundi Hill & Chamundeshwari Temple", 26, "Hilltop Devi temple with the big Nandi on the way; it closes for a while in the afternoon"),
+     ("Srirangapatna — Ranganathaswamy Temple & Tipu Sultan's summer palace", 36, "Island town on the Kaveri, on the Bengaluru road"),
+     ("Brindavan Gardens musical fountain", 40, "About 20 km from the city; the fountain show starts around 6:30 PM"),
+     ("St Philomena's Cathedral", 6),
+     ("Mysuru Zoo (closed Tuesdays)", 6, "Open about 8:30 AM to 5:30 PM")],
+    tip="The Bandipur–Mudumalai forest road from Mysuru to Ooty is closed at night, from about 8:30 PM to 6 AM — leave Mysuru after breakfast", local_km=50)
+
+add("coorg", "Coorg (Madikeri)", "कूर्ग", 12.4244, 75.7382, "karnataka", "stay", "coorg",
+    [("Raja's Seat sunset garden", 3, "Valley-view garden in Madikeri town"),
+     ("Abbey Falls", 16, "A short walk down through coffee estates; fullest just after the monsoon"),
+     ("Namdroling Monastery Golden Temple, Bylakuppe", 70, "Large Tibetan monastery near Kushalnagar, on the Mysuru road; dress modestly"),
+     ("Dubare Elephant Camp", 60, "Short boat ride across the Kaveri; the morning visit is about 9 to 11 AM; boats stop when the river is high", [10, 11, 12, 1, 2, 3, 4, 5]),
+     ("Talakaveri & Bhagamandala", 90, "Source of the river Kaveri and the temple at the river confluence; dress modestly"),
+     ("Madikeri Fort & Omkareshwara Temple", 4)],
+    tip="Coorg has no railway station or airport — Mysuru is about 3 hours away and Bengaluru 5½ to 6 hours; June to September brings very heavy rain", local_km=50)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -448,6 +472,7 @@ CLOSED_DAYS = {
     "Mattancherry Palace & Jew Town (closed Fridays)": [5],   # ASI Mattancherry Palace museum closed Fridays (research/festivals.md, 8 Dec 2026)
     "Tata Tea Museum (closed Mondays)": [1],           # KDHP Tea Museum, Nallathanni: closed Mondays
     "Napier Museum & Art Gallery (closed Mondays)": [1],
+    "Mysuru Zoo (closed Tuesdays)": [2],               # mysuruzoo.info/visit: "Every Tuesday Holiday"
     "Padmanabhapuram Palace (closed Mondays)": [1],    # keralatourism.org / Kerala Archaeology: palace closed on Mondays  # keralatourism.org/destination/napier-museum-thiruvananthapuram/327: Monday holiday; Wed opens 1 PM
 }
 for _p in P:

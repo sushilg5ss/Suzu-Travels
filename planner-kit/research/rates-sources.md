@@ -163,3 +163,6 @@ Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's 
 | 2026-12-13 | Kodaikanal 3★+ (SlickTrip, 15–16 Jan 2027, 2 adults) | 3★ ₹5,997 / 6,089 / 8,856 / 11,439 / 11,624; 4★ ₹7,104–8,211; 5★ ₹8,580–19,189 | new class kodai 6,800 (≈ cheapest 4★; above the cheapest 3★s → higher side) |
 | 2026-12-14 | Ooty 3★+ (SlickTrip, 15–16 Jan 2027 and 14–15 May 2027, 2 adults) | Jan: 3★ ₹4,802 / 4,802 / 5,264 / 6,280 / 8,866, 4★ ₹8,497–11,914; May (peak): 3★ ₹4,618–8,035, 4★ ₹5,080–15,054 | Ooty uses class kodai 6,800 (label now 'Tamil Nadu hill resort (Kodaikanal / Ooty)'): above the cheapest 3★s room-only + MAP → higher side; peak ×1.25 in May |
 | 2026-12-14 | Coimbatore | — | class metro 3,500 (hub, usually no night) |
+| 2026-12-15 | Mysuru 3★+ (SlickTrip, 15–16 Jan 2027, 2 adults) | 3★ ₹2,027 / 3,132 / 3,132 / 4,422 / 4,883; 4★ ₹4,238–5,159 | new class mysuru 4,500 (MAP) |
+| 2026-12-15 | Coorg (Madikeri) 3★+ (SlickTrip, same dates) | 3★ ₹1,566 / 2,211 / 4,330 / 4,514 / 4,606 / 5,620 / 6,817; 4★ ₹6,633 | new class coorg 6,200 (MAP) |
+| 2026-12-15 | Bengaluru 3★+ (SlickTrip, same dates) | 3★ ₹1,935–2,211; 4★ ₹4,238; 5★ ₹11,055+ | class metro 3,500 (hub, usually no night) |
