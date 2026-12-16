@@ -1,0 +1,18 @@
+const {chromium,devices}=require('playwright');const fs=require('fs'),path=require('path');
+(async()=>{const file=process.argv[2],vp=process.argv[3];const b=await chromium.launch();
+const ctx=await b.newContext(vp==='m'?{...devices['Pixel 7'],serviceWorkers:'block'}:{viewport:{width:1440,height:900},serviceWorkers:'block'});
+const html=fs.readFileSync(file,'utf8');
+await ctx.route(u=>{const s=u.toString();return s.startsWith('https://suzutravels.com/?')},r=>r.fulfill({status:200,contentType:'text/html; charset=utf-8',body:html}));
+await ctx.route(/\/nz\/fonts\//,r=>r.fulfill({status:200,contentType:'font/woff2',body:fs.readFileSync(path.join('build/nz/fonts',new URL(r.request().url()).pathname.split('/').pop()))}));
+await ctx.route(/admin-ajax/,r=>r.fulfill({status:200,body:'{}'}));
+const p=await ctx.newPage();let tot=0,font=0,n=0;
+p.on('requestfinished',async r=>{try{const s=await r.sizes();tot+=s.responseBodySize;n++;if(r.resourceType()==='font')font+=s.responseBodySize}catch(e){}});
+const cdp=await ctx.newCDPSession(p);if(vp==='m')await cdp.send('Emulation.setCPUThrottlingRate',{rate:4});
+await p.addInitScript(()=>{navigator.sendBeacon=()=>true;window.__lt=0;window.__lcp=0;window.__cls=0;
+new PerformanceObserver(l=>l.getEntries().forEach(e=>window.__lt+=Math.max(0,e.duration-50))).observe({type:'longtask',buffered:true});
+new PerformanceObserver(l=>l.getEntries().forEach(e=>(window.__lcp=e.startTime,window.__el=(e.element?e.element.tagName+'.'+e.element.className:'')+' '+(e.url||'').slice(-40)))).observe({type:'largest-contentful-paint',buffered:true});
+new PerformanceObserver(l=>l.getEntries().forEach(e=>{if(!e.hadRecentInput)window.__cls+=e.value})).observe({type:'layout-shift',buffered:true});});
+await p.goto('https://suzutravels.com/?nc='+Date.now(),{waitUntil:'load',timeout:90000});await p.waitForTimeout(4000);
+const m=await p.evaluate(()=>({lcp:Math.round(__lcp),el:window.__el,fcp:Math.round((performance.getEntriesByName('first-contentful-paint')[0]||{}).startTime),cls:+__cls.toFixed(4),lt:Math.round(__lt)}));
+await p.mouse.move(100,100);await p.evaluate(()=>scrollBy(0,600));await p.waitForTimeout(300);
+console.log(file,vp,JSON.stringify({...m,reqs:n,KB:Math.round(tot/1024),fontKB:Math.round(font/1024)}));await b.close()})();

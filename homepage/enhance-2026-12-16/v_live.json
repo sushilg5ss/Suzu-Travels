@@ -1,0 +1,164 @@
+{
+ "desktop": {
+  "clsLoad": 0.0054,
+  "h1": 1,
+  "overflow": 0,
+  "tp": {
+   "top": 463,
+   "vis": true
+  },
+  "iconsNoInteraction": {
+   "n": 168,
+   "visible": 120,
+   "noGlyph": [],
+   "zeroWidth": [],
+   "fonts": {
+    "Phosphor": "loaded",
+    "Phosphor-Bold": "loaded",
+    "Phosphor-Fill": "loaded"
+   }
+  },
+  "iconsAfterInteraction": {
+   "n": 162,
+   "visible": 114,
+   "noGlyph": [],
+   "zeroWidth": [],
+   "fonts": {
+    "Phosphor": "loaded",
+    "Phosphor-Bold": "loaded",
+    "Phosphor-Fill": "loaded"
+   }
+  },
+  "cdnRequests": [],
+  "subsetRequests": [
+   "Phosphor-sub.36311fb5.woff2",
+   "Phosphor-Bold-sub.0ad42b20.woff2",
+   "Phosphor-Fill-sub.2a2fc1c6.woff2"
+  ],
+  "tiro": {
+   "faces": [
+    "loaded",
+    "loaded"
+   ],
+   "link": 2
+  },
+  "fontReq": [
+   "v17/xMQbuFFYT72XzQUpDg.woff2",
+   "v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2",
+   "fonts/TiroDeva-sub.ee8a128e.woff2",
+   "fonts/TiroLatin-sub.76942116.woff2",
+   "fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap",
+   "ph/Phosphor-sub.36311fb5.woff2",
+   "ph/Phosphor-Bold-sub.0ad42b20.woff2",
+   "ph/Phosphor-Fill-sub.2a2fc1c6.woff2",
+   "v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0lCS_XOKw.woff2",
+   "fonts.googleapis.com/css?family=Google+Sans+Text:400&text=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&lang=en",
+   "fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=en",
+   "v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+   "v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA.woff2"
+  ],
+  "lang": {
+   "top": 90,
+   "folds": 9,
+   "links": 94,
+   "open": []
+  },
+  "minTap": 44,
+  "overflowLang": 0,
+  "planner": "/plan-your-trip/?embed=1&from=chandigarh&date=2027-01-06&ad=2&tpl=shimla-manali",
+  "book": true,
+  "ladakh": 6,
+  "sheet": {
+   "open": true,
+   "wa": 1,
+   "hash": "#trip-glimpses-ladakh"
+  },
+  "overflow2": 0,
+  "errors": [],
+  "console": [
+   "Access to script at 'https://embed.tawk.to/6ae9c3c433799b3c3725940c/1k6gi9ebs' from origin 'https://suzutravels.com' has been blocked by COR",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "leadPosts": [
+   "------WebKitFormBoundarynWsAU70Ba4HiXcEt\r\nContent-Disposition: form-data; name=\"action\"\r\n\r\nsuzu_track_click\r\n------WebKitFormBoundarynWsAU70Ba4HiXcEt--\r\n"
+  ]
+ },
+ "mobile": {
+  "clsLoad": 0.0009,
+  "h1": 1,
+  "overflow": 0,
+  "tp": {
+   "top": 292,
+   "vis": true
+  },
+  "iconsNoInteraction": {
+   "n": 168,
+   "visible": 50,
+   "noGlyph": [],
+   "zeroWidth": [],
+   "fonts": {
+    "Phosphor": "loaded",
+    "Phosphor-Bold": "loaded",
+    "Phosphor-Fill": "loaded"
+   }
+  },
+  "iconsAfterInteraction": {
+   "n": 162,
+   "visible": 44,
+   "noGlyph": [],
+   "zeroWidth": [],
+   "fonts": {
+    "Phosphor": "loaded",
+    "Phosphor-Bold": "loaded",
+    "Phosphor-Fill": "loaded"
+   }
+  },
+  "cdnRequests": [],
+  "subsetRequests": [
+   "Phosphor-sub.36311fb5.woff2",
+   "Phosphor-Bold-sub.0ad42b20.woff2",
+   "Phosphor-Fill-sub.2a2fc1c6.woff2"
+  ],
+  "tiro": {
+   "faces": [
+    "loaded",
+    "loaded"
+   ],
+   "link": 2
+  },
+  "fontReq": [
+   "fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap",
+   "v17/xMQbuFFYT72XzQUpDqW1KX4.woff2",
+   "v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2",
+   "ph/Phosphor-sub.36311fb5.woff2",
+   "ph/Phosphor-Bold-sub.0ad42b20.woff2",
+   "ph/Phosphor-Fill-sub.2a2fc1c6.woff2",
+   "fonts/TiroDeva-sub.ee8a128e.woff2",
+   "v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0lCS_XOKyKRN2l.woff2",
+   "fonts/TiroLatin-sub.76942116.woff2",
+   "v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yygg_vbd-E.woff2"
+  ],
+  "lang": {
+   "top": 81,
+   "folds": 9,
+   "links": 94,
+   "open": []
+  },
+  "minTap": 44.1,
+  "overflowLang": 0,
+  "planner": "/plan-your-trip/?embed=1&from=chandigarh&date=2027-01-06&ad=2&tpl=shimla-manali",
+  "book": true,
+  "ladakh": 6,
+  "sheet": {
+   "open": true,
+   "wa": 1,
+   "hash": "#trip-glimpses-ladakh"
+  },
+  "overflow2": 0,
+  "errors": [],
+  "console": [],
+  "leadPosts": [
+   "------WebKitFormBoundary2rxBsmQCRgBLnhTV\r\nContent-Disposition: form-data; name=\"action\"\r\n\r\nsuzu_track_click\r\n------WebKitFormBoundary2rxBsmQCRgBLnhTV--\r\n"
+  ]
+ }
+}
