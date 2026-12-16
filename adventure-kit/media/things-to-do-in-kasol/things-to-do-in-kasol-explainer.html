@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 20%, #16324f 0%, #0b1f33 70%); }
+      .kick { position: absolute; left: 80px; top: 40px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 80px; top: 76px; color: #fff; font-weight: 800; font-size: 48px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .grid { position: absolute; left: 80px; top: 566px; width: 1440px; height: 224px; }
+      .gh { position: absolute; top: 0; height: 36px; color: #d4a24c; font-weight: 800; font-size: 22px; letter-spacing: 0.08em; white-space: nowrap; text-align: center; width: 270px; }
+      .rl { position: absolute; left: 0; width: 300px; color: #fff; font-weight: 800; font-size: 26px; white-space: nowrap; }
+      .cell { position: absolute; width: 270px; height: 34px; border-radius: 17px; background: rgba(255,255,255,0.07); color: #fff; font-weight: 800; font-size: 21px; line-height: 34px; text-align: center; white-space: nowrap; }
+      .ok { color: #8fe3a5; } .no { color: #ff9b8f; } .mid { color: #f3d48c; }
+      .badge { position: absolute; left: 80px; top: 800px; height: 52px; padding: 0 24px; border-radius: 26px; background: #d4a24c; color: #0b1f33; font-weight: 800; font-size: 25px; line-height: 52px; white-space: nowrap; }
+      .foot { position: absolute; left: 80px; top: 864px; color: rgba(255,255,255,0.75); font-weight: 500; font-size: 19px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick" id="kick">KASOL · ONE VALLEY ROAD, EIGHT OUTINGS</div>
+        <div class="ttl" id="ttl">Bhuntar → Kasol → Manikaran → Barshaini</div>
+        <svg class="map" viewBox="0 0 1600 900">
+          <defs>
+            <clipPath id="cpR"><rect id="rR" x="90" y="260" width="0" height="260" /></clipPath>
+            <clipPath id="cpK"><rect id="rK" x="1000" y="250" width="0" height="260" /></clipPath>
+          </defs>
+          <path d="M 110 480 L 340 430 L 580 380 L 800 335 L 1010 290" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="16" stroke-linecap="round" />
+          <g clip-path="url(#cpR)"><path d="M 110 480 L 340 430 L 580 380 L 800 335 L 1010 290" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" /></g>
+          <path id="w1" d="M 340 430 L 300 330 L 270 250" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" />
+          <path id="w2" d="M 580 380 L 560 300 L 590 220" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" />
+          <path id="w3" d="M 580 380 L 660 470" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" />
+          <path id="w4" d="M 1010 290 L 1040 200" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" />
+          <path id="w5" d="M 1010 290 L 1130 290" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" />
+          <g clip-path="url(#cpK)"><path d="M 1010 290 L 1060 390 L 1150 440" fill="none" stroke="#9fd3f0" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 14" /></g>
+          <g id="n0"><circle cx="110" cy="480" r="13" fill="#fff" /><text x="110" y="450" text-anchor="middle" style="font-size:24px;fill:#fff">Bhuntar</text><text x="80" y="522" text-anchor="start" style="font-size:20px;fill:#9fd3f0">Beas rafting, Kullu side</text></g>
+          <g id="n1"><circle cx="340" cy="430" r="11" fill="#fff" /><text x="350" y="468" text-anchor="start" style="font-size:22px;fill:#fff">Jari</text></g>
+          <g id="n2"><circle cx="580" cy="380" r="20" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text x="556" y="438" text-anchor="end" style="font-size:32px;fill:#d4a24c">Kasol</text><text x="556" y="466" text-anchor="end" style="font-size:20px;fill:#fff">~1,580 m</text></g>
+          <g id="n3"><circle cx="800" cy="335" r="14" fill="#fff" /><text x="806" y="376" text-anchor="start" style="font-size:24px;fill:#fff">Manikaran</text><text x="806" y="402" text-anchor="start" style="font-size:18px;fill:rgba(255,255,255,0.8)">~4 km · hot springs</text></g>
+          <g id="n4"><circle cx="1010" cy="290" r="14" fill="#fff" /><text x="990" y="262" text-anchor="end" style="font-size:24px;fill:#fff">Barshaini</text><text x="1000" y="330" text-anchor="end" style="font-size:18px;fill:rgba(255,255,255,0.8)">road ends</text></g>
+          <g id="m1"><circle cx="270" cy="250" r="15" fill="#d4a24c" stroke="#fff" stroke-width="4" /><text x="270" y="194" text-anchor="middle" style="font-size:24px;fill:#fff">Waichin ~2,700 m</text><text x="270" y="222" text-anchor="middle" style="font-size:18px;fill:rgba(255,255,255,0.8)">~4 km climb · camp night</text></g>
+          <g id="m2"><circle cx="590" cy="220" r="15" fill="#d4a24c" stroke="#fff" stroke-width="4" /><text x="616" y="212" text-anchor="start" style="font-size:24px;fill:#fff">Grahan ~2,350 m</text><text x="616" y="240" text-anchor="start" style="font-size:18px;fill:rgba(255,255,255,0.8)">~9 km · no road</text></g>
+          <g id="m3"><circle cx="660" cy="470" r="12" fill="#8fe3a5" /><text x="684" y="474" text-anchor="start" style="font-size:24px;fill:#fff">Chalal</text><text x="684" y="502" text-anchor="start" style="font-size:18px;fill:rgba(255,255,255,0.8)">easy forest walk</text></g>
+          <g id="m4"><circle cx="1040" cy="200" r="15" fill="#d4a24c" stroke="#fff" stroke-width="4" /><text x="1066" y="192" text-anchor="start" style="font-size:24px;fill:#fff">Tosh ~2,400 m</text><text x="1066" y="220" text-anchor="start" style="font-size:18px;fill:rgba(255,255,255,0.8)">snow usually from late Dec</text></g>
+          <g id="m5"><circle cx="1130" cy="290" r="12" fill="#8fe3a5" /><text x="1152" y="288" text-anchor="start" style="font-size:24px;fill:#fff">Kalga &amp; Pulga</text><text x="1152" y="316" text-anchor="start" style="font-size:18px;fill:rgba(255,255,255,0.8)">Fairy Forest walk</text></g>
+          <g id="m6"><circle cx="1150" cy="440" r="17" fill="#9fd3f0" stroke="#fff" stroke-width="4" /><text x="1178" y="434" text-anchor="start" style="font-size:26px;fill:#fff">Kheerganga</text><text x="1178" y="462" text-anchor="start" style="font-size:18px;fill:#9fd3f0">~2,960 m · 12–13 km</text></g>
+          <g id="altg">
+            <text x="1470" y="150" text-anchor="middle" style="font-size:18px;fill:#d4a24c">ALTITUDE</text>
+            <rect x="1460" y="170" width="20" height="370" rx="10" fill="rgba(255,255,255,0.12)" />
+            <rect id="altfill" x="1460" y="170" width="20" height="370" rx="10" fill="#d4a24c" />
+            <g id="a1"><line x1="1450" y1="520" x2="1490" y2="520" stroke="#fff" stroke-width="4" /><text x="1500" y="527" text-anchor="start" style="font-size:19px;fill:#fff">1,580 m</text></g>
+            <g id="a2"><line x1="1450" y1="318" x2="1490" y2="318" stroke="#fff" stroke-width="4" /><text x="1500" y="325" text-anchor="start" style="font-size:19px;fill:#fff">2,400 m</text></g>
+            <g id="a3"><line x1="1450" y1="244" x2="1490" y2="244" stroke="#fff" stroke-width="4" /><text x="1500" y="251" text-anchor="start" style="font-size:19px;fill:#fff">2,700 m</text></g>
+            <g id="a4"><line x1="1450" y1="180" x2="1490" y2="180" stroke="#fff" stroke-width="4" /><text x="1500" y="187" text-anchor="start" style="font-size:19px;fill:#fff">2,960 m</text></g>
+          </g>
+        </svg>
+        <div class="grid" id="grid">
+          <div class="gh" style="left:300px">DEC–FEB</div>
+          <div class="gh" style="left:580px">MAR–JUN</div>
+          <div class="gh" style="left:860px">JUL–MID-SEP</div>
+          <div class="gh" style="left:1140px">MID-SEP–NOV</div>
+          <div id="g1"><div class="rl" style="top:34px">Walks</div><div class="cell" style="left:300px;top:34px"><span class="ok">✓</span> lower trails</div><div class="cell" style="left:580px;top:34px"><span class="ok">✓</span></div><div class="cell" style="left:860px;top:34px"><span class="mid">~</span> Chalal only</div><div class="cell" style="left:1140px;top:34px"><span class="ok">✓</span></div></div>
+          <div id="g2"><div class="rl" style="top:72px">Snow</div><div class="cell" style="left:300px;top:72px"><span class="ok">✓</span> Tosh side</div><div class="cell" style="left:580px;top:72px">–</div><div class="cell" style="left:860px;top:72px">–</div><div class="cell" style="left:1140px;top:72px">–</div></div>
+          <div id="g3"><div class="rl" style="top:110px">Kheerganga</div><div class="cell" style="left:300px;top:110px"><span class="no">✗</span> not offered</div><div class="cell" style="left:580px;top:110px"><span class="ok">✓</span> from April</div><div class="cell" style="left:860px;top:110px"><span class="no">✗</span></div><div class="cell" style="left:1140px;top:110px"><span class="ok">✓</span> till October</div></div>
+          <div id="g4"><div class="rl" style="top:148px">Camps</div><div class="cell" style="left:300px;top:148px"><span class="ok">✓</span> insulated tents</div><div class="cell" style="left:580px;top:148px"><span class="ok">✓</span></div><div class="cell" style="left:860px;top:148px"><span class="no">✗</span> not by the river</div><div class="cell" style="left:1140px;top:148px"><span class="ok">✓</span></div></div>
+          <div id="g5"><div class="rl" style="top:186px">Rafting (Beas)</div><div class="cell" style="left:300px;top:186px"><span class="mid">~</span> fair days only</div><div class="cell" style="left:580px;top:186px"><span class="ok">✓</span></div><div class="cell" style="left:860px;top:186px"><span class="no">✗</span> 15 Jul–15 Sep</div><div class="cell" style="left:1140px;top:186px"><span class="ok">✓</span></div></div>
+        </div>
+        <div class="badge" id="badge">Kheerganga: day only · top by 10 am, leave by 2 pm</div>
+        <div class="badge" id="badge2" style="left:800px;background:#fff">Dec–Feb: keep a buffer day for snow</div>
+        <div class="foot" id="foot">Schematic, distances approximate · we check snow, the Barshaini road and rafting status for your dates</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kick", "#ttl"], { opacity: 0, y: 20, duration: 0.6, stagger: 0.15, ease: "power2.out" }, 0.1);
+      tl.to("#rR", { attr: { width: 940 }, duration: 2.8, ease: "sine.inOut" }, 0.5);
+      tl.from("#n0", { opacity: 0, duration: 0.4, ease: "power2.out" }, 0.5);
+      tl.from("#n1", { opacity: 0, y: 8, duration: 0.4 }, 1.2);
+      tl.from("#n2", { opacity: 0, scale: 0.6, svgOrigin: "580 380", duration: 0.5, ease: "back.out(2)" }, 1.7);
+      tl.from("#n3", { opacity: 0, y: 8, duration: 0.4 }, 2.3);
+      tl.from("#n4", { opacity: 0, y: 8, duration: 0.4 }, 2.9);
+      [["#w1", "#m1"], ["#w2", "#m2"], ["#w3", "#m3"], ["#w4", "#m4"], ["#w5", "#m5"]].forEach(([w, m], i) => {
+        tl.from(w, { opacity: 0, duration: 0.3 }, 3.2 + i * 0.4);
+        tl.from(m, { opacity: 0, y: 10, duration: 0.4, ease: "power2.out" }, 3.4 + i * 0.4);
+      });
+      tl.to("#rK", { attr: { width: 180 }, duration: 0.8, ease: "sine.inOut" }, 5.2);
+      tl.from("#m6", { opacity: 0, scale: 0.6, svgOrigin: "1150 440", duration: 0.5, ease: "back.out(2)" }, 5.8);
+      tl.from("#altfill", { attr: { y: 540, height: 0 }, duration: 3.2, ease: "sine.inOut" }, 2.8);
+      tl.from(["#a1", "#a2", "#a3", "#a4"], { opacity: 0, x: 12, duration: 0.35, stagger: 0.8 }, 3.0);
+      tl.from("#grid .gh", { opacity: 0, y: 10, duration: 0.35, stagger: 0.1 }, 6.2);
+      tl.from(["#g1", "#g2", "#g3", "#g4", "#g5"], { opacity: 0, x: -20, duration: 0.4, stagger: 0.35, ease: "power2.out" }, 6.5);
+      tl.from(["#badge", "#badge2"], { opacity: 0, y: 16, duration: 0.5, stagger: 0.3, ease: "power2.out" }, 8.5);
+      tl.from("#foot", { opacity: 0, duration: 0.5, ease: "power1.out" }, 9.2);
+      tl.to("#ov", { opacity: 1, duration: 0.01 }, 11.99);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
