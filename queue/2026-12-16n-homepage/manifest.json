@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-16n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "Guides in 9 languages block (94 links), +126 Explore links, Sikkim + Mount Abu cards, self-hosted Hindi font",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "99917485361f71973220130b83f3f8a262331338a3d913bab9f04caaaa79c189",
+   "base_sha256": "e60af4852a81b2053d494deabaa5a83a9f8b19420e819a01a6f165428770df77",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 792321
+  }
+ ]
+}
