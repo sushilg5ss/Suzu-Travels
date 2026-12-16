@@ -2537,3 +2537,21 @@ shimla to chandigarh one way taxi,0,,,,[]
 shimla to mohali taxi,0,,,,[]
 shimla to chandigarh innova,0,,,,[]
 shimla to chandigarh tempo traveller,0,,,,[]
+srinagar to leh taxi,210,LOW,4.976415,13.952915,"[40, 70, 110, 210, 260, 390, 390, 320, 260, 210, 170, 210]"
+srinagar to leh cab,50,LOW,,,"[10, 10, 30, 70, 90, 140, 140, 70, 70, 40, 10, 20]"
+srinagar to leh taxi fare,390,LOW,5.740495,15.046088,"[170, 210, 260, 390, 480, 880, 880, 590, 390, 260, 170, 210]"
+srinagar to leh taxi price,390,LOW,5.740495,15.046088,"[170, 210, 260, 390, 480, 880, 880, 590, 390, 260, 170, 210]"
+srinagar to leh cab fare,30,LOW,6.554626,22.755162,"[10, 10, 10, 10, 30, 110, 110, 50, 20, 10, 10, 20]"
+srinagar to leh shared taxi,30,LOW,,,"[10, 10, 20, 10, 40, 90, 70, 50, 30, 20, 10, 20]"
+srinagar to kargil taxi fare,90,LOW,6.163523,33.607777,"[40, 30, 50, 110, 140, 140, 170, 140, 140, 110, 50, 70]"
+srinagar to kargil taxi,20,MEDIUM,6.55941,40.648912,"[10, 10, 10, 10, 20, 20, 50, 20, 30, 10, 10, 10]"
+leh to srinagar taxi,110,LOW,1.738479,11.618811,"[50, 30, 10, 30, 50, 210, 260, 210, 170, 110, 70, 50]"
+leh to srinagar taxi fare,170,LOW,0.953053,13.249096,"[90, 70, 70, 70, 170, 320, 320, 260, 210, 140, 110, 40]"
+srinagar to leh by road,480,LOW,,,"[210, 260, 320, 480, 720, 880, 880, 480, 390, 260, 210, 260]"
+srinagar to leh distance,9900,LOW,0.699218,21.073264,"[3600, 4400, 4400, 6600, 9900, 18100, 22200, 12100, 9900, 8100, 5400, 5400]"
+srinagar to leh distance by road,590,LOW,,,"[140, 170, 210, 320, 480, 1000, 1300, 880, 720, 590, 480, 480]"
+srinagar to leh by car,30,LOW,2.913719,12.762586,"[10, 20, 10, 40, 40, 90, 50, 50, 20, 30, 20, 20]"
+srinagar leh highway status,320,LOW,,,"[140, 170, 260, 590, 880, 720, 260, 260, 210, 90, 110, 170]"
+srinagar to leh taxi sharing,0,,,,[]
+srinagar to ladakh taxi,0,,,,[]
+srinagar to ladakh cab,0,,,,[]

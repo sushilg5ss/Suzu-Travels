@@ -1163,5 +1163,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "srinagar-to-leh-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@3629a527bfb9970e8f439592f2b803b054a8ca91/cab-kit/media/srinagar-to-leh-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@3629a527bfb9970e8f439592f2b803b054a8ca91/cab-kit/media/srinagar-to-leh-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@3629a527bfb9970e8f439592f2b803b054a8ca91/cab-kit/media/srinagar-to-leh-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
