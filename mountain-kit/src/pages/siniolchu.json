@@ -1,0 +1,145 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/siniolchu/",
+ "peak_id": "siniolchu",
+ "title": "Siniolchu (6,888 m): Sikkim's 'Most Beautiful' Snow Peak",
+ "seo_title": "Siniolchu (6,888 m): History, Route & Green Lake Views",
+ "seo_desc": "Siniolchu, 6,888 m, is the ice pyramid of North Sikkim. Its 1936 first ascent camp by camp, later climbs, access rules and the Green Lake trek view.",
+ "focus": "siniolchu",
+ "commercial": false,
+ "label": "Siniolchu",
+ "blurb": "6,888 m · North Sikkim's famous ice pyramid, first climbed in 1936",
+ "verified": "23 Nov 2026",
+ "kicker": "North Sikkim · Zemu glacier · 6,888 m",
+ "tag": "The snow peak that mountaineers kept calling the most beautiful.",
+ "sub": "Siniolchu is a steep pyramid of snow and ice above the Zemu glacier in North Sikkim. This guide follows the 1936 German team to its first summit camp by camp, lists the few climbs since, and explains what the access rules say today and where you can see the mountain without climbing it.",
+ "chips": [
+  ["6,888 m", "22,598 ft"],
+  ["23 Sep 1936", "first ascent"],
+  ["West ridge", "first route"],
+  ["Restricted", "North Sikkim"],
+  ["Green Lake", "trek viewpoint"]
+ ],
+ "hero_alt": "High snow ridges, ice and a roped climb (generic stock footage, not Siniolchu itself) with an altitude read-out rising from Lachen at 2,750 m through the 1936 camps at 4,600 m, 5,700 m and 6,200 m to the 6,888 m summit of Siniolchu",
+ "profile_alt": "Animated altitude profile of the 1936 first-ascent route on Siniolchu: base camp 4,600 m on 19 September, camps at about 5,000 m and 5,700 m, a ridge bivouac at about 6,200 m on 22 September and the summit, 6,888 m, on 23 September 1936",
+ "q": "How high is Siniolchu, and where is it?",
+ "answer": "<b>Siniolchu</b> is 6,888 m (22,598 ft) high and stands above the Zemu glacier in North Sikkim, India, about 17 km from Kangchenjunga. Karl Wien and Adolf Göttner, from Paul Bauer's German expedition, first climbed it on 23 September 1936. It lies in a restricted area. Compare it with its neighbours on our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India's highest peaks</a>.",
+ "facts": [
+  ["Height", "6,888 m / 22,598 ft; 6,887 m and 6,891 m also appear in print"],
+  ["Location", "Above the Zemu glacier, North Sikkim, about 17 km east of Kangchenjunga"],
+  ["Range", "Kangchenjunga Himal, eastern ridge"],
+  ["Prominence", "About 1,480 m (4,856 ft)"],
+  ["First ascent", "23 September 1936: Karl Wien and Adolf Göttner, west ridge"],
+  ["Second ascent", "25 September 1937: Schmaderer, Paidar and Grob"],
+  ["Character", "Technical: steep snow and ice, knife-edge ridges"],
+  ["Status 2026", "Restricted area; not on Sikkim's open-peak list"]
+ ],
+ "intro": [
+  "<b>Status, checked November 2026: restricted, not a peak you can book.</b> Siniolchu is in North Sikkim's restricted area and is not among the few peaks the state opens to small expeditions. Suzu does not sell this climb. For snow summits you can climb with a guide, see the Himachal alternatives in the <a href=\"#difficulty\">difficulty section</a>.",
+  "<b>Why is it called the most beautiful?</b> The English explorer Douglas Freshfield travelled through this region in 1899. Kenneth Mason, and many writers after him, quote Freshfield's praise of Siniolchu as perhaps the most beautiful snow peak in the world. An older name is on record too: the botanist Joseph Hooker called the mountain 'Liklo'.",
+  "<b>A small giant among bigger ones.</b> Siniolchu is far lower than <a href=\"/mountains-of-india/kangchenjunga/\">Kangchenjunga</a> (8,586 m), its neighbour to the west. Its fame comes from its shape, not its height. Our page on the <a href=\"/mountains-of-india/sikkim/\">mountains of Sikkim</a> lists all the state's high peaks with their status, and the <a href=\"/mountains-of-india/\">Indian Himalaya guide</a> gives the wider picture."
+ ],
+ "route_h2": "The 1936 first-ascent route, camp by camp",
+ "route_text": [
+  "<b>From Lachen to the Zemu glacier.</b> Wien described Lachen, at about 2,750 m (9,022 ft), as the last village before the Zemu valley. The team set up base camp on the glacier at 4,600 m (15,092 ft), on the site used by the Kangchenjunga expeditions of 1929 and 1931.",
+  "<b>Up the west ridge.</b> From there they climbed the Siniolchu glacier to a camp below Little Siniolchu, then spent a night out on the saddle between the two peaks. Wien called the ridge above 'as sharp as a knife-edge'. This is history, not a route open for booking."
+ ],
+ "route": [
+  {"name": "Lachen", "m": 2750, "note": "Road-head today; the last village before the Zemu valley"},
+  {"name": "Base camp, Zemu glacier", "m": 4600, "note": "19 September 1936"},
+  {"name": "Siniolchu glacier camp", "m": 5000, "note": "20 September; height approximate"},
+  {"name": "Camp below Little Siniolchu", "m": 5700, "note": "21 September; height approximate"},
+  {"name": "Ridge bivouac", "m": 6200, "note": "22 September, on the saddle between Siniolchu and Little Siniolchu; height approximate"},
+  {"name": "Siniolchu summit", "m": 6888, "note": "23 September 1936, about 2 p.m."}
+ ],
+ "itinerary_h2": "How the 1936 climb unfolded",
+ "itinerary": [
+  ["19 Sep 1936", "Base camp on the Zemu", "Paul Bauer's small German party is at 4,600 m. With Wien and Göttner are Günter Hepp and the Sherpas Nima and Mingma."],
+  ["20 Sep", "Onto the Siniolchu glacier", "The first camp above base goes in at about 5,000 m."],
+  ["21 Sep", "Below Little Siniolchu", "The next camp stands at about 5,700 m."],
+  ["22 Sep", "A night on the ridge", "The climbers bivouac at about 6,200 m on the saddle."],
+  ["23 Sep", "The summit", "Wien and Göttner reach the top at about 2 p.m.: the first ascent of Siniolchu."],
+  ["Early Oct", "Simvu North", "The same expedition also climbs Simvu North, about 6,545 m (21,473 ft)."]
+ ],
+ "difficulty_h2": "How hard is Siniolchu, and what can you climb instead?",
+ "difficulty": [
+  "Siniolchu is a technical expedition peak. The ridges are narrow, the faces are steep snow and ice, and a high camp has to be placed on exposed ground. The Japanese team of 1995 fixed about 2,000 m of rope on its way up the north-west ridge.",
+  "Want a beautiful snow summit you can actually book? Look to Himachal. <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft) above Manali is a good first climb. <a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> (6,001 m / 19,688 ft) and <a href=\"/mountains-of-india/hanuman-tibba/\">Hanuman Tibba</a> are the technical next steps, with real glaciers and steep snow."
+ ],
+ "skills": [
+  ["Experience", "Earlier technical climbs above 6,000 m."],
+  ["Ridge climbing", "Secure movement on narrow, corniced snow and ice ridges."],
+  ["Rope work", "Long sections of fixed rope, belays and abseils."],
+  ["Access", "Permission for a restricted area, which is not routinely given for this peak."]
+ ],
+ "months": {"Jan": "no", "Feb": "no", "Mar": "no", "Apr": "good", "May": "good", "Jun": "no", "Jul": "no", "Aug": "no", "Sep": "maybe", "Oct": "good", "Nov": "good", "Dec": "no"},
+ "season_h2": "When has Siniolchu been climbed?",
+ "season_text": [
+  "The recorded summits fall on both sides of the monsoon. The first two ascents came in late <b>September</b> (1936 and 1937). The Indian ascents of 1979 and the Japanese ascent of 1995 were in <b>May</b>. Our dataset gives April–May and October–November as the general season for the area.",
+  "For peaks you can climb, our <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a> guide compares the seasons region by region."
+ ],
+ "permits_h2": "Can you climb Siniolchu today? Permits and access",
+ "permits": [
+  "<b>The peak.</b> Siniolchu is in a restricted area. Sikkim keeps a short list of five alpine peaks open to small expeditions, and Siniolchu is not one of them. Recent climbs on the big peaks of North Sikkim have been made by Army, institute and other government teams.",
+  "<b>Fees, if a permit were ever given.</b> The Indian Mountaineering Foundation (IMF) base fee for a foreign team of two is US$700 for peaks of 6,501–7,000 m, plus US$500 for liaison-officer equipment, and per-member charges apply (IMF, checked 1 October 2026). Sikkim has its own rules on top.",
+  "<b>Who decides?</b> In November 2025 the IMF asked to become the single authority for Sikkim expeditions, and Sikkim's tourism bodies opposed the idea in January 2026. We found no decision as of 23 November 2026. Read our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a> and <a href=\"/mountains-of-india/mountaineering-in-india/\">how to climb in India as a foreigner</a> for the national rules."
+ ],
+ "gear_h2": "What a peak like this demands",
+ "gear": [
+  "High-altitude double boots with crampons",
+  "Two technical ice axes",
+  "Helmet, harness, ascender, descender and slings",
+  "Fixed rope, snow stakes and ice screws for the team",
+  "Crevasse-rescue kit: pulleys, prusiks and locking carabiners",
+  "Light bivouac shelter for a night on the ridge",
+  "Expedition down jacket and insulated trousers",
+  "Glacier sunglasses and goggles (UV400), sunscreen and lip balm"
+ ],
+ "history_h2": "Climbing history of Siniolchu",
+ "history": [
+  "<b>1899 to 1936.</b> Freshfield explored the area in 1899. The German climbers who came to the Zemu glacier for Kangchenjunga in 1929 and 1931 camped in the same valley, and Bauer's party returned in 1936 to climb Siniolchu itself.",
+  "<b>1937, the second ascent.</b> A German–Swiss team of Schmaderer, Paidar and Grob reached the top on 25 September, almost exactly a year after the first.",
+  "<b>1979, the first Indian ascents.</b> Several Indian summit parties climbed the peak between 18 and 23 May 1979. Gurme Thinley's party was on top on 18 May and Sonam Wangyal's on 23 May.",
+  "<b>1994 and 1995.</b> A Slovene team climbed Siniolchu in 1994. On 21 May 1995 Takashi Ohta and Masayuki Chida, of a Tohoku University medical alpine club team, made what their report calls the fifth ascent. More milestones are on our <a href=\"/mountains-of-india/records/\">Indian mountaineering records</a> page."
+ ],
+ "extra_sections": [
+  {
+   "id": "green-lake",
+   "label": "See it",
+   "kicker": "The view without the climb",
+   "h2": "See Siniolchu from the Green Lake trek",
+   "html": "<p>You do not have to climb to meet this mountain. The <b>Green Lake trek</b> in North Sikkim gives views of both Siniolchu and Kangchenjunga.</p><div class=\"szm-cols\"><div><h3>Open again</h3><p>The trek reopened on 31 October 2026 after four years, and the first group finished on 8 November 2026 (Outlook Traveller, 14 November 2026).</p></div><div><h3>How high</h3><p>Green Lake is at about 5,050 m (16,568 ft), with a base at about 4,500 m (14,764 ft). That is high enough for serious <a href=\"/mountains-of-india/altitude-sickness/\">altitude sickness</a>, so plan slow days.</p></div><div><h3>Permits</h3><p>Permits go through Sikkim Tourism's Adventure Cell with a registered agency, and need Forest, Home and Army clearances. Foreign visitors also need a Protected Area Permit.</p></div></div><div class=\"szm-call\"><p><b>Good to know:</b> Suzu does not run this trek. Confirm dates, permits and conditions with Sikkim Tourism before you travel, because access in North Sikkim can change.</p></div>"
+  },
+  {
+   "id": "two-routes",
+   "label": "1936 vs 1995",
+   "kicker": "Two ridges",
+   "h2": "The west ridge of 1936 and the north-west ridge of 1995",
+   "html": "<p>The first climbers used the west ridge. According to the 1995 Japanese report, every party after 1936 chose the north-west ridge instead. The 1995 team used more camps and fixed about 2,000 m of rope.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:560px\"><thead><tr><th>Stage</th><th>1936, west ridge</th><th>1995, north-west ridge</th></tr></thead><tbody><tr><td><b>Base camp</b></td><td>4,600 m / 15,092 ft</td><td>4,570 m / 14,993 ft</td></tr><tr><td><b>Next camp</b></td><td>About 5,000 m / 16,404 ft</td><td>Advanced base 4,700 m / 15,420 ft</td></tr><tr><td><b>Middle camps</b></td><td>About 5,700 m / 18,701 ft</td><td>5,300 m / 17,388 ft and 6,000 m / 19,685 ft</td></tr><tr><td><b>Top camp</b></td><td>None</td><td>6,450 m / 21,161 ft</td></tr><tr><td><b>Bivouac</b></td><td>About 6,200 m / 20,341 ft</td><td>6,640 m / 21,785 ft</td></tr><tr><td><b>Summit</b></td><td>23 September 1936</td><td>21 May 1995</td></tr><tr><td><b>On top</b></td><td>Karl Wien, Adolf Göttner</td><td>Takashi Ohta, Masayuki Chida</td></tr></tbody></table></div><p>Siniolchu is also on our <a href=\"/mountains-of-india/6000m-peaks/\">list of India's 6,000 m peaks</a>, where you can sort it against the others by height and first ascent.</p>"
+  }
+ ],
+ "quote_h2": "Inspired by Siniolchu? Climb your first snow peak in Himachal",
+ "quote_text": "Suzu arranges climbs in Himachal only, and Siniolchu lies in a restricted area, so we do not sell it. If a Himalayan snow summit is your goal, start with Friendship Peak above Manali, then step up to Deo Tibba or Hanuman Tibba. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Siniolchu: questions people ask",
+ "faqs": [
+  ["What is the height of Siniolchu?", "6,888 m (22,598 ft). Expedition reports also print 6,887 m and 6,891 m."],
+  ["Where is Mount Siniolchu?", "In North Sikkim, India, above the Zemu glacier and about 17 km east of Kangchenjunga."],
+  ["Why is Siniolchu called the most beautiful mountain?", "The explorer Douglas Freshfield praised it as perhaps the most beautiful snow peak in the world, as quoted by Kenneth Mason and later writers."],
+  ["Who first climbed Siniolchu?", "Karl Wien and Adolf Göttner of Paul Bauer's German expedition, on 23 September 1936, by the west ridge."],
+  ["Can you climb Siniolchu today?", "It is in a restricted area and is not on Sikkim's list of peaks open to small expeditions. Recent climbs on North Sikkim's big peaks were by Army, institute and other government teams."],
+  ["Where can you see Siniolchu?", "From the Green Lake trek in North Sikkim, which reopened on 31 October 2026. You need permits through a registered agency."],
+  ["How many times has Siniolchu been climbed?", "The Japanese climb of May 1995 is described as the fifth ascent, after 1936, 1937, 1979 and 1994. We found no later ascent in our sources."],
+  ["Is Hotel Siniolchu connected with the mountain?", "Only by name. It is a hotel in Gangtok, and this page is about the peak."]
+ ],
+ "sources": [
+  ["Himalayan Journal 9 (1937) — Karl Wien, The Ascent of Siniolchu and Simvu North Peak", "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"],
+  ["Himalayan Journal 37 (1981) — Sonam Wangyal, Siniolchu", "https://www.himalayanclub.org/hj/37/13/siniolchu/"],
+  ["Himalayan Journal 53 (1997) — Sen Hiraizumi, The Ascent of Siniolchu", "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"],
+  ["Britannica — Siniolchu", "https://www.britannica.com/place/Siniolchu"],
+  ["Outlook Traveller, 14 Nov 2026 — Sikkim's Green Lake trek reopens", "https://www.outlooktraveller.com/News/sikkims-green-lake-trek-reopens-after-four-years-best-time-to-visit-permits-and-route-details"],
+  ["Sikkim Express, 11 Jan 2026 — IMF single-window proposal and Sikkim's open peaks", "https://sikkimexpress.com/news-details/sikkim-tourism-stakeholders-oppose-imf-proposal-to-be-single-window-authority-on-mountaineering-permits"],
+  ["Indian Mountaineering Foundation — Peak fees", "https://www.indmount.org/IMF/peakfee"],
+  ["Wikipedia — Siniolchu", "https://en.wikipedia.org/wiki/Siniolchu"]
+ ],
+ "sameAs": ["https://en.wikipedia.org/wiki/Siniolchu"]
+}

@@ -737,5 +737,15 @@
   "added": "2026-12-15",
   "peak_id": "kangto",
   "commercial": false
+ },
+ "siniolchu": {
+  "id": 31464,
+  "path": "/mountains-of-india/siniolchu/",
+  "kind": "peak",
+  "label": "Siniolchu",
+  "blurb": "6,888 m · North Sikkim's famous ice pyramid, first climbed in 1936",
+  "added": "2026-12-16",
+  "peak_id": "siniolchu",
+  "commercial": false
  }
 }
