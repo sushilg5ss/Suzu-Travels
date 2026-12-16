@@ -28,7 +28,7 @@
   ],
   [
    "Checked",
-   "16 Dec 2026"
+   "Oct–Dec 2026"
   ]
  ],
  "q": "Is April a good time to visit India?",
@@ -100,7 +100,7 @@
      "Read the travel advice below first"
     ]
    ],
-   "note": "Figures from the India Meteorological Department (Shimla, Mukteshwar), WMO normals (Srinagar), Incredible India (Jodhpur) and Kerala Tourism. Weather varies from year to year — confirm before travel. Checked 16 Dec 2026."
+   "note": "Figures from the India Meteorological Department (Shimla, Mukteshwar), WMO normals (Srinagar), Incredible India (Jodhpur) and Kerala Tourism. Weather varies from year to year — confirm before travel. Figures read between 18 Oct and 16 Dec 2026."
   },
   {
    "id": "heat",
@@ -436,7 +436,8 @@
    "https://indianvisaonline.gov.in/"
   ]
  ],
- "verified": "16 Dec 2026",
+ "verified": "Oct–Dec 2026",
+ "modified": "2026-12-16",
  "cta": {
   "h2": "Planning India this April?",
   "text": "Tell us your dates, how many days you have and how you feel about heat. We reply within two hours (9 am–9 pm IST) with a route and a US-dollar quote.",
