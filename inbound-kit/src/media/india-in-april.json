@@ -1,0 +1,13 @@
+{
+ "_note": "Media for /india-tours/india-in-april/ (guide). Hero only, from the licensed library in hf/photos/CREDITS.md - no new photos. Captions use each photo's allowed caption only. Poster = Shimla hills (the page's answer: go up). No Kashmir tulip scene (advisory), no route/cost video (fact pack).",
+ "hero": {
+  "kicker": "INDIA IN APRIL",
+  "scenes": [
+   {"img": "px-30550228.jpg", "kind": "land", "from": {"scale": 1.04, "x": 40, "y": 0}, "to": {"scale": 1.12, "x": -30, "y": -10}},
+   {"img": "px-28206557.jpg", "kind": "tilt", "from": {"y": 300}, "to": {"y": 900}},
+   {"img": "px-31393397.jpg", "kind": "land", "from": {"scale": 1.12, "x": -30, "y": 0}, "to": {"scale": 1.05, "x": 30, "y": 0}},
+   {"img": "px-33777272.jpg", "kind": "tilt", "from": {"y": 760}, "to": {"y": 1080}}
+  ],
+  "steps": ["SHIMLA HILLS", "KULLU VALLEY", "BENGAL TIGERS", "TAJ AT DAWN"]
+ }
+}
