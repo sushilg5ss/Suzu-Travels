@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-16-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v5.0 Madhya Pradesh: Ujjain Mahakal, Omkareshwar, Maheshwar + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "eb15637345b03745355fc952e7a17b407c5f24ad38d10b18711d0744a74659b5",
+   "base_sha256": "8c20ec310b7ae51cc19e4bc4f55172cf9c91e92c202003eec755532c01d33816",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 604407
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "0816bff1fc03b3b5dc0f42ba71949c406f148d2e3c5ffbcb28853094ba82e978",
+   "base_sha256": "db40184851a814ca6edcf6b3d83bf0813511da265ef9aa8dc36ec488ec4add5f",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 744652
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "e60af4852a81b2053d494deabaa5a83a9f8b19420e819a01a6f165428770df77",
+   "base_sha256": "a245904251121dafb566858c2a8e18da8e6cb93cc4c1d7e4320ce2b6d56f316e",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 768670
+  }
+ ]
+}
