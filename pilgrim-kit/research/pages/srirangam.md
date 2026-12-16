@@ -67,3 +67,12 @@
 5. Asianet Newsable (ANI) — Vaikunta Ekadasi festival begins at Srirangam: https://newsable.asianetnews.com/india/vaikunta-ekadasi-festival-begins-at-srirangam-with-grand-fervour-articleshow-n3c5grg (search result only)
 6. OSRM public router (road km, approximate): https://project-osrm.org/ (2026-12-07)
 7. TN HR&CE (official, not reachable from cloud 2026-12-07): https://hrce.tn.gov.in/
+
+## 7. Update 16 Dec 2026 — Vaikunta Ekadasi is now announced (Research)
+- **Paramapada Vasal opens on Sunday 20 December 2026 at 5:15 am** — HR&CE Department announcement reported by Live Chennai, 12 Dec 2026: https://www.livechennai.com/detailnews.asp?catid=30&newsid=85530&nav=n (as_of 2026-12-16). Peepals and Sanatana Journey (quoting the Tiruchirappalli district notice) also give 5:15 am.
+- Festival **9–30 December 2026**: Pagal Pathu from 10 Dec, Ra Pathu from 20 Dec, Vedupari 27 Dec, Nammazhwar Moksham 30 Dec — Tryambak Media, 23 Oct 2026, citing The Hindu: https://news.tryambakmedia.in/news/srirangam-fixes-vaikuntha-ekadasi-dates-paramapada-vasal-to-open-on-20-december (as_of 2026-12-16).
+- **1,500 free online passes** for the gate opening, chosen by computer draw (Live Chennai). Registration 15 Dec 10 am – 17 Dec 4 pm comes from one shop blog only → print no window, only "passes are issued by online draw through the temple / HR&CE site". **No ₹.**
+- Conflict: the same blog says the registration page lists 4:00 am → print "5:15 am (as announced; confirm with the temple)".
+- Yatri Nivas reported closed for renovation since 25 June 2026, no reopening date — HinduTone, 7 Dec 2026 → do not recommend it.
+- The temple's own page (srirangamranganathar.hrce.tn.gov.in) was not opened in this run.
+- Page changes: chip "~20 Dec 2026 … (expected)" → "20 Dec 2026"; dates rows and note (drop "one site says 30 Dec" and "not announced"); FAQ + LD; source. After 30 Dec → past tense.
