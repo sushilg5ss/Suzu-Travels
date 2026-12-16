@@ -1,5 +1,7 @@
 # Brief: things-to-do-in-kasauli (Research Lead, 14 Dec 2026)
 
+> **Correction, 16 Dec 2026 (Research Lead; replaces every toy-train line below):** The Tribune, 4 Dec 2026: ten Kalka–Shimla trains stay cancelled **until 20 January 2027** (Bridge No. 57, Taksal–Gumman). Of the two part-running trains, **52453 runs Dharampur → Shimla only** and **52454 runs Kalka → Dharampur only**. So do not write "one train each way Dharampur ↔ Shimla": the report names no Shimla → Dharampur train. Page wording: "Until 20 January 2027 the confirmed ride is one way, Dharampur to Shimla via Barog; check IRCTC/NTES before you travel." Package: ride up, return by cab. Keep dates out of the videos. Also: 7 cards, so the hero must say 7. Source: https://www.tribuneindia.com/news/himachal/kalka-shimla-toy-train-disruption-cancellation-of-10-trains-extended-till-january-20/
+
 **Slug:** `things-to-do-in-kasauli` → https://suzutravels.com/adventure/things-to-do-in-kasauli/ (404 on 14 Dec 2026 = free; /things-to-do-in-kasauli/ also 404)
 **Page type:** place guide / category router (easy walks · Treks & Camps · rides — Kasauli, Dharampur, Garkhal, Sanawar, Parwanoo side). Same family as /adventure/things-to-do-in-khajjiar/ and /adventure/things-to-do-in-bir-billing/. Parent `/adventure/` (11529).
 **Publish title for slug:** "Things to Do in Kasauli" → then set the final title.
@@ -7,7 +9,7 @@
 ## Why now
 - 'things to do in kasauli' **3,600/mo, Dec 5,400** (Jan 4,400, May–Jun 5,400). Keyword Planner, IN, 14 Dec 2026. December + Christmas–New Year weekends from Delhi/Chandigarh are a peak.
 - Around it: 'kasauli snowfall' 1,900 (**Jan 14,800**), 'kasauli in december' 170 (Dec 590), 'kasauli in winter' 260 (Dec 590), 'christ church kasauli' 6,600, 'sunset point kasauli' 2,400, 'timber trail kasauli/parwanoo' 6,600 each, 'kasauli camping' 320 (Dec 480).
-- **News hook no competitor has:** the Kalka–Shimla toy train does **not run from Kalka until at least 31 Dec 2026** (Bridge No. 57 repair, railway order 18 Oct 2026); one train each way still runs **Dharampur ↔ Shimla via Barog** — and Dharampur is the Kasauli turn-off (our own post /kalka-shimla-toy-train-status-kalka-section-shut-till-30-nov/, sources Tribune 1 & 19 Oct 2026). Also weekend traffic/parking chaos on the single-lane Dharampur–Kasauli road and at Garkhal (Tribune 29 Apr 2026).
+- **News hook no competitor has:** the Kalka–Shimla toy train does **not run from Kalka until 20 Jan 2027** (Bridge No. 57 repair, railway order 18 Oct 2026); one confirmed train, 52453, still runs **Dharampur → Shimla via Barog** — and Dharampur is the Kasauli turn-off (our own post /kalka-shimla-toy-train-status-kalka-section-shut-till-30-nov/, sources Tribune 1 & 19 Oct 2026). Also weekend traffic/parking chaos on the single-lane Dharampur–Kasauli road and at Garkhal (Tribune 29 Apr 2026).
 - Suzu has **4 live adventure pages** for Kasauli itself (gilbert-trail-kasauli, monkey-point-kasauli, camping-near-shimla-kasauli, karol-tibba-trek) plus Shimla-side pages one hour up the road. No page routes the "what can we do in Kasauli" search to them.
 - **Cannibalisation guard:** /kasauli-tourist-places/ (post, "Kasauli Tourist Places 2026: Top 7 Sights and Day Trips") owns 'places to visit in kasauli' 12,100 / 'kasauli tourist places' 12,100 / 'attractions in kasauli' 1,900; /kasauli-ghumne-ki-jagah/ (Hindi post, /kasauli/ redirects there) owns the Hindi intent; /kasauli-snowfall/ (post) owns 'kasauli snowfall'. Never target those; link them. This page targets only the **"things to do / activities / adventure"** intent.
 
@@ -27,11 +29,11 @@
 ## Hero
 - **Kicker:** Kasauli · Dharampur · Garkhal · Solan · Weekend adventure guide
 - **Tagline (≤12 words):** Pine trails, a hilltop temple and a toy train below
-- **Sub line:** Eight things worth doing on a Kasauli weekend, with what each needs (photo ID, an early start, a train seat) and what to skip on a crowded Saturday. We fit them into one plan with hotel and cab.
-- **Chips:** 8 activities · Kasauli ~1,900 m · ~58–60 km from Chandigarh · Monkey Point: photo ID, no phones · Toy train: board at Dharampur till 31 Dec · Price: Get Quote
+- **Sub line:** Seven things worth doing on a Kasauli weekend, with what each needs (photo ID, an early start, a train seat) and what to skip on a crowded Saturday. We fit them into one plan with hotel and cab.
+- **Chips:** 7 activities · Kasauli ~1,900 m · ~58–60 km from Chandigarh · Monkey Point: photo ID, no phones · Toy train: board at Dharampur till 20 Jan · Price: Get Quote
 
 ## Answer-first paragraph (40–70 words)
-The best things to do in Kasauli are the easy 1.5 km Gilbert Trail, the climb to Monkey Point's Hanuman temple inside the Air Force station, the Mall and Christ Church walk to Sunset Point, a night in a Dharampur forest camp and the Karol Tibba trek near Solan. Until at least 31 December 2026 the toy train runs only from Dharampur, via Barog, to Shimla.
+The best things to do in Kasauli are the easy 1.5 km Gilbert Trail, the climb to Monkey Point's Hanuman temple inside the Air Force station, the Mall and Christ Church walk to Sunset Point, a night in a Dharampur forest camp and the Karol Tibba trek near Solan. Until 20 January 2027 the toy train runs only from Dharampur, via Barog, to Shimla.
 
 (≈ 66 words)
 
@@ -40,7 +42,7 @@ The best things to do in Kasauli are the easy 1.5 km Gilbert Trail, the climb to
 2. Walks: Gilbert Trail ~1.5 km (1–3 h, easy, cliff edges); Upper and Lower Mall meet at Monkey Point; Sunset Point near the Mall.
 3. Monkey Point ~1,950 m, Kasauli's highest point, inside an Indian Air Force station: original photo ID for every adult, phones, cameras and bags left at the gate, daytime entry only.
 4. Treks & camps: Karol Tibba ~2,240 m from Chambaghat near Solan (6–7 km one way); forest camps at Dharampur below Kasauli.
-5. Toy train (Kalka–Shimla, UNESCO line): Kalka–Dharampur cancelled until at least 31 Dec 2026; one train each way Dharampur ↔ Shimla via Barog — book on IRCTC.
+5. Toy train (Kalka–Shimla, UNESCO line): Kalka–Dharampur cancelled until 20 Jan 2027; one confirmed train, Dharampur → Shimla via Barog (check IRCTC/NTES; plan the cab back).
 6. Price: Get Quote
 
 ## Spot / option cards (7 — router grid; each links to its live page)
@@ -48,7 +50,7 @@ The best things to do in Kasauli are the easy 1.5 km Gilbert Trail, the climb to
 2. **Monkey Point (Manki Point)** — short, steep climb to the Hanuman temple at ~1,950 m inside the IAF station; ID, no phones, daytime only. Badge: "Photo ID needed" → /adventure/monkey-point-kasauli/
 3. **Karol Tibba trek** — Solan's highest hill (~2,240 m) from Chambaghat: forest climb to the Pandava cave and Kali temple; carry all water. Badge: "Real trek · full day" → /adventure/karol-tibba-trek/
 4. **Camp a night at Dharampur** — Swiss/alpine tents in pine forest below Kasauli, the shortest drive from Chandigarh; bonfire where allowed. Badge: "1-night camp" → /adventure/camping-near-shimla-kasauli/
-5. **Toy train via Barog** — board at Dharampur (Kasauli turn-off) for the heritage ride through the Barog tunnel to Shimla; car carries your bags. Badge: "Dharampur till 31 Dec" → /kalka-shimla-toy-train-status-kalka-section-shut-till-30-nov/ · /barog-dagshai/
+5. **Toy train via Barog** — board at Dharampur (Kasauli turn-off) for the heritage ride through the Barog tunnel to Shimla; car carries your bags. Badge: "Dharampur till 20 Jan" → /kalka-shimla-toy-train-status-kalka-section-shut-till-30-nov/ · /barog-dagshai/
 6. **Mall, Christ Church & Sunset Point walk** — the evening loop: Christ Church (1853), the Heritage Market, Sunset Point; the Kasauli Club is members-only. Badge: "Free · evening" → /kasauli-tourist-places/
 7. **Shimla side: Shali Tibba, Junga flights, Chadwick Falls** — one hour up NH-5 for a bigger hike, tandem paragliding at Junga or a waterfall walk. Badge: "Add a day" → /adventure/treks-near-shimla/ · /adventure/paragliding-in-shimla/
 (Optional small line: "No paragliding or bungee in Kasauli itself — nearest flying at Junga (Shimla) or Bandla (Bilaspur)" → /adventure/paragliding-in-bilaspur/.)
@@ -63,7 +65,7 @@ The best things to do in Kasauli are the easy 1.5 km Gilbert Trail, the climb to
 ## Season table
 | Months | What works | Our advice |
 |---|---|---|
-| Dec–Feb | All walks, Monkey Point, Karol Tibba (frost, frozen ponds); camps for the hardy; snow in Kasauli is rare and brief; Christmas–New Year weekends crowded; toy train from Dharampur only until at least 31 Dec 2026 | Go on weekdays if you can; want sure snow → add Narkanda/Kufri; keep the road as backup for the train |
+| Dec–Feb | All walks, Monkey Point, Karol Tibba (frost, frozen ponds); camps for the hardy; snow in Kasauli is rare and brief; Christmas–New Year weekends crowded; toy train from Dharampur only until 20 Jan 2027 | Go on weekdays if you can; want sure snow → add Narkanda/Kufri; keep the road as backup for the train |
 | Mar–Jun | Best walking weather; camps busiest; May–June peak weekends | Start early; book camps and hotels ahead |
 | Jul–Sep | Fog and rain; slippery Gilbert Trail edges; landslips on hill roads | Short town walks only; no cliff-edge trails in rain |
 | Oct–Nov | Clear views, quiet trails, Khushwant Singh Literary Festival (October) | Best all-round window |
@@ -89,7 +91,7 @@ The best things to do in Kasauli are the easy 1.5 km Gilbert Trail, the climb to
 ## FAQ (verified answers, 1–3 sentences)
 1. **What are the best things to do in Kasauli?** Walk the Gilbert Trail, climb to Monkey Point's Hanuman temple, do the Mall–Christ Church–Sunset Point loop, camp a night at Dharampur and trek Karol Tibba near Solan.
 2. **Can I take my phone to Monkey Point?** No. Monkey Point is inside an Indian Air Force station: phones, cameras and bags stay at the gate, every adult needs original photo ID, and entry is in daytime only.
-3. **Is the toy train running to Kasauli?** Until at least 31 December 2026, trains between Kalka and Dharampur are cancelled for track repairs. One train each way still runs between Dharampur — the Kasauli turn-off — and Shimla via Barog.
+3. **Is the toy train running to Kasauli?** Until 20 January 2027, trains between Kalka and Dharampur are cancelled for track repairs. One confirmed train still runs from Dharampur, the Kasauli turn-off, up to Shimla via Barog; plan to return by cab.
 4. **Does it snow in Kasauli?** Rarely, and it seldom lasts. For surer snow, add Narkanda or Kufri above Shimla to your trip.
 5. **Is there paragliding in Kasauli?** No. The nearest tandem flights are at Junga near Shimla and Bandla in Bilaspur.
 6. **How far is Kasauli from Chandigarh?** About 58–60 km, roughly two hours by road via Dharampur or Parwanoo; allow longer on weekends because of the single-lane last stretch.
@@ -104,7 +106,7 @@ The best things to do in Kasauli are the easy 1.5 km Gilbert Trail, the climb to
 
 ## Visual brief (Visual Studio)
 - **Hero loop (10–12 s):** pine ridge at dawn with mist → walker on a forest path → small hilltop temple silhouette (no IAF installations, no faces) → toy train crossing an arched bridge/tunnel mouth. Moves: mist drift, slow push-in, train glide, warm sunset grade at the end. Photo subjects: (1) Kasauli pine ridge (reuse Gilbert media), (2) forest trail (reuse), (3) Hanuman temple hilltop (reuse Monkey Point poster — never photos taken inside the IAF area), (4) Kalka–Shimla toy train (Commons, CC, labelled honestly).
-- **Explainer motion graphic (12–15 s):** map Chandigarh → Parwanoo / Dharampur → Garkhal → Kasauli (~1,900 m) → Monkey Point (~1,950 m); side pins Chambaghat → Karol Tibba (~2,240 m), Barog tunnel on the toy-train line, Shimla (one train each way from Dharampur). Red badge "Kalka–Dharampur trains cancelled till 31 Dec 2026"; a gate icon strip for Monkey Point: ID ✓ · phone ✗ · camera ✗ · after afternoon ✗.
+- **Explainer motion graphic (12–15 s):** map Chandigarh → Parwanoo / Dharampur → Garkhal → Kasauli (~1,900 m) → Monkey Point (~1,950 m); side pins Chambaghat → Karol Tibba (~2,240 m), Barog tunnel on the toy-train line, Shimla (one train up from Dharampur). Red badge "Kalka–Dharampur trains cancelled till 20 Jan 2027"; a gate icon strip for Monkey Point: ID ✓ · phone ✗ · camera ✗ · after afternoon ✗.
 - **Reel (15 s, 9:16):** "Kasauli weekend: 4 things to do" → Gilbert at dawn → Monkey Point (rules card) → camp bonfire → toy train from Dharampur → CTA WhatsApp.
 - **Photos (each must show):** reuse media from gilbert-trail-kasauli, monkey-point-kasauli, karol-tibba-trek, camping-near-shimla-kasauli (keep labels). New: (a) Christ Church Kasauli (REAL Commons photo, labelled), (b) Kalka–Shimla toy train near Barog (REAL Commons, labelled; generic hill train = neutral alt). Never label a Shimla photo as Kasauli; nothing shot inside the Air Force station; no close-up faces of children.
 
@@ -122,7 +124,7 @@ The best things to do in Kasauli are the easy 1.5 km Gilbert Trail, the climb to
 **Competitor gap:** ranking pages are 2021–2025 lists, sightseeing-first (shops, bars, brewery), contradict themselves on season (TravelTriangle calls monsoon "best" and then says Apr–Jun/Sep–Nov), still sell the toy train "from Kalka/Kasauli" with no word on the 2026 cancellation, and none gives Monkey Point's ID/no-phone rules, the Karol Tibba trek or camp options. Suzu wins with an activity-first grid linking 4 live Kasauli pages + Shimla add-ons, the Dharampur toy-train workaround, the gate rules up front and an honest "no paragliding / rare snow" answer.
 
 ## Unverified (keep hedged)
-- **Toy train after 31 Dec 2026:** no restart date announced → "until at least 31 December 2026; we check the day before". QA/Sunday audit must update the card when the order changes.
+- **Toy train after 20 Jan 2027:** no restart date announced → "until 20 January 2027; we check the day before". QA/Sunday audit must update the card when the order changes.
 - **Timber Trail cable car (Parwanoo):** last official news = reopened Oct 2022 after the June 2022 incident; current running status not confirmed; private resort with hotel intent → left OFF the page until a current source confirms it runs (catalogue item timber-trail-parwanoo stays open).
 - **Snow in Kasauli:** no 2026-27 report; 'kasauli snowfall' spiked Jan 2026 (14,800) but no news source opened → "rare and brief" only.
 - **Kasauli–Chandigarh distance:** our pages say 58 km and ~60 km → "about 58–60 km".
