@@ -16,8 +16,7 @@
    "url": "https://suzutravels.com/nz/fonts/TiroLatin-sub.76942116.woff2"
   }
  ],
- "attempts": 1,
- "finished_at": "2026-12-16T18:00:22Z",
- "status": "waiting",
- "last_error": "could not fetch live https://suzutravels.com/nz/fonts/TiroDeva-sub.ee8a128e.woff2 (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+ "attempts": 2,
+ "finished_at": "2026-12-16T18:09:24Z",
+ "status": "deployed"
 }
