@@ -180,6 +180,9 @@ PLACES = {
     "Khardung La": (34.28, 77.60), "Nubra": (34.55, 77.55), "Hunder": (34.58, 77.48), "Turtuk": (34.85, 76.83),
     "Chang La": (34.05, 77.93), "Pangong": (33.93, 78.45), "Tso Moriri": (32.97, 78.26), "Lamayuru": (34.28, 76.77),
     "Alchi": (34.22, 77.18), "Hemis": (33.91, 77.70), "Thiksey": (34.06, 77.67),
+    # 16 Dec 2026 · Srinagar–Leh highway (NH1) waypoints, approx. village / pass centres
+    "Ganderbal": (34.23, 74.78), "Kangan": (34.26, 74.90), "Zojila": (34.28, 75.47), "Drass": (34.43, 75.76),
+    "Mulbekh": (34.38, 76.37), "Fotu La": (34.29, 76.69), "Khaltse": (34.32, 76.88), "Nimmu": (34.19, 77.33),
 }
 
 # Pickup-point presets for the hub planner (ENHANCEMENTS #6, 27 Oct 2026). Name = "<ROUTES city>, <point>" so the planner's
@@ -251,6 +254,7 @@ ROUTES = [
     dict(slug="rishikesh-to-delhi-taxi", a="Rishikesh", b="Delhi", km=240, t="5–6 hrs", f=0.85),   # 13 Dec 2026: page live; reverse of delhi-to-rishikesh (same km/f so fares agree); Haridwar bypass–Bahadarabad–Roorkee–Narsan–Muzaffarnagar–Khatauli–Meerut on NH-334, then Delhi–Meerut Expressway (Triveni upd. 26 Nov 2026 250 km 5–6 h, MMT 243 km, oneway.cab ~244 km 4 h 39 m)
     dict(slug="jammu-to-delhi-taxi", a="Jammu", b="Delhi", km=590, t="10–11 hrs", f=0.85),   # 14 Dec 2026: page live; reverse of delhi-to-jammu (same km/f so fares agree); NH44 via Samba–Kathua–Lakhanpur–Pathankot–Mukerian–Dasuya–Jalandhar–Ludhiana–Ambala–Karnal–Panipat (CabBazar 590 km 10.5 h, oneway.cab ~598 km 10 h 46 m, EMT 614 km)
     dict(slug="shimla-to-chandigarh-taxi", a="Shimla", b="Chandigarh", km=115, t="3–3.5 hrs", f=1.1),   # 15 Dec 2026: page live; reverse of chandigarh-to-shimla (same km/f so fares agree); NH5 via Shoghi–Kandaghat–Solan–Dharampur–Parwanoo–Kalka–Pinjore–Panchkula (Triveni upd. 26 Nov 2026 115 km 3–4 h, Sardar 108–112 km ~3 h, Ceera 113–116 km 3.5–4 h, Mahajan 110–120 km)
+    dict(slug="srinagar-to-leh-taxi", a="Srinagar", b="Leh", km=420, t="2 days (Apr–Nov)", f=1.7),   # 16 Dec 2026: page live; NH1 via Ganderbal–Sonamarg–Zojila–Drass–Kargil–Mulbekh–Lamayuru–Khaltse (Triveni upd. 26 Nov 2026 420 km 2 days, CabBazar 418, EMT 416–419, Goibibo 420, others 434); same km/f as the leh-taxi-service Srinagar row
 ]
 ROUTE_BY_SLUG = {r["slug"]: r for r in ROUTES if r["slug"]}
 
