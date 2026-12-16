@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar)
 """
 
 P = []
@@ -457,6 +457,36 @@ add("coorg", "Coorg (Madikeri)", "कूर्ग", 12.4244, 75.7382, "karnataka
      ("Talakaveri & Bhagamandala", 90, "Source of the river Kaveri and the temple at the river confluence; dress modestly"),
      ("Madikeri Fort & Omkareshwara Temple", 4)],
     tip="Coorg has no railway station or airport — Mysuru is about 3 hours away and Bengaluru 5½ to 6 hours; June to September brings very heavy rain", local_km=50)
+
+# v5.0 (16 Dec 2026): Madhya Pradesh — Indore hub, Ujjain Mahakal, Omkareshwar, Maheshwar. Sources research/festivals.md + rates-sources.md
+add("indore", "Indore", "इंदौर", 22.7196, 75.8577, "mp", "hub", "metro",
+    [("Rajwada Palace & Sarafa food street", 6, "Holkar palace in the old city; the Sarafa food stalls open late in the evening — we confirm the palace timings with you"),
+     ("Khajrana Ganesh Temple", 12)],
+    tip="Indore airport is about 10 km from the city; Indore Junction railway station pickup", local_km=40)
+
+add("ujjain", "Ujjain (Mahakal)", "उज्जैन", 23.1828, 75.7682, "mp", "stay", "pilgrim_city",
+    [("Mahakaleshwar Jyotirlinga darshan", 3, "One of the 12 Jyotirlingas; the early-morning Bhasma Aarti needs a pass booked in advance on the temple website with photo ID, and phones are not allowed inside the temple"),
+     ("Mahakal Lok corridor", 2, "Sculpture corridor beside the temple; most beautiful when lit up in the evening"),
+     ("Harsiddhi Mata Shakti Peeth", 2, "Devi temple close to Mahakal, known for its two tall lamp towers"),
+     ("Ram Ghat Shipra evening aarti", 4, "Riverside aarti around sunset"),
+     ("Kal Bhairav Temple", 12),
+     ("Mangalnath Temple", 12, "Known for Mangal dosh puja; the puja is arranged at the temple"),
+     ("Sandipani Ashram", 10, "Where Lord Krishna is believed to have studied")],
+    tip="Mahakal is very crowded in Shravan, on Mondays and on Maha Shivratri — keep two nights if you want the Bhasma Aarti", local_km=25)
+
+add("omkareshwar", "Omkareshwar", "ओंकारेश्वर", 22.2456, 76.1510, "mp", "stay", "pilgrim_city",
+    [("Omkareshwar Jyotirlinga darshan", 3, "One of the 12 Jyotirlingas, on an island in the Narmada reached by footbridge or boat; the temple closes for short breaks in the day"),
+     ("Mamleshwar Temple", 2, "On the south bank; pilgrims visit it together with Omkareshwar"),
+     ("Omkar Parvat parikrama", 0, "About 7 km on foot around the island; start early in the morning"),
+     ("Narmada ghats & boat ride", 2, "Boats are arranged locally; price on request")],
+    tip="Cars stop before the bridge; the last part to the temple is on foot — tell us if elders need help", local_km=15)
+
+add("maheshwar", "Maheshwar", "महेश्वर", 22.1760, 75.5870, "mp", "stay", "mp_heritage",
+    [("Ahilya Fort & Rajwada", 2, "Fort and palace of Devi Ahilyabai Holkar; open about 9 AM to 6 PM"),
+     ("Mandu — Jahaz Mahal & Roopmati Pavilion", 95, "Hilltop fort town about 1 to 1½ hours away; half a day"),
+     ("Narmada ghats at sunset", 2, "Stone ghats below the fort; boat rides are arranged locally, price on request"),
+     ("Maheshwari saree weavers", 3, "Handloom centres near the fort")],
+    tip="Maheshwar is small and walkable; stay near the fort for the evening on the ghats", local_km=15)
 
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.

@@ -370,6 +370,24 @@ const { chromium, devices } = require('playwright');
       r.karnataka.ok = r.karnataka.ok && r.karnataka.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v5.0: Madhya Pradesh — Ujjain 2N → Omkareshwar 1N (4D) + with Maheshwar 2N & Mandu (6D), dropdown group, HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 800)));
+      await p3.evaluate(() => SuzuTripPlanner.load('mp-mahakal')); await p3.waitForTimeout(1200);
+      const short = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.evaluate(() => SuzuTripPlanner.load('mp-mahakal-maheshwar')); await p3.waitForTimeout(1200);
+      const days = await grab(), groups = await p3.$$eval('#h-place optgroup', x => x.map(g => g.label));
+      r.mp = { short, days, price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.mp.ok = short.days.length === 4 && /Mahakaleshwar Jyotirlinga/.test(short.days.slice(0, 2).join(' ')) && /Omkareshwar Jyotirlinga/.test(short.days.slice(2).join(' ')) && days.length === 6 && /Mandu/.test(days[4].split('Also possible')[0]) && /Indore/.test(days[5]) && groups.includes('Madhya Pradesh') && !r.mp.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4v-mp.png`, fullPage: true });
+      const st = { v: 1, s: 'indore', e: 'indore', d: '2027-01-19', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['ujjain', 2], ['omkareshwar', 1], ['maheshwar', 2]], x: [], tp: 'mp-mahakal-maheshwar', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await grab();
+      r.mp.hi = { days: hd, price: await p3.textContent('#price .big'), englishLeft: hd.join(' ').match(/[A-Za-z]{4,}/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.mp.hi.ok = hd.length === 6 && !r.mp.hi.englishLeft.length && !r.mp.hi.overflow;
+      r.mp.ok = r.mp.ok && r.mp.hi.ok;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v4.3: Goa (North Goa 3N → South Goa 2N → North Goa), EN + HI; Dudhsagar only Oct–May, union/tourist-taxi note
       await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
       await p3.evaluate(() => SuzuTripPlanner.load('goa-beaches')); await p3.waitForTimeout(1200);

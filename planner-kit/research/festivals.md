@@ -105,3 +105,10 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Bandipur night ban, 8:30 PM–6 AM on the Gundlupet–Ooty road, in force Jan 2026 — https://www.onmanorama.com/news/kerala/2026/01/30/wayanad-bandipur-mega-tunnel-road.amp.html (Wikipedia says 9 PM; earlier time shown).
 - Coorg: best Oct–Mar; Dubare 9–11 AM & 4:30–5:30 PM, best Oct–May — https://karnatakatourism.org/en/destinations/coorg/ ; boats suspended in heavy rain (28 May 2025) — https://starofmysore.com/tourists-banned-at-dubare-elephant-camp/ → sight months Oct–May. 2026 re-opening rules page could not be opened → elephant bathing is not promised.
 - Drive times: OSRM Bengaluru–Mysuru 141 km/117 min, Mysuru–Coorg 119/90, Bengaluru–Coorg 254/202, Mysuru–Ooty 157/129 → ROUGH mysuru 1.5, coorg 1.8 (our estimate, not benchmarked against a live map).
+
+## Madhya Pradesh — Ujjain, Omkareshwar, Maheshwar (16 Dec 2026, v5.0)
+- Mahakal Bhasma Aarti: before dawn (4–6 AM), advance online pass + photo ID, dress code; phones not allowed in the inner temple — https://www.ujjaindarshan.com/bhasma-aarti-online-booking.html , https://www.ujjaindarshan.com/?p=2072 (third-party guides; the temple's own site was not opened → we show no hours, fee or booking window). Sanctum entry rule unknown → not mentioned.
+- Omkareshwar: parikrama ~7 km — https://shriomkareshwar.org/Parikrama.aspx (official). Daily hours 5 AM–3:50 PM & 4:15–9:30 PM — https://blog.yatradham.org/omkareshwar-temple-timings/ (third-party, 2025) → we only say "short breaks". Statue of Oneness opening status unconfirmed → not listed as a sight.
+- Maheshwar: sights https://www.mptourism.com/destination-maheshwar.php ; fort 9 AM–6 PM — https://india-guide.in/destinations/maheshwar/timings (single third-party source).
+- Drive times: MP Tourism PDF (Indore Ujjain Omkareshwar Maheshwar Mandu, 5 nights): Indore–Ujjain 1.5 h, Ujjain–Omkareshwar 4 h, Omkareshwar–Maheshwar 1.5 h, Maheshwar–Mandu 1 h. OSRM 57/135/66/82 km → ROUGH 1.5–1.6.
+- Not source-checked this run (general knowledge): Kal Bhairav, Mangalnath, Sandipani, Harsiddhi, Ram Ghat aarti, Khajrana, Rajwada/Sarafa notes; Rajwada closed day unknown → note says we confirm timings.

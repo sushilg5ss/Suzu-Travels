@@ -166,3 +166,6 @@ Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's 
 | 2026-12-15 | Mysuru 3★+ (SlickTrip, 15–16 Jan 2027, 2 adults) | 3★ ₹2,027 / 3,132 / 3,132 / 4,422 / 4,883; 4★ ₹4,238–5,159 | new class mysuru 4,500 (MAP) |
 | 2026-12-15 | Coorg (Madikeri) 3★+ (SlickTrip, same dates) | 3★ ₹1,566 / 2,211 / 4,330 / 4,514 / 4,606 / 5,620 / 6,817; 4★ ₹6,633 | new class coorg 6,200 (MAP) |
 | 2026-12-15 | Bengaluru 3★+ (SlickTrip, same dates) | 3★ ₹1,935–2,211; 4★ ₹4,238; 5★ ₹11,055+ | class metro 3,500 (hub, usually no night) |
+| 2026-12-16 | Ujjain 3★+ (SlickTrip, 19–20 Jan 2027, 2 adults; 15 Jan = no priced hotels) | 3★ ₹1,656 / 1,932 / 2,484 / 2,484 / 2,668 / 3,128 / 3,588 / 3,680 / 4,232 / 4,232 / 8,187; 4★ ₹8,739 | class pilgrim_city 4,000 (MAP) |
+| 2026-12-16 | Omkareshwar (SlickTrip, 15–16 Jan 2027) | 3★ ₹2,116 / 6,807; unrated ₹2,392–5,244 | class pilgrim_city 4,000 (MAP) |
+| 2026-12-16 | Maheshwar (SlickTrip, 19–20 Jan 2027, cheapest 6 of 12 only) | unrated ₹552–1,564; 3★ ₹1,748; fort heritage 4★ ₹47,652 | new class mp_heritage 4,000 (MAP) |

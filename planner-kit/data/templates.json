@@ -1451,5 +1451,53 @@
    "honeymoon",
    "family"
   ]
+ },
+ {
+  "id": "mp-mahakal",
+  "cat": "pilgrim",
+  "name": "Ujjain Mahakal & Omkareshwar — two Jyotirlingas, Indore round trip",
+  "hi": "उज्जैन महाकाल और ओंकारेश्वर — दो ज्योतिर्लिंग, इंदौर राउंड ट्रिप",
+  "start": "indore",
+  "end": "indore",
+  "stops": [
+   [
+    "ujjain",
+    2
+   ],
+   [
+    "omkareshwar",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
+  "id": "mp-mahakal-maheshwar",
+  "cat": "pilgrim",
+  "name": "Ujjain – Omkareshwar – Maheshwar & Mandu, Indore round trip",
+  "hi": "उज्जैन – ओंकारेश्वर – महेश्वर और मांडू, इंदौर राउंड ट्रिप",
+  "start": "indore",
+  "end": "indore",
+  "stops": [
+   [
+    "ujjain",
+    2
+   ],
+   [
+    "omkareshwar",
+    1
+   ],
+   [
+    "maheshwar",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
  }
 ]
