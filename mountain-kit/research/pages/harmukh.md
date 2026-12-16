@@ -125,7 +125,7 @@ Day numbers are indicative only, taken from the 2023/2025 news reports. Don't pr
 13. Rising Kashmir, "Army's team of 15 mountaineers scale Mount Harmukh at 16,870 feet", 3 Oct 2023 — https://risingkashmir.com/armys-team-of-15-mountaineers-scale-mount-harmukh-at-16870-feet
 14. H. Steyskal, "Trekking in Kashmir", Himalayan Journal 29 (1969) — https://himalayanclub.org/hj/29/16/trekking-in-kashmir/
 15. India Blooms, 13th annual Harmukh-Gangabal Yatra (Sep 2021; HGGT + APMCC organisers) — https://www.indiablooms.com/news/kashmir-annual-harmukh-gangabal-yatra-commences/details
-16. Ministry of Tourism, Rajya Sabha USQ 2386 (16 Mar 2021), annexure of peaks opened to foreigners — https://tourism.gov.in/sites/default/files/2021-03/usq%202386%20for%2016032021.pdf
+16. Ministry of Tourism, Rajya Sabha USQ 2386 (16 Mar 2021), annexure of peaks opened to foreigners — https://sansad.in/getFile/annex/253/AU2386.pdf?source=pqars
 17. Kashmir Life, "'Reopen Great Lakes Routes': Trekking Community Raises Livelihood Concerns", 4 Jun 2026 — https://kashmirlife.net/reopen-great-lakes-routes-trekking-community-raises-livelihood-concerns-438790/
 18. The Himalayan Post, "Great Lakes Trek Closure Threatens Livelihoods", 4 Jun 2026 — https://thehimalayanpost.in/Great-Lakes-Trek-Closure-Threatens-Livelihoods,-Operators-Seek-Immediate-Reopening-102873
 19. The Wire, "After Pahalgam, Kashmir's adventure tourism workers wait for the trails to reopen", 28 Sep 2026 (metadata only) — https://thewire.in/travel/after-pahalgam-kashmirs-adventure-tourism-workers-wait-for-the-trails-to-reopen

@@ -25,7 +25,7 @@ researched: 2026-10-05 · status: researched
 | What "trekking peak" means | A "commonly misunderstood colloquial term" that covers peaks of very different difficulty; usually peaks needing limited technical skill but still crampons, ice axe and rope work | https://en.wikipedia.org/wiki/Trekking_peak | 2026-10-05 |
 | Nepal's version | Nepal's NMA designates about 30 "NMA peaks", all under 7,000 m — this is where the term comes from; Nepal's list does not apply in India | https://en.wikipedia.org/wiki/Trekking_peak | 2026-10-05 |
 | IMF trekking-peak fee band | IMF base fee for IMF-listed trekking peaks: US$200 for a foreign team of two (vs US$500 for other peaks up to 6,500 m), plus per-member charges and US$500 LO equipment hire | https://www.indmount.org/IMF/peakfee (checked 1 Oct 2026; see imf-permit-fees.md) | 2026-10-01 |
-| Which peaks are IMF trekking peaks | **Not confirmed from an IMF page.** Wikipedia says the IMF lists Friendship Peak, Ladakhi and Stok Kangri; a 2021 Rajya Sabha answer (Ministry of Tourism) lists peaks open to foreigners with a "Purpose" column, and its row reads "57 Shitidhar 5294 Trekking". Reading of other rows was not reliable. → page says "the label is used loosely; ask for the peak's IMF category when you apply" | https://en.wikipedia.org/wiki/Trekking_peak ; https://tourism.gov.in/sites/default/files/2021-03/usq%202386%20for%2016032021.pdf | 2026-10-05 |
+| Which peaks are IMF trekking peaks | **Not confirmed from an IMF page.** Wikipedia says the IMF lists Friendship Peak, Ladakhi and Stok Kangri; a 2021 Rajya Sabha answer (Ministry of Tourism) lists peaks open to foreigners with a "Purpose" column, and its row reads "57 Shitidhar 5294 Trekking". Reading of other rows was not reliable. → page says "the label is used loosely; ask for the peak's IMF category when you apply" | https://en.wikipedia.org/wiki/Trekking_peak ; https://sansad.in/getFile/annex/253/AU2386.pdf?source=pqars | 2026-10-05 |
 | Peaks opened to foreigners | 2021 Rajya Sabha answer: the Centre "has opened 340 Mountain Peaks" for foreign expeditions — Uttarakhand 106, Sikkim 10, J&K (incl. Ladakh) 133, Himachal Pradesh 91 | tourism.gov.in PDF above | 2026-10-05 |
 | Friendship Peak | 5,289 m · Kullu, Pir Panjal · base Manali → Solang (Dhundi / Bakarthach) · May–Jun & Sep–Oct · steep final snow slope · live page | data/peaks.json ; research/pages/friendship-peak.md | 2026-10-05 |
 | Shitidhar | 5,294 m (alt 5,250; Wikipedia list 5,290) · Kullu · Manali → Solang · May–Jun & Sep–Oct · beginner snow peak near Beas Kund | data/peaks.json ; https://en.wikipedia.org/wiki/List_of_mountain_peaks_of_Himachal_Pradesh | 2026-10-05 |
@@ -98,7 +98,7 @@ researched: 2026-10-05 · status: researched
 ## Sources
 1. https://en.wikipedia.org/wiki/Trekking_peak
 2. https://www.indmount.org/IMF/peakfee (checked 1 Oct 2026)
-3. https://tourism.gov.in/sites/default/files/2021-03/usq%202386%20for%2016032021.pdf (Rajya Sabha unstarred Q 2386, 16 Mar 2021)
+3. https://sansad.in/getFile/annex/253/AU2386.pdf?source=pqars (Rajya Sabha unstarred Q 2386, 16 Mar 2021)
 4. https://en.wikipedia.org/wiki/List_of_mountain_peaks_of_Himachal_Pradesh
 5. https://www.outlooktraveller.com/experiences/adventure/a-hard-climb-up-to-ladakhi
 6. https://en.wikipedia.org/wiki/Tso_Moriri

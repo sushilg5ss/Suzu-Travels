@@ -121,7 +121,7 @@ The source does not number the days, so "typical day" comes from the 1973 dated 
 5. Himalayan Journal 33, "Expeditions and Notes": https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/
 6. PeakVisor, Jorkanden (database, secondary): https://peakvisor.com/peak/jorkanden.html
 7. Harish Kapadia, "Camp in Kinnaur" (author's site, mirrors the HJ note): https://www.harishkapadia.com/?p=7850
-8. Ministry of Tourism, Rajya Sabha USQ 2386 (16 Mar 2021), annexure of open peaks: https://tourism.gov.in/sites/default/files/2021-03/usq%202386%20for%2016032021.pdf
+8. Ministry of Tourism, Rajya Sabha USQ 2386 (16 Mar 2021), annexure of open peaks: https://sansad.in/getFile/annex/253/AU2386.pdf?source=pqars
 9. Himalayan Journal 51, "The Language of the Mountains": https://himalayanclub.org/hj/51/10/the-language-of-the-mountains/
 10. The Tribune, "Kinner Kailash: gateway to liberation": https://www.tribuneindia.com/news/archive/himachal-tribune/kinner-kailash-gateway-to-liberation-594925
 11. District Kinnaur (HP govt), Tourism guide / Tourist guidelines: https://hpkinnaur.nic.in/tourism-guide/ · https://hpkinnaur.nic.in/?p=25980 · also Tribune 2002 (Jorkanden seen from Kalpa): https://www.tribuneindia.com/2002/20020928/windows/advent.htm
@@ -130,3 +130,6 @@ The source does not number the days, so "typical day" comes from the 1973 dated 
 14. IMF, Peak fee: https://www.indmount.org/IMF/peakfee (not fetched this run — re-verify)
 15. Alpine Journal 1975, Mehta, "India" ("Jorkanden (6473 m)… 4 kilometres S of the real Kinnaur Kailas"): https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ 1975 239-243 Mehta India.pdf
 - Operator/UGC, background only, not a page source: tripoto.com Jorkanden article.
+
+## Keyword add-on (16 Dec 2026)
+- 'kinnaur kailash height' 1,600 ww / 1,600 IN / 10 intl (Jun–Aug 2026 2,900): answer it in one FAQ/H2 line (Kinnaur Kailash 6,050 m vs Jorkanden 6,473 m, as in the facts above). No yatra content: that is the Pilgrim/Adventure lane.

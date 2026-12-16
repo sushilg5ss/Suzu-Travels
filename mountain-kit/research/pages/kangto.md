@@ -18,7 +18,7 @@ Sell? **no** (Arunachal border area, foreigners restricted) — CTA: "Want a big
 |---|---|---|---|
 | Height (dataset) | **7,090 m / 23,261 ft** (page value) | data/peaks.json; https://en.wikipedia.org/wiki/Kangto | 2026-11-23 |
 | Other published heights | 7,042 m (Survey of India; Indian news 2025 + HJ 67) · 7,055 m (Doshisha Univ. 1988) · 7,060 m (Chinese maps; HJ 71; mountain-forecast) | [2] [3] [4] [6] | 2026-11-23 |
-| Location | Highest point of Arunachal Pradesh, on the India–Tibet border (McMahon Line runs along the crest); East Kameng district (Lada circle), Eastern Himalaya; c. 27°52′N 92°32′E | [4] [5] [6] | 2026-11-23 |
+| Location | Highest point of Arunachal Pradesh, on the India–Tibet border (McMahon Line runs along the crest); **Lada circle, Bichom district** (Lada was in East Kameng until Bichom was carved out in 2024, so many sources still say East Kameng), Eastern Himalaya; c. 27°52′N 92°32′E | [4] [5] [6] [12] [13] | 2026-12-16 (district); rest 2026-11-23 |
 | Rank | "the only 7000 m plus peak east of Bhutan" (Kapadia) | [4] | 2026-11-23 |
 | Neighbours | Gorichen 6,488 m (~11 km), Nyegyi Kansang ~7,000 m (~15 km; 6,983 m SoI / 7,047 m) | [4] [6] | 2026-11-23 |
 | Other names | Kanggardo Rize / Kanggardo (Tibetan/Chinese maps); locally "Sonvu and Gyanvu" (Kapadia) | [3] [4] | 2026-11-23 |
@@ -53,10 +53,10 @@ Indian side (2025, no camp heights published): Seppa → Lada (~1,700 m) → Bis
 
 ## Questions people ask
 1. **What is the height of Kangto?** 7,090 m in our dataset; surveys give 7,042–7,060 m (Survey of India 7,042 m; Chinese maps 7,060 m).
-2. **Which is the highest peak of Arunachal Pradesh?** Kangto, on the India–Tibet border in East Kameng.
+2. **Which is the highest peak of Arunachal Pradesh?** Kangto, on the India–Tibet border in Bichom district (formerly East Kameng).
 3. **Who first climbed Kangto?** A Japanese Doshisha University team (Miyazaki and Takano) on 24 Mar 1988, from the Tibet side by the NW ridge.
 4. **Did the Indian Army make the first ascent in 2025?** It made the first recorded ascent from the Indian side, by the southern route, on 26 Nov 2025; the Army called it the first recorded successful ascent.
-5. **Where is Kangto?** East Kameng district, Arunachal Pradesh, on the McMahon Line, near Gorichen and Nyegyi Kansang.
+5. **Where is Kangto?** Lada circle of Bichom district (part of East Kameng until 2024), Arunachal Pradesh, on the McMahon Line, near Gorichen and Nyegyi Kansang.
 6. **Why is Kangto so hard to reach from India?** Thick jungle valleys, a river crossing on the Pachuk and almost no trails; teams in 1994 and 2010 never reached its base.
 7. **Can foreigners climb Kangto?** It is a restricted border area; foreigners need a PAP and IMF permission, and no civilian permit is on record.
 8. **Can I see Kangto as a tourist?** Not confirmed from a road viewpoint in our sources — do not claim a viewpoint.
@@ -87,3 +87,5 @@ Indian side (2025, no camp heights published): Seppa → Lada (~1,700 m) → Bis
 9. The Pioneer, 6 Dec 2025 — https://www.dailypioneer.com/2025/india/army-s-first-ever-successful-ascent-of-mount-kangto.html
 10. Mountain-Forecast, Kangto (neighbours, 7,060 m) — https://mountain-forecast.com/peaks/Kangto
 11. IMF peak fees — https://www.indmount.org/IMF/peakfee
+12. Arunachal Pradesh (Re-Organisation of Districts) (Amendment) Bill, 2024 (Bill 3 of 2024, Gazette 8 Feb 2024; via PRS) — Bichom takes 28 East Kameng villages, 17 of them in Lada circle; HQ Napangphung. The bill does not name Kangto: the district follows from the peak being in Lada circle — https://prsindia.org/files/bills_acts/bills_states/arunachal-pradesh/2024/Bill3of2024AR.pdf
+13. ThePrint (PTI), 8 Mar 2024, Bichom inaugurated as the 27th district — https://theprint.in/india/bichom-becomes-27th-district-of-arunachal-pradesh/1992948

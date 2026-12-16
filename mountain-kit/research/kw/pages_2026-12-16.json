@@ -1,0 +1,340 @@
+{
+ "pulled": "2026-12-16",
+ "customer": "1172710099",
+ "lang": "en",
+ "note": "kw = exact historical metrics, Dec 2025–Nov 2026, banded; intl = US+GB+AU+IL+DE+FR; no data: trans himalaya, mountain rescue india. ideas_ww = Keyword Planner ideas, all locations (14 seeds)",
+ "kw": {
+  "mountain passes in india": {
+   "ww": 8100,
+   "IN": 8100,
+   "intl_US_GB_AU_IL_DE_FR": 110
+  },
+  "important passes in india": {
+   "ww": 1600,
+   "IN": 1600,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "highest mountain pass in india": {
+   "ww": 320,
+   "IN": 320,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "passes in himachal pradesh": {
+   "ww": 1000,
+   "IN": 1000,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "glaciers in india": {
+   "ww": 2900,
+   "IN": 2900,
+   "intl_US_GB_AU_IL_DE_FR": 260
+  },
+  "longest glacier in india": {
+   "ww": 2400,
+   "IN": 2400,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "himalayan glaciers": {
+   "ww": 5400,
+   "IN": 1900,
+   "intl_US_GB_AU_IL_DE_FR": 1600
+  },
+  "glaciers in himachal pradesh": {
+   "ww": 170,
+   "IN": 170,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "bara shigri glacier": {
+   "ww": 880,
+   "IN": 720,
+   "intl_US_GB_AU_IL_DE_FR": 30
+  },
+  "zemu glacier": {
+   "ww": 1600,
+   "IN": 1600,
+   "intl_US_GB_AU_IL_DE_FR": 50
+  },
+  "milam glacier": {
+   "ww": 3600,
+   "IN": 3600,
+   "intl_US_GB_AU_IL_DE_FR": 40
+  },
+  "pindari glacier": {
+   "ww": 5400,
+   "IN": 5400,
+   "intl_US_GB_AU_IL_DE_FR": 110
+  },
+  "great himalayas": {
+   "ww": 2900,
+   "IN": 2400,
+   "intl_US_GB_AU_IL_DE_FR": 390
+  },
+  "himadri range": {
+   "ww": 1600,
+   "IN": 1600,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "ladakh range": {
+   "ww": 1300,
+   "IN": 1000,
+   "intl_US_GB_AU_IL_DE_FR": 50
+  },
+  "purvanchal range": {
+   "ww": 1600,
+   "IN": 1600,
+   "intl_US_GB_AU_IL_DE_FR": 30
+  },
+  "mount everest from india": {
+   "ww": 1900,
+   "IN": 1000,
+   "intl_US_GB_AU_IL_DE_FR": 320
+  },
+  "can you see mount everest from india": {
+   "ww": 320,
+   "IN": 70,
+   "intl_US_GB_AU_IL_DE_FR": 170
+  },
+  "volcano in india": {
+   "ww": 9900,
+   "IN": 9900,
+   "intl_US_GB_AU_IL_DE_FR": 390
+  },
+  "barren island volcano": {
+   "ww": 27100,
+   "IN": 27100,
+   "intl_US_GB_AU_IL_DE_FR": 1900
+  },
+  "indian himalayan region": {
+   "ww": 8100,
+   "IN": 3600,
+   "intl_US_GB_AU_IL_DE_FR": 1600
+  },
+  "famous mountains in india": {
+   "ww": 1300,
+   "IN": 880,
+   "intl_US_GB_AU_IL_DE_FR": 170
+  },
+  "aravalli range highest peak": {
+   "ww": 590,
+   "IN": 590,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "guru shikhar": {
+   "ww": 60500,
+   "IN": 60500,
+   "intl_US_GB_AU_IL_DE_FR": 140
+  },
+  "anamudi": {
+   "ww": 33100,
+   "IN": 27100,
+   "intl_US_GB_AU_IL_DE_FR": 880
+  },
+  "doddabetta": {
+   "ww": 201000,
+   "IN": 201000,
+   "intl_US_GB_AU_IL_DE_FR": 880
+  },
+  "mullayanagiri": {
+   "ww": 74000,
+   "IN": 60500,
+   "intl_US_GB_AU_IL_DE_FR": 260
+  },
+  "kalsubai": {
+   "ww": 60500,
+   "IN": 60500,
+   "intl_US_GB_AU_IL_DE_FR": 480
+  },
+  "western ghats highest peak": {
+   "ww": 6600,
+   "IN": 6600,
+   "intl_US_GB_AU_IL_DE_FR": 50
+  },
+  "lesser himalaya": {
+   "ww": 2900,
+   "IN": 2900,
+   "intl_US_GB_AU_IL_DE_FR": 110
+  },
+  "women mountaineers of india": {
+   "ww": 10,
+   "IN": 10,
+   "intl_US_GB_AU_IL_DE_FR": 0
+  },
+  "first indian to climb mount everest": {
+   "ww": 3600,
+   "IN": 3600,
+   "intl_US_GB_AU_IL_DE_FR": 90
+  },
+  "himalayan avalanche": {
+   "ww": 720,
+   "IN": 110,
+   "intl_US_GB_AU_IL_DE_FR": 320
+  },
+  "pandim": {
+   "ww": 1300,
+   "IN": 880,
+   "intl_US_GB_AU_IL_DE_FR": 140
+  },
+  "rimo glacier": {
+   "ww": 590,
+   "IN": 480,
+   "intl_US_GB_AU_IL_DE_FR": 40
+  },
+  "kinnaur kailash height": {
+   "ww": 1600,
+   "IN": 1600,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  }
+ },
+ "ideas_ww": {
+  "glaciers in india": 2900,
+  "himalayan glaciers": 5400,
+  "passes in himachal pradesh": 1000,
+  "mountain passes in india": 8100,
+  "himalaya mountain range": 8100,
+  "great himalayas": 2900,
+  "ladakh range": 1300,
+  "longest glacier in india": 2400,
+  "mountaineering equipment rental": 110,
+  "mount everest from india": 1900,
+  "volcano in india": 9900,
+  "indian himalayan region": 8100,
+  "famous mountains in india": 1300,
+  "himalaya mountain": 90500,
+  "himalaya holidays": 880,
+  "himalayas": 1000000,
+  "great himalayan trail": 40500,
+  "visiting the himalayas": 50,
+  "mountaineering boots rental": 140,
+  "about himalaya mountain": 1600,
+  "alps himalayas": 210,
+  "best himalayan trek": 210,
+  "best himalayan trek in march": 20,
+  "biggest himalaya": 10,
+  "buran ghati himachal pradesh": 170,
+  "chanshal valley rohru": 90,
+  "climate change himalaya": 210,
+  "climate change himalayan glaciers": 20,
+  "climate change in himalayas pdf": 10,
+  "climbing equipment hire": 20,
+  "climbing equipment rental": 390,
+  "climbing gear hire": 20,
+  "climbing gear rental": 390,
+  "climbing gear rental near me": 90,
+  "climbing helmet rental": 30,
+  "climbing helmet rental near me": 10,
+  "effects of melting himalayan glaciers": 10,
+  "famous passes in india": 110,
+  "glacier in himalayas": 1300,
+  "glacier melting himalayas": 20,
+  "glacier melting in himalayas": 30,
+  "great himalayan adventure": 50,
+  "great himalayan trek": 1900,
+  "great himalayas upsc": 70,
+  "greater himalayas upsc": 50,
+  "hampta pass himachal pradesh": 74000,
+  "hampta pass manali": 590,
+  "hampta pass to manali": 590,
+  "hamta himachal pradesh": 90,
+  "himachal passes": 1000,
+  "himachal pradesh passes": 480,
+  "himachal pradesh rohtang pass": 201000,
+  "himalaya for upsc": 30,
+  "himalaya highest peak": 5400,
+  "himalaya hindu kush karakoram": 20,
+  "himalaya ice melt": 70,
+  "himalaya karakoram": 480,
+  "himalaya melting": 140,
+  "himalaya mountain peak": 170,
+  "himalaya peak": 3600,
+  "himalaya range": 14800,
+  "himalaya snow mountain": 70,
+  "himalaya travel world": 50,
+  "himalaya upsc": 480,
+  "himalaya's": 4400,
+  "himalayan glacier melting 2021": 10,
+  "himalayan glacier retreat": 50,
+  "himalayan glaciers and climate change": 20,
+  "himalayan glaciers melting 2022": 10,
+  "himalayan glaciers melting at exceptional rate": 10,
+  "himalayan ice caps melting": 10,
+  "himalayan mountains upsc": 50,
+  "himalayan range upsc": 90,
+  "himalayas ice": 30,
+  "hindu kush karakoram himalaya": 70,
+  "hotel rohtang manalsu manali": 260,
+  "hptdc hotel kunzum manali himachal pradesh": 0,
+  "hptdc kunzum hotel manali": 10,
+  "hptdc rohtang manalsu manali": 10,
+  "imp passes of india": 590,
+  "impact of climate change on himalayan glaciers": 10,
+  "impact of melting of himalayan glaciers": 10,
+  "important mountain passes in india": 260,
+  "important mountain passes in india upsc": 30,
+  "important passes in india": 1600,
+  "important passes in india upsc": 210,
+  "jalori pass": 33100,
+  "jibhi jalori pass": 390,
+  "karakoram and himalayas": 480,
+  "karakoram himalaya and hindukush": 10,
+  "karakoram hindukush and himalayas": 50,
+  "kullu to rohtang pass": 30,
+  "ladakh passes upsc": 10,
+  "major passes in india": 1600,
+  "major passes in india upsc": 50,
+  "major passes of india": 320,
+  "manali hampta pass": 590,
+  "manali to hampta pass by bike": 10,
+  "manali to rohtang pass to spiti valley": 10,
+  "mountain equipment boots": 30,
+  "mountain equipment coop rentals": 260,
+  "mountain equipment deals": 10,
+  "mountain passes in india pdf": 30,
+  "mountain passes in india state wise": 40,
+  "mountain passes in india upsc": 140,
+  "mountain passes in india upsc pdf": 10,
+  "mountaineering boot hire": 10,
+  "mountaineering equipment hire": 10,
+  "mountaineering gear rental": 210,
+  "mountaineering in himalayas": 90500,
+  "mt everest india": 1000,
+  "nagaru himachal": 10,
+  "nagaru himachal pradesh": 10,
+  "pass near manali": 320,
+  "passes in himalayas upsc": 70,
+  "passes in india map upsc": 260,
+  "rei rent mountain bike": 10,
+  "rent climbing gear near me": 90,
+  "rent mountaineering equipment": 20,
+  "robin boustead": 30,
+  "rock climbing equipment rental": 390,
+  "rock climbing gear rental": 390,
+  "rock climbing gear rental near me": 10,
+  "rohtang himachal": 201000,
+  "rohtang himachal pradesh": 201000,
+  "rohtang in manali": 201000,
+  "rohtang manalsu manali": 260,
+  "rohtang pass himachal": 201000,
+  "rohtang pass near manali": 70,
+  "rohtang pass to spiti valley": 20,
+  "rohtang valley manali": 201000,
+  "shivalik range himalayas": 880,
+  "shrinking himalayan glaciers and climate change": 10,
+  "spiti valley pass": 30,
+  "spiti valley to rohtang pass": 40,
+  "the great himalayan": 880,
+  "the great himalayan national park trek": 10,
+  "the great himalayan trail": 480,
+  "the great himalayan trek": 50,
+  "the himalayan mountains upsc": 10,
+  "the himalayan trail": 390,
+  "the himalayas mountain travel": 30,
+  "the himalayas upsc": 30,
+  "the mountain himalaya": 10,
+  "the range of himalayas": 20,
+  "tibetan himalayas": 390,
+  "trek in great himalayan national park": 10,
+  "various passes in india upsc": 10,
+  "yhai jalori pass cycling": 10,
+  "high altitude trekking peaks": null
+ }
+}
