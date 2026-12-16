@@ -63,3 +63,9 @@
 4. Garhwal Post (24 Oct 2025) — Portals of Yamunotri Dham close for winters — https://garhwalpost.in/portals-of-yamunotri-dham-close-for-winters-on-bhai-dooj/
 5. data/yatras.json (2026 opening/closing, sources inside: liveskgnews, Times Now Hindi, Subkuz, ETV Bharat)
 6. Yatradham blog — Yamunotri temple timings (Apr 2026; secondary, unofficial) — https://blog.yatradham.org/yamunotri-temple-timings/
+
+## 7. Update 16 Dec 2026 (Page Builder)
+- Closed 11 Nov 2026 (Bhai Dooj), palanquin to Kharsali; season total 884,742 pilgrims — Garhwal Post (IANS) https://garhwalpost.in/shri-yamunotri-dham-portals-close-for-winter-over-8-84-lakh-pilgrims-visited-this-year/ (as_of 2026-12-16). No closing time given.
+- 2027 opening: search returned 2026 dates only → not announced.
+- Kharsali–Yamunotri ropeway is listed as a project on India Investment Grid (search result, page not opened) https://indiainvestmentgrid.gov.in/opportunities/project/606023
+- Official portal Yamunotri page could not be opened tonight; its facts stay as read on 11 Nov 2026.

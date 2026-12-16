@@ -64,5 +64,6 @@
  "hemkund-sahib": {"id": 30232, "path": "/pilgrimage-tours/hemkund-sahib/", "kind": "yatra", "label": "Hemkund Sahib", "blurb": "The Himalayan gurdwara by a glacial lake, ringed by seven peaks", "added": "2026-12-12"},
  "shrikhand-mahadev-yatra": {"id": 30453, "path": "/pilgrimage-tours/shrikhand-mahadev-yatra/", "kind": "yatra", "label": "Shrikhand Mahadev Yatra", "blurb": "The 72 ft rock lingam of Shrikhand Kailash, above Nirmand in Kullu", "added": "2026-12-13"},
  "gangotri": {"id": 30705, "path": "/pilgrimage-tours/gangotri/", "kind": "temple", "label": "Gangotri Dham", "blurb": "Where the Ganga is worshipped, on the Bhagirathi", "added": "2026-12-14"},
- "chidambaram": {"id": 31125, "path": "/pilgrimage-tours/chidambaram/", "kind": "temple", "label": "Chidambaram Natarajar", "blurb": "Shiva's cosmic dance, in the temple of space", "added": "2026-12-15"}
+ "chidambaram": {"id": 31125, "path": "/pilgrimage-tours/chidambaram/", "kind": "temple", "label": "Chidambaram Natarajar", "blurb": "Shiva's cosmic dance, in the temple of space", "added": "2026-12-15"},
+ "yamunotri": {"id": 31513, "path": "/pilgrimage-tours/yamunotri/", "kind": "temple", "label": "Yamunotri Dham", "blurb": "Where the Yamuna is worshipped, beside a hot spring", "added": "2026-12-16"}
 }
