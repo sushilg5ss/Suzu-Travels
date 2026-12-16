@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-16n-homepage-fonts",
+ "agent": "Homepage Enhancement",
+ "summary": "Self-hosted Tiro Devanagari subset fonts (2 new files)",
+ "files": [
+  {
+   "target": "nz/fonts/TiroDeva-sub.ee8a128e.woff2",
+   "sha256": "ee8a128e1e1173fefbd39ea281520afa1927d1cc26edae7eeeec3854fce33aca",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/fonts/TiroDeva-sub.ee8a128e.woff2"
+  },
+  {
+   "target": "nz/fonts/TiroLatin-sub.76942116.woff2",
+   "sha256": "769421160a6a9d3f95a8ea3366d879af4a6bfd4bc90f0dff923ffdcf99f488f2",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/fonts/TiroLatin-sub.76942116.woff2"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-16T18:00:22Z",
+ "status": "waiting",
+ "last_error": "could not fetch live https://suzutravels.com/nz/fonts/TiroDeva-sub.ee8a128e.woff2 (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+}
