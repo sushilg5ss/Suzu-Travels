@@ -655,5 +655,14 @@
   "blurb": "Hills in spring, hot plains, tiger season and the April 2027 festival dates",
   "added": "2026-12-16",
   "focus": "india in april"
+ },
+ "nainital": {
+  "id": 31760,
+  "path": "/india-tours/nainital/",
+  "kind": "guide",
+  "label": "Nainital",
+  "blurb": "The lake town, quieter Kumaon hills and a Corbett safari in 5–6 days",
+  "added": "2026-12-17",
+  "focus": "nainital"
  }
 }
