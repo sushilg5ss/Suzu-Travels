@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 20%, #16324f 0%, #0b1f33 70%); }
+      .kick { position: absolute; left: 80px; top: 40px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 80px; top: 76px; color: #fff; font-weight: 800; font-size: 48px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .pn { position: absolute; left: 80px; top: 706px; width: 1440px; height: 70px; }
+      #p2 { top: 786px; }
+      .pt { position: absolute; left: 0; top: 0; width: 280px; height: 64px; border-radius: 14px; font-weight: 800; font-size: 26px; line-height: 64px; text-align: center; white-space: nowrap; }
+      .pc { position: absolute; top: 0; width: 276px; height: 64px; border-radius: 32px; background: rgba(255,255,255,0.1); color: #fff; font-weight: 800; font-size: 24px; line-height: 64px; text-align: center; white-space: nowrap; }
+      .foot { position: absolute; left: 80px; top: 862px; color: rgba(255,255,255,0.8); font-weight: 500; font-size: 19px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick" id="kick">JIBHI · ONE ROAD, TWO PLANS</div>
+        <div class="ttl" id="ttl">What if Jalori Pass is shut?</div>
+        <svg class="map" viewBox="0 0 1600 900"><defs><clipPath id="cpR"><rect id="rR" x="90" y="180" width="0" height="460"/></clipPath></defs>
+<path d="M 120 600 L 350 560 L 590 490 L 800 420 L 1010 320 L 1210 220" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="roadLow" clip-path="url(#cpR)"><path d="M 120 600 L 350 560 L 590 490 L 800 420 L 1010 320 L 1210 220" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path id="shutRoad" d="M 800 420 L 1010 320 L 1210 220" fill="none" stroke="#7d8b98" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+<path id="w1" d="M 120 600 L 170 470 L 190 380" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/><path id="w2" d="M 470 525 L 420 430 L 440 350" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/><path id="w3" d="M 590 490 L 610 400" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/><path id="w4" d="M 350 560 L 520 610 L 660 620" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/><path id="w5" d="M 1210 220 L 1330 190" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/><path id="w6" d="M 1210 220 L 1300 330" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+<g id="n0"><circle cx="120" cy="600" r="14" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="120" y="640" text-anchor="middle" style="font-size:24px;fill:#fff">Aut</text><text x="120" y="667" text-anchor="middle" style="font-size:19px;fill:rgba(255,255,255,0.85)">highway turn-off</text></g>
+<g id="n1"><circle cx="350" cy="560" r="14" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="350" y="602" text-anchor="middle" style="font-size:24px;fill:#fff">Banjar</text><text x="350" y="629" text-anchor="middle" style="font-size:19px;fill:rgba(255,255,255,0.85)"></text></g>
+<g id="n2"><circle cx="590" cy="490" r="20" fill="#d4a24c" stroke="#0b1f33" stroke-width="4"/><text x="612" y="526" text-anchor="start" style="font-size:34px;fill:#d4a24c">Jibhi</text><text x="612" y="553" text-anchor="start" style="font-size:19px;fill:rgba(255,255,255,0.85)">~1,600 m · ~30 km from Aut</text></g>
+<g id="n3"><circle cx="800" cy="420" r="14" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="822" y="452" text-anchor="start" style="font-size:24px;fill:#fff">Ghiyagi</text><text x="822" y="479" text-anchor="start" style="font-size:19px;fill:rgba(255,255,255,0.85)"></text></g>
+<g id="n4"><circle cx="1010" cy="320" r="14" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="1034" y="352" text-anchor="start" style="font-size:24px;fill:#fff">Shoja</text><text x="1034" y="379" text-anchor="start" style="font-size:19px;fill:rgba(255,255,255,0.85)">~2,700 m</text></g>
+<g id="n5"><circle cx="1210" cy="220" r="20" fill="#d4a24c" stroke="#0b1f33" stroke-width="4"/><text x="1190" y="166" text-anchor="end" style="font-size:32px;fill:#d4a24c">Jalori Pass</text><text x="1190" y="193" text-anchor="end" style="font-size:19px;fill:rgba(255,255,255,0.85)">~3,120 m</text></g>
+<g id="m1"><circle cx="190" cy="380" r="14" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="90" y="324" text-anchor="start" style="font-size:24px;fill:#fff">Shangarh meadow</text><text x="90" y="351" text-anchor="start" style="font-size:19px;fill:rgba(255,255,255,0.85)">~2,080 m · Sainj side</text></g>
+<g id="m2"><circle cx="440" cy="350" r="14" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="440" y="290" text-anchor="middle" style="font-size:24px;fill:#fff">Chehni Kothi</text><text x="440" y="317" text-anchor="middle" style="font-size:19px;fill:rgba(255,255,255,0.85)">45–60 min climb</text></g>
+<g id="m3"><circle cx="610" cy="400" r="14" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="610" y="336" text-anchor="middle" style="font-size:24px;fill:#fff">Jibhi waterfall</text><text x="610" y="363" text-anchor="middle" style="font-size:19px;fill:rgba(255,255,255,0.85)">10–15 min walk</text></g>
+<g id="m4"><circle cx="660" cy="620" r="14" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="684" y="618" text-anchor="start" style="font-size:24px;fill:#fff">Tirthan villages</text><text x="684" y="645" text-anchor="start" style="font-size:19px;fill:rgba(255,255,255,0.85)">river, no pass needed</text></g>
+<g id="m5"><circle cx="1330" cy="190" r="14" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="1352" y="186" text-anchor="start" style="font-size:24px;fill:#fff">Serolsar Lake</text><text x="1352" y="213" text-anchor="start" style="font-size:19px;fill:rgba(255,255,255,0.85)">~5 km one way</text></g>
+<g id="m6"><circle cx="1300" cy="330" r="14" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="1322" y="336" text-anchor="start" style="font-size:24px;fill:#fff">Raghupur Fort</text><text x="1322" y="363" text-anchor="start" style="font-size:19px;fill:rgba(255,255,255,0.85)">~3 km one way</text></g>
+<g id="bar"><rect x="792" y="330" width="16" height="110" rx="6" fill="#fff"/><g id="arm"><rect x="800" y="334" width="150" height="20" rx="8" fill="#e05a47"/><rect x="835" y="334" width="26" height="20" fill="#fff"/><rect x="890" y="334" width="26" height="20" fill="#fff"/></g></g></svg>
+        <div class="pn" id="p1"><div class="pt" style="background:#8fe3a5;color:#0b1f33">Pass open</div><div class="pc" style="left:300px">Serolsar Lake</div><div class="pc" style="left:590px">Raghupur Fort</div><div class="pc" style="left:880px">Shoja</div><div class="pc" style="left:1170px">Jibhi waterfall</div></div>
+        <div class="pn" id="p2"><div class="pt" style="background:#d4a24c;color:#0b1f33">Pass shut</div><div class="pc" style="left:300px">Jibhi waterfall</div><div class="pc" style="left:590px">Chehni Kothi</div><div class="pc" style="left:880px">Tirthan villages</div><div class="pc" style="left:1170px">Shoja, if allowed</div></div>
+        <div class="foot" id="foot">Schematic, distances approximate · after snow, traffic may be stopped at Ghiyagi · we check the road the evening before</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from(["#kick", "#ttl"], { opacity: 0, y: 20, duration: 0.6, stagger: 0.15, ease: "power2.out" }, 0.1);
+      tl.to("#rR", { attr: { width: 1150 }, duration: 3.0, ease: "sine.inOut" }, 0.5);
+      [["#n0", 0.5], ["#n1", 1.2], ["#n2", 1.7], ["#n3", 2.1], ["#n4", 2.6], ["#n5", 3.2]].forEach(([n, t]) => tl.from(n, { opacity: 0, y: 8, duration: 0.4, ease: "power2.out" }, t));
+      [["#w1", "#m1"], ["#w2", "#m2"], ["#w3", "#m3"], ["#w4", "#m4"], ["#w5", "#m5"], ["#w6", "#m6"]].forEach(([w, m], i) => {
+        tl.from(w, { opacity: 0, duration: 0.3 }, 3.3 + i * 0.3);
+        tl.from(m, { opacity: 0, y: 10, duration: 0.4, ease: "power2.out" }, 3.45 + i * 0.3);
+      });
+      tl.from("#p1", { opacity: 0, x: -20, duration: 0.5, ease: "power2.out" }, 5.5);
+      tl.from("#bar", { opacity: 0, duration: 0.3 }, 6.7);
+      tl.from("#arm", { rotation: -80, svgOrigin: "800 344", duration: 0.7, ease: "bounce.out" }, 6.9);
+      tl.to("#shutRoad", { opacity: 1, duration: 0.5 }, 7.4);
+      tl.to(["#w5", "#w6", "#m5", "#m6", "#n5"], { opacity: 0.38, duration: 0.5 }, 7.4);
+      tl.to("#p1", { opacity: 0.55, duration: 0.5 }, 7.6);
+      tl.from("#p2", { opacity: 0, x: -20, duration: 0.5, ease: "power2.out" }, 7.9);
+      ["#m3", "#m2", "#m4"].forEach((m, i) => tl.to(m + " circle", { attr: { r: 21 }, fill: "#8fe3a5", duration: 0.4, ease: "back.out(2)" }, 8.3 + i * 0.3));
+      tl.from("#foot", { opacity: 0, duration: 0.5 }, 9.3);
+      tl.to("#ov", { opacity: 1, duration: 0.01 }, 11.99);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

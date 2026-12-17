@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,51,0) 0%, rgba(11,31,51,0.15) 38%, rgba(11,31,51,0.82) 54%, rgba(11,31,51,0.95) 100%); }
+      .panel { position: absolute; left: 1020px; top: 0; width: 860px; height: 1080px; }
+      .kicker { position: absolute; left: 0; top: 96px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; white-space: nowrap; }
+      .t1 { position: absolute; left: 0; top: 146px; color: #fff; font-weight: 800; font-size: 112px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t2 { position: absolute; left: 0; top: 278px; color: #d4a24c; font-weight: 800; font-size: 54px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.route { position: absolute; left: 0; top: 392px; width: 840px; height: 480px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; font-size: 28px; }
+      .bar { position: absolute; left: 0; top: 900px; width: 120px; height: 8px; background: #d4a24c; border-radius: 4px; }
+      .facts { position: absolute; left: 0; top: 926px; width: 860px; height: 80px; }
+      .fact { position: absolute; left: 0; top: 0; width: 860px; color: #fff; font-weight: 800; font-size: 44px; white-space: nowrap; }
+      #snow { position: absolute; inset: 0; pointer-events: none; }
+      .fl { position: absolute; left: 0; top: 0; border-radius: 50%; background: rgba(255,255,255,0.85); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.2" data-track-index="0"><img id="im1" src="assets/gate.jpg" alt="" style="object-position:50% 60%" /></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="2.6" data-duration="3.2" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" src="assets/snow.jpg" alt="" style="object-position:0% 50%" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="5.2" data-duration="3.2" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/lake.jpg" alt="" style="object-position:30% 55%" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="7.8" data-duration="3.2" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" src="assets/peaks.jpg" alt="" style="object-position:40% 50%" /></div></div>
+      <div id="sc5" class="scene clip" data-layout-allow-overflow data-start="10.6" data-duration="1.4" data-track-index="4"><div id="fd5" style="position:absolute;inset:0"><img id="im5" src="assets/gate.jpg" alt="" style="object-position:50% 60%" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="5" style="position:absolute;inset:0">
+        <div class="shade"></div>
+        <div id="snow"></div>
+        <div class="panel">
+          <div class="kicker">WALKS · TOWER VILLAGE · SNOW</div>
+          <div class="t1">Jibhi</div>
+          <div class="t2">Jibhi → Shoja → Jalori Pass</div>
+          <svg class="route" viewBox="0 0 840 480">
+            <path d="M 60 170 C 200 170 250 110 400 110 S 640 40 760 60" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="10" stroke-linecap="round" />
+            <path id="gold" d="M 60 170 C 200 170 250 110 400 110 S 640 40 760 60" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+            <circle cx="60" cy="170" r="14" fill="#fff" />
+            <circle cx="400" cy="110" r="14" fill="#fff" />
+            <circle cx="760" cy="60" r="14" fill="#fff" />
+            <circle id="dot" cx="60" cy="170" r="22" fill="#d4a24c" stroke="#0b1f33" stroke-width="5" />
+            <text x="60" y="238" text-anchor="middle" style="font-size:26px">Jibhi</text>
+            <text x="400" y="178" text-anchor="middle" style="font-size:26px">Shoja</text>
+            <text x="760" y="22" text-anchor="middle" style="font-size:26px">Jalori Pass</text>
+            <text x="40" y="292" style="font-size:24px;fill:#d4a24c;letter-spacing:3px">ROAD CLIMBS TO ABOUT</text>
+            <text id="alt" x="40" y="400" style="font-size:96px">1,600 m</text>
+            <text x="40" y="452" style="font-size:28px;fill:rgba(255,255,255,0.85)">Shoja ~2,700 m · Jalori ~3,120 m</text>
+          </svg>
+          <div style="position:absolute;left:0;top:1024px;color:rgba(255,255,255,0.75);font-weight:500;font-size:21px;white-space:nowrap">Photos: Rohan Pinto, Phototraveller1 (CC BY-SA) · S. Subramanian (CC BY)</div>
+          <div class="bar"></div>
+          <div class="facts">
+            <div class="fact" id="f1">8 things to do, one plan</div>
+            <div class="fact" id="f2">Winter snow near Jalori Pass</div>
+            <div class="fact" id="f3">Serolsar Lake: ~5 km walk</div>
+            <div class="fact" id="f4">Himalaya views above Shoja</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#im1", { scale: 1, x: 0 }, { scale: 1.07, x: -30, duration: 3.2, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.06, y: 0 }, { scale: 1, y: -24, duration: 3.2, ease: "none" }, 2.6);
+      tl.fromTo("#im3", { scale: 1, x: 0 }, { scale: 1.07, x: 30, duration: 3.2, ease: "none" }, 5.2);
+      tl.fromTo("#im4", { scale: 1.07, y: 10 }, { scale: 1, y: -10, duration: 3.2, ease: "none" }, 7.8);
+      tl.fromTo("#im5", { scale: 1, x: 0 }, { scale: 1, x: 0, duration: 1.4, ease: "none" }, 10.6);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 2.6);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 5.2);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 7.8);
+      tl.fromTo("#fd5", { opacity: 0 }, { opacity: 1, duration: 1.35, ease: "sine.inOut" }, 10.6);
+      const snow = document.getElementById("snow");
+      const flakes = [];
+      let seed = 73;
+      const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+      for (let i = 0; i < 70; i++) {
+        const d = document.createElement("div");
+        d.className = "fl";
+        const w = 3 + Math.round(rnd() * 6);
+        d.style.width = w + "px"; d.style.height = w + "px";
+        d.style.opacity = (0.35 + rnd() * 0.5).toFixed(2);
+        snow.appendChild(d);
+        flakes.push({ el: d, x0: rnd() * 1920, y0: rnd() * 1140, laps: 1 + Math.floor(rnd() * 2), sw: 1 + Math.floor(rnd() * 3), amp: 10 + rnd() * 30, ph: rnd() * 6.283 });
+      }
+      function snowAt(t) {
+        flakes.forEach((f) => {
+          const y = ((f.y0 + (1140 * f.laps * t) / 12) % 1140) - 40;
+          const x = f.x0 + f.amp * Math.sin(f.ph + (6.2832 * f.sw * t) / 12);
+          f.el.style.transform = "translate(" + x.toFixed(1) + "px," + y.toFixed(1) + "px)";
+        });
+      }
+      snowAt(0);
+      const sn = { t: 0 };
+      tl.fromTo(sn, { t: 0 }, { t: 12, duration: 12, ease: "none", immediateRender: false, onUpdate: () => snowAt(sn.t) }, 0);
+      const gold = document.getElementById("gold");
+      const dot = document.getElementById("dot");
+      const L = gold.getTotalLength();
+      const altEl = document.getElementById("alt");
+      gold.style.strokeDasharray = L + " " + L;
+      function route(k) {
+        gold.style.strokeDashoffset = (L * (1 - k)).toFixed(1);
+        const p = gold.getPointAtLength(Math.max(0.01, L * k));
+        altEl.textContent = (Math.round((1600 + 1520 * k) / 10) * 10).toLocaleString("en-US") + " m";
+        dot.setAttribute("cx", p.x.toFixed(1)); dot.setAttribute("cy", p.y.toFixed(1));
+      }
+      route(0);
+      const rt = { k: 0 };
+      tl.fromTo(rt, { k: 0 }, { k: 1, duration: 7.5, ease: "sine.inOut", immediateRender: false, onUpdate: () => route(rt.k) }, 0.8);
+      tl.to(["#gold", "#dot", "#alt"], { opacity: 0, duration: 0.4, ease: "power1.in" }, 10.5);
+      const rs = { k: 1 };
+      tl.fromTo(rs, { k: 1 }, { k: 0, duration: 0.01, immediateRender: false, onUpdate: () => route(rs.k) }, 11.0);
+      tl.to(["#gold", "#dot", "#alt"], { opacity: 1, duration: 0.55, ease: "power1.out" }, 11.3);
+      tl.set("#snow", { opacity: 0 }, 0);
+      tl.to("#snow", { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 2.8);
+      tl.to("#snow", { opacity: 0, duration: 0.7, ease: "sine.inOut" }, 5.3);
+      tl.set(["#f2", "#f3", "#f4"], { opacity: 0 }, 0);
+      const seq = [["#f1", "#f2", 2.7], ["#f2", "#f3", 5.3], ["#f3", "#f4", 7.9], ["#f4", "#f1", 11.1]];
+      seq.forEach(([a, b, t]) => {
+        tl.to(a, { opacity: 0, y: -20, duration: 0.35, ease: "power2.in" }, t);
+        tl.fromTo(b, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.35);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

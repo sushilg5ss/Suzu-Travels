@@ -27,6 +27,7 @@
       .url { position: absolute; left: 20px; top: 1170px; width: 1040px; color: #fff; font-weight: 800; font-size: 30px; white-space: nowrap; text-align: center; }
       .reg { position: absolute; left: 70px; top: 1600px; width: 940px; color: rgba(255,255,255,0.88); font-weight: 500; font-size: 34px; text-align: center; line-height: 1.4; white-space: nowrap; }
       .gl { position: absolute; left: 70px; top: 1320px; width: 940px; height: 6px; background: #d4a24c; border-radius: 3px; }
+      .cr { position: absolute; left: 50px; top: 192px; padding: 4px 14px; border-radius: 8px; background: rgba(11,31,51,0.75); color: #fff; font-weight: 500; font-size: 28px; }
     </style>
   </head>
   <body>
@@ -42,7 +43,7 @@
           <g id="glider"><circle r="20" fill="#d4a24c" stroke="#fff" stroke-width="5" /></g>
         </svg>
         <div class="top">KASAULI · WEEKEND</div>
-        <div id="rep" style="position:absolute;left:50px;top:192px;padding:4px 14px;border-radius:8px;background:rgba(11,31,51,0.75);color:#fff;font-weight:500;font-size:30px;text-shadow:0 2px 8px rgba(0,0,0,.6)">Tent: representative</div>
+        <div id="rep" style="position:absolute;left:50px;top:192px;padding:4px 14px;border-radius:8px;background:rgba(11,31,51,0.75);color:#fff;font-weight:500;font-size:30px;text-shadow:0 2px 8px rgba(0,0,0,.6)">Representative photo</div><div id="crA" class="cr">Photo: Ndhawan82, CC BY-SA</div><div id="crB" class="cr">Photo: Pankajchib2507, CC BY-SA</div><div id="crD" class="cr">Photo: Amitabha Gupta, CC BY-SA</div>
         <div id="c1" class="cap">Walk the <span>Gilbert Trail</span></div>
         <div id="c2" class="cap">Climb to <span>Monkey Point</span></div>
         <div id="c3" class="cap">Camp a night at <span>Dharampur</span></div>
@@ -50,7 +51,7 @@
         <div id="k1" class="chip">Easy ~1.5 km · go at dawn</div>
         <div id="k2" class="chip">Photo ID · no phones, no cameras</div>
         <div id="k3" class="chip">Pine forest · bonfire where allowed</div>
-        <div id="k4" class="chip">From Dharampur till at least 31 Dec</div>
+        <div id="k4" class="chip">Dharampur → Shimla · ask us first</div>
       </div>
       <div id="end" class="clip" data-start="12" data-duration="3" data-track-index="5" style="position:absolute;inset:0">
         <div id="endbg" class="endbg"></div>
@@ -82,7 +83,11 @@
       const st = { t: 0.03 };
       tl.fromTo(st, { t: 0.03 }, { t: 0.97, duration: 12, ease: "none", immediateRender: false, onUpdate: () => put(st.t) }, 0);
       tl.set(["#c2", "#c3", "#c4", "#k2", "#k3", "#k4"], { opacity: 0 }, 0);
-      tl.set("#rep", { opacity: 0 }, 0);
+      tl.set(["#rep", "#crB", "#crD"], { opacity: 0 }, 0);
+      tl.to("#crA", { opacity: 0, duration: 0.2 }, 3.1);
+      tl.to("#crB", { opacity: 1, duration: 0.2 }, 3.3);
+      tl.to("#crB", { opacity: 0, duration: 0.2 }, 6.0);
+      tl.to("#crD", { opacity: 1, duration: 0.2 }, 9.35);
       tl.to("#rep", { opacity: 1, duration: 0.3 }, 6.2);
       tl.to("#rep", { opacity: 0, duration: 0.3 }, 9.0);
       tl.fromTo("#c1", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.2);
