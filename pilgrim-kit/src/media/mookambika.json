@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "kerala",
+  "sky": "saffron",
+  "deva": "मूकाम्बिका",
+  "kicker": "Kollur · Udupi, Karnataka",
+  "beats": [
+   "A demon's penance troubles the sages",
+   "The goddess of speech leaves him mute",
+   "Sage Kola prays; Mookasura is slain",
+   "She stays at Kollur as Mookambika"
+  ]
+ },
+ "story": {
+  "title": "The legend of Mookambika",
+  "beats": [
+   {"arch": "hills", "sky": "dusk", "line": "Tradition says the demon Kaumasura did penance for great power"},
+   {"arch": "pillar", "sky": "night", "line": "The goddess of speech leaves him mute, so he is called Mookasura"},
+   {"arch": "hills", "sky": "dawn", "line": "Sage Kola prays, and the Mother Goddess slays the demon"},
+   {"arch": "kerala", "sky": "saffron", "line": "She stays at Kollur, worshipped as Mookambika"}
+  ]
+ }
+}

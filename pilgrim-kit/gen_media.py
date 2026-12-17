@@ -9,7 +9,7 @@
 
 Why illustrated: every visual is drawn here from SVG shapes, so there is no photo licence to worry about (Sushil, 8 Oct
 2026: "copyright claim na ho"). Temple drawings are stylised ARCHETYPES (himalaya, nagara, ghats, gopuram, cave, devi,
-pillar, gurudwara, pagoda, devi-cave, lake, hills, kerala, gopuram-sea) — never captioned as an exact architectural likeness.
+pillar, gurudwara, pagoda, devi-cave, lake, hills, kerala, gopuram-sea, gopuram-hill) — never captioned as an exact architectural likeness.
 
 Rules (same as the mountain kit): 1920x1080, 30 fps, silent, seamless loop (last frame == first frame), deterministic
 (no Math.random at runtime — every random number is generated here with a fixed seed). Hero text stays in the RIGHT 55%
@@ -39,7 +39,7 @@ html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#140a1c
 #root{position:relative;width:100%;height:100%;overflow:hidden;font-family:"SZ",sans-serif}
 .lay{position:absolute;inset:0}
 .kick{font:800 25px "SZ",sans-serif;letter-spacing:.32em;color:#f2c14e;text-transform:uppercase}
-.deva{font-family:"TD",serif;line-height:1.15;background:linear-gradient(180deg,#fff3c4 0%,#f2c14e 55%,#e0892a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 26px rgba(255,150,40,.35))}
+.deva{font-family:"TD",serif;line-height:1.15;padding-top:.16em;background:linear-gradient(180deg,#fff3c4 0%,#f2c14e 55%,#e0892a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 26px rgba(255,150,40,.35))}
 .en{font-family:"CG",serif;font-weight:700;color:#fff7e6;text-shadow:0 6px 30px rgba(0,0,0,.5)}
 """
 
@@ -113,12 +113,14 @@ def embers_js(dur):
 
 # ------------------------------------------------------------------------------------------------ temple archetypes
 # Every archetype draws inside a 900x1080 box (x 0..900) — the left 45% of the frame. Silhouette + gold rim + glowing door.
+# Pivots of SVG parts go in the GSAP tween (transformOrigin, % of the part's own box), NEVER as an inline CSS transform-origin:
+# GSAP already bakes the origin into the SVG matrix, so CSS applied it twice and flags / pillar / beams drifted (fixed 17 Dec 2026).
 SIL, RIM = "#1b0c1f", "rgba(242,193,78,.55)"
 
 
 def flag(x, y, h=90, fid="f"):
     return (f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y - h}" stroke="{GOLD}" stroke-width="3"/>'
-            f'<path id="{fid}" d="M{x} {y - h} L{x + 62} {y - h + 16} L{x} {y - h + 34}Z" fill="{SAFF}" style="transform-origin:{x}px {y - h + 17}px"/>')
+            f'<path id="{fid}" d="M{x} {y - h} L{x + 62} {y - h + 16} L{x} {y - h + 34}Z" fill="{SAFF}"/>')
 
 
 def kalash(x, y, s=1.0):
@@ -249,7 +251,7 @@ def arch_cave():
 def arch_pillar():
     ground = ('<path d="M-40 760 Q450 700 900 760 Q1400 800 1960 740 L1960 1080 L-40 1080Z" fill="#1a0d24"/>'
               '<path d="M-40 840 Q450 790 900 840 Q1400 870 1960 830 L1960 1080 L-40 1080Z" fill="#140a1c"/>')
-    pill = ('<rect id="pil" x="390" y="-40" width="120" height="1160" fill="url(#pl)" style="transform-origin:450px 540px"/>'
+    pill = ('<rect id="pil" x="390" y="-40" width="120" height="1160" fill="url(#pl)"/>'
             '<rect x="430" y="-40" width="40" height="1160" fill="#fffbe8" opacity=".85"/>'
             '<ellipse cx="450" cy="760" rx="230" ry="36" fill="url(#eg2)" opacity=".9"/>')
     orbs = ('<circle id="ob1" cx="560" cy="700" r="14" fill="#fff4c9"/><circle id="ob2" cx="340" cy="780" r="14" fill="#ffd27a"/>')
@@ -404,16 +406,32 @@ def arch_kerala():
             + hills + palms + roofs + wall + glow + pillar + staff + ground)
 
 
+def arch_gopuram_hill():
+    """South-Indian gopuram at the foot of a sacred hill with a great lamp burning on the summit (Tiruvannamalai-type;
+    also hill temples of Andhra/Telangana). Same tower as `gopuram` at 80%, the hill peaks at (690, 330). The scene's
+    glow + mandala sit behind the summit lamp; the flame (#lmp) flickers and loops. Added 17 Dec 2026."""
+    tower = arch_gopuram().rsplit('<rect x="-40" y="940"', 1)[0]
+    far = '<path d="M-40 800 C180 700 330 690 520 740 C760 800 980 720 1240 760 C1500 800 1720 770 1960 790 L1960 960 L-40 960Z" fill="#24183a" opacity=".85"/>'
+    hill = ('<path d="M-40 900 C150 860 330 740 470 590 C560 492 640 372 704 336 Q740 320 778 338 C850 384 930 520 1040 630 C1180 764 1400 862 2060 890 L2060 960 L-40 960Z" '
+            f'fill="#1d1230" stroke="{RIM}" stroke-width="2.4"/>'
+            '<path d="M740 330 C716 430 640 500 600 620 C570 710 500 780 440 850" stroke="rgba(242,193,78,.16)" stroke-width="3" fill="none"/>'
+            '<path d="M752 332 C790 440 860 520 900 640 C930 730 1010 800 1080 860" stroke="rgba(242,193,78,.12)" stroke-width="3" fill="none"/>')
+    lamp = (f'<path d="M706 318 L774 318 L758 340 L722 340Z" fill="{GOLD}"/>'
+            '<g id="lmp"><path d="M740 218 C770 262 776 290 762 310 Q740 326 718 310 C704 290 712 262 740 218Z" fill="#ff8a2a"/>'
+            '<path d="M740 252 C756 280 758 296 750 310 Q740 318 730 310 C722 296 726 280 740 252Z" fill="#fff1b8"/></g>')
+    return far + f'<g transform="translate(-50 0)"><path d="M-100 895 L100 860 L100 960 L-100 960Z" fill="#1d1230"/>{hill}{lamp}</g><g transform="translate(-20 188) scale(.8)">{tower}</g>' + '<rect x="-40" y="940" width="2000" height="160" fill="#120714"/>'
+
+
 ARCH = {"himalaya": arch_himalaya, "nagara": arch_nagara_sea, "ghats": arch_ghats, "devi": arch_devi,
         "gopuram": arch_gopuram, "cave": arch_cave, "pillar": arch_pillar, "gurudwara": arch_gurudwara,
         "pagoda": arch_pagoda, "devi-cave": arch_devicave, "lake": arch_lake, "hills": arch_hills,
-        "kerala": arch_kerala, "gopuram-sea": arch_gopuram_sea}
-SKY_FOR = {"himalaya": "snow", "nagara": "dusk", "ghats": "saffron", "devi": "dawn", "gopuram": "dusk", "cave": "night", "pillar": "night", "gurudwara": "dawn", "pagoda": "snow", "devi-cave": "dusk", "lake": "snow", "hills": "dawn", "kerala": "dusk", "gopuram-sea": "dusk"}
+        "kerala": arch_kerala, "gopuram-sea": arch_gopuram_sea, "gopuram-hill": arch_gopuram_hill}
+SKY_FOR = {"himalaya": "snow", "nagara": "dusk", "ghats": "saffron", "devi": "dawn", "gopuram": "dusk", "cave": "night", "pillar": "night", "gurudwara": "dawn", "pagoda": "snow", "devi-cave": "dusk", "lake": "snow", "hills": "dawn", "kerala": "dusk", "gopuram-sea": "dusk", "gopuram-hill": "dusk"}
 
 
 def scene_svg(arch, uid, sky=None):
     sky = sky or SKY_FOR[arch]
-    sun = {"himalaya": (470, 420, 110), "pagoda": (700, 250, 60), "pillar": (450, 420, 60), "cave": (700, 220, 50), "devi-cave": (760, 240, 60), "lake": (760, 230, 60), "hills": (760, 300, 80), "kerala": (600, 340, 90)}.get(arch, (470, 560, 140))
+    sun = {"himalaya": (470, 420, 110), "pagoda": (700, 250, 60), "pillar": (450, 420, 60), "cave": (700, 220, 50), "devi-cave": (760, 240, 60), "lake": (760, 230, 60), "hills": (760, 300, 80), "kerala": (600, 340, 90), "gopuram-hill": (690, 285, 64)}.get(arch, (470, 560, 140))
     return (sky_svg(uid, sky, sun) + (stars(uid, 80, 7) if sky in ("night", "snow", "dusk") else "")
             + mandala(sun[0], sun[1], 300, f"md{uid}", op=.18)
             + f'<svg class="lay" viewBox="0 0 {W} {H}">{DEFS}<g>{ARCH[arch]()}</g></svg>')
@@ -423,7 +441,7 @@ def arch_js(arch, uid_prefix, dur, start=0.0):
     """Small seamless secondary motion for an archetype (flag sway, waves, diya bob, pillar pulse)."""
     js = []
     if arch in ("himalaya", "nagara", "devi", "pagoda", "devi-cave", "lake", "hills", "kerala"):
-        js.append(f'tl.fromTo("{uid_prefix} #fg",{{rotation:-6}},{{rotation:6,duration:{dur / 8:.3f},ease:"sine.inOut",yoyo:true,repeat:7}},{start});')
+        js.append(f'tl.fromTo("{uid_prefix} #fg",{{rotation:-6,transformOrigin:"0% 50%"}},{{rotation:6,transformOrigin:"0% 50%",duration:{dur / 8:.3f},ease:"sine.inOut",yoyo:true,repeat:7}},{start});')
     if arch in ("nagara", "gopuram-sea"):
         for i in range(4):
             js.append(f'tl.fromTo("{uid_prefix} #wv{i}",{{x:0}},{{x:-240,duration:{dur:.3f},ease:"none"}},{start});')
@@ -442,8 +460,10 @@ def arch_js(arch, uid_prefix, dur, start=0.0):
             js.append(f'tl.fromTo("{uid_prefix} #lp{i}",{{opacity:.55}},{{opacity:1,duration:{dur / 14:.3f},ease:"sine.inOut",yoyo:true,repeat:13}},{start});')
         for i in range(4):
             js.append(f'tl.fromTo("{uid_prefix} #lr{i}",{{opacity:.6}},{{opacity:1,duration:{dur / 8:.3f},ease:"sine.inOut",yoyo:true,repeat:7}},{start + i * .15:.2f});')
+    if arch == "gopuram-hill":
+        js.append(f'tl.fromTo("{uid_prefix} #lmp",{{scaleY:.9,scaleX:1.04,transformOrigin:"50% 100%"}},{{scaleY:1.1,transformOrigin:"50% 100%",scaleX:.96,duration:{dur / 14:.3f},ease:"sine.inOut",yoyo:true,repeat:13}},{start});')
     if arch == "pillar":
-        js.append(f'tl.fromTo("{uid_prefix} #pil",{{scaleX:.85,opacity:.85}},{{scaleX:1.12,opacity:1,duration:{dur / 4:.3f},ease:"sine.inOut",yoyo:true,repeat:3}},{start});')
+        js.append(f'tl.fromTo("{uid_prefix} #pil",{{scaleX:.85,opacity:.85,transformOrigin:"50% 50%"}},{{scaleX:1.12,transformOrigin:"50% 50%",opacity:1,duration:{dur / 4:.3f},ease:"sine.inOut",yoyo:true,repeat:3}},{start});')
         js.append(f'tl.fromTo("{uid_prefix} #ob1",{{y:0}},{{y:-640,duration:{dur / 2:.3f},ease:"sine.inOut",yoyo:true,repeat:1}},{start});')
         js.append(f'tl.fromTo("{uid_prefix} #ob2",{{y:0}},{{y:300,duration:{dur / 2:.3f},ease:"sine.inOut",yoyo:true,repeat:1}},{start});')
     return "".join(js)
@@ -537,7 +557,7 @@ def temple_hero(slug):
     bt = "".join(f'<div class="bt" id="b{i}"><span class="no">{i + 1:02d}</span>{esc(b)}</div>' for i, b in enumerate(beats))
     ds = spec.get("deva_size", 150 if len(deva) <= 9 else 118)
     body.append(f'<div class="hud clip" data-start="0" data-duration="{dur}" data-track-index="4"><div class="kick">{esc(kick)}</div>'
-                f'<div class="deva" style="font-size:{ds}px;margin-top:10px">{esc(deva)}</div><div class="bar" id="bar"></div><div style="position:relative;height:200px">{bt}</div></div>')
+                f'<div class="deva" style="font-size:{ds}px;margin-top:calc(10px - .16em)">{esc(deva)}</div><div class="bar" id="bar"></div><div style="position:relative;height:200px">{bt}</div></div>')
     js = [embers_js(dur), arch_js(arch, "#s0", dur), f'tl.fromTo("#mds0",{{rotation:0}},{{rotation:30,duration:{dur},ease:"none"}},0);',
           f'tl.fromTo("#s0",{{scale:1}},{{scale:1.05,duration:{dur / 2},ease:"sine.inOut",yoyo:true,repeat:1}},0);']
     n = len(beats)
@@ -596,12 +616,12 @@ def light_map_comp(name, stops, title, sub, dur=13.0, box=(200, 40, 1240, 1050),
     dots, labels, js = [], [], []
     t0, step = .7, (dur - 3.2) / len(stops)
     for i, ((x, y), s) in enumerate(zip(pts, stops)):
-        dots.append(f'<g id="p{i}" style="opacity:.25"><rect x="{x - 9:.0f}" y="{y - 260:.0f}" width="18" height="260" fill="url(#pl2)" id="pb{i}" style="transform-origin:{x:.0f}px {y:.0f}px"/>'
+        dots.append(f'<g id="p{i}" style="opacity:.25"><rect x="{x - 9:.0f}" y="{y - 260:.0f}" width="18" height="260" fill="url(#pl2)" id="pb{i}"/>'
                     f'<circle cx="{x:.0f}" cy="{y:.0f}" r="30" fill="url(#gl)"/><circle cx="{x:.0f}" cy="{y:.0f}" r="7" fill="#fff4c9"/>'
                     f'<text x="{x + 16:.0f}" y="{y + 6:.0f}" font-family="SZ" font-weight="700" font-size="19" fill="#ffe7a8">{i + 1}</text></g>')
         labels.append(f'<div class="lb" id="l{i}"><b>{i + 1:02d}</b><span class="dv">{esc(s["deva"])}</span><span class="nm">{esc(s["name"])}<small>{esc(s["state"])}</small></span></div>')
         t = t0 + i * step
-        js.append(f'tl.set("#p{i}",{{opacity:.25}},0);tl.to("#p{i}",{{opacity:1,duration:.35}},{t:.2f});tl.fromTo("#pb{i}",{{scaleY:0}},{{scaleY:1,duration:.55,ease:"power2.out"}},{t:.2f});'
+        js.append(f'tl.set("#p{i}",{{opacity:.25}},0);tl.to("#p{i}",{{opacity:1,duration:.35}},{t:.2f});tl.fromTo("#pb{i}",{{scaleY:0,transformOrigin:"50% 100%"}},{{scaleY:1,transformOrigin:"50% 100%",duration:.55,ease:"power2.out"}},{t:.2f});'
                   f'tl.to("#pb{i}",{{opacity:.35,duration:.6}},{t + .8:.2f});')
         js.append(f'tl.set("#l{i}",{{opacity:.28}},0);tl.to("#l{i}",{{opacity:1,x:-10,duration:.3}},{t:.2f});tl.to("#l{i}",{{x:0,duration:.3}},{t + .4:.2f});')
     tend = t0 + len(stops) * step

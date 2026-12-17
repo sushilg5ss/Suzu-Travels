@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "gopuram-hill",
+  "sky": "dusk",
+  "deva": "अरुणाचल",
+  "kicker": "Tiruvannamalai · Tamil Nadu",
+  "beats": [
+   "Brahma and Vishnu vie for greatness",
+   "An endless column of fire appears",
+   "Neither swan nor boar finds its end",
+   "The fire rests as Arunachala hill"
+  ]
+ },
+ "story": {
+  "title": "The legend of Arunachala",
+  "beats": [
+   {"arch": "pillar", "sky": "night", "line": "Tradition says Shiva appeared as an endless column of fire"},
+   {"arch": "pillar", "sky": "dawn", "line": "Brahma flies up as a swan, Vishnu digs down as a boar"},
+   {"arch": "gopuram-hill", "sky": "dusk", "line": "Neither finds an end, and the fire rests as Arunachala hill"},
+   {"arch": "gopuram-hill", "sky": "night", "line": "Each Karthigai, a great lamp is lit on the hill"}
+  ]
+ }
+}
