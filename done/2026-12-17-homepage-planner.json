@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-17-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v5.1 Gujarat: Dwarka, Somnath, Gir + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "30b0387c678694ffe810b9003ef398d8f4c66c5e19ccb84717fd042d7af8b5a9",
+   "base_sha256": "eb15637345b03745355fc952e7a17b407c5f24ad38d10b18711d0744a74659b5",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "c4b20642f40b0fec7b25e22643a38db33af9fa3ca02d1cfa57aacac1dd29717b",
+   "base_sha256": "0816bff1fc03b3b5dc0f42ba71949c406f148d2e3c5ffbcb28853094ba82e978",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "19053e8acaf4ccc1e005b53bc3b73914cc00f55b18ec89567bf32ddb22ee3cc2",
+   "base_sha256": "99917485361f71973220130b83f3f8a262331338a3d913bab9f04caaaa79c189",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-17T06:35:45Z",
+ "status": "deployed"
+}
