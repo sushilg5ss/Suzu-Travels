@@ -70,3 +70,11 @@
 5. Wikipedia — Venkateswara Temple, Tirumala https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala (via data, as_of 2026-10-08)
 6. Google Ads Keyword Planner, India-EN (2026-10-30)
 7. OpenStreetMap Nominatim + OSRM (router.project-osrm.org) road km (2026-10-30)
+
+## 7. Update 17 Dec 2026 — Vaikunta Dwara Darshan rules are now exact
+- **20 and 21 Dec 2026:** darshan **only** for devotees already selected in the e-DIP, at their allotted slot. Registration closed 5 Dec, draw 7 Dec; 33 lakh registered, 1.59 lakh selected. Others were asked to come on 22–29 Dec.
+- **22–29 Dec 2026:** **free Sarva Darshan without token or ticket**, all eight days.
+- **19–29 Dec 2026:** VIP break darshan cancelled (self-protocol dignitaries excepted); arjitha sevas, NRI and defence darshan also cancelled. (Two earlier travel reports said 20–21 Dec only; The Hans India of 16 Dec is later.)
+- TTD expects about 8.34 lakh pilgrims.
+- Sources (as_of 2026-12-17): The Hans India, 16 Dec 2026, quoting TTD Additional EO — https://www.thehansindia.com/news/cities/tirupathi/ttd-completes-arrangements-for-ten-day-vaikunta-dwara-darshan-at-tirumala-1152163 ; Deccan Chronicle, 10 Dec 2026 — https://www.deccanchronicle.com/southern-states/andhra-pradesh/33-lakh-register-for-vaikunta-dwara-darshan-on-first-two-days-2012747 . TTD's own release was not read today.
+- **Page change:** dates row and FAQ still say "on the first days … e-DIP". After 29 Dec → past tense.

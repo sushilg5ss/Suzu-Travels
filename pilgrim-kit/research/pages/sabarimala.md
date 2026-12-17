@@ -76,3 +76,11 @@
 7. Deshabhimani — 2025-26 pilgrim count (13 Jan 2026) https://english.deshabhimani.com/deshabhimani-english-/kerala-news/sabarimala-records-429-crore-revenue-51-lakh-pilgrims-03521
 8. Wikipedia — Ayyappan, Sabarimala, Sabarimala Trek, Makaravilakku
 9. Google Ads Keyword Planner India-EN (2026-10-31); Nominatim + OSRM (2026-10-31)
+
+## 7. Update 17 Dec 2026 — daily limit is now 90,000
+- **Limit raised from 80,000 to 90,000 pilgrims a day** (10,000 more: 5,000 virtual queue + 5,000 spot booking), reported 4 Dec 2026 after Kerala High Court permission — The South First and NationPress, 4 Dec 2026, quoting Devaswom Board president K. Jayakumar. No end date reported; the Board said it would review after a week and no outcome was found.
+- **Nilakkal spot booking is closed from 7 pm to midnight** — same sources.
+- Once the day's limit is full, spot booking stops until the next day — sabarimalauptodate.in, 16 Dec 2026 (volunteer site; its 71,000 / 19,000 split is unconfirmed → do not print).
+- **Sathram forest route:** start only between **7 am and noon**, by Idukki Collector's order — HinduTone, 5 Dec 2026 (single source) → "reported, confirm locally".
+- Sources (as_of 2026-12-17): https://thesouthfirst.com/keralam/keralam-sabarimala-daily-darshan-limit-raised-to-90000-minister-seeks-more-spot-booking-counters/ ; https://www.nationpress.com/all/sabarimala-daily-darshan-cap-hiked-to-90000 ; https://hindutone.com/news/sabarimala-extra-slots-sathram-route-timings-forest-route-reels-2026/
+- **Page change:** 80,000 appears in the stat tile, the booking section and the "How many pilgrims" FAQ (+ LD). The route split (60,000 / 3,000 / 3,000) is from before the increase → "at the start of the season", or drop it.
