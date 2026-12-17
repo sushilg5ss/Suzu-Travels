@@ -36,7 +36,9 @@
       "kodai": {"label": "Tamil Nadu hill resort (Kodaikanal / Ooty)", "deluxe": 6800},
       "mysuru": {"label": "Mysuru city / heritage hotel", "deluxe": 4500},
       "coorg": {"label": "Coorg hill resort / estate stay", "deluxe": 6200},
-      "mp_heritage": {"label": "Maheshwar riverside / heritage-town hotel", "deluxe": 4000}
+      "mp_heritage": {"label": "Maheshwar riverside / heritage-town hotel", "deluxe": 4000},
+      "gujarat": {"label": "Dwarka / Somnath pilgrim-town hotel", "deluxe": 4800},
+      "gir": {"label": "Sasan Gir jungle resort", "deluxe": 5600}
     },
     "tiers": [
       {"id": "standard", "name": "Standard (2★ / homestay)", "hi": "स्टैंडर्ड", "f": 0.7},

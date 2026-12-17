@@ -388,6 +388,26 @@ const { chromium, devices } = require('playwright');
       r.mp.ok = r.mp.ok && r.mp.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v5.1: Gujarat — Rajkot round trip (4D) + Ahmedabad round trip with Gir (6D); no jungle safari in July, no Devalia on Wednesday; HI
+      await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 900)));
+      const main = a => a.map(t => t.split('Also possible')[0]);
+      await p3.evaluate(() => SuzuTripPlanner.load('guj-dwarka-somnath')); await p3.waitForTimeout(1200);
+      const short = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.evaluate(() => SuzuTripPlanner.load('guj-dwarka-somnath-gir')); await p3.waitForTimeout(1200);
+      const days = await grab(), groups = await p3.$$eval('#h-place optgroup', x => x.map(g => g.label));
+      const sm = main(short.days), dm = main(days);
+      r.gujarat = { short, days, price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.gujarat.ok = sm.length === 4 && /Dwarkadhish Temple/.test(sm[0]) && /Nageshwar Jyotirlinga/.test(sm[1]) && /Beyt Dwarka/.test(sm[1]) && /Somnath Jyotirlinga/.test(sm[2]) && /Rajkot/.test(sm[3]) && dm.length === 6 && /Dwarkadhish Temple/.test(dm[1]) && /Somnath Jyotirlinga/.test(dm[2]) && /Gir jungle safari/.test(dm[4]) && /Ahmedabad/.test(dm[5]) && groups.includes('Gujarat') && !r.gujarat.overflow;
+      await p3.screenshot({ path: `${out}/${name}-4w-gujarat.png`, fullPage: true });
+      const st = { v: 1, s: 'ahmedabad', e: 'ahmedabad', d: '2027-07-10', a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p: [['dwarka', 2], ['somnath', 1], ['gir', 2]], x: [], tp: 'guj-dwarka-somnath-gir', l: 'hi' };
+      await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000);
+      const hd = await grab();
+      r.gujarat.hi = { days: hd, price: await p3.textContent('#price .big'), noJungleSafariJuly: !/गिर जंगल सफारी/.test(hd.join(' ')), noDevaliaWed: !/देवलिया/.test(hd[4].split('यह भी')[0]), englishLeft: hd.join(' ').match(/[A-Za-z]{4,}/g) || [], overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) };
+      r.gujarat.hi.ok = hd.length === 6 && r.gujarat.hi.noJungleSafariJuly && r.gujarat.hi.noDevaliaWed && !r.gujarat.hi.englishLeft.length && !r.gujarat.hi.overflow;
+      r.gujarat.ok = r.gujarat.ok && r.gujarat.hi.ok;
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v4.3: Goa (North Goa 3N → South Goa 2N → North Goa), EN + HI; Dudhsagar only Oct–May, union/tourist-taxi note
       await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
       await p3.evaluate(() => SuzuTripPlanner.load('goa-beaches')); await p3.waitForTimeout(1200);

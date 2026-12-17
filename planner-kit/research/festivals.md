@@ -112,3 +112,11 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Maheshwar: sights https://www.mptourism.com/destination-maheshwar.php ; fort 9 AM–6 PM — https://india-guide.in/destinations/maheshwar/timings (single third-party source).
 - Drive times: MP Tourism PDF (Indore Ujjain Omkareshwar Maheshwar Mandu, 5 nights): Indore–Ujjain 1.5 h, Ujjain–Omkareshwar 4 h, Omkareshwar–Maheshwar 1.5 h, Maheshwar–Mandu 1 h. OSRM 57/135/66/82 km → ROUGH 1.5–1.6.
 - Not source-checked this run (general knowledge): Kal Bhairav, Mangalnath, Sandipani, Harsiddhi, Ram Ghat aarti, Khajrana, Rajwada/Sarafa notes; Rajwada closed day unknown → note says we confirm timings.
+
+## Gujarat — Dwarka, Somnath, Gir (17 Dec 2026, v5.1)
+- Gir jungle safari closed 16 June–15 October every year; Devalia Safari Park closed every Wednesday; original photo ID; registered gypsy — https://girlion.gujarat.gov.in/TermsConditions.aspx , https://girlion.gujarat.gov.in/AboutDevalia.aspx (official). Booking window conflict: terms say three months ahead, FAQ says 45 days — https://girlion.gujarat.gov.in/FAQ.aspx → we say "about three months".
+- Dwarkadhish 6:30 AM–1 PM and 5–9:30 PM — https://www.incredibleindia.gov.in/en/gujarat/dwarka/dwarkadhish-temple , https://blog.yatradham.org/dwarka-temple-timings/ ; no phones/cameras, Nageshwar 15–18 km and closed in the afternoon, drive over the bridge to Beyt Dwarka — https://www.waytoindia.com/travel-guide/gujarat/dwarka (third-party).
+- Sudarshan Setu open 24x7 — https://incredibleindia.gov.in/en/gujarat/dwarka/sudarshan-setu
+- Somnath 6 AM–10 PM, aarti 7 AM / 12 noon / 7 PM, phones deposited, evening show except monsoon (start 7:45 or 8 PM, sources differ → no time shown) — https://www.thomascook.in/blog/india-holidays/somnath-temple-guide-timings-darshan/ , https://blog.yatradham.org/somnath-temple-darshan-timings/ (third-party; the trust's own site not opened).
+- Drive: Somnath–Dwarka 233 km, 4–4.5 h — https://www.savaari.com/blog/somnath-to-dwarka/ . Ahmedabad and Rajkot legs = OSRM × our own factor (not benchmarked).
+- Not source-checked (general knowledge): Ahmedabad and Rajkot sights and airport distances, Rukmini temple, Gomti Ghat, Shivrajpur, Triveni, Bhalka Tirth, Junagadh, rough sea at Somnath, dry-state note.

@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar)
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir)
 """
 
 P = []
@@ -488,6 +488,38 @@ add("maheshwar", "Maheshwar", "महेश्वर", 22.1760, 75.5870, "mp", "
      ("Maheshwari saree weavers", 3, "Handloom centres near the fort")],
     tip="Maheshwar is small and walkable; stay near the fort for the evening on the ghats", local_km=15)
 
+# v5.1 (17 Dec 2026): Gujarat — Ahmedabad + Rajkot hubs, Dwarka, Somnath, Sasan Gir. Sources research/festivals.md + rates-sources.md
+add("ahmedabad", "Ahmedabad", "अहमदाबाद", 23.0225, 72.5714, "gujarat", "hub", "metro",
+    [("Sabarmati Ashram", 10, "Mahatma Gandhi's ashram on the river; we confirm the visiting hours with you"),
+     ("Adalaj Stepwell", 38, "Five-storey carved stepwell north of the city")],
+    tip="Ahmedabad airport is about 10 km from the city; pickup from the railway station too — start early, Dwarka and Somnath are a full day's drive", local_km=40)
+
+add("rajkot", "Rajkot", "राजकोट", 22.3039, 70.8022, "gujarat", "hub", "metro",
+    [("Kaba Gandhi No Delo", 4, "Childhood home of Mahatma Gandhi, now a small museum; we confirm the visiting hours with you")],
+    tip="Rajkot is the shortest start for Dwarka and Somnath; the new airport at Hirasar is about 30 km outside the city", local_km=30)
+
+add("dwarka", "Dwarka", "द्वारका", 22.2442, 68.9685, "gujarat", "stay", "gujarat",
+    [("Dwarkadhish Temple darshan", 2, "Char Dham of the west; darshan is about 6:30 AM to 1 PM and 5 to 9:30 PM, and phones and cameras stay outside"),
+     ("Nageshwar Jyotirlinga darshan", 34, "One of the 12 Jyotirlingas, about 17 km from Dwarka; closed in the afternoon, so we go in the morning"),
+     ("Beyt Dwarka via Sudarshan Setu", 68, "Island temple of Lord Krishna, now reached by car over the cable-stayed bridge from Okha"),
+     ("Rukmini Devi Temple", 5),
+     ("Gomti Ghat at sunset", 2, "Where the Gomti meets the sea, beside the temple"),
+     ("Shivrajpur Beach", 26, "Clean sandy beach north of Dwarka")],
+    tip="Temples in Dwarka close from about 1 to 5 PM — plan darshan for the morning or evening; Janmashtami is extremely crowded", local_km=30)
+
+add("somnath", "Somnath", "सोमनाथ", 20.8880, 70.4012, "gujarat", "stay", "gujarat",
+    [("Somnath Jyotirlinga darshan & evening aarti", 2, "First of the 12 Jyotirlingas, on the seashore; open about 6 AM to 10 PM with aarti at 7 AM, 12 noon and 7 PM; phones are deposited outside"),
+     ("Triveni Sangam & Gita Mandir", 4),
+     ("Bhalka Tirth", 10, "Where Lord Krishna is believed to have been struck by the arrow"),
+     ("Somnath seaside promenade at sunset", 2, "Sea walk near the temple; the light and sound show runs after the evening aarti except in the monsoon")],
+    tip="The sea at Somnath is rough — enjoy the view, do not swim; Shravan, Mondays and Maha Shivratri are very crowded", local_km=20)
+
+add("gir", "Sasan Gir", "सासण गिर", 21.1689, 70.5960, "gujarat", "stay", "gir",
+    [("Gir jungle safari for Asiatic lions", 10, "Forest department permit and registered gypsy, price on request; closed 16 June to 15 October every year; carry the original photo ID used for the booking", [10, 11, 12, 1, 2, 3, 4, 5, 6]),
+     ("Devalia Safari Park (closed Wednesdays)", 24, "Fenced safari zone, also open in the monsoon; price on request"),
+     ("Junagadh — Uparkot Fort & Girnar foothills", 115, "Half-day trip to the old fort town below Girnar hill")],
+    tip="Safari permits open online about three months ahead and sell out on weekends and holidays — share ID details early; sightings depend on luck", local_km=25)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -503,6 +535,7 @@ CLOSED_DAYS = {
     "Tata Tea Museum (closed Mondays)": [1],           # KDHP Tea Museum, Nallathanni: closed Mondays
     "Napier Museum & Art Gallery (closed Mondays)": [1],
     "Mysuru Zoo (closed Tuesdays)": [2],               # mysuruzoo.info/visit: "Every Tuesday Holiday"
+    "Devalia Safari Park (closed Wednesdays)": [3],   # girlion.gujarat.gov.in/TermsConditions.aspx: closed every Wednesday
     "Padmanabhapuram Palace (closed Mondays)": [1],    # keralatourism.org / Kerala Archaeology: palace closed on Mondays  # keralatourism.org/destination/napier-museum-thiruvananthapuram/327: Monday holiday; Wed opens 1 PM
 }
 for _p in P:

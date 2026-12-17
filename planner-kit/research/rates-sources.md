@@ -169,3 +169,6 @@ Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's 
 | 2026-12-16 | Ujjain 3★+ (SlickTrip, 19–20 Jan 2027, 2 adults; 15 Jan = no priced hotels) | 3★ ₹1,656 / 1,932 / 2,484 / 2,484 / 2,668 / 3,128 / 3,588 / 3,680 / 4,232 / 4,232 / 8,187; 4★ ₹8,739 | class pilgrim_city 4,000 (MAP) |
 | 2026-12-16 | Omkareshwar (SlickTrip, 15–16 Jan 2027) | 3★ ₹2,116 / 6,807; unrated ₹2,392–5,244 | class pilgrim_city 4,000 (MAP) |
 | 2026-12-16 | Maheshwar (SlickTrip, 19–20 Jan 2027, cheapest 6 of 12 only) | unrated ₹552–1,564; 3★ ₹1,748; fort heritage 4★ ₹47,652 | new class mp_heritage 4,000 (MAP) |
+| 2026-12-17 | Dwarka 3★+ (SlickTrip, 19–20 Jan 2027, 2 adults) | 3★ ₹1,567 / 1,844 / 2,582 / 2,858 / 2,951 / 3,227 / 4,149 / 4,334; 4★ ₹3,596–7,745 | new class gujarat 4,800 (MAP) |
+| 2026-12-17 | Somnath 3★+ (SlickTrip, same dates) | 3★ ₹738 / 1,936 / 2,029 / 3,688 / 3,688 / 3,965 / 5,348 / 5,809 / 8,298; 4★ ₹3,965–10,604 | class gujarat 4,800 (MAP) |
+| 2026-12-17 | Sasan Gir 3★+ (SlickTrip, same dates) | 3★ ₹2,582 / 2,951 / 3,504 / 4,241 / 4,518 / 5,625; 4★ ₹4,241–7,561 | new class gir 5,600 (MAP) |

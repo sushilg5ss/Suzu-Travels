@@ -1499,5 +1499,53 @@
    "pilgrimage",
    "family"
   ]
+ },
+ {
+  "id": "guj-dwarka-somnath",
+  "cat": "pilgrim",
+  "name": "Dwarka & Somnath — Dwarkadhish, Nageshwar & Somnath Jyotirlinga, Rajkot round trip",
+  "hi": "द्वारका और सोमनाथ — द्वारकाधीश, नागेश्वर और सोमनाथ ज्योतिर्लिंग, राजकोट राउंड ट्रिप",
+  "start": "rajkot",
+  "end": "rajkot",
+  "stops": [
+   [
+    "dwarka",
+    2
+   ],
+   [
+    "somnath",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
+  "id": "guj-dwarka-somnath-gir",
+  "cat": "pilgrim",
+  "name": "Dwarka – Somnath – Gir lion safari, Ahmedabad round trip",
+  "hi": "द्वारका – सोमनाथ – गिर लायन सफारी, अहमदाबाद राउंड ट्रिप",
+  "start": "ahmedabad",
+  "end": "ahmedabad",
+  "stops": [
+   [
+    "dwarka",
+    2
+   ],
+   [
+    "somnath",
+    2
+   ],
+   [
+    "gir",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
  }
 ]
