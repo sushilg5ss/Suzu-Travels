@@ -304,7 +304,7 @@ def faq_block(faqs):
 
 def plain(s):
     s = re.sub(r"<[^>]+>", "", s)
-    return html.unescape(s).replace("&", "and")
+    return html.unescape(s).replace("J&K", "Jammu and Kashmir").replace("&", "and")
 
 def jsonld(p, faqs, area):
     faq = {"@context": "https://schema.org", "@type": "FAQPage",
