@@ -747,5 +747,14 @@
   "added": "2026-12-16",
   "peak_id": "siniolchu",
   "commercial": false
+ },
+ "pir-panjal-range": {
+  "id": 31807,
+  "path": "/mountains-of-india/pir-panjal-range/",
+  "kind": "guide",
+  "label": "Pir Panjal Range",
+  "blurb": "Peaks, passes and tunnels from Kashmir to Manali",
+  "added": "2026-12-17",
+  "commercial": true
  }
 }
