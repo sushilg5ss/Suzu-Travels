@@ -1172,5 +1172,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "kashmir-taxi-package": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@2f7e7180cb221c13772bdce3f8522e8ec44b34f8/cab-kit/media/kashmir-taxi-package/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@2f7e7180cb221c13772bdce3f8522e8ec44b34f8/cab-kit/media/kashmir-taxi-package/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@2f7e7180cb221c13772bdce3f8522e8ec44b34f8/cab-kit/media/kashmir-taxi-package/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
