@@ -107,6 +107,8 @@ def check(slug, body, allowed=None):
     return problems
 
 
+_LH = KIT / "legacy_hidden.json"
+LEGACY_HIDDEN = set(json.loads(_LH.read_text())["slugs"]) if _LH.exists() else set()
 BASE = ("mountains-of-india", "highest-peaks-in-india", "himalayan-peak-expeditions")
 KEEP_CLASSES = {"hl", "page-content", "page-header", "entry-title"}  # added by kit.js, or the theme's own wrappers
 
@@ -157,6 +159,8 @@ def assemble(body_html, slug=None):
     css = min_css((KIT / "kit.css").read_text(encoding="utf-8"))
     if slug and slug not in BASE:
         css = prune_css(css, body)
+    if slug in LEGACY_HIDDEN:  # still live with the old selector (see legacy_hidden.json): keep build = live
+        css = css.replace('tr[hidden=""]', "tr[hidden]")
     js = min_js((KIT / "kit.js").read_text(encoding="utf-8"))
     body = body.replace("<script>/*KITJS*/</script>", f"<script>{js}</script>")
     return f"<style>{css}</style>{body}"

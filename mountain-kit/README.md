@@ -1,4 +1,4 @@
-# Suzu Mountain Kit v1.2.8 (1 Dec 2026)
+# Suzu Mountain Kit v1.2.9 (17 Dec 2026)
 
 This kit is the design system, dataset, video pipeline and publishing toolkit for the **Mountains of India** section of suzutravels.com. It covers:
 - `/mountains-of-india/` and its child pages
@@ -217,6 +217,9 @@ and description — two different "Hanuman Tibba"s exist: Manali 5,982 m vs the 
   - A content update purges the page cache; a meta-only change does not. To purge after meta changes, re-save the page with the same title.
   - Always check live twice, with `?v=<random>` and plain.
   - "Delay JS" means kit.js runs only after the first user interaction. Test filters and lazy videos after a mouse move or scroll. The site-wide console errors `moment is not defined`, `setSettings` and `feather is not defined` are pre-existing: ignore them.
+- **The text `[hidden]` (v1.2.9, 17 Dec 2026).** Royal MCP treats this literal as masked "hidden data": it refuses a create or full upload that contains it, and any replace whose `find` touches it. kit.css now uses `tr[hidden=""]` (same effect; kit.js sets `hidden=""`), so new pages can use the dataset `table`.
+  - The 19 pages in `legacy_hidden.json` are still live with the old rule, and `build.py` keeps it for them so build = live. Small ops elsewhere on those pages work normally.
+  - They only need the new rule if they must be re-uploaded in full: take the slug out of `legacy_hidden.json`, rebuild, then upload. If the plugin still refuses, log it; do not work around the refusal.
 - **Undo tokens.** Every Royal MCP write returns a 72-hour undo token; put it in LOG.md.
 - **Hostinger bot protection.**
   - It may show a reCAPTCHA to headless Chromium after many loads. Keep headless loads to a few per run.

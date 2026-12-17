@@ -1,0 +1,24 @@
+{
+ "_why": "Live pages whose stored CSS still has the old selector `.szm-data tr[hidden]`. Royal MCP (Dec 2026) masks the text '[hidden]' as hidden data: it refuses any op touching it and any full upload containing it. build.py keeps the old selector for these slugs so that build = live. Remove a slug only when its page has been re-uploaded in full (or fixed in wp-admin) with the new rule.",
+ "slugs": [
+  "3000m-4000m-summits",
+  "6000m-peaks",
+  "7000m-peaks",
+  "arunachal-pradesh",
+  "first-6000m-peak",
+  "hardest-peaks-in-india",
+  "highest-peaks-in-india",
+  "himachal-pradesh",
+  "himalayan-peak-expeditions",
+  "jammu-kashmir",
+  "kangchenjunga",
+  "ladakh",
+  "mountains-of-india",
+  "nanda-devi",
+  "sikkim",
+  "stok-kangri",
+  "trekking-peaks",
+  "unclimbed-peaks",
+  "uttarakhand"
+ ]
+}
