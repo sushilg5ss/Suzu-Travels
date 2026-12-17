@@ -58,3 +58,8 @@
 5. DeshGujarat 11 Mar 2026 — official app launch: https://deshgujarat.com/2026/03/11/ambaji-temple-trust-launches-mobile-app
 6. Wikipedia — Ambaji Mata Temple: https://en.wikipedia.org/wiki/Ambaji_Mata_Temple (2026-11-30)
 7. data/shaktipeeth.json `ambaji-banaskantha` (as_of in file)
+
+## 7. Update 17 Dec 2026 (Page Builder) — Gabbar ropeway closes 1 Jan 2027
+- Temporary suspension from **1 January 2027** for the Shakti Corridor project (terminal moves; new ropeway ~1 km, 8-seat cabins). No reopening date. Attributed to the district administration — Gujarat Samachar 2 Dec 2026 (https://english.gujaratsamachar.com/news/banaskantha/ambaji-gabbar-ropeway-to-temporary-shut-from-january-1-2027-devotees-will-have-to-climb-steps-for-darshan-20368831302) and DeshGujarat 2 Dec 2026 (https://deshgujarat.com/2026/12/02/365109/).
+- ambajitemple.in read 17 Dec: timings unchanged (7:30 / 8-11:30 / 12:30-4:15 / 6:30 / 7-9); Gabbar light show still on hold.
+- **From 1 Jan 2027:** page wording 'closing' -> 'closed' (sub, chips/dates row, Gabbar section, FAQ + LD).
