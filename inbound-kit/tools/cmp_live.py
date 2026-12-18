@@ -56,6 +56,11 @@ def region(h):
 EXTERNAL = ("sz-snowlink", "sz-whentogo", "sz-xlinks")  # sz-xlinks = cross-links other lanes added (Reviewer, 16 Dec 2026); when-to-go link lane (Reviewer, 15 Dec 2026); snow-tracker lane: '<!--sz-snowlink--><div class="sz-snowlink">…</div>' (no nested divs)
 EXT_SEEN = {}
 
+# Sushil's must-use plugin suzu-company-whatsapp.php (17 Dec 2026, Sembark cut-over) rewrites every wa.me link at render to the
+# company WhatsApp; stored content and tel: links keep 917087488961. Accepted, not drift: mapped back and counted separately.
+WA_LIVE, WA_KIT = "wa.me/919816746566", "wa.me/917087488961"
+WA_SEEN = [0]
+
 
 def strip_external(h):
     for c in EXTERNAL:
@@ -100,7 +105,9 @@ def main():
     src = (KIT / "out" / f"{slug}.min.html").read_text(encoding="utf-8")
     ps, pl = P(), P()
     ps.feed(src[src.find('<div class="szi">'):])
-    pl.feed(region(lh))
+    rl = region(lh)
+    WA_SEEN[0] = rl.count(WA_LIVE)
+    pl.feed(rl.replace(WA_LIVE, WA_KIT))
     ts, tl = [norm(x) for x in ps.t], [norm(x) for x in pl.t]
     d = [l for l in difflib.unified_diff(ts, tl, lineterm="", n=0) if not l.startswith(("---", "+++", "@@"))]
     print(url)
@@ -112,6 +119,8 @@ def main():
     print("\n".join(d2[:40]))
     if any(EXT_SEEN.values()):
         print("external marked blocks ignored (accepted, not drift):", {k: v for k, v in EXT_SEEN.items() if v})
+    if WA_SEEN[0]:
+        print(f"WhatsApp links rewritten at render by suzu-company-whatsapp.php (accepted, not drift): {WA_SEEN[0]}")
     print("H1 count:", len(re.findall(r"<h1[\s>]", lh)), "| robots:", (re.search(r'<meta name="robots" content="([^"]*)"', lh) or [None, "?"])[1],
           "| title:", (re.search(r"<title>(.*?)</title>", lh, re.S) or [None, "?"])[1].strip()[:90])
     for m in re.finditer(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', region(lh), re.S):

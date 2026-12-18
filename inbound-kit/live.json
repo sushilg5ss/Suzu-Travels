@@ -664,5 +664,14 @@
   "blurb": "The lake town, quieter Kumaon hills and a Corbett safari in 5–6 days",
   "added": "2026-12-17",
   "focus": "nainital"
+ },
+ "gwalior": {
+  "id": 32140,
+  "path": "/india-tours/gwalior/",
+  "kind": "guide",
+  "label": "Gwalior",
+  "blurb": "A blue-tiled fort palace 118 km from Agra, on the way to Orchha and Khajuraho",
+  "added": "2026-12-18",
+  "focus": "gwalior"
  }
 }
