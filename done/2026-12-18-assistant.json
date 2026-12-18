@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-18-assistant",
+ "agent": "Suzu Assistant",
+ "summary": "Suzu v1.16: phone number typed in chat becomes a lead, Call button fixed to 70874 88961, booking help, GST/pickup/days answers, exact dates, 90/90 cab pages",
+ "files": [
+  {
+   "target": "suzu-assistant.js",
+   "sha256": "b0711065a9f3a73a26d9a83443ade7be71d1f3a60b1ec254bb84b5de9107774c",
+   "base_sha256": "b924363b3127b5c455b11a918a24323e84446670f83407df195ff7eb847dcb3f",
+   "url": "https://suzutravels.com/suzu-assistant.js"
+  },
+  {
+   "target": "index.html",
+   "sha256": "ed81bcaa1c18965fd96a29bf6b83562a1e48a382cd57a4ed92c9f7f9d08eb529",
+   "base_sha256": "2d38dffd1734b7a90fa5ef78f7e8c8ab8b1cf548462887f71c249f64126f24bd",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-18T10:45:07Z",
+ "status": "deployed"
+}
