@@ -90,7 +90,7 @@ Re-ranked 2026-10-01 by Cab SEO/QA (Keyword Planner IN/English, 1 Oct; head-term
 | 74 | [x] shimla-to-chandigarh-taxi — LIVE 2026-12-15 https://suzutravels.com/cabs/shimla-to-chandigarh-taxi/ (ID 30840) | shimla to chandigarh cab | 320 (HIGH) + shimla to chandigarh taxi 170 (MEDIUM) | NEW 9 Dec. Reverse of chandigarh-to-shimla (same km/f); IXC airport + Tricity drops |
 | 75 | [x] srinagar-to-leh-taxi — LIVE 2026-12-16 https://suzutravels.com/cabs/srinagar-to-leh-taxi/ (ID 31326) | srinagar to leh taxi | 210 (LOW; peak 390 May–Jun) | NEW 29 Oct. Season Jun–Oct, Zojila — build before spring |
 | 76 | [x] kashmir-taxi-package — LIVE 2026-12-17 https://suzutravels.com/cabs/kashmir-taxi-package/ (ID 31707) | kashmir taxi package | 210 (MEDIUM) | NEW 29 Oct. Multi-stop package page (per-day price) |
-| 77 | [ ] srinagar-airport-taxi | srinagar airport taxi | 170 (LOW) | NEW 9 Dec. SXR pickups → city/houseboats, Gulmarg, Pahalgam, Sonamarg (union-taxi rules); links srinagar-taxi-service |
+| 77 | [x] srinagar-airport-taxi — LIVE 2026-12-18 https://suzutravels.com/cabs/srinagar-airport-taxi/ (ID 32062) | srinagar airport taxi | 170 (LOW) | NEW 9 Dec. SXR pickups → city/houseboats, Gulmarg, Pahalgam, Sonamarg (union-taxi rules); links srinagar-taxi-service |
 | 78 | [ ] kullu-taxi-service | kullu taxi service | 170 (LOW) | NEW 9 Dec. Bhuntar airport + Kullu/Naggar/Kasol/Manali drops; keep distinct from manali-taxi-service |
 | 79 | [ ] delhi-to-lansdowne-taxi | delhi to lansdowne taxi | 170 (MEDIUM) | NEW 1 Nov. Weekend hill drive, ~260 km |
 | 80 | [ ] haridwar-to-dehradun-taxi | haridwar to dehradun taxi | 210 (HIGH) | NEW 9 Dec. Short transfer ~55 km; links haridwar-taxi-service, dehradun-taxi-service |
