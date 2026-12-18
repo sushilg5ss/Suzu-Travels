@@ -37,6 +37,11 @@ class P(HTMLParser):
             s.t.append(d.strip())
 
 
+# mu-plugin suzu-company-whatsapp.php (17 Dec 2026, CRM cut-over) rewrites stored wa.me links to this number on output.
+# Expected, so it is not counted as drift, but it is always printed (any OTHER number still shows as an ATTR DIFF).
+WA_STORED, WA_LIVE = "wa.me/917087488961", "wa.me/919816746566"
+
+
 def norm(x):
     x = html.unescape(x)
     for a, b in [("’", "'"), ("‘", "'"), ("“", '"'), ("”", '"'), ("…", "..."), ("×", "x"), ("′", "'"), ("″", '"'), ("&#038;", "&")]:
@@ -95,6 +100,10 @@ def main():
     print("TEXT DIFFS:", len(d))
     print("\n".join(d[:40]))
     aa, al = [norm(x) for x in ps.a], [norm(x) for x in pl.a]
+    nwa = sum(WA_LIVE in x for x in al)
+    if nwa:
+        print(f"NOTE: {nwa} wa.me links rewritten on output to {WA_LIVE} (mu-plugin, not drift)")
+        al = [x.replace(WA_LIVE, WA_STORED) for x in al]
     d2 = [l for l in difflib.unified_diff(aa, al, lineterm="", n=0) if not l.startswith(("---", "+++", "@@"))]
     print("ATTR DIFFS:", len(d2))
     print("\n".join(d2[:40]))
