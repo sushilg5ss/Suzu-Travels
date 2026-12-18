@@ -1,0 +1,128 @@
+{
+ "pulled": "2026-12-18",
+ "customer": "1172710099",
+ "lang": "en",
+ "note": "exact historical metrics, Dec 2025-Nov 2026, banded; intl = US+GB+AU+IL+DE+FR",
+ "kw": {
+  "mountain passes in india": {
+   "ww": 8100,
+   "IN": 8100,
+   "intl_US_GB_AU_IL_DE_FR": 110
+  },
+  "passes in india": {
+   "ww": 8100,
+   "IN": 8100,
+   "intl_US_GB_AU_IL_DE_FR": 110
+  },
+  "important passes in india": {
+   "ww": 1600,
+   "IN": 1600,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "himalayan passes": {
+   "ww": 1600,
+   "IN": 1000,
+   "intl_US_GB_AU_IL_DE_FR": 260
+  },
+  "passes in himachal pradesh": {
+   "ww": 1000,
+   "IN": 1000,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "highest motorable pass in india": {
+   "ww": 2900,
+   "IN": 2900,
+   "intl_US_GB_AU_IL_DE_FR": 20
+  },
+  "highest mountain pass in india": {
+   "ww": 320,
+   "IN": 320,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "highest motorable road in the world": {
+   "ww": 8100,
+   "IN": 8100,
+   "intl_US_GB_AU_IL_DE_FR": 390
+  },
+  "umling la pass": {
+   "ww": 18100,
+   "IN": 14800,
+   "intl_US_GB_AU_IL_DE_FR": 590
+  },
+  "mig la pass": {
+   "ww": 6600,
+   "IN": 6600,
+   "intl_US_GB_AU_IL_DE_FR": 390
+  },
+  "khardung la pass height": {
+   "ww": 5400,
+   "IN": 5400,
+   "intl_US_GB_AU_IL_DE_FR": 170
+  },
+  "rohtang pass height": {
+   "ww": 9900,
+   "IN": 9900,
+   "intl_US_GB_AU_IL_DE_FR": 140
+  },
+  "baralacha la pass": {
+   "ww": 60500,
+   "IN": 60500,
+   "intl_US_GB_AU_IL_DE_FR": 480
+  },
+  "kunzum pass": {
+   "ww": 9900,
+   "IN": 9900,
+   "intl_US_GB_AU_IL_DE_FR": 140
+  },
+  "shinku la pass": {
+   "ww": 390,
+   "IN": 320,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "zoji la pass": {
+   "ww": 40500,
+   "IN": 40500,
+   "intl_US_GB_AU_IL_DE_FR": 880
+  },
+  "nathu la pass": {
+   "ww": 90500,
+   "IN": 90500,
+   "intl_US_GB_AU_IL_DE_FR": 1300
+  },
+  "lipulekh pass": {
+   "ww": 12100,
+   "IN": 9900,
+   "intl_US_GB_AU_IL_DE_FR": 480
+  },
+  "bomdila pass": {
+   "ww": 6600,
+   "IN": 6600,
+   "intl_US_GB_AU_IL_DE_FR": 40
+  },
+  "passes in ladakh": {
+   "ww": 1600,
+   "IN": 1600,
+   "intl_US_GB_AU_IL_DE_FR": 30
+  },
+  "passes in uttarakhand": {
+   "ww": 590,
+   "IN": 590,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "list of passes in india": {
+   "ww": 170,
+   "IN": 170,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "pass meaning in geography": {
+   "ww": 390,
+   "IN": 390,
+   "intl_US_GB_AU_IL_DE_FR": 10
+  },
+  "nathula pass opening date": {
+   "ww": 10,
+   "IN": 10,
+   "intl_US_GB_AU_IL_DE_FR": 0
+  }
+ }
+}
