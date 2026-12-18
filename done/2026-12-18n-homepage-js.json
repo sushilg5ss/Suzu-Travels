@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-18n-homepage-js",
+ "agent": "Homepage Enhancement",
+ "summary": "3 hashed JS files: festival dates, quiz label, trip-date hook",
+ "files": [
+  {
+   "target": "nz/js/nz-tk-js.1a49b827.js",
+   "sha256": "1a49b82798a375f3a1315ea414e05edbeb58ffcd9b18ad238a7513dda64442da",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/js/nz-tk-js.1a49b827.js"
+  },
+  {
+   "target": "nz/js/nz-quiz-js.df8eb8ea.js",
+   "sha256": "df8eb8eadc2964c9d934ea8e752a7acf9b12451cf17599f90f74fe8d76bb4a61",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/js/nz-quiz-js.df8eb8ea.js"
+  },
+  {
+   "target": "nz/js/suzu-nature-2026-10-js.d15771eb.js",
+   "sha256": "d15771ebcf6c4287657fbbe69ad2509d2322502858a94b639d1d21c566b9f724",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/js/suzu-nature-2026-10-js.d15771eb.js"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-18T18:04:00Z",
+ "status": "deployed"
+}
