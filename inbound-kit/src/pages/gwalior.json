@@ -18,7 +18,7 @@
   ["1 night", "enough for most visitors"],
   ["118 km", "73 mi from Agra by road"],
   ["Oct–Mar", "the comfortable months"],
-  ["Wednesday", "Jai Vilas Palace is closed"]
+  ["Check first", "Jai Vilas Palace closing day"]
  ],
  "q": "Is Gwalior worth visiting, and how do you fit it in?",
  "answer": "Yes, if you like forts and have a spare night after the Taj Mahal. <b>Gwalior</b> is a fort city in Madhya Pradesh, 118 km (73 mi) south of Agra by road, or about 1 h 12 min on the fastest listed train. One night covers the fort, its evening show in English and Jai Vilas Palace. We arrange it by private car, priced on request.",
@@ -63,7 +63,7 @@
    "kind": "prose",
    "paras": [
     "Down in the city, Jai Vilas Palace is a different world. Jayaji Rao Scindia commissioned it in 1874, and about 25 of its rooms are now the Jivaji Rao Scindia Museum. The two things people remember are the Darbar Hall, with its two giant chandeliers, and a silver model train with cut-glass wagons.",
-    "Listed hours are 10 am to 5 pm, and it is <b>closed on Wednesdays</b>. If your only full day in Gwalior is a Wednesday, change the order of your trip or see the palace on the afternoon you arrive.",
+    "The Gwalior district website lists 10 am to 5 pm, <b>closed on Wednesdays</b>. Other guides disagree: some say Mondays, and one updated in September 2026 says it opens every day. Confirm the day with the palace or your hotel before you fix your dates, and be most careful with a Wednesday or a Monday.",
     "For a longer list of sights in the city, see our separate guide to <a href=\"/places-to-visit-in-gwalior/\">places to visit in Gwalior</a>."
    ]
   },
@@ -77,7 +77,7 @@
    "head": ["Sight", "Listed hours", "Closed"],
    "rows": [
     ["Gwalior Fort", "6:00 am – 5:30 pm", "No closed day found — confirm locally"],
-    ["Jai Vilas Palace museum", "10 am – 5 pm", "Wednesday"],
+    ["Jai Vilas Palace museum", "10 am – 5 pm", "Wednesday on the district site; other guides differ — confirm"],
     ["Gujari Mahal museum", "10 am – 5 pm", "Monday"],
     ["Sound and light show in English, October–February", "7:20 – 7:55 pm", "Confirm on the day"],
     ["Sound and light show in English, March–September", "8:20 – 8:55 pm", "Confirm on the day"]
@@ -113,7 +113,7 @@
     ["Day 1", "Delhi", "Arrive and rest, or a short city tour"],
     ["Day 2", "Delhi → Agra", "Agra Fort and the Taj Mahal from across the river"],
     ["Day 3", "Agra → Gwalior", "Taj Mahal early (closed on Fridays), then 118 km (73 mi) to Gwalior; the fort's English show in the evening"],
-    ["Day 4", "Gwalior → Orchha", "The fort in the morning, Jai Vilas Palace (not on a Wednesday), then 124 km (77 mi) to Orchha"],
+    ["Day 4", "Gwalior → Orchha", "The fort in the morning, Jai Vilas Palace (confirm its closing day first), then 124 km (77 mi) to Orchha"],
     ["Day 5", "Orchha → Khajuraho", "Orchha's palaces, then the road to Khajuraho"],
     ["Day 6", "Khajuraho", "The temples, then your onward journey"]
    ],
@@ -173,16 +173,18 @@
  "faqs": [
   ["Is Gwalior worth visiting?", "Yes, if you like forts and temples and have a spare night after Agra. You get a hilltop fort with a blue-tiled palace, giant Jain figures cut into the cliff, 11th-century temples, and a city palace with a silver model train. With only one week in India, we would put Jaipur first."],
   ["How far is Gwalior from Agra?", "118 km (73 miles) by road, according to the Gwalior district website. The fastest listed train takes about 1 hour 12 minutes from Agra Cantt. Check IRCTC for trains on your date."],
-  ["Can I visit Gwalior as a day trip from Agra?", "Yes, by a morning train or by car. You will have time for the fort and Jai Vilas Palace, but you will miss the evening sound and light show. Avoid Wednesdays, when the palace is closed."],
+  ["Can I visit Gwalior as a day trip from Agra?", "Yes, by a morning train or by car. You will have time for the fort and Jai Vilas Palace, but you will miss the evening sound and light show. Confirm the palace's closing day first: the district site says Wednesday, other guides differ."],
   ["How many days do you need in Gwalior?", "One night is enough for most visitors: the show on the evening you arrive, then the fort and Jai Vilas Palace the next day. Add a second night if you want to see the Bateshwar temples and the Chausath Yogini temple at Mitawali."],
   ["What time is the sound and light show in English?", "Madhya Pradesh Tourism lists the English show at 7:20–7:55 pm from October to February and 8:20–8:55 pm from March to September. Times can shift with the season, so confirm on the day."],
-  ["Which days are the museums closed?", "Jai Vilas Palace is closed on Wednesdays and the Gujari Mahal museum on Mondays. Both are listed as open 10 am to 5 pm on other days. Checked on 18 December 2026."],
+  ["Which days are the museums closed?", "The Gwalior district website lists Jai Vilas Palace as closed on Wednesdays and the Gujari Mahal museum on Mondays, both open 10 am to 5 pm on other days. For Jai Vilas Palace other guides say Monday, or open every day, so confirm before you go. Checked on 18 December 2026."],
   ["Is Gwalior Fort a UNESCO World Heritage Site?", "No. It has been on India's UNESCO Tentative List since February 2024, which is a step before nomination. Khajuraho, further along the same route, is a World Heritage Site."],
   ["Can I combine Gwalior with Orchha and Khajuraho?", "Yes, they lie on one route. Orchha is 124 km (77 miles) from Gwalior and Khajuraho 275 km (171 miles). We arrange it with one private car and driver; send us your dates for a day-by-day plan and a quote."]
  ],
  "sources": [
   ["Gwalior district — how to reach", "https://gwalior.nic.in/en/how-to-reach/"],
   ["Gwalior district — Jai Vilas Palace and museum", "https://gwalior.nic.in/en/tourist-place/jai-vilas-palace-and-museum/"],
+  ["Outlook Traveller — Jai Vilas Palace (27 Apr 2024; lists Monday closing)", "https://www.outlooktraveller.com/destinations/india/a-maharajas-marvels-inside-gwaliors-opulent-jai-vilas"],
+  ["Traveliac — Jai Vilas Palace (updated 18 Sep 2026; lists it open every day)", "https://traveliac.com/india/madhya-pradesh/gwalior/jai-vilas-palace"],
   ["Gwalior district — Gujari Mahal museum", "https://gwalior.nic.in/en/tourist-place/gujari-mahal-archaeological-museum/"],
   ["MP Tourism — sound and light shows", "https://www.mptourism.com/sound-light-show-in-madhya-pradesh.html"],
   ["MP Tourism — Gwalior", "https://www.mptourism.com/destination-gwalior.php"],

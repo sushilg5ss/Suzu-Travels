@@ -79,3 +79,5 @@ Conversions: 204 km = 127 mi · 232 km = 144 mi · 370 km = 230 mi · 260 km = 1
 - Himachal Pradesh Tourism — Manali; Dharamshala
 - PM India — Atal Tunnel inauguration note (BRO project)
 - National Portal of India — Manali and Keylong / Shimla information (HPTDC)
+
+**Correction 18 Dec 2026 (Reviewer):** fact 1 age limit changed. G.S.R. 131(E), 13 Feb 2026, in force 1 Apr 2026 (TeamLease RegTech): 12 → 15 years, Delhi-registered diesel 10 (Business Dunia 25 Aug 2026, Yaanx 23 Nov 2026; gazette text itself not read). Each trip must start or end in the vehicle's home state, max 60 days outside.

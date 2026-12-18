@@ -51,3 +51,5 @@ best month · tulips · snow · Chillai Kalan · July/August (Amarnath) · safe?
 
 ## Sources to list on the page
 JMA/WMO normals · Kashmir Life (Chillai Kalan) · Drishti (tulip garden 2026) · AIR News (Amarnath 2026) · JKTDC skiing · UK FCDO · US State Dept · indianvisaonline.gov.in
+
+**Added 18 Dec 2026 (Reviewer):** J&K Police winter advisory 16 Dec 2026 (Kashmir Observer; Kashmir Life 17 Dec): start for snowbound areas after 10 am, finish before 4 pm, chains where required, avoid avalanche-prone areas, helpline 112. US Level 4 re-read by Research 18 Dec, FCDO by Reviewer 15 Dec.

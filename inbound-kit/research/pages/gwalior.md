@@ -53,6 +53,8 @@ Quotable answer shape: "Gwalior is a fort city in Madhya Pradesh, 118 km (73 mi)
 | 18 | Mean min/max °C (°F), 1991–2020: Jan 7.5/22.2 (46/72) · Feb 10.8/26.7 (51/80) · Mar 16.2/32.9 (61/91) · Apr 21.2/38.3 (70/101) · May 26.4/41.8 (80/107) · Jun 28.4/39.9 (83/104) · Oct 19.0/34.0 (66/93) · Nov 13.0/29.7 (55/85) · Dec 8.5/24.5 (47/76). Rain: Jul 220 mm, Aug 220 mm, Sep 160 mm; year 780 mm | https://climatestotravel.com/climate/india/gwalior (not an official site; its monthly means are within about 0.8 °C of the JMA table https://ds.data.jma.go.jp/gmd/tcc/tcc/products/climate/normal/parts/NrmMonth_e.php?stn=42361) | 18 Dec 2026 |
 | 19 | Best time October to March (MP Tourism advises avoiding summer) | fact 17 page | 18 Dec 2026 |
 
+**Correction 18 Dec 2026 (Reviewer):** fact 6, closed day is DISPUTED. District site + Veena World (2022): Wednesday. Outlook Traveller (27 Apr 2024) + Trawell: Monday. Traveliac (18 Sep 2026, AI-assisted) says the palace's own site lists it open all seven days. jaivilaspalace.in could not be opened. Page now says: confirm the day.
+
 ## Legal notes (verbatim lines the page must carry)
 - visa: "Apply yourself only at the official site indianvisaonline.gov.in — beware look-alike sites that charge extra. We are not a visa agency."
 - tickets: "Foreign visitors pay a higher ticket price than Indian citizens at several sights, and separate tickets apply. Prices change, so check the official counter or site on the day." (no ₹ figures)
