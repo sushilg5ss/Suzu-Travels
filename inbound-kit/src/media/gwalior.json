@@ -1,0 +1,113 @@
+{
+ "_note": "Media for /india-tours/gwalior/. Made by the Page Builder (day) 18 Dec 2026 (Step 1.3). 4 new Pexels photos of Gwalior (CREDITS.md). No cost ladder (price on request).",
+ "hero": {
+  "kicker": "MADHYA PRADESH",
+  "scenes": [
+   {
+    "img": "px-5949485.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.05,
+     "x": -30,
+     "y": 0
+    }
+   },
+   {
+    "img": "px-35795764.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.05,
+     "x": 30,
+     "y": 0
+    }
+   },
+   {
+    "img": "px-5949482.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.04,
+     "x": -20,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.0,
+     "x": 20,
+     "y": 0
+    }
+   },
+   {
+    "img": "px-4164281.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.0,
+     "x": 0,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.05,
+     "x": -30,
+     "y": 0
+    }
+   }
+  ],
+  "steps": [
+   "GWALIOR, INDIA",
+   "BLUE-TILED PALACE",
+   "GIANTS IN THE ROCK",
+   "118 KM FROM AGRA"
+  ]
+ },
+ "route": {
+  "title": "AGRA TO KHAJURAHO",
+  "sub": "By car via Gwalior · positions approximate",
+  "bounds": "auto",
+  "dur": 11,
+  "stops": [
+   {
+    "name": "Delhi",
+    "sub": "start",
+    "day": "Day 1",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   {
+    "name": "Agra",
+    "sub": "Taj Mahal",
+    "day": "Day 2–3",
+    "lat": 27.18,
+    "lon": 78.01
+   },
+   {
+    "name": "Gwalior",
+    "sub": "fort and palace",
+    "day": "Day 3–4",
+    "lat": 26.22,
+    "lon": 78.18
+   },
+   {
+    "name": "Orchha",
+    "sub": "Bundela palaces",
+    "day": "Day 4–5",
+    "lat": 25.35,
+    "lon": 78.64
+   },
+   {
+    "name": "Khajuraho",
+    "sub": "temples",
+    "day": "Day 5–6",
+    "lat": 24.85,
+    "lon": 79.93
+   }
+  ]
+ }
+}

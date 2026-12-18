@@ -1,0 +1,207 @@
+{
+ "path": "/india-tours/gwalior/",
+ "parent": 11411,
+ "kind": "guide",
+ "title": "Gwalior, India: The Fort, the Palace and How to Add It to Agra",
+ "seo_title": "Gwalior, India: Fort, Palace & How to Add It to Agra",
+ "seo_desc": "Gwalior for foreign visitors: the fort, Jai Vilas Palace, closed days, the English sound and light show, real temperatures, and how to get there from Agra.",
+ "focus": "gwalior",
+ "label": "Gwalior",
+ "blurb": "A blue-tiled fort palace 118 km from Agra, on the way to Orchha and Khajuraho",
+ "kicker": "Gwalior · Madhya Pradesh",
+ "tag": "A hilltop fort with blue tiles, giant rock carvings and an evening show in English.",
+ "sub": "An honest guide to Gwalior for travellers from the US, UK, Europe, Australia and Canada: whether it is worth a night after the Taj Mahal, what is open on which day, train or car from Agra, what the weather is really like, and how to carry on to Orchha and Khajuraho.",
+ "hero_alt": "The round, blue-tiled towers of the Man Singh Palace on the cliff of Gwalior Fort, with a ramp and the valley below, Madhya Pradesh, India",
+ "cta1": "See what to do",
+ "talk": true,
+ "chips": [
+  ["1 night", "enough for most visitors"],
+  ["118 km", "73 mi from Agra by road"],
+  ["Oct–Mar", "the comfortable months"],
+  ["Wednesday", "Jai Vilas Palace is closed"]
+ ],
+ "q": "Is Gwalior worth visiting, and how do you fit it in?",
+ "answer": "Yes, if you like forts and have a spare night after the Taj Mahal. <b>Gwalior</b> is a fort city in Madhya Pradesh, 118 km (73 mi) south of Agra by road, or about 1 h 12 min on the fastest listed train. One night covers the fort, its evening show in English and Jai Vilas Palace. We arrange it by private car, priced on request.",
+ "facts": [
+  ["1486–1516", "reign of Raja Man Singh Tomar, who built the blue-tiled palace"],
+  ["About 90 m", "300 ft — how high the fort stands above the ground"],
+  ["17 m", "57 ft — one of the Jain figures cut into the cliff"],
+  ["Tentative List", "UNESCO, submitted 2024 — not a World Heritage Site"]
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "nav": "Why go",
+   "h2": "Why stop in Gwalior — and who can skip it",
+   "kind": "prose",
+   "paras": [
+    "Most first trips to India go from Delhi to Agra and turn west to Jaipur. Gwalior lies the other way, 118 km (73 mi) south of Agra, on the road to <a href=\"/india-tours/orchha/\">Orchha</a> and <a href=\"/india-tours/khajuraho-temples/\">Khajuraho</a>. If you are heading that way, it breaks the journey with one of the most unusual palaces on the route: round towers banded with blue and yellow tiles, on top of a cliff.",
+    "<b>Go</b> if you like forts, temples and history, or if you want a night between Agra and Orchha instead of one long day on the road. <b>Skip it</b> if you have only a week in India and have not yet seen Jaipur; our <a href=\"/india-tours/golden-triangle-itinerary-7-days/\">7-day Golden Triangle plan</a> is the better use of those days.",
+    "Music lovers have a second reason. Gwalior has been a UNESCO Creative City of Music since 2023, and the free Tansen Samaroh festival of classical music is held here every December near the tomb of the musician Tansen."
+   ]
+  },
+  {
+   "id": "fort",
+   "nav": "The fort",
+   "h2": "What is inside Gwalior Fort",
+   "kind": "cards",
+   "style": "alt",
+   "lead": "The fort is a whole hilltop, not one building. According to India's UNESCO submission, the fortifications were complete by 773 CE. Vehicles go up the long ramp at the Urwahi Gate; the Qila Gate is for people on foot.",
+   "items": [
+    ["Man Singh Palace", "The palace on the postcards, also called Man Mandir. Raja Man Singh Tomar, who ruled from 1486 to 1516, built it and decorated it with blue and yellow tiles."],
+    ["The Jain giants", "Huge figures cut straight into the cliff near the Urwahi Gate in the 15th century. One is 17 m (57 ft) tall. You pass them on the way up, so ask your driver to stop."],
+    ["Sas-Bahu temples", "A pair of 11th-century temples covered in fine stone carving."],
+    ["Teli ka Mandir", "An older temple on the plateau, from the 8th or 9th century."],
+    ["Chaturbhuj temple and its zero", "A small temple with an inscription that holds one of the oldest written zeros. India's UNESCO submission calls it the second oldest reference to zero in mathematics."],
+    ["Gujari Mahal museum", "An archaeological museum with sculpture from the region, 1.6 km (1 mi) from the railway station. Listed hours 10 am–5 pm, closed on Mondays."]
+   ]
+  },
+  {
+   "id": "palace",
+   "nav": "Jai Vilas Palace",
+   "h2": "Jai Vilas Palace: chandeliers and a silver train",
+   "kind": "prose",
+   "paras": [
+    "Down in the city, Jai Vilas Palace is a different world. Jayaji Rao Scindia commissioned it in 1874, and about 25 of its rooms are now the Jivaji Rao Scindia Museum. The two things people remember are the Darbar Hall, with its two giant chandeliers, and a silver model train with cut-glass wagons.",
+    "Listed hours are 10 am to 5 pm, and it is <b>closed on Wednesdays</b>. If your only full day in Gwalior is a Wednesday, change the order of your trip or see the palace on the afternoon you arrive.",
+    "For a longer list of sights in the city, see our separate guide to <a href=\"/places-to-visit-in-gwalior/\">places to visit in Gwalior</a>."
+   ]
+  },
+  {
+   "id": "hours",
+   "nav": "Hours & show",
+   "h2": "Opening hours, closed days and the English show",
+   "kind": "table",
+   "style": "alt",
+   "lead": "Gwalior's sights do not all close on the same day. This is the table to check before you fix your dates.",
+   "head": ["Sight", "Listed hours", "Closed"],
+   "rows": [
+    ["Gwalior Fort", "6:00 am – 5:30 pm", "No closed day found — confirm locally"],
+    ["Jai Vilas Palace museum", "10 am – 5 pm", "Wednesday"],
+    ["Gujari Mahal museum", "10 am – 5 pm", "Monday"],
+    ["Sound and light show in English, October–February", "7:20 – 7:55 pm", "Confirm on the day"],
+    ["Sound and light show in English, March–September", "8:20 – 8:55 pm", "Confirm on the day"]
+   ],
+   "note": "Opening hours and closed days are as listed by the Gwalior district and tourism sites when we checked on 18 December 2026. Confirm before you go. The Hindi show runs 50 minutes before the English one. Foreign visitors pay a higher ticket price than Indian citizens at several sights, and separate tickets apply. Prices change, so check the official counter or site on the day. Carry a card and some cash."
+  },
+  {
+   "id": "reach",
+   "nav": "Getting there",
+   "h2": "How to get to Gwalior from Agra and Delhi",
+   "kind": "table",
+   "head": ["Way in", "What to know"],
+   "rows": [
+    ["Train from Agra", "The fastest listed train, the Gatimaan Express, takes about 1 h 12 min from Agra Cantt and does not run on Fridays. Vande Bharat and Shatabdi trains take about 1 h 20–30 min. Check IRCTC for your date."],
+    ["Car from Agra", "118 km (73 mi). Your bags stay in the car, you can leave when you like, and the same car carries on to Orchha."],
+    ["Train from Delhi", "The Vande Bharat from Delhi (Hazrat Nizamuddin) to Khajuraho stops at Agra Cantt, Gwalior and Jhansi. It is listed six days a week, not on Mondays. Confirm on IRCTC."],
+    ["Car from Delhi", "321 km (199 mi). Better split with a night or two in Agra."],
+    ["By air", "The airport is 10 km (6 mi) from the city. Routes change, so check current flights before you plan around one."]
+   ],
+   "note": "Not sure which to choose? Our <a href=\"/india-tours/trains-vs-flights-in-india/\">trains and flights guide</a> explains classes and booking for foreign visitors."
+  },
+  {
+   "id": "route",
+   "nav": "Sample route",
+   "h2": "A sample route: Delhi → Agra → Gwalior → Orchha → Khajuraho",
+   "kind": "table",
+   "style": "alt",
+   "lead": "One car and one driver, with no long backtracking. It ends in Khajuraho, where you can take a train or a flight onward (check current schedules).",
+   "video": "route",
+   "video_caption": "Delhi and Agra first, a night in Gwalior, a night in Orchha, then the Khajuraho temples. Positions approximate.",
+   "head": ["Day", "Where", "What you do"],
+   "rows": [
+    ["Day 1", "Delhi", "Arrive and rest, or a short city tour"],
+    ["Day 2", "Delhi → Agra", "Agra Fort and the Taj Mahal from across the river"],
+    ["Day 3", "Agra → Gwalior", "Taj Mahal early (closed on Fridays), then 118 km (73 mi) to Gwalior; the fort's English show in the evening"],
+    ["Day 4", "Gwalior → Orchha", "The fort in the morning, Jai Vilas Palace (not on a Wednesday), then 124 km (77 mi) to Orchha"],
+    ["Day 5", "Orchha → Khajuraho", "Orchha's palaces, then the road to Khajuraho"],
+    ["Day 6", "Khajuraho", "The temples, then your onward journey"]
+   ],
+   "note": "Want it slower? Add a second night in Gwalior for the Bateshwar group, about 200 sandstone temples around 35 km (22 mi) away, and the Chausath Yogini temple at Mitawali, 37 km (23 mi) away and up about 100 steps."
+  },
+  {
+   "id": "weather",
+   "nav": "Weather",
+   "h2": "Gwalior weather: when to go",
+   "kind": "table",
+   "lead": "October to March is the best time, and Madhya Pradesh Tourism advises avoiding the summer. These are long-term averages, so single days can be hotter or colder.",
+   "head": ["Month", "Average low / high", "What it means"],
+   "rows": [
+    ["October", "19 / 34 °C (66 / 93 °F)", "Dry again, still hot at midday"],
+    ["November", "13 / 30 °C (55 / 85 °F)", "Warm days, cool evenings"],
+    ["December", "9 / 25 °C (47 / 76 °F)", "Pleasant days; bring a jacket for the evening show"],
+    ["January", "8 / 22 °C (46 / 72 °F)", "The coolest month"],
+    ["February", "11 / 27 °C (51 / 80 °F)", "Comfortable all day"],
+    ["March", "16 / 33 °C (61 / 91 °F)", "Warm; start early"],
+    ["April", "21 / 38 °C (70 / 101 °F)", "Hot"],
+    ["May and June", "26–28 / 40–42 °C (80–83 / 104–107 °F)", "Very hot — see below"],
+    ["July to September", "—", "The monsoon: most of the year's rain (about 780 mm, 31 in) falls now"]
+   ],
+   "note": "May and June average highs are around 40–42 °C (104–107 °F). Plan forts for early morning or choose October to March. Averages for 1991–2020 from climatestotravel.com, which is not an official weather service."
+  },
+  {
+   "id": "practical",
+   "nav": "Visa & health",
+   "h2": "Visa and health, briefly",
+   "kind": "callout",
+   "style": "dark",
+   "text": "<b>Visa:</b> Apply yourself only at the official site indianvisaonline.gov.in — beware look-alike sites that charge extra. We are not a visa agency. Our <a href=\"/india-tours/india-e-visa-guide/\">e-Visa guide</a> walks you through the form. <b>Health:</b> Consult your doctor, or see CDC / NHS Fit for Travel, before you travel. <b>On your feet:</b> the fort is a large, open hilltop, so wear good shoes and carry water."
+  },
+  {
+   "id": "how",
+   "nav": "How we arrange it",
+   "h2": "How we arrange your Gwalior trip",
+   "kind": "steps",
+   "lead": "Madhya Pradesh is outside our home region. We arrange Gwalior, Orchha and Khajuraho with local partners and a private car with driver; our office in Himachal plans the trip and stays your single point of contact.",
+   "items": [
+    ["Tell us your plan", "Your dates, how many of you, your passport country, and whether you want to carry on to Orchha and Khajuraho or return to Delhi."],
+    ["Get a day-by-day plan", "Private car and driver, hotels at your comfort level and the closed days worked around, with a US-dollar quote."],
+    ["Lock it with a 20% deposit", "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."],
+    ["Before the trip", "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."]
+   ]
+  }
+ ],
+ "prices": {
+  "h2": "Prices",
+  "lead": "A Gwalior stop is quoted on request — the number of nights, your hotels, the season and the size of your group change the total. You get a day-by-day plan with a US-dollar total before you pay anything. Many guests add it to a Golden Triangle trip, which has published prices:",
+  "rows": [
+   ["Gwalior, 1 or 2 nights — added to your India trip", "on request", "Private car and driver, hotel, guide on request; Orchha and Khajuraho quoted with it; excludes flights and trains, entry fees, meals not listed and tips"],
+   ["Golden Triangle — 4 days (Delhi, Agra, Jaipur)", "from US$299", "Per person, two sharing: private air-conditioned car and driver, hotels with breakfast, airport pick-up and drop, local guides at the main monuments"],
+   ["Golden Triangle — classic 6 days", "from US$449", "Per person, two sharing: private air-conditioned car and driver, hotels with breakfast, airport pick-up and drop, local guides at the main monuments"]
+  ]
+ },
+ "faqs": [
+  ["Is Gwalior worth visiting?", "Yes, if you like forts and temples and have a spare night after Agra. You get a hilltop fort with a blue-tiled palace, giant Jain figures cut into the cliff, 11th-century temples, and a city palace with a silver model train. With only one week in India, we would put Jaipur first."],
+  ["How far is Gwalior from Agra?", "118 km (73 miles) by road, according to the Gwalior district website. The fastest listed train takes about 1 hour 12 minutes from Agra Cantt. Check IRCTC for trains on your date."],
+  ["Can I visit Gwalior as a day trip from Agra?", "Yes, by a morning train or by car. You will have time for the fort and Jai Vilas Palace, but you will miss the evening sound and light show. Avoid Wednesdays, when the palace is closed."],
+  ["How many days do you need in Gwalior?", "One night is enough for most visitors: the show on the evening you arrive, then the fort and Jai Vilas Palace the next day. Add a second night if you want to see the Bateshwar temples and the Chausath Yogini temple at Mitawali."],
+  ["What time is the sound and light show in English?", "Madhya Pradesh Tourism lists the English show at 7:20–7:55 pm from October to February and 8:20–8:55 pm from March to September. Times can shift with the season, so confirm on the day."],
+  ["Which days are the museums closed?", "Jai Vilas Palace is closed on Wednesdays and the Gujari Mahal museum on Mondays. Both are listed as open 10 am to 5 pm on other days. Checked on 18 December 2026."],
+  ["Is Gwalior Fort a UNESCO World Heritage Site?", "No. It has been on India's UNESCO Tentative List since February 2024, which is a step before nomination. Khajuraho, further along the same route, is a World Heritage Site."],
+  ["Can I combine Gwalior with Orchha and Khajuraho?", "Yes, they lie on one route. Orchha is 124 km (77 miles) from Gwalior and Khajuraho 275 km (171 miles). We arrange it with one private car and driver; send us your dates for a day-by-day plan and a quote."]
+ ],
+ "sources": [
+  ["Gwalior district — how to reach", "https://gwalior.nic.in/en/how-to-reach/"],
+  ["Gwalior district — Jai Vilas Palace and museum", "https://gwalior.nic.in/en/tourist-place/jai-vilas-palace-and-museum/"],
+  ["Gwalior district — Gujari Mahal museum", "https://gwalior.nic.in/en/tourist-place/gujari-mahal-archaeological-museum/"],
+  ["MP Tourism — sound and light shows", "https://www.mptourism.com/sound-light-show-in-madhya-pradesh.html"],
+  ["MP Tourism — Gwalior", "https://www.mptourism.com/destination-gwalior.php"],
+  ["MP Tourism — Gwalior Fort", "https://www.mptourism.com/gwalior-fort-madhya-pradesh-historical-place.html"],
+  ["MP Tourism — Tansen Samaroh", "https://www.mptourism.com/Tansen-Samaroh-Gwalior-Madhya-Pradesh.htm"],
+  ["Incredible India — Gwalior travel guide", "https://www.incredibleindia.gov.in/en/madhya-pradesh/gwalior/gwalior-travel-guide"],
+  ["Incredible India — Gwalior Fort", "https://www.incredibleindia.gov.in/en/madhya-pradesh/gwalior/gwalior-fort"],
+  ["UNESCO Tentative List — Gwalior Fort", "https://whc.unesco.org/fr/listesindicatives/6730/"],
+  ["Outlook Traveller — UNESCO Creative City of Music, 2023", "https://www.outlooktraveller.com/News/gwalior-and-kozhikode-join-unesco-creative-cities-network"],
+  ["ixigo — Agra to Gwalior trains", "https://www.ixigo.com/by-train-rail/agra-to-gwalior-by-train"],
+  ["Wikipedia — Hazrat Nizamuddin–Khajuraho Vande Bharat Express", "https://en.wikipedia.org/wiki/Hazrat_Nizamuddin%E2%80%93Khajuraho_Vande_Bharat_Express"],
+  ["Climates to Travel — Gwalior averages 1991–2020", "https://climatestotravel.com/climate/india/gwalior"],
+  ["Government of India — e-Visa (official site)", "https://indianvisaonline.gov.in/"]
+ ],
+ "verified": "18 Dec 2026",
+ "cta": {
+  "h2": "Add Gwalior to your India trip",
+  "text": "Tell us your dates, where you start and how many of you. We reply with a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).",
+  "wa": "Hello Suzu Travels, I'm planning a trip with Gwalior. Dates: ___ , travellers: ___ , country: ___"
+ },
+ "links": ["orchha", "khajuraho-temples", "golden-triangle-itinerary-7-days", "taj-mahal-tour-from-delhi"]
+}
