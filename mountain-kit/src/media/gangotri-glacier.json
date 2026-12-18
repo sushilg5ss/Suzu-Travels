@@ -1,0 +1,114 @@
+{
+ "hero": {
+  "kicker": "GANGOTRI IN FOUR FACTS",
+  "size": 110,
+  "words": [
+   [
+    "30 KM",
+    "LONG."
+   ],
+   [
+    "SNOUT AT",
+    "3,950 M."
+   ],
+   [
+    "FEEDS THE",
+    "GANGA."
+   ],
+   [
+    "RECEDING",
+    "SINCE 1780."
+   ]
+  ],
+  "scenes": [
+   {
+    "img": "px-8985163.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     0,
+     3.8
+    ],
+    "from": {
+     "y": 300
+    },
+    "to": {
+     "y": 700
+    }
+   },
+   {
+    "img": "px-17613105.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     3.2,
+     7.0
+    ],
+    "from": {
+     "y": 250
+    },
+    "to": {
+     "y": 650
+    }
+   },
+   {
+    "img": "px-39295806.jpg",
+    "kind": "tilt",
+    "h": 2560,
+    "t": [
+     6.4,
+     10.2
+    ],
+    "from": {
+     "y": 500
+    },
+    "to": {
+     "y": 60
+    }
+   },
+   {
+    "img": "px-92081.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     9.6,
+     13.0
+    ],
+    "from": {
+     "scale": 1.08,
+     "x": -150
+    },
+    "to": {
+     "scale": 1.12,
+     "x": -175
+    }
+   }
+  ]
+ },
+ "ladder": {
+  "kicker": "GANGOTRI GROUP · UTTARAKHAND",
+  "title": "The peaks around the Gangotri Glacier",
+  "peaks": [
+   "shivling",
+   "meru-south",
+   "kedar-dome",
+   "bhagirathi-parbat-i",
+   "thalay-sagar",
+   "satopanth",
+   "chaukhamba-i"
+  ],
+  "names": {
+   "bhagirathi-parbat-i": "Bhagirathi I"
+  },
+  "subs": {
+   "shivling": "First climbed 1974",
+   "meru-south": "First climbed 1980",
+   "kedar-dome": "First climbed 1947",
+   "bhagirathi-parbat-i": "First climbed 1980",
+   "thalay-sagar": "First climbed 1979",
+   "satopanth": "First climbed 1947",
+   "chaukhamba-i": "At the glacier's head"
+  },
+  "end": "Seven summits from 6,543 m to 7,138 m"
+ }
+}

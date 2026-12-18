@@ -1,0 +1,118 @@
+{
+ "hero": {
+  "kicker": "SIACHEN IN FOUR FACTS",
+  "size": 110,
+  "words": [
+   [
+    "76 KM",
+    "OF ICE."
+   ],
+   [
+    "HEAD AT",
+    "5,753 M."
+   ],
+   [
+    "FEEDS THE",
+    "NUBRA."
+   ],
+   [
+    "DIPS BELOW",
+    "−50 °C."
+   ]
+  ],
+  "scenes": [
+   {
+    "img": "px-10925566.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     0,
+     3.8
+    ],
+    "from": {
+     "scale": 1.02,
+     "y": -60
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -30,
+     "y": -90
+    }
+   },
+   {
+    "img": "px-9683997.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     3.2,
+     7.0
+    ],
+    "from": {
+     "scale": 1.02,
+     "x": 60
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -20
+    }
+   },
+   {
+    "img": "px-38930225.jpg",
+    "kind": "land",
+    "h": 1188,
+    "t": [
+     6.4,
+     10.2
+    ],
+    "from": {
+     "scale": 1.04
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -30
+    }
+   },
+   {
+    "img": "px-10555794.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     9.6,
+     13.0
+    ],
+    "from": {
+     "scale": 1.04,
+     "x": -80
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -120
+    }
+   }
+  ]
+ },
+ "ladder": {
+  "kicker": "SIACHEN · EASTERN KARAKORAM",
+  "title": "Peaks around the Siachen Glacier",
+  "peaks": [
+   "singhi-kangri",
+   "apsarasas-kangri-i",
+   "ghent-kangri",
+   "k12",
+   "teram-kangri-i",
+   "saltoro-kangri"
+  ],
+  "names": {
+   "apsarasas-kangri-i": "Apsarasas I"
+  },
+  "subs": {
+   "singhi-kangri": "First climbed 1976",
+   "apsarasas-kangri-i": "First climbed 1976",
+   "ghent-kangri": "First climbed 1961",
+   "k12": "First climbed 1974",
+   "teram-kangri-i": "First climbed 1975",
+   "saltoro-kangri": "First climbed 1962"
+  },
+  "end": "All six stand in a restricted military zone"
+ }
+}
