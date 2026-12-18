@@ -78,3 +78,7 @@
 - TTD expects about 8.34 lakh pilgrims.
 - Sources (as_of 2026-12-17): The Hans India, 16 Dec 2026, quoting TTD Additional EO — https://www.thehansindia.com/news/cities/tirupathi/ttd-completes-arrangements-for-ten-day-vaikunta-dwara-darshan-at-tirumala-1152163 ; Deccan Chronicle, 10 Dec 2026 — https://www.deccanchronicle.com/southern-states/andhra-pradesh/33-lakh-register-for-vaikunta-dwara-darshan-on-first-two-days-2012747 . TTD's own release was not read today.
 - **Page change:** dates row and FAQ still say "on the first days … e-DIP". After 29 Dec → past tense.
+
+## 8. Update 18 Dec 2026 — Tirupati SSD tokens paused
+- TTD has stopped the daily issue of **Slotted Sarva Darshan (SSD) tokens in Tirupati until 1 January 2027** because of the Vaikunta Dwara Darshan and New Year rush. After 21 December pilgrims can go straight to Tirumala and join the Sarva Darshan queue — The Hans India, 17 Dec 2026, citing TTD (TTD's own release not read): https://www.thehansindia.com/news/cities/tirupathi/tirumala-darshan-ssd-tokens-suspended-until-january-1-1152505
+- **Page change:** the booking section and the FAQ still tell pilgrims to collect an SSD token at the counters → add "not issued until 1 January 2027 (reported)". Remove the note after that date.

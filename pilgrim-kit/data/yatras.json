@@ -1923,6 +1923,13 @@
           "2027-04-14": "Mesh Sankranti/Baisakhi (Amrit Snan)",
           "2027-04-15": "listed bathing day",
           "2027-04-20": "Chaitra Purnima"
+        },
+        "reported_addition": {
+          "date": "2027-03-15",
+          "label": "Dev Doli - reported as a 4th Amrit Snan (11 snan days) on the official Kumbh website; official page not opened by us, not in the 14 Apr 2026 mela-administration list",
+          "source": "https://kumbhmela.info/en/haridwar-kumbh-2027/dates/",
+          "source_2": "https://kumbhlive.com/",
+          "as_of": "2026-12-18"
         }
       },
       "source": "PTI via The Week 2026-04-15 (Mela Officer Sonika Singh); The Statesman (Akhara Parishad: 14 Jan-20 Apr 2027)",
@@ -2155,7 +2162,9 @@
           "source_2": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ttd-planning-vaikunta-dwara-darshan-for-834-lakh-devotees-2005683",
           "update": "20-21 Dec: only devotees selected in the e-DIP (closed 5 Dec, 1.59 lakh selected). 22-29 Dec: free Sarva Darshan without tokens. VIP break darshan cancelled 19-29 Dec (self-protocol excepted). Supersedes the earlier 'first three days' detail.",
           "source_3": "https://www.thehansindia.com/news/cities/tirupathi/ttd-completes-arrangements-for-ten-day-vaikunta-dwara-darshan-at-tirumala-1152163",
-          "as_of": "2026-12-17"
+          "as_of": "2026-12-18",
+          "ssd_tokens": "Daily SSD token issue in Tirupati suspended until 1 Jan 2027 (The Hans India 17 Dec 2026, citing TTD)",
+          "source_4": "https://www.thehansindia.com/news/cities/tirupathi/tirumala-darshan-ssd-tokens-suspended-until-january-1-1152505"
         },
         "source": "https://news.tirumala.org/",
         "as_of": "2026-10-30"

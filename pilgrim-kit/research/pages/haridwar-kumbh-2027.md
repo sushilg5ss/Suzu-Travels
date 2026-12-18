@@ -65,3 +65,9 @@
 4. Free Press Journal — CM Dhami unveils official logo, website and anthem (12 Oct 2026) — https://www.freepressjournal.in/uttar-pradesh/haridwar-kumbh-2027-cm-pushkar-singh-dhami-unveils-official-logo-website-and-anthem
 5. Business Standard (ANI) — Haridwar gears up for Kumbh 2027 (21 Mar 2026) — https://www.business-standard.com/india-news/haridwar-gears-up-for-kumbh-2027-as-cm-dhami-fast-tracks-infra-projects-126032100082_1.html
 6. UNESCO — Kumbh Mela, Intangible Cultural Heritage (2017) — https://ich.unesco.org/en/RL/kumbh-mela-01258 (not opened today)
+
+## 7. Update 18 Dec 2026 — a fourth Amrit Snan (15 March) is reported
+- Two independent trackers say the **official Kumbh website now lists 11 snan days**, adding **Dev Doli, Mon 15 March 2027, as an Amrit Snan**. That makes four: 6, 8, 15 March and 14 April. kumbhmela.info logged the change on 16 Oct 2026; kumbhlive.com checked on 16 Dec 2026.
+- **The official page was not opened** (https://haridwarkumbh.uk.gov.in/snan-and-events, fetch not permitted in this run). The CM's list (28 Nov 2025) and the mela administration's list (14 Apr 2026) have three Amrit Snans and no 15 March.
+- **Page change:** open the official page first. If it lists 15 March → 11 snan days and 4 Amrit Snans everywhere (seo_desc, sub, chip, answer, dates rows, tips, FAQ + LD). If it cannot be opened → keep the 10 / 3 list and add one dates row: "Dev Doli snan, 15 Mar 2027 — reported as a fourth Amrit Snan on the official Kumbh website; check there before you book".
+- Sources (as_of 2026-12-18): https://kumbhmela.info/en/haridwar-kumbh-2027/dates/ · https://kumbhlive.com/
