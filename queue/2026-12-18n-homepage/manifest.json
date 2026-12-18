@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-18n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "Long weekends 2027 planner, Holi+Lohri date fix, WhatsApp button contrast, +31 links",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "e00327db205a87ecab8eae89d15ae24a69074123d5c81cecc2c78036ad151cec",
+   "base_sha256": "7ee75e52762bf86173e58f17735ef0668ae4b7facfa35f76454165929380687e",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 829498
+  }
+ ]
+}
