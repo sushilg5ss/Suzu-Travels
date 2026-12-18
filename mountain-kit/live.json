@@ -756,5 +756,14 @@
   "blurb": "Peaks, passes and tunnels from Kashmir to Manali",
   "added": "2026-12-17",
   "commercial": true
+ },
+ "mountain-ranges-of-india": {
+  "id": 32194,
+  "path": "/mountains-of-india/mountain-ranges-of-india/",
+  "kind": "guide",
+  "label": "Mountain ranges of India",
+  "blurb": "15 ranges, their states and highest peaks",
+  "added": "2026-12-18",
+  "commercial": false
  }
 }
