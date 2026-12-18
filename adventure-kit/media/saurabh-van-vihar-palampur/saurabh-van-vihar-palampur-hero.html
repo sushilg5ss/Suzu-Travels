@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,51,0) 0%, rgba(11,31,51,0.15) 38%, rgba(11,31,51,0.82) 54%, rgba(11,31,51,0.95) 100%); }
+      .panel { position: absolute; left: 1020px; top: 0; width: 860px; height: 1080px; }
+      .kicker { position: absolute; left: 0; top: 96px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; white-space: nowrap; }
+      .t1 { position: absolute; left: 0; top: 146px; color: #fff; font-weight: 800; font-size: 112px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t2 { position: absolute; left: 0; top: 278px; color: #d4a24c; font-weight: 800; font-size: 54px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.route { position: absolute; left: 0; top: 392px; width: 840px; height: 480px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; font-size: 28px; }
+      .bar { position: absolute; left: 0; top: 900px; width: 120px; height: 8px; background: #d4a24c; border-radius: 4px; }
+      .facts { position: absolute; left: 0; top: 926px; width: 860px; height: 80px; }
+      .fact { position: absolute; left: 0; top: 0; width: 860px; color: #fff; font-weight: 800; font-size: 44px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.2" data-track-index="0"><img id="im1" src="assets/stream.jpg" alt="" style="object-position:0% 6%" /></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="2.6" data-duration="3.2" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" src="assets/boats.jpg" alt="" style="object-position:0% 72%" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="5.2" data-duration="3.2" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/path.jpg" alt="" style="object-position:30% 55%" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="7.8" data-duration="3.2" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" src="assets/peaks.jpg" alt="" style="object-position:40% 25%" /></div></div>
+      <div id="sc5" class="scene clip" data-layout-allow-overflow data-start="10.6" data-duration="1.4" data-track-index="4"><div id="fd5" style="position:absolute;inset:0"><img id="im5" src="assets/stream.jpg" alt="" style="object-position:0% 6%" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="5" style="position:absolute;inset:0">
+        <div class="shade"></div>
+                <div class="panel">
+          <div class="kicker">PALAMPUR · KANGRA VALLEY</div>
+          <div class="t1" style="font-size:86px;top:158px">Saurabh Van Vihar</div>
+          <div class="t2">Riverside forest park</div>
+          <svg class="route" viewBox="0 0 840 480">
+            <path d="M 30 150 C 110 90 190 90 270 150 S 430 210 510 150 S 690 90 810 140" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="10" stroke-linecap="round" />
+            <path id="gold" d="M 30 150 C 110 90 190 90 270 150 S 430 210 510 150 S 690 90 810 140" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+            <g id="dot"><path d="M -40 -14 L 40 -14 L 26 14 L -26 14 Z" fill="#fff" stroke="#0b1f33" stroke-width="4" /><rect x="-14" y="-36" width="26" height="22" rx="4" fill="#d4a24c" stroke="#0b1f33" stroke-width="4" /></g>
+            <text x="0" y="262" style="font-size:24px;fill:#d4a24c;letter-spacing:3px">FROM PALAMPUR TOWN</text>
+            <text x="0" y="364" style="font-size:96px">About 3–4 km</text>
+            <text x="0" y="424" style="font-size:30px;fill:rgba(255,255,255,0.88)">Easy 1–2 hours, all ages</text>
+          </svg>
+          <div style="position:absolute;left:0;top:1024px;color:rgba(255,255,255,0.75);font-weight:500;font-size:19px;white-space:nowrap">Photos: ShashankSharma2511, Gagansalaria (CC BY-SA) · lake, forest: representative</div>
+          <div class="bar"></div>
+          <div class="facts">
+            <div class="fact" id="f1">By the Neugal river</div>
+            <div class="fact" id="f2">Paddle boats on a small lake</div>
+            <div class="fact" id="f3">Easy forest and lawn walks</div>
+            <div class="fact" id="f4">Snowy Dhauladhar views</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#im1", { scale: 1, x: 0 }, { scale: 1.07, x: -30, duration: 3.2, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.06, y: 0 }, { scale: 1, y: -24, duration: 3.2, ease: "none" }, 2.6);
+      tl.fromTo("#im3", { scale: 1, x: 0 }, { scale: 1.07, x: 30, duration: 3.2, ease: "none" }, 5.2);
+      tl.fromTo("#im4", { scale: 1.07, y: 10 }, { scale: 1, y: -10, duration: 3.2, ease: "none" }, 7.8);
+      tl.fromTo("#im5", { scale: 1, x: 0 }, { scale: 1, x: 0, duration: 1.4, ease: "none" }, 10.6);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 2.6);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 5.2);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 7.8);
+      tl.fromTo("#fd5", { opacity: 0 }, { opacity: 1, duration: 1.35, ease: "sine.inOut" }, 10.6);
+      const gold = document.getElementById("gold");
+      const dot = document.getElementById("dot");
+      const L = gold.getTotalLength();
+      gold.style.strokeDasharray = L + " " + L;
+      function route(k) {
+        gold.style.strokeDashoffset = (L * (1 - k)).toFixed(1);
+        const p = gold.getPointAtLength(Math.max(0.01, L * k));
+        const q = gold.getPointAtLength(Math.min(L, L * k + 4)), o = gold.getPointAtLength(Math.max(0, L * k - 4));
+        const r = (Math.atan2(q.y - o.y, q.x - o.x) * 180) / Math.PI;
+        dot.setAttribute("transform", "translate(" + p.x.toFixed(1) + "," + (p.y - 16).toFixed(1) + ") rotate(" + r.toFixed(1) + ")");
+      }
+      route(0);
+      const rt = { k: 0 };
+      tl.fromTo(rt, { k: 0 }, { k: 1, duration: 7.5, ease: "sine.inOut", immediateRender: false, onUpdate: () => route(rt.k) }, 0.8);
+      tl.to(["#gold", "#dot"], { opacity: 0, duration: 0.4, ease: "power1.in" }, 10.5);
+      const rs = { k: 1 };
+      tl.fromTo(rs, { k: 1 }, { k: 0, duration: 0.01, immediateRender: false, onUpdate: () => route(rs.k) }, 11.0);
+      tl.to(["#gold", "#dot"], { opacity: 1, duration: 0.55, ease: "power1.out" }, 11.3);
+      tl.set(["#f2", "#f3", "#f4"], { opacity: 0 }, 0);
+      const seq = [["#f1", "#f2", 2.7], ["#f2", "#f3", 5.3], ["#f3", "#f4", 7.9], ["#f4", "#f1", 11.1]];
+      seq.forEach(([a, b, t]) => {
+        tl.to(a, { opacity: 0, y: -20, duration: 0.35, ease: "power2.in" }, t);
+        tl.fromTo(b, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.35);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
