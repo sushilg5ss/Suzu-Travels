@@ -228,6 +228,7 @@ VARIANTS = {
   "haridwar-to-badrinath-taxi": dict(routes=[("Haridwar","Badrinath")], kicker="JYOTIRMATH · BADRINATH DHAM"),
   "haridwar-to-rishikesh-taxi": dict(routes=[("Haridwar","Rishikesh")], kicker="HAR KI PAURI · RAM JHULA"),
   "dehradun-to-rishikesh-taxi": dict(routes=[("Dehradun","Rishikesh")], kicker="DOON VALLEY · JOLLY GRANT · RAM JHULA"),
+  "srinagar-airport-taxi": dict(routes=[("Srinagar Airport",None)], kicker="SXR · DAL LAKE · GULMARG · PAHALGAM"),
   "srinagar-to-gulmarg-taxi": dict(routes=[("Srinagar","Gulmarg")], kicker="DAL LAKE · TANGMARG · GULMARG GONDOLA"),
   "srinagar-to-leh-taxi": dict(routes=[("Srinagar","Leh")], kicker="ZOJILA · KARGIL · LAMAYURU · FOTU LA"),
   "srinagar-to-pahalgam-taxi": dict(routes=[("Srinagar","Pahalgam")], kicker="PAMPORE SAFFRON · LIDDER VALLEY"),

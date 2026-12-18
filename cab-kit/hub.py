@@ -156,6 +156,7 @@ def build():
              ("mussoorie-taxi-service", "Mussoorie taxi service", "Hotel pickups for Kempty Falls, Dhanaulti & Landour; drops to Dehradun, Jolly Grant, Rishikesh, Haridwar & Delhi."),
              ("delhi-airport-taxi", "Delhi airport taxi", "IGI T1, T2 & T3 arrivals pickup; drops to Agra, Jaipur, Haridwar, Chandigarh, Shimla & Manali."),
              ("srinagar-taxi-service", "Srinagar taxi service", "Airport pickups, Gulmarg, Pahalgam & Sonamarg day trips; drops to Jammu."),
+             ("srinagar-airport-taxi", "Srinagar airport taxi", "SXR arrivals pickup with flight tracking; drops to Dal Lake, Gulmarg, Pahalgam, Sonamarg & Jammu."),
              ("leh-taxi-service", "Leh taxi service", "Leh airport pickups and union taxis for Nubra, Pangong & Tso Moriri; drops to Kargil, Srinagar & Manali."),
              ("jammu-taxi-service", "Jammu taxi service", "Airport & Jammu Tawi pickups, Vaishno Devi drops at Katra, Patnitop & Shiv Khori; drops to Srinagar, Amritsar & Delhi."),
              ("jammu-airport-taxi", "Jammu airport taxi", "IXJ arrivals pickup with flight tracking; drops to Katra, Patnitop, Srinagar, Pathankot & Amritsar."),
