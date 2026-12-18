@@ -388,6 +388,24 @@ const { chromium, devices } = require('playwright');
       r.mp.ok = r.mp.ok && r.mp.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v5.2: Maharashtra — dated Trimbakeshwar closure (5 Dec 2026 – 31 Jan 2027), open in February, Ellora never on Tuesday, Kumbh note; HI
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 900)));
+      const warns = () => p3.$$eval('#warns .warn', x => x.map(y => y.textContent));
+      const open = async (d, p, l, e) => { const st = { v: 1, s: 'mumbai', e: e || 'mumbai', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await warns(), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
+      const full = [['nashik', 2], ['shirdi', 1], ['aurangabad', 2]], T = /Trimbakeshwar Jyotirlinga/, C = /Trimbakeshwar temple is closed/;
+      const jan = await open('2027-01-08', full), feb = await open('2027-02-10', full), edge = await open('2027-01-31', full), last = await open('2027-01-30', full);
+      const via = await open('2027-01-08', [['nashik', 0], ['shirdi', 1]]), tue = await open('2027-02-12', full), kumbh = await open('2027-08-01', [['nashik', 2]]);
+      await p3.evaluate(() => SuzuTripPlanner.load('mh-shirdi-trimbak')); await p3.waitForTimeout(900); const short = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.evaluate(() => SuzuTripPlanner.load('mh-shirdi-ellora')); await p3.waitForTimeout(900);
+      const groups = await p3.$$eval('#h-place optgroup', x => x.map(g => g.label)); await p3.screenshot({ path: `${out}/${name}-4x-maharashtra.png`, fullPage: true });
+      const hi = await open('2027-01-08', full, 'hi'); hi.englishLeft = (hi.days.join(' ') + hi.warns.join(' ')).match(/[A-Za-z]{4,}/g) || [];
+      await p3.screenshot({ path: `${out}/${name}-4x-maharashtra-hi.png`, fullPage: true });
+      const has = (o, re) => o.days.some(t => re.test(t)), W = (o, re) => o.warns.some(t => re.test(t));
+      const checks = { janOut: !has(jan, T) && W(jan, C), febIn: has(feb, T) && !W(feb, C), edgeFeb1In: T.test(edge.days[1]) && !W(edge, C), lastOut: !has(last, T) && W(last, C), viaOut: !has(via, T) && W(via, C),
+        tueNoEllora: !has(tue, /Ellora Caves/) && W(tue, /Ellora Caves.*closed on Tuesday/), grish: has(feb, /Grishneshwar/) && has(feb, /Ellora Caves/), shirdi: has(feb, /Sai Baba Samadhi/), kumbh: W(kumbh, /Kumbh Mela/) && !W(feb, /Kumbh Mela/), len: feb.days.length === 6 && short.days.length === 4, group: groups.includes('Maharashtra'), hi: !hi.englishLeft.length && !hi.overflow, overflow: !jan.overflow && !feb.overflow };
+      r.maharashtra = { checks, jan, feb, tue: { days: tue.days, warns: tue.warns }, short, hi, ok: Object.values(checks).every(Boolean) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v5.1: Gujarat — Rajkot round trip (4D) + Ahmedabad round trip with Gir (6D); no jungle safari in July, no Devalia on Wednesday; HI
       await p3.goto('about:blank'); await p3.goto(base, { waitUntil: 'load' }); await p3.waitForTimeout(800);
       const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 900)));

@@ -1547,5 +1547,53 @@
    "pilgrimage",
    "family"
   ]
+ },
+ {
+  "id": "mh-shirdi-trimbak",
+  "cat": "pilgrim",
+  "name": "Shirdi & Trimbakeshwar — Sai Baba darshan & Jyotirlinga, Mumbai round trip",
+  "hi": "शिरडी और त्र्यंबकेश्वर — साईं बाबा दर्शन और ज्योतिर्लिंग, मुंबई राउंड ट्रिप",
+  "start": "mumbai",
+  "end": "mumbai",
+  "stops": [
+   [
+    "nashik",
+    2
+   ],
+   [
+    "shirdi",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
+  "id": "mh-shirdi-ellora",
+  "cat": "pilgrim",
+  "name": "Trimbakeshwar – Shirdi – Grishneshwar & Ellora Caves, Mumbai round trip",
+  "hi": "त्र्यंबकेश्वर – शिरडी – घृष्णेश्वर और एलोरा गुफाएँ, मुंबई राउंड ट्रिप",
+  "start": "mumbai",
+  "end": "mumbai",
+  "stops": [
+   [
+    "nashik",
+    2
+   ],
+   [
+    "shirdi",
+    1
+   ],
+   [
+    "aurangabad",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
  }
 ]

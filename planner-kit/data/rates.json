@@ -38,7 +38,11 @@
       "coorg": {"label": "Coorg hill resort / estate stay", "deluxe": 6200},
       "mp_heritage": {"label": "Maheshwar riverside / heritage-town hotel", "deluxe": 4000},
       "gujarat": {"label": "Dwarka / Somnath pilgrim-town hotel", "deluxe": 4800},
-      "gir": {"label": "Sasan Gir jungle resort", "deluxe": 5600}
+      "gir": {"label": "Sasan Gir jungle resort", "deluxe": 5600},
+      "shirdi": {"label": "Shirdi pilgrim-town hotel", "deluxe": 4800},
+      "nashik": {"label": "Nashik city hotel", "deluxe": 6200},
+      "aurangabad": {"label": "Aurangabad city hotel", "deluxe": 5400},
+      "mumbai": {"label": "Mumbai suburban hotel", "deluxe": 8500}
     },
     "tiers": [
       {"id": "standard", "name": "Standard (2★ / homestay)", "hi": "स्टैंडर्ड", "f": 0.7},

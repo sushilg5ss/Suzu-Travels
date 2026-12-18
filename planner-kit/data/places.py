@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir)
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad
 """
 
 P = []
@@ -520,6 +520,32 @@ add("gir", "Sasan Gir", "सासण गिर", 21.1689, 70.5960, "gujarat", "
      ("Junagadh — Uparkot Fort & Girnar foothills", 115, "Half-day trip to the old fort town below Girnar hill")],
     tip="Safari permits open online about three months ahead and sell out on weekends and holidays — share ID details early; sightings depend on luck", local_km=25)
 
+# v5.2 (18 Dec 2026): Maharashtra — Mumbai hub, Nashik (Trimbakeshwar), Shirdi, Aurangabad (Grishneshwar, Ellora). Sources research/festivals.md + rates-sources.md
+add("mumbai", "Mumbai", "मुंबई", 19.0896, 72.8656, "maharashtra", "hub", "mumbai",
+    [("Gateway of India & Marine Drive", 50, "Seafront drive in South Mumbai; best in the evening"),
+     ("Siddhivinayak Temple", 24, "Famous Ganesh temple at Prabhadevi; Tuesdays are very crowded")],
+    tip="Pickup from the airport, railway station or hotel — leave Mumbai early, the morning traffic is heavy", local_km=50)
+
+add("nashik", "Nashik & Trimbakeshwar", "नासिक और त्र्यंबकेश्वर", 19.9975, 73.7898, "maharashtra", "stay", "nashik",
+    [("Panchavati, Ramkund & Kalaram Temple", 10, "Godavari ghats and the temples of the Ramayana story in old Nashik"),
+     ("Trimbakeshwar Jyotirlinga darshan", 60, "One of the 12 Jyotirlingas, about 30 km from Nashik; reach early, the queue is long on Mondays and in Shravan"),
+     ("Pandav Leni caves", 18, "Old rock-cut Buddhist caves on a hill, about 20 minutes of steps"),
+     ("Nashik vineyard visit", 30, "Vineyard and winery stop outside the city; tours are priced on request")],
+    tip="Trimbakeshwar is about 1 hour from Nashik city; Kumbh works are going on in both towns, so keep extra time", local_km=30)
+
+add("shirdi", "Shirdi", "शिरडी", 19.7645, 74.4762, "maharashtra", "stay", "shirdi",
+    [("Sai Baba Samadhi Mandir & Dwarkamai darshan", 3, "Aartis at dawn, 12 noon, sunset and 10 PM; phones are not allowed inside"),
+     ("Shani Shingnapur Temple", 145, "Open-air Shani temple about 72 km from Shirdi; Saturdays and Amavasya are very crowded")],
+    tip="Thursdays, weekends and festival days bring the longest queues in Shirdi — book the darshan pass on the Sansthan website with photo ID", local_km=15)
+
+add("aurangabad", "Aurangabad (Chhatrapati Sambhajinagar)", "औरंगाबाद (छत्रपति संभाजीनगर)", 19.8762, 75.3433, "maharashtra", "stay", "aurangabad",
+    [("Bibi Ka Maqbara", 10, "Mughal tomb that looks like a smaller Taj Mahal"),
+     ("Grishneshwar Jyotirlinga darshan", 62, "One of the 12 Jyotirlingas, close to the Ellora caves; men are asked to remove their shirts before the inner sanctum"),
+     ("Ellora Caves & Kailasa Temple (closed Tuesdays)", 5, "World Heritage caves with a temple cut from a single rock"),
+     ("Daulatabad Fort", 8, "Hill fort on the Ellora road; a steep climb to the top"),
+     ("Ajanta Caves (closed Mondays)", 205, "World Heritage painted caves; a full day from the city")],
+    tip="Ellora is closed on Tuesdays and Ajanta on Mondays — choose your dates around them", local_km=30)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -536,6 +562,8 @@ CLOSED_DAYS = {
     "Napier Museum & Art Gallery (closed Mondays)": [1],
     "Mysuru Zoo (closed Tuesdays)": [2],               # mysuruzoo.info/visit: "Every Tuesday Holiday"
     "Devalia Safari Park (closed Wednesdays)": [3],   # girlion.gujarat.gov.in/TermsConditions.aspx: closed every Wednesday
+    "Ellora Caves & Kailasa Temple (closed Tuesdays)": [2],   # research/festivals.md, 18 Dec 2026
+    "Ajanta Caves (closed Mondays)": [1],              # incredibleindia.gov.in ajanta-caves: closed on Mondays
     "Padmanabhapuram Palace (closed Mondays)": [1],    # keralatourism.org / Kerala Archaeology: palace closed on Mondays  # keralatourism.org/destination/napier-museum-thiruvananthapuram/327: Monday holiday; Wed opens 1 PM
 }
 for _p in P:
@@ -545,5 +573,16 @@ for _p in P:
             if not _s["note"] and "closed" not in _s["n"]:
                 _s["note"] = "closed Mondays"
 assert sum(1 for _p in P for _s in _p["sights"] if "cl" in _s) == len(CLOSED_DAYS)
+
+# v5.2 dated closures [from, to] (ISO, inclusive): the day planner leaves the sight out on these dates and shows a red note.
+# Remove / update an entry when the official date changes (sources research/festivals.md).
+DATED_CLOSED = {
+    "Trimbakeshwar Jyotirlinga darshan": ["2026-12-05", "2027-01-31"],   # Nashik collector's order, 2 Dec 2026 (Kumbh works); daily puja continues
+}
+for _p in P:
+    for _s in _p["sights"]:
+        if _s["n"] in DATED_CLOSED:
+            _s["sx"] = DATED_CLOSED[_s["n"]]
+assert sum(1 for _p in P for _s in _p["sights"] if "sx" in _s) == len(DATED_CLOSED)
 
 PLACES = P
