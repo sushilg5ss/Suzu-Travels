@@ -1,0 +1,127 @@
+{
+ "desktop": {
+  "cls": 0.0038,
+  "h1": 1,
+  "overflow": 0,
+  "keep": [],
+  "tp": true,
+  "sb": "",
+  "ny": true,
+  "lw": {
+   "tabs": 11,
+   "first": "25–27 Dec ’26 | Christmas | 3 days · no leave",
+   "panels": 1,
+   "wa": 11,
+   "h": 761
+  },
+  "panelsOv": [],
+  "minTap": [],
+  "keyEnd": "24–26 Dec | Christmas 2027 | 3 days · 0–1 day’s leave",
+  "waText": "https://wa.me/919816746566?text=Hi Suzu Travels, please plan a trip for the long weekend: Republic Day, 23–26 Jan (4 days · 1 day’s leave). We are 2 adults, starting from  [Ref: DR-home]",
+  "ics": "long-weekend-2027-01-23.ics DTSTART;VALUE=DATE:20270123 DTEND;VALUE=DATE:20270127 SUMMARY:Long weekend: Republic Day",
+  "sheetJan": [
+   "₹9,499",
+   {
+    "open": true,
+    "foot": "Package · off-season · per person ₹9,499 Book this trip",
+    "wa": 1
+   }
+  ],
+  "sheetMar": [
+   "₹21,249",
+   {
+    "open": true,
+    "foot": "Package · peak · per person ₹21,249 Book this trip",
+    "wa": 1
+   }
+  ],
+  "fest": [
+   "24 DEC 26 Christmas & New Year in the hills  Shimla · Manali",
+   "14 JAN 27 Lohri  Punjab · Himachal · Bonfire night; Amritsar",
+   "26 JAN 27 Republic Day  Delhi · All India · Parade on Kartav",
+   "— FEB 27 Losar (Tibetan New Year)  Spiti · Ladakh · Dharamsh",
+   "6 MAR 27 Maha Shivaratri  Baijnath · Jyotirlingas · Night-lo",
+   "23 MAR 27 Holi  All India · Colour festival; Barsana & Vrind"
+  ],
+  "overflow2": 0,
+  "planner": "/plan-your-trip/?embed=1&from=chandigarh&date=2027-01-08&ad=",
+  "book": true,
+  "ladakh": 6,
+  "sheet": [
+   true,
+   1,
+   "#trip-glimpses-ladakh"
+  ],
+  "deep": true,
+  "errors": [],
+  "console": [
+   "Access to script at 'https://embed.tawk.to/6ae9c3c433799b3c3725940c/1k6gi9ebs' from origin 'https://suzutravels.com' has been blocked by COR",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "bad": [],
+  "posts": [
+   "------WebKitFormBoundarykedQVlPQo2OAkzk3\r\nContent-Disposition: form-data; name=\"action\"\r\n\r"
+  ]
+ },
+ "mobile": {
+  "cls": 0.0009,
+  "h1": 1,
+  "overflow": 0,
+  "keep": [],
+  "tp": true,
+  "sb": "",
+  "ny": true,
+  "lw": {
+   "tabs": 11,
+   "first": "25–27 Dec ’26 | Christmas | 3 days · no leave",
+   "panels": 1,
+   "wa": 11,
+   "h": 1168
+  },
+  "panelsOv": [],
+  "minTap": [],
+  "keyEnd": "24–26 Dec | Christmas 2027 | 3 days · 0–1 day’s leave",
+  "waText": "https://wa.me/919816746566?text=Hi Suzu Travels, please plan a trip for the long weekend: Republic Day, 23–26 Jan (4 days · 1 day’s leave). We are 2 adults, starting from  [Ref: DR-home]",
+  "ics": "long-weekend-2027-01-23.ics DTSTART;VALUE=DATE:20270123 DTEND;VALUE=DATE:20270127 SUMMARY:Long weekend: Republic Day",
+  "sheetJan": [
+   "₹9,499",
+   {
+    "open": true,
+    "foot": "Package · off-season · per person ₹9,499 Book this trip",
+    "wa": 1
+   }
+  ],
+  "sheetMar": [
+   "₹21,249",
+   {
+    "open": true,
+    "foot": "Package · peak · per person ₹21,249 Book this trip",
+    "wa": 1
+   }
+  ],
+  "fest": [
+   "24 DEC 26 Christmas & New Year in the hills  Shimla · Manali",
+   "14 JAN 27 Lohri  Punjab · Himachal · Bonfire night; Amritsar",
+   "26 JAN 27 Republic Day  Delhi · All India · Parade on Kartav",
+   "— FEB 27 Losar (Tibetan New Year)  Spiti · Ladakh · Dharamsh",
+   "6 MAR 27 Maha Shivaratri  Baijnath · Jyotirlingas · Night-lo",
+   "23 MAR 27 Holi  All India · Colour festival; Barsana & Vrind"
+  ],
+  "overflow2": 0,
+  "planner": "/plan-your-trip/?embed=1&from=chandigarh&date=2027-01-08&ad=",
+  "book": true,
+  "ladakh": 6,
+  "sheet": [
+   true,
+   1,
+   "#trip-glimpses-ladakh"
+  ],
+  "deep": true,
+  "errors": [],
+  "console": [],
+  "bad": [],
+  "posts": [
+   "------WebKitFormBoundaryXt1vp3HQwy9q4uHU\r\nContent-Disposition: form-data; name=\"action\"\r\n\r"
+  ]
+ }
+}
