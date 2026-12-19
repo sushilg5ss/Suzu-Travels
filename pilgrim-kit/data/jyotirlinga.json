@@ -565,6 +565,13 @@
         "q": "How far is Omkareshwar from Mahakaleshwar?",
         "a": "About 140 km by road via Indore (Omkareshwar Mandir Trust FAQ)."
       }
+    ],
+    "status_notes": [
+      {
+        "as_of": "2026-12-19",
+        "note": "VIP and protocol darshan suspended 25 Dec 2026 - 5 Jan 2027; all devotees use the general queue (official to IANS; formal notification awaited). Nothing reported on Bhasma Aarti booking.",
+        "source": "https://www.socialnews.xyz/2026/12/19/no-vip-darshan-at-ujjain-mahakal-temple-during-christmas-new-year-holiday-period/"
+      }
     ]
   },
   {
@@ -1380,7 +1387,13 @@
       "online_booking": "https://trimbakeshwartrust.com",
       "dress_code": null,
       "rules": "Timings change on festival days (Trust).",
-      "temple_hours_note": "Trust home page re-read 18 Oct 2026: 'open for Darshan from 05:30 AM to 09:00 PM'. Daily programme still prints the evening puja as 7:00-8:30 AM (typo)."
+      "temple_hours_note": "Trust home page re-read 18 Oct 2026: 'open for Darshan from 05:30 AM to 09:00 PM'. Daily programme still prints the evening puja as 7:00-8:30 AM (typo).",
+      "temporary_closure": {
+        "from": "2026-12-05",
+        "to": "2027-01-31",
+        "source": "https://www.trimbakeshwartrust.com/",
+        "as_of": "2026-12-19"
+      }
     },
     "open_season": "All year",
     "best_months": "July-February (editorial): monsoon greens Brahmagiri; Oct-Feb is pleasant. Expect very heavy crowds during Simhastha 2027 snan dates.",
@@ -1488,6 +1501,11 @@
         "as_of": "2026-10-18",
         "note": "VIP darshan suspended 13 Aug-13 Sep 2026 for Shravan; VVIP capped at 20/day.",
         "source": "https://www.freepressjournal.in/pune/nashik-vip-darshan-suspended-at-trimbakeshwar-temple-during-shravan-vvip-access-also-restricted"
+      },
+      {
+        "as_of": "2026-12-19",
+        "note": "CLOSED TO ALL DEVOTEES 5 Dec 2026 - 31 Jan 2027 (trust notice citing the Nashik District Disaster Management Authority order of 2 Dec 2026; Simhastha Kumbh works). News: Kushavarta and adjoining temples also closed, daily puja continues, existing darshan bookings refunded, weekly review may reopen early. Reopening on 1 Feb 2027 expected, not confirmed.",
+        "source": "https://www.trimbakeshwartrust.com/ ; https://deshdoot.com/nashik-news-trimbakeshwar-temple-closed-for-devotees-from-december-05/"
       }
     ]
   },

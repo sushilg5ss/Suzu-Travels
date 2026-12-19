@@ -69,3 +69,7 @@
 7. Wikipedia — Kashi Vishwanath Temple https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple
 8. Drik Panchang — Mahashivratri 2027; Dev Deepawali 2026 (panchang headlines: https://hindutone.com/festivals/kartika-purnima-2026-tripurari-purnima-dev-deepawali-date-significance-varanasi/)
 9. Keyword Planner (1172710099, India-EN, 11 Oct 2026)
+
+## 7. Update 19 Dec 2026 — New Year rush, sparsh darshan (PROVISIONAL)
+- HinduTone (18 Dec 2026) relays one report (ITDC India e-Press) that only jhanki darshan will be given **31 Dec 2026 – 2 Jan 2027**, sparsh darshan restricted, and online Sugam Darshan / Mangala Aarti booking paused for 1 Jan. HinduTone itself calls it provisional and could not confirm it with the Trust — https://hindutone.com/news/kashi-vishwanath-new-year-2027-rush-2-lakh-a-day-sparsh-darshan-restricted-december-31-january-2/
+- The page already says sparsh darshan may be suspended on crowded days and that New Year week is heavy → **no edit yet**; re-check before 28 Dec. TRAP: ABP / Free Press Journal articles with "24 Dec – 2/3 Jan" are from December **2025**.

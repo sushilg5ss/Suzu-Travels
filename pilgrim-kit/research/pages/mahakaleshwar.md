@@ -82,3 +82,8 @@
 8. Wikipedia — Mahakaleshwar Jyotirlinga https://en.wikipedia.org/wiki/Mahakaleshwar_Jyotirlinga
 9. Drik Panchang — Mahashivratri 2027 https://www.drikpanchang.com/festivals/maha-shivaratri/maha-shivaratri-date-time.html?year=2027
 10. Keyword Planner (1172710099, India-EN, 12 Oct 2026)
+
+## 7. Update 19 Dec 2026 — no VIP / protocol darshan 25 Dec 2026 – 5 Jan 2027
+- For the year-end rush, VIP and protocol darshan stops from **25 Dec to 5 Jan**; everyone joins the general queue. Extra staff and barricades on the route. The committee's formal notification was still to come — IANS via Social News XYZ, 19 Dec 2026 https://www.socialnews.xyz/2026/12/19/no-vip-darshan-at-ujjain-mahakal-temple-during-christmas-new-year-holiday-period/ ; NationPress, 19 Dec 2026 https://www.nationpress.com/national/mahakal-vip-darshan-off-dec-25-jan-5
+- Bhasma Aarti bookings for these days: **nothing reported** → "check the temple's official website".
+- **Page change:** one darshan row + one dates row + source. Past tense after 5 Jan.
