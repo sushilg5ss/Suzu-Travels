@@ -116,11 +116,11 @@ Closing line: "The 2027 festival dates were not out when we checked on 19 Decemb
 **Trust line:** HP Tourism registered travel agent · Reg. No. DTO-MND-11-243/2022 → /certificates/.
 
 ## Visual brief
-- **Hero loop (10–12 s):** Chandra valley under snow (21952) → slow push along the river → tunnel portal (19416) → peaks with drifting snow. Slow parallax and light snowfall. No people on ice or under slopes. Label 21952 as Sissu, not Koksar.
+- **Hero loop (10–12 s):** top-down snowy road at Sissu (21952) → slow drift along the road → a wide snow valley (representative) → peaks with drifting snow. 19416 shows summer, so keep it for the route or summer part. Slow parallax and light snowfall. No people on ice or under slopes. Label 21952 as Sissu, not Koksar.
 - **Explainer (12 s):** route line Manali → Solang Nala barrier → Atal Tunnel (9.02 km) → north portal, then a fork: Sissu one way, Koksar about 7 km the other. Then a month ring: Dec–Mar "often shut", Apr–May "snow + open road", Jun–Oct "green". **No dates and no live status in any video.**
 - **Reel (15 s, 9:16):** "Koksar in January? Read this first" → fork map → "the village may be closed" → Solang or Sethan plan B → WhatsApp CTA.
 - **Photos:** nothing labelled Koksar in the library.
-  - REAL, label as what they show: 21952 (Sissu and the Chandra valley in snow; Navneet Sharma, CC BY-SA 4.0), 19416 (north portal and valley), 19417 (south portal), 19418 (north portal building), 21954 and 21961 (Sissu lake). 21952 and 19416 were looked at; open the others before use.
+  - REAL, label as what they show: 21952 (a top-down view of a road and bare trees in patchy snow at Sissu, not a valley view as its title says; Navneet Sharma, CC BY-SA 4.0), 19416 (north portal building in summer), 19417 (south portal), 19418 (north portal building), 21954 and 21961 (Sissu lake). 21952 and 19416 were looked at; open the others before use.
   - Wikimedia Commons: see the search note under Sources.
   - Snow play: neutral alt text, "Representative photo, not Koksar".
 
