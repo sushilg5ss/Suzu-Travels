@@ -141,12 +141,12 @@
   {
    "id": "dubare",
    "nav": "Dubare elephants",
-   "h2": "Dubare Elephant Camp: what to expect",
+   "h2": "Dubare Elephant Camp: the new rules since September 2026",
    "kind": "prose",
    "style": "alt",
    "paras": [
-    "Dubare is a state-run elephant camp on the river, about 95 km (59 mi) from Mysuru Junction station. Visitors come to <b>watch the elephants being bathed and fed</b>. Karnataka Tourism lists two sessions, 9:00–11:00 am and 4:30–5:30 pm.",
-    "Our advice is to watch from a respectful distance. What is open depends on the camp on the day, so treat boats and river activities as a possible extra, not a plan.",
+    "Dubare is a state-run elephant camp on the river, about 95 km (59 mi) from Mysuru Junction station. For years visitors went there to bathe and feed the elephants. <b>That has ended.</b> A visitor was killed at the camp in 2026, and it was closed for months.",
+    "It reopened on 20 September 2026 with new rules: <b>no touching, feeding or bathing the elephants</b>, guided groups, and a distance of about 10 metres (33 ft). Entry was announced for the morning only, 9:30 to 11:30 am, at first. Some websites, including the state tourism page, still list the old sessions. Check the times before you go, and treat boats and river activities as a possible extra, not a plan.",
     "If seeing elephants in the wild matters more to you, look at <a href=\"/india-tours/kaziranga-national-park/\">Kaziranga</a> or a <a href=\"/india-tours/tiger-safari-india/\">safari</a> instead."
    ]
   },
@@ -156,10 +156,10 @@
    "h2": "Bylakuppe and the Golden Temple: the permit rule for foreigners",
    "kind": "callout",
    "style": "dark",
-   "text": "Bylakuppe, on the road between Mysuru and Madikeri, is one of the largest Tibetan settlements in India. Its Namdroling Monastery, often called the Golden Temple, has 40-foot (12 m) gilded Buddha statues. <b>Guides often suggest it as a quick stop, but there is a rule to know first.</b> Foreign nationals need prior permission from India's Ministry of Home Affairs (a Protected Area Permit) to visit Tibetan settlements such as Bylakuppe. Rules can change — confirm before you travel; we will tell you what applies when you plan with us. Apply well ahead, and do not count on getting permission on the day. Without the permit, leave this stop out: the rest of Coorg does not depend on it."
+   "text": "Bylakuppe, on the road between Mysuru and Madikeri, is one of the largest Tibetan settlements in India. Its Namdroling Monastery, often called the Golden Temple, has 40-foot (12 m) gilded Buddha statues. <b>Guides often suggest it as a quick stop, but there is a rule to know first.</b> Foreign nationals need prior permission from India's Ministry of Home Affairs (a Protected Area Permit) to visit Tibetan settlements such as Bylakuppe. Rules can change — confirm before you travel; we will tell you what applies when you plan with us. Applications go to the ministry itself, reported to be through its own online portal (papvt.mha.gov.in). Visitors are told to apply well in advance, and an older guide speaks of many months, so do not count on getting permission on the day. Without the permit, leave this stop out: the rest of Coorg does not depend on it."
   },
   {
-   "id": "plan",
+   "id": "itinerary",
    "nav": "3-day plan",
    "h2": "A 3-day Coorg plan from Bengaluru, via Mysuru",
    "kind": "table",
@@ -180,7 +180,7 @@
     [
      "Day 3",
      "Mysuru → Coorg",
-     "Drive up into the hills, with Dubare on the way if a session fits. Sunset at Raja's Seat in Madikeri."
+     "Drive up into the hills, with Dubare on the way only if you can reach it in its morning hours. Sunset at Raja's Seat in Madikeri."
     ],
     [
      "Day 4",
@@ -299,7 +299,7 @@
   ],
   [
    "Can foreigners visit the Golden Temple at Bylakuppe?",
-   "Only with prior permission. Foreign nationals need a Protected Area Permit from India's Ministry of Home Affairs to visit Tibetan settlements such as Bylakuppe. Rules can change, so confirm before you travel."
+   "Only with prior permission. Foreign nationals need a Protected Area Permit from India's Ministry of Home Affairs to visit Tibetan settlements such as Bylakuppe. It can take a long time, so apply well ahead. Rules can change, so confirm before you travel."
   ],
   [
    "Coorg or Ooty — which is better?",
@@ -312,6 +312,10 @@
   [
    "Is it safe to visit Coorg in the monsoon?",
    "It is possible, but roads can be hit by landslides in very heavy rain, so keep spare time and follow local advice. If you have a choice, October to March is easier."
+  ],
+  [
+   "Can you bathe or feed the elephants at Dubare?",
+   "No. Since the camp reopened on 20 September 2026 after a visitor's death, touching, feeding and bathing the elephants are not allowed. You watch from a distance of about 10 metres (33 ft), in a guided group, in the morning."
   ]
  ],
  "sources": [
@@ -346,6 +350,18 @@
   [
    "Phayul, 8 Dec 2025 — permit mandatory for foreigners at a Tibetan settlement in Karnataka",
    "https://phayul.com/dalai-lamas-office-issues-guidelines-ahead-of-mundgod-visit-pap-mandatory-for-foreigners/"
+  ],
+  [
+   "Jangchup Lamrim archive (2013–2016) — permit needed for Bylakuppe, Mundgod and Hunsur",
+   "https://archive.jangchuplamrim.org/protected-area-permit-pap/"
+  ],
+  [
+   "Deccan Herald — Dubare reopens with strict safety rules (19 Sep 2026)",
+   "https://www.deccanherald.com/india/karnataka/karnataka-dubare-elephant-camp-will-reopen-for-tourists-from-september-20-4152171"
+  ],
+  [
+   "CoffeeLand News — Dubare Elephant Camp reopened (25 Sep 2026)",
+   "https://clnews.in/2026/09/25/dubare-elephant-camp-re-opened/"
   ]
  ],
  "verified": "19 Dec 2026",
@@ -359,5 +375,6 @@
   "ooty",
   "south-india-tour",
   "kerala-tour"
- ]
+ ],
+ "modified": "2026-12-19"
 }

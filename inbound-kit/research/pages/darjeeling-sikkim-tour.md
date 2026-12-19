@@ -84,3 +84,9 @@ AI-answer shape: "Fly to Bagdogra (IXB), drive about 90 km to Darjeeling for 2�
 - India Today NE, 8 Jan 2026 — Sikkim ends offline permits for foreign tourists (URL in fact 1)
 - UK FCDO India travel advice (https://www.gov.uk/foreign-travel-advice/india)
 - Official e-Visa site (https://indianvisaonline.gov.in)
+
+## Reviewer update 19 Dec 2026
+- Nathu La: closed to foreigners (Darjeeling Trips checked Sep 2026; Holidify 2024; Wikivoyage). PAP: min. 2 travellers + registered operator/guide. No official page read.
+- Timing: Embassy Bogotá (updated 11 Dec 2026) 30 days ahead / 15 if resident in India; India Today NE (8 Jan 2026) contradicts itself (before entering Sikkim / only after arriving in India).
+- PTI 17 Dec 2026: Sikkim single-window online permit system from January; foreigners not mentioned.
+- FCDO now says monsoon June to NOVEMBER (safety-and-security page); was October.

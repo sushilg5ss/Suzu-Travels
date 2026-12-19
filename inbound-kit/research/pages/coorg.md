@@ -88,3 +88,7 @@ Not found / not fetched: Abbey Falls page on old.karnatakatourism.org (robots-bl
 ## Builder note 19 Dec 2026
 - Re-read today (web-fetch, via search results): karnatakatourism.org Coorg / Abbey Falls / Talacauvery (all updated 14 Dec 2026), incredibleindia Coorg (tool summary), kodagu.nic.in tourism (stored copy), Phayul 8 Dec 2025 (PAP mandatory for foreigners at Mundgod). india.gov.in permit page: 'under maintenance', NOT re-read. kodagu.nic.in Raja's Seat and junglelodges.com NOT re-read (rest on 14 Dec).
 - Correction: a Coorg post DOES exist — /coorg-tourist-places/ (post 26703, Indian audience). Linked once.
+
+## Reviewer correction 19 Dec 2026
+- **Facts 11 + legal note "animals" are OUTDATED.** Dubare closed after a visitor's death (reports say 18 May or 1 June 2026) and reopened 20 Sep 2026: no touching/feeding/bathing, about 10 m distance, guided batches, 9:30–11:30 am at first (Deccan Herald 19 Sep 2026, CoffeeLand News 25 Sep 2026, Udayavani 22 Sep 2026). karnatakatourism.org (updated 14 Dec 2026) still lists the old sessions. Not confirmed for December.
+- Permit: archive.jangchuplamrim.org (2013–2016 page; the main-site URL is 404 now) names Bylakuppe, Mundgod, Hunsur; Phayul names papvt.mha.gov.in. india.gov.in page still under maintenance.

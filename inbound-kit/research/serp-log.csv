@@ -124,3 +124,5 @@ date,keyword,market,our_url,our_position,top1,top2,top3,note
 2026-12-17,kumbh mela 2027,US (WebSearch),https://suzutravels.com/india-tours/kumbh-mela-tour/,-,business-standard.com,patrika.com,onmanorama.com,query 'kumbh mela 2027'; not in the returned list; search-API SERP
 2026-12-18,gwalior,US (WebSearch),https://suzutravels.com/india-tours/gwalior/,-,incredibleindia.gov.in,outlookindia.com,audleytravel.com,query 'gwalior india travel guide fort'; page live today; search-API SERP
 2026-12-18,private driver india,US (WebSearch),https://suzutravels.com/india-tours/private-driver-india/,-,yourstory.com,in.indeed.com,builtin.com,not in the returned list; mixed company/jobs SERP; search-API SERP
+2026-12-19,coorg,US (WebSearch),https://suzutravels.com/india-tours/coorg/,-,incredibleindia.gov.in,roughguides.com,expedia.co.in,query 'coorg india travel guide'; page live today; search-API SERP
+2026-12-19,snow in india,US (WebSearch),https://suzutravels.com/india-tours/snow-in-india/,-,skyscanner.co.in,outlooktraveller.com,makemytrip.com,query 'where to see snow in India December January'; not in the returned list; search-API SERP

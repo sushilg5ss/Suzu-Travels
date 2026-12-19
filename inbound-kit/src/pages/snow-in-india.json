@@ -155,7 +155,7 @@
    "kind": "callout",
    "style": "dark",
    "h2": "Winter roads: why we drive in daylight only",
-   "text": "The UK Foreign Office advises: <b>\"Avoid travelling at night and in fog as accidents are common due to low visibility.\"</b> Snow can close mountain roads for a day or more, and Rohtang Pass stays shut from late November until about May. So we drive the hills only in daylight, keep a spare day in every snow trip, and re-route when a road closes."
+   "text": "The UK Foreign Office advises: <b>\"Avoid travelling at night and in fog as accidents are common due to low visibility.\"</b> Snow can close mountain roads for a day or more, and Rohtang Pass stays shut from late November until about May. This winter is a fair example: on 17 December 2026 the news agency PTI reported 92 roads closed across Himachal, including the Rohtang Pass–Darcha highway, with 2 cm of new snow at Kufri near Shimla. So we drive the hills only in daylight, keep a spare day in every snow trip, and re-route when a road closes."
   },
   {
    "id": "trip",
@@ -195,7 +195,7 @@
    "items": [
     [
      "Kashmir and government advice",
-     "The UK FCDO advises against all travel to Jammu and Kashmir except Jammu city, and the US State Department says 'Do not travel' to J&K except eastern Ladakh and Leh (advice checked 23 Oct 2026). The FCDO warns that your travel insurance could be invalidated if you travel against its advice. Check the latest before you book."
+     "The UK FCDO advises against all travel to Jammu and Kashmir except flying to and from Jammu city and travel within it, and the US State Department says 'Do not travel' to J&K except eastern Ladakh and Leh (advice checked 19 Dec 2026). The FCDO warns that your travel insurance could be invalidated if you travel against its advice. Check the latest before you book."
     ],
     [
      "Cold, altitude and health",
@@ -256,11 +256,11 @@
   ],
   [
    "Is it safe to go to Gulmarg for snow?",
-   "The UK FCDO advises against all travel to Jammu and Kashmir except Jammu city, and the US State Department says 'Do not travel' to J&K except eastern Ladakh and Leh (checked 23 Oct 2026). Travel insurance may not cover you against FCDO advice. Himachal is our suggested alternative."
+   "The UK FCDO advises against all travel to Jammu and Kashmir except flying to and from Jammu city and travel within it, and the US State Department says 'Do not travel' to J&K except eastern Ladakh and Leh (checked 19 Dec 2026). Travel insurance may not cover you against FCDO advice. Himachal is our suggested alternative."
   ],
   [
    "Is Rohtang Pass open in winter?",
-   "No. Heavy snow closes Rohtang Pass from late November until about May, according to Himachal Pradesh Tourism. In winter the Atal Tunnel keeps the road from Manali to Lahaul open, and Solang is the usual snow day."
+   "No. Heavy snow closes Rohtang Pass from late November until about May, according to Himachal Pradesh Tourism. In winter the way to Lahaul is the Atal Tunnel, when the road is open; heavy snow can close it. Solang is the usual snow day."
   ],
   [
    "How cold is it, and what should I pack?",
@@ -310,11 +310,19 @@
   ],
   [
    "US State Department — India travel advisory",
-   "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/india-travel-advisory.html"
+   "https://travel.state.gov/en/international-travel/travel-advisories/india.html"
   ],
   [
    "Indian e-Visa — official site",
    "https://indianvisaonline.gov.in/"
+  ],
+  [
+   "PTI via ThePrint — roads closed and snow in Himachal, 17 Dec 2026",
+   "https://theprint.in/india/himachal-over-90-roads-closed-light-snowfall-in-higher-reaches-as-met-issues-orange-alert/3129821/"
+  ],
+  [
+   "UK FCDO — regional risks, India",
+   "https://www.gov.uk/foreign-travel-advice/india/regional-risks"
   ]
  ],
  "verified": "12 Nov 2026",
@@ -333,5 +341,6 @@
   "christmas-and-new-year-in-india",
   "mussoorie"
  ],
- "talk": true
+ "talk": true,
+ "modified": "2026-12-19"
 }

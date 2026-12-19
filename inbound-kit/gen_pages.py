@@ -226,6 +226,10 @@ def page(body):
 def content_page(slug):
     c = json.loads((KIT / "src" / "pages" / f"{slug}.json").read_text(encoding="utf-8"))
     m = c.get("media", slug)
+    ids = [s["id"] for s in c["sections"]]
+    clash = sorted({x for x in ids if ids.count(x) > 1 or x in ("overview", "prices", "faq", "plan", "more")})
+    if clash:
+        raise SystemExit(f"section id reserved by the kit or used twice: {clash} — rename it")
     navi = [("overview", "Overview")] + [(s["id"], s.get("nav", s["h2"])) for s in c["sections"]] + ([("prices", "Prices")] if c.get("prices") else []) + [("faq", "FAQ"), ("plan", "Plan")]
     watxt = c.get("cta", {}).get("wa", f"Hello Suzu Travels, I'm planning a trip to India ({c['title']}). Dates: ___ , travellers: ___ , country: ___")
     hero = (f'<section class="szi-hero">{hero_video(m, "hero", c.get("hero_alt", c["title"]))}<div class="szi-hero-in"><span class="k">{e(c["kicker"])}</span>'

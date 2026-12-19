@@ -57,3 +57,6 @@ Where to see snow · which month · Shimla/Manali in December · skiing · Gulma
 
 ## Sources to list on the page
 IMD Shimla · hpshimla.nic.in · HP Tourism Manali · PMO Atal Tunnel · Lahaul-Spiti district · GMVN skiing · Utsav Auli · JKTDC skiing · UK FCDO · US State Dept · indianvisaonline.gov.in
+
+## Reviewer update 19 Dec 2026
+- FCDO regional risks + US advisory read today, J&K wording current. PTI 17 Dec 2026: 92 Himachal roads closed, Rohtang Pass–Darcha NH closed, Kufri 2 cm.
