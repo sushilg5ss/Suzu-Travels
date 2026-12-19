@@ -673,5 +673,14 @@
   "blurb": "A blue-tiled fort palace 118 km from Agra, on the way to Orchha and Khajuraho",
   "added": "2026-12-18",
   "focus": "gwalior"
+ },
+ "coorg": {
+  "id": 32464,
+  "path": "/india-tours/coorg/",
+  "kind": "guide",
+  "label": "Coorg (Kodagu)",
+  "blurb": "Coffee hills, waterfalls and mist in Karnataka",
+  "added": "2026-12-19",
+  "focus": "coorg"
  }
 }

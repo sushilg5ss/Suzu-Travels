@@ -1,0 +1,363 @@
+{
+ "path": "/india-tours/coorg/",
+ "parent": 11411,
+ "kind": "guide",
+ "title": "Coorg (Kodagu), India: A Coffee Hills Guide for International Visitors",
+ "seo_title": "Coorg (Kodagu), India: Coffee Hills Guide for Visitors",
+ "seo_desc": "Coorg for foreign visitors: how to get there without an airport or railway, what to see, the Bylakuppe permit rule, the best months and a 3-day plan.",
+ "focus": "coorg",
+ "label": "Coorg (Kodagu)",
+ "blurb": "Coffee hills, waterfalls and mist in Karnataka",
+ "kicker": "Kodagu · Karnataka · South India",
+ "tag": "Hills full of coffee.",
+ "sub": "An honest guide to Coorg for travellers from the US, UK, Europe, Australia and Canada: whether it is worth the detour, how to reach a district with no airport and no railway station, what to see, the permit rule at the Tibetan settlement nearby, and how to fit it between Mysuru and Ooty.",
+ "hero_alt": "Green rolling hills and forest under low cloud near Madikeri in Coorg, Karnataka",
+ "cta1": "See the 3-day plan",
+ "talk": true,
+ "chips": [
+  [
+   "October–March",
+   "the best months"
+  ],
+  [
+   "3 days",
+   "the ideal stay"
+  ],
+  [
+   "257 km / 160 mi",
+   "from Bengaluru"
+  ],
+  [
+   "No airport, no rail",
+   "you arrive by road"
+  ]
+ ],
+ "q": "Is Coorg worth visiting, and how do you get there?",
+ "answer": "Coorg, officially Kodagu, is a hill district of coffee estates, forest and waterfalls in Karnataka's Western Ghats, about 257 km (160 mi) from Bengaluru. It suits travellers who want green, quiet days on a South India trip. There is no airport or railway station, so you come by car, usually via Mysuru. Go October to March and stay three days. We arrange it, price on request.",
+ "facts": [
+  [
+   "257 km",
+   "160 mi from Bengaluru"
+  ],
+  [
+   "121 km",
+   "75 mi from Mysuru airport to Madikeri"
+  ],
+  [
+   "~310 cm",
+   "122 in of rain in a year"
+  ],
+  [
+   "1,748 m",
+   "5,735 ft — Tadiandamol, the highest peak"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "nav": "Why go",
+   "h2": "Is Coorg worth it on a trip to India?",
+   "kind": "prose",
+   "paras": [
+    "Karnataka Tourism calls Coorg <b>\"The Land of Coffee, Clouds, and Calm\"</b>, and that is a fair summary. Kodagu — the official name of the district — is a stretch of the Western Ghats covered in coffee estates and mountain forest, with <b>Madikeri</b> as its main town. You will often see it called the \"Scotland of India\"; that is a nickname, not a description.",
+    "<b>Go if</b> you want a slow few days after the cities and palaces: walks among coffee, hill views, waterfalls, and the culture of the <b>Kodavas</b>, the local community known for its own traditions, food and festivals.",
+    "<b>Skip it if</b> you have less than about ten days in South India or want big monuments — <a href=\"/india-tours/mysore/\">Mysore Palace</a> and <a href=\"/india-tours/hampi/\">Hampi</a> are stronger choices for that. Coorg is a place to slow down, not a list of sights."
+   ]
+  },
+  {
+   "id": "reach",
+   "nav": "Getting there",
+   "h2": "How to get to Coorg: no airport, no railway station",
+   "kind": "table",
+   "style": "alt",
+   "lead": "The Kodagu district website says it plainly: there is no airport and no railway station in the district. Every route ends with a drive into the hills.",
+   "head": [
+    "From",
+    "Distance",
+    "What to know"
+   ],
+   "rows": [
+    [
+     "Bengaluru",
+     "About 257 km (160 mi) by road",
+     "The usual start for international visitors. Break the drive in Mysuru rather than doing it in one go."
+    ],
+    [
+     "Mysuru airport",
+     "About 121 km (75 mi) to Madikeri",
+     "Domestic flights only."
+    ],
+    [
+     "Kannur International, Kerala",
+     "About 120 km (75 mi) to Madikeri",
+     "Useful if you are coming from or going on to north Kerala."
+    ],
+    [
+     "Mangaluru International",
+     "About 137 km (85 mi) to Madikeri",
+     "On the Karnataka coast."
+    ],
+    [
+     "By train",
+     "Mysuru, Hassan or Mangaluru in Karnataka; Thalassery or Kannur in Kerala",
+     "Take the train to one of these stations, then a car up to the hills."
+    ]
+   ],
+   "note": "Airport distances are the Kodagu district administration's figures. We do not print drive times because hill roads, traffic and rain change them — we give you a realistic time for your dates. See <a href=\"/india-tours/trains-vs-flights-in-india/\">trains vs flights in India</a> and <a href=\"/india-tours/private-driver-india/\">private car with driver</a>."
+  },
+  {
+   "id": "see",
+   "nav": "What to see",
+   "h2": "What to see and do in Coorg",
+   "kind": "cards",
+   "items": [
+    [
+     "Coffee estates",
+     "Coffee is the reason Coorg looks the way it does. Guided walks through a plantation are offered in the area, and you can stay among the coffee — tell us if that matters to you and we plan the nights around it."
+    ],
+    [
+     "Abbey Falls",
+     "A waterfall of about 70 ft (21 m) over wide rocks, 6 km (4 mi) from Madikeri, reached through private coffee plantations. Listed hours are 9 am to 5 pm. Bathing and swimming are not allowed."
+    ],
+    [
+     "Raja's Seat",
+     "A garden on the edge of Madikeri town, once favoured by the kings of Coorg. Come for sunset over the hills."
+    ],
+    [
+     "Talacauvery",
+     "The place revered as the source of the River Cauvery (Kaveri), at 1,276 m (4,186 ft) in the Brahmagiri Hills. It is an active Hindu pilgrimage site — dress modestly. The temple is listed as open 6 am to 6 pm."
+    ],
+    [
+     "Tadiandamol",
+     "The highest peak in Kodagu at 1,748 m (5,735 ft). The walk starts near Nalaknad Palace. Ask about trail conditions before you set out."
+    ],
+    [
+     "Iruppu Falls and Nagarhole",
+     "Iruppu Falls drops about 170 ft (52 m) in the Brahmagiri Hills. Nagarhole, a 640 sq km (247 sq mi) forest, is the wildlife option nearby."
+    ]
+   ],
+   "note": "Opening hours are the ones Karnataka Tourism listed on 19 Dec 2026. Confirm them before you go."
+  },
+  {
+   "id": "dubare",
+   "nav": "Dubare elephants",
+   "h2": "Dubare Elephant Camp: what to expect",
+   "kind": "prose",
+   "style": "alt",
+   "paras": [
+    "Dubare is a state-run elephant camp on the river, about 95 km (59 mi) from Mysuru Junction station. Visitors come to <b>watch the elephants being bathed and fed</b>. Karnataka Tourism lists two sessions, 9:00–11:00 am and 4:30–5:30 pm.",
+    "Our advice is to watch from a respectful distance. What is open depends on the camp on the day, so treat boats and river activities as a possible extra, not a plan.",
+    "If seeing elephants in the wild matters more to you, look at <a href=\"/india-tours/kaziranga-national-park/\">Kaziranga</a> or a <a href=\"/india-tours/tiger-safari-india/\">safari</a> instead."
+   ]
+  },
+  {
+   "id": "bylakuppe",
+   "nav": "Bylakuppe permit",
+   "h2": "Bylakuppe and the Golden Temple: the permit rule for foreigners",
+   "kind": "callout",
+   "style": "dark",
+   "text": "Bylakuppe, on the road between Mysuru and Madikeri, is one of the largest Tibetan settlements in India. Its Namdroling Monastery, often called the Golden Temple, has 40-foot (12 m) gilded Buddha statues. <b>Guides often suggest it as a quick stop, but there is a rule to know first.</b> Foreign nationals need prior permission from India's Ministry of Home Affairs (a Protected Area Permit) to visit Tibetan settlements such as Bylakuppe. Rules can change — confirm before you travel; we will tell you what applies when you plan with us. Apply well ahead, and do not count on getting permission on the day. Without the permit, leave this stop out: the rest of Coorg does not depend on it."
+  },
+  {
+   "id": "plan",
+   "nav": "3-day plan",
+   "h2": "A 3-day Coorg plan from Bengaluru, via Mysuru",
+   "kind": "table",
+   "lead": "Karnataka Tourism suggests three days for Coorg. This route gives you a night or two in Mysuru first, so no day is spent only in the car.",
+   "video": "route",
+   "video_caption": "Bengaluru to Mysuru, then up to Madikeri in Coorg, and on to Ooty if you have the days. Positions are approximate.",
+   "head": [
+    "Day",
+    "Where",
+    "What you do"
+   ],
+   "rows": [
+    [
+     "Days 1–2",
+     "Bengaluru → Mysuru",
+     "Your driver meets you at the airport or hotel. See <a href=\"/india-tours/mysore/\">Mysore Palace</a> and sleep in Mysuru."
+    ],
+    [
+     "Day 3",
+     "Mysuru → Coorg",
+     "Drive up into the hills, with Dubare on the way if a session fits. Sunset at Raja's Seat in Madikeri."
+    ],
+    [
+     "Day 4",
+     "Coorg",
+     "Coffee-estate walk in the morning, Abbey Falls before it closes at 5 pm."
+    ],
+    [
+     "Day 5",
+     "Coorg",
+     "Talacauvery, or a hill walk if the weather is clear. Or a slow day among the coffee."
+    ],
+    [
+     "Day 6",
+     "Onwards",
+     "Back to Bengaluru, down to Kerala, or on to <a href=\"/india-tours/ooty/\">Ooty</a> (tourist cars need the Nilgiris e-pass)."
+    ]
+   ],
+   "note": "Our list of <a href=\"https://suzutravels.com/coorg-tourist-places/\">places to visit in Coorg</a> has more stops; it is written for Indian travellers, so the Bylakuppe permit rule above still applies to you. For a longer route see our <a href=\"/india-tours/south-india-tour/\">South India tour</a> and <a href=\"/india-tours/kerala-tour/\">Kerala tour</a>."
+  },
+  {
+   "id": "when",
+   "nav": "When to go",
+   "h2": "Best time to visit Coorg, season by season",
+   "kind": "table",
+   "style": "alt",
+   "head": [
+    "Season",
+    "What it is like",
+    "Our view"
+   ],
+   "rows": [
+    [
+     "October to March",
+     "The season recommended by Karnataka Tourism. Winter, late November to February, averages around 15 °C (59 °F); the upper hills may drop below 0 °C (32 °F).",
+     "The easiest time. Pack a warm layer."
+    ],
+    [
+     "March to mid-June",
+     "Averages around 26 °C (79 °F), which is milder than much of India at this time of year.",
+     "A good cool break in April and May, when the plains are hot."
+    ],
+    [
+     "Mid-June to September",
+     "The monsoon. Annual rainfall is about 310 cm (122 in).",
+     "The waterfalls are at their fullest, but keep your plans flexible."
+    ]
+   ],
+   "note": "From mid-June to September Coorg gets very heavy rain (about 310 cm a year); roads can be hit by landslides — October to March is the easier season. For the whole country see <a href=\"/india-tours/best-time-to-visit-india/\">the best time to visit India</a>."
+  },
+  {
+   "id": "practical",
+   "nav": "Visa & health",
+   "h2": "Visa, health and safety",
+   "kind": "callout",
+   "style": "dark",
+   "text": "<b>Visa:</b> Apply for your e-Visa only at the official site indianvisaonline.gov.in — look-alike sites charge extra. We are not a visa agency; see our <a href=\"/india-tours/india-e-visa-guide/\">India e-Visa guide</a>. <b>Health:</b> Leeches are common on monsoon walks; for health questions consult your doctor or CDC / NHS Fit for Travel. <b>Safety:</b> Check your own government's travel advice before you go, and follow local advice on roads and trails after heavy rain."
+  },
+  {
+   "id": "how",
+   "nav": "How we arrange it",
+   "h2": "How we arrange your Coorg trip",
+   "kind": "steps",
+   "lead": "South India is not our home region. We arrange it for you, plan the whole trip from our office in Himachal and stay your single point of contact.",
+   "items": [
+    [
+     "Tell us your plan",
+     "Your dates, how many of you, your passport country, and whether Coorg is a short stop or part of a longer South India trip."
+    ],
+    [
+     "Get a day-by-day plan",
+     "Private car and driver, places to stay at your comfort level, and a US-dollar quote that says what it covers."
+    ],
+    [
+     "Lock it with a 20% deposit",
+     "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."
+    ],
+    [
+     "Before the trip",
+     "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."
+    ]
+   ]
+  }
+ ],
+ "prices": {
+  "h2": "Prices",
+  "lead": "Coorg is quoted on request — the number of nights, where you stay, the season and the size of your group change the total. You get a day-by-day plan with a US-dollar total and what it covers before you pay anything.",
+  "rows": [
+   [
+    "Bengaluru, Mysuru and Coorg — 5 to 6 days",
+    "on request",
+    "Private car and driver from Bengaluru, places to stay, sightseeing in Mysuru and Coorg; excludes flights, entry fees, permits, meals not listed and tips"
+   ],
+   [
+    "Coorg as part of a South India tour",
+    "on request",
+    "Combined with Mysuru, Ooty, Kerala or Hampi — planned around your flights"
+   ]
+  ]
+ },
+ "faqs": [
+  [
+   "Is Coorg worth visiting on a first trip to India?",
+   "Yes, if you are already in South India and want a few slow days of coffee estates, hills and waterfalls. On a short first trip to Delhi, Agra and Jaipur it is too far to add."
+  ],
+  [
+   "How do I get from Bangalore to Coorg?",
+   "By road, about 257 km (160 mi). Most visitors break the drive in Mysuru. Kodagu has no airport and no railway station; the nearest airports are Kannur (about 120 km / 75 mi from Madikeri), Mysuru (121 km / 75 mi) and Mangaluru (137 km / 85 mi)."
+  ],
+  [
+   "How many days do you need in Coorg?",
+   "Karnataka Tourism suggests three days. Two nights is a workable minimum; three nights lets you lose a morning to rain or mist without missing much."
+  ],
+  [
+   "What is the best time to visit Coorg?",
+   "October to March. Winter averages around 15 °C (59 °F). Mid-June to September is the monsoon, with very heavy rain and possible landslides on the roads."
+  ],
+  [
+   "Can foreigners visit the Golden Temple at Bylakuppe?",
+   "Only with prior permission. Foreign nationals need a Protected Area Permit from India's Ministry of Home Affairs to visit Tibetan settlements such as Bylakuppe. Rules can change, so confirm before you travel."
+  ],
+  [
+   "Coorg or Ooty — which is better?",
+   "They are different. Coorg is about coffee estates, forest and waterfalls. Ooty has the UNESCO-listed toy train, gardens and tea country. With five or six days in the hills you can do both by car."
+  ],
+  [
+   "Can I stay on a coffee estate in Coorg?",
+   "Yes. Coorg is coffee country and there are places to stay among the plantations. Tell us your dates and comfort level and we suggest options with your quote."
+  ],
+  [
+   "Is it safe to visit Coorg in the monsoon?",
+   "It is possible, but roads can be hit by landslides in very heavy rain, so keep spare time and follow local advice. If you have a choice, October to March is easier."
+  ]
+ ],
+ "sources": [
+  [
+   "Karnataka Tourism — Coorg (Kodagu), updated 14 Dec 2026",
+   "https://karnatakatourism.org/en/destinations/coorg/"
+  ],
+  [
+   "Karnataka Tourism — Abbey Falls, updated 14 Dec 2026",
+   "https://karnatakatourism.org/en/attractions/abbey-falls/"
+  ],
+  [
+   "Karnataka Tourism — Talacauvery",
+   "https://karnatakatourism.org/en/destinations/tala-kaveri/"
+  ],
+  [
+   "Kodagu district administration — Tourism (distance, climate, rainfall)",
+   "https://kodagu.nic.in/en/tourism/"
+  ],
+  [
+   "Kodagu district administration — Raja's Seat (airports and stations)",
+   "https://kodagu.nic.in/en/tourist-place/rajas-seat/"
+  ],
+  [
+   "Incredible India — Coorg",
+   "https://www.incredibleindia.gov.in/en/karnataka/coorg"
+  ],
+  [
+   "Government of India — visiting Tibetan settlements (read 14 Dec 2026; site under maintenance on 19 Dec)",
+   "https://www.india.gov.in/apply-online-visiting-tibetan-settlements?page=1"
+  ],
+  [
+   "Phayul, 8 Dec 2025 — permit mandatory for foreigners at a Tibetan settlement in Karnataka",
+   "https://phayul.com/dalai-lamas-office-issues-guidelines-ahead-of-mundgod-visit-pap-mandatory-for-foreigners/"
+  ]
+ ],
+ "verified": "19 Dec 2026",
+ "cta": {
+  "h2": "Add Coorg to your India trip",
+  "text": "Tell us your dates, where you start and how many of you. We reply with a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).",
+  "wa": "Hello Suzu Travels, I'm planning a trip with Coorg. Dates: ___ , travellers: ___ , country: ___"
+ },
+ "links": [
+  "mysore",
+  "ooty",
+  "south-india-tour",
+  "kerala-tour"
+ ]
+}

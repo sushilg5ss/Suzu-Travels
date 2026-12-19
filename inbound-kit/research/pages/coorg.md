@@ -83,3 +83,8 @@ Not found / not fetched: Abbey Falls page on old.karnatakatourism.org (robots-bl
 - Kodagu district — Raja's Seat / how to reach: https://kodagu.nic.in/en/tourist-place/rajas-seat/
 - Government of India — visiting Tibetan settlements: https://www.india.gov.in/apply-online-visiting-tibetan-settlements?page=1
 - Incredible India — Coorg: https://www.incredibleindia.gov.in/en/karnataka/coorg
+
+
+## Builder note 19 Dec 2026
+- Re-read today (web-fetch, via search results): karnatakatourism.org Coorg / Abbey Falls / Talacauvery (all updated 14 Dec 2026), incredibleindia Coorg (tool summary), kodagu.nic.in tourism (stored copy), Phayul 8 Dec 2025 (PAP mandatory for foreigners at Mundgod). india.gov.in permit page: 'under maintenance', NOT re-read. kodagu.nic.in Raja's Seat and junglelodges.com NOT re-read (rest on 14 Dec).
+- Correction: a Coorg post DOES exist — /coorg-tourist-places/ (post 26703, Indian audience). Linked once.
