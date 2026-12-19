@@ -1190,5 +1190,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "kashmir-taxi-service": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@7d9b2506a5830b43352355785b47021cfca4d983/cab-kit/media/kashmir-taxi-service/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@7d9b2506a5830b43352355785b47021cfca4d983/cab-kit/media/kashmir-taxi-service/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@7d9b2506a5830b43352355785b47021cfca4d983/cab-kit/media/kashmir-taxi-service/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
