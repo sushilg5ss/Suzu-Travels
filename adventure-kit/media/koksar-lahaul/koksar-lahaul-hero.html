@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,51,0) 0%, rgba(11,31,51,0.15) 38%, rgba(11,31,51,0.82) 54%, rgba(11,31,51,0.95) 100%); }
+      .panel { position: absolute; left: 1020px; top: 0; width: 860px; height: 1080px; }
+      .kicker { position: absolute; left: 0; top: 96px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; white-space: nowrap; }
+      .t1 { position: absolute; left: 0; top: 146px; color: #fff; font-weight: 800; font-size: 112px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t2 { position: absolute; left: 0; top: 278px; color: #d4a24c; font-weight: 800; font-size: 54px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.route { position: absolute; left: 0; top: 392px; width: 840px; height: 480px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; font-size: 28px; }
+      .bar { position: absolute; left: 0; top: 900px; width: 120px; height: 8px; background: #d4a24c; border-radius: 4px; }
+      .lab { position:absolute; left:40px; top:986px; padding:8px 18px; border-radius:10px; background:rgba(11,31,51,0.82); color:#fff; font-weight:500; font-size:26px; white-space:nowrap; }
+      .facts { position: absolute; left: 0; top: 926px; width: 860px; height: 80px; }
+      .fact { position: absolute; left: 0; top: 0; width: 860px; color: #fff; font-weight: 800; font-size: 44px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.2" data-track-index="0"><img id="im1" src="assets/aerial.jpg" alt="" style="object-position:0% 45%;" /></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="2.6" data-duration="3.2" data-track-index="1"><div id="fd2" style="position:absolute;inset:0;background:#0b1f33"><img id="im2" src="assets/sissu.jpg" alt="" style="object-position:50% 50%;left:-560px;width:2112px" /><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,31,51,0) 30%,rgba(11,31,51,.75) 52%,#0b1f33 61%)"></div></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="5.2" data-duration="3.2" data-track-index="2"><div id="fd3" style="position:absolute;inset:0;background:#0b1f33"><img id="im3" src="assets/river.jpg" alt="" style="object-position:20% 70%;" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="7.8" data-duration="3.2" data-track-index="3"><div id="fd4" style="position:absolute;inset:0;background:#0b1f33"><img id="im4" src="assets/village.jpg" alt="" style="object-position:50% 60%;left:-840px;width:2040px" /><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,31,51,0) 30%,rgba(11,31,51,.75) 52%,#0b1f33 61%)"></div></div></div>
+      <div id="sc5" class="scene clip" data-layout-allow-overflow data-start="10.6" data-duration="1.4" data-track-index="4"><div id="fd5" style="position:absolute;inset:0;background:#0b1f33"><img id="im5" src="assets/aerial.jpg" alt="" style="object-position:0% 45%;" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="5" style="position:absolute;inset:0">
+        <div class="shade"></div>
+        <svg id="snow" data-layout-allow-overflow data-layout-ignore viewBox="0 0 1920 1080" style="position:absolute;left:0;top:0;width:1920px;height:1080px"></svg>
+        <div class="panel">
+          <div class="kicker">LAHAUL · BEYOND THE ATAL TUNNEL</div>
+          <div class="t1" style="font-size:150px;top:152px">Koksar</div>
+          <div class="t2" style="top:316px">Deep snow, one road in</div>
+          <svg class="route" viewBox="0 0 840 480">
+            <path d="M 30 250 L 250 215" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="10" stroke-linecap="round" />
+            <path d="M 290 208 L 520 172" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 20" />
+            <path d="M 560 165 L 800 60" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="10" stroke-linecap="round" />
+            <path id="gold" d="M 30 250 L 250 215 L 290 208 L 520 172 L 560 165 L 800 60" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 248 238 A 22 24 0 0 1 292 230 Z M 518 196 A 22 24 0 0 1 562 188 Z" fill="#fff" />
+            <g id="dot"><circle r="18" fill="#fff" stroke="#d4a24c" stroke-width="8" /></g>
+            <text x="30" y="304">Manali</text><text x="406" y="262" text-anchor="middle">Tunnel 9.02 km</text><text x="808" y="126" text-anchor="end">Koksar</text>
+            <text x="0" y="424" id="alt" style="font-size:110px">3,140 m</text>
+            <text x="0" y="466" style="font-size:24px;fill:#d4a24c;letter-spacing:3px">ALTITUDE, MANALI TO KOKSAR (APPROX.)</text>
+          </svg>
+          <div class="bar"></div>
+          <div class="facts">
+            <div class="fact" id="f1">About 42 km from Manali</div>
+            <div class="fact" id="f2">~7 km from the north portal</div>
+            <div class="fact" id="f3">Often shut in deep winter</div>
+            <div class="fact" id="f4">Green valley, June to October</div>
+          </div>
+          <div style="position:absolute;left:0;top:1024px;color:rgba(255,255,255,0.8);font-weight:500;font-size:19px;white-space:nowrap">Sissu photo: Navneet Sharma · Koksar photo: ADARSHluck (both CC BY-SA 4.0)</div>
+        </div>
+        <div class="lab" id="l1">Representative snow valley</div><div class="lab" id="l2">Road at Sissu, winter</div><div class="lab" id="l3">Representative snow valley</div><div class="lab" id="l4">Koksar village in September</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#im1", { scale: 1, x: 0 }, { scale: 1.07, x: -30, duration: 3.2, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.06, y: 0 }, { scale: 1, y: -24, duration: 3.2, ease: "none" }, 2.6);
+      tl.fromTo("#im3", { scale: 1, x: 0 }, { scale: 1.07, x: 30, duration: 3.2, ease: "none" }, 5.2);
+      tl.fromTo("#im4", { scale: 1.07, y: 10 }, { scale: 1, y: -10, duration: 3.2, ease: "none" }, 7.8);
+      tl.fromTo("#im5", { scale: 1, x: 0 }, { scale: 1, x: 0, duration: 1.4, ease: "none" }, 10.6);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 2.6);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 5.2);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 7.8);
+      tl.fromTo("#fd5", { opacity: 0 }, { opacity: 1, duration: 1.35, ease: "sine.inOut" }, 10.6);
+      const gold = document.getElementById("gold");
+      const dot = document.getElementById("dot");
+      const L = gold.getTotalLength();
+      gold.style.strokeDasharray = L + " " + L;
+      function route(k) {
+        gold.style.strokeDashoffset = (L * (1 - k)).toFixed(1);
+        const p = gold.getPointAtLength(Math.max(0.01, L * k));
+        document.getElementById("alt").textContent = (Math.round((2050 + 1090 * k) / 10) * 10).toLocaleString("en-US") + " m";
+        dot.setAttribute("transform", "translate(" + p.x.toFixed(1) + "," + p.y.toFixed(1) + ")");
+      }
+      route(0);
+      const rt = { k: 0 };
+      tl.fromTo(rt, { k: 0 }, { k: 1, duration: 7.5, ease: "sine.inOut", immediateRender: false, onUpdate: () => route(rt.k) }, 0.8);
+      tl.to(["#gold", "#dot"], { opacity: 0, duration: 0.4, ease: "power1.in" }, 10.5);
+      const rs = { k: 1 };
+      tl.fromTo(rs, { k: 1 }, { k: 0, duration: 0.01, immediateRender: false, onUpdate: () => route(rs.k) }, 11.0);
+      tl.to(["#gold", "#dot"], { opacity: 1, duration: 0.55, ease: "power1.out" }, 11.3);
+      tl.set(["#f2", "#f3", "#f4"], { opacity: 0 }, 0);
+      const seq = [["#f1", "#f2", 2.7], ["#f2", "#f3", 5.3], ["#f3", "#f4", 7.9], ["#f4", "#f1", 11.1]];
+      seq.forEach(([a, b, t]) => {
+        tl.to(a, { opacity: 0, y: -20, duration: 0.35, ease: "power2.in" }, t);
+        tl.fromTo(b, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.35);
+      });
+      const NS = "http://www.w3.org/2000/svg", snow = document.getElementById("snow"), fl = [];
+      let sd = 7; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+      for (let i = 0; i < 60; i++) { const c = document.createElementNS(NS, "circle"); const f = { x: 30 + rnd() * 930, y: rnd() * 1120, n: 1 + Math.floor(rnd() * 3), r: 2 + rnd() * 4, a: 14 + rnd() * 26, p: rnd() * 6.283 }; c.setAttribute("r", f.r.toFixed(1)); c.setAttribute("fill", "#fff"); c.setAttribute("opacity", (0.35 + rnd() * 0.5).toFixed(2)); snow.appendChild(c); fl.push([c, f]); }
+      function fall(t) { fl.forEach(([c, f]) => { c.setAttribute("cx", (f.x + f.a * Math.sin(6.28318 * t + f.p)).toFixed(1)); c.setAttribute("cy", (((f.y + 1120 * f.n * t) % 1120) - 20).toFixed(1)); }); }
+      fall(0); const sn = { t: 0 };
+      tl.fromTo(sn, { t: 0 }, { t: 1, duration: 12, ease: "none", onUpdate: () => fall(sn.t) }, 0);
+      tl.to("#snow", { opacity: 0, duration: 0.6 }, 7.8); tl.to("#snow", { opacity: 1, duration: 1 }, 10.8);
+      tl.set(["#l2", "#l3", "#l4"], { opacity: 0 }, 0);
+      [["#l1", "#l2", 2.8], ["#l2", "#l3", 5.4], ["#l3", "#l4", 8.0], ["#l4", "#l1", 11.0]].forEach(([a, b, t]) => { tl.to(a, { opacity: 0, duration: 0.2 }, t); tl.to(b, { opacity: 1, duration: 0.2 }, t + 0.2); });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

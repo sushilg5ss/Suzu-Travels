@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 20%, #16324f 0%, #0b1f33 70%); }
+      .kick { position: absolute; left: 80px; top: 40px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 80px; top: 76px; color: #fff; font-weight: 800; font-size: 48px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .pn { position: absolute; left: 80px; top: 706px; width: 1440px; height: 70px; }
+      #p2 { top: 786px; }
+      .pt { position: absolute; left: 0; top: 0; width: 280px; height: 64px; border-radius: 14px; font-weight: 800; font-size: 26px; line-height: 64px; text-align: center; white-space: nowrap; }
+      .pc { position: absolute; top: 0; width: 276px; height: 64px; border-radius: 32px; background: rgba(255,255,255,0.1); color: #fff; font-weight: 800; font-size: 24px; line-height: 64px; text-align: center; white-space: nowrap; }
+      .foot { position: absolute; left: 80px; top: 862px; color: rgba(255,255,255,0.8); font-weight: 500; font-size: 19px; white-space: nowrap; }
+      .row { position: absolute; left: 960px; width: 570px; height: 90px; border-radius: 14px; background: rgba(255,255,255,0.08); }
+      .row i { position: absolute; left: 0; top: 0; width: 10px; height: 90px; border-radius: 5px; }
+      .row b { position: absolute; left: 30px; top: 10px; color: #fff; font-weight: 800; font-size: 28px; white-space: nowrap; }
+      .row span { position: absolute; left: 30px; top: 48px; color: rgba(255,255,255,0.9); font-weight: 500; font-size: 24px; white-space: nowrap; }
+      .warn { position: absolute; left: 960px; top: 676px; width: 570px; height: 120px; border-radius: 14px; background: #e05a47; color: #0b1f33; font-weight: 800; font-size: 34px; line-height: 120px; text-align: center; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick" id="kick">FROM MANALI THROUGH THE ATAL TUNNEL</div>
+        <div class="ttl" id="ttl">Past the tunnel: Sissu or Koksar?</div>
+        <svg class="map" viewBox="0 0 1600 900">
+          <path d="M 60 430 L 170 340 L 250 400 L 350 300 L 455 392 L 560 318 L 660 400 L 760 335 L 880 430 L 880 560 L 60 560 Z" fill="rgba(255,255,255,0.07)"/><path d="M 60 430 L 170 340 L 250 400 L 350 300 L 455 392 L 560 318 L 660 400 L 760 335 L 880 430" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="5" stroke-linejoin="round"/>
+          <path id="rv" d="M 900 196 C 760 236 620 168 470 200 S 200 178 50 214" fill="none" stroke="#5fa8dc" stroke-width="18" stroke-linecap="round"/><text id="rn" x="60" y="186" style="font-size:22px">Chandra river</text>
+          <path id="leg1" d="M 300 800 C 330 740 340 720 370 660" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round"/>
+          <path id="leg2" d="M 370 660 C 400 610 420 590 440 560" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round"/>
+          <path id="tun" d="M 440 560 L 470 300" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 20"/>
+          <path id="leg3" d="M 470 300 C 400 262 280 262 170 262" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round"/>
+          <path id="leg4" d="M 470 300 C 560 262 660 268 770 262" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round"/>
+          <g id="m1"><circle cx="300" cy="800" r="15" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="332" y="810" style="font-size:32px">Manali</text></g>
+          <g id="m2"><circle cx="370" cy="660" r="15" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="446" y="652" style="font-size:28px">Solang Nala check</text><text x="446" y="684" style="font-size:22px;fill:#f3d98f">After fresh snow: 4×4 only, or closed</text></g>
+          <g id="bar"><rect x="336" y="652" width="84" height="14" rx="4" fill="#e05a47"/><rect x="352" y="652" width="16" height="14" fill="#fff"/><rect x="386" y="652" width="16" height="14" fill="#fff"/></g>
+          <g id="m3"><path d="M 412 566 A 28 32 0 0 1 468 566 Z" fill="#fff"/><path d="M 442 306 A 28 32 0 0 1 498 306 Z" fill="#fff"/><text x="496" y="470" style="font-size:32px">Atal Tunnel</text><text x="496" y="504" style="font-size:24px;fill:rgba(255,255,255,0.9)">9.02 km · no Rohtang permit</text></g>
+          <g id="m4"><circle cx="170" cy="262" r="20" fill="#d4a24c" stroke="#0b1f33" stroke-width="4"/><rect x="66" y="288" width="206" height="76" rx="10" fill="#0b1f33"/><text x="170" y="320" text-anchor="middle" style="font-size:34px">Sissu</text><text x="170" y="352" text-anchor="middle" style="font-size:22px;fill:rgba(255,255,255,0.9)">lake, waterfall</text></g>
+          <g id="m5"><circle cx="770" cy="262" r="20" fill="#d4a24c" stroke="#0b1f33" stroke-width="4"/><rect x="626" y="288" width="288" height="76" rx="10" fill="#0b1f33"/><text x="770" y="320" text-anchor="middle" style="font-size:34px;fill:#d4a24c">Koksar</text><text x="770" y="352" text-anchor="middle" style="font-size:22px;fill:rgba(255,255,255,0.9)">~7 km from the tunnel</text></g>
+          <circle id="car" cx="0" cy="0" r="13" fill="#d4a24c" stroke="#fff" stroke-width="5"/>
+        </svg>
+        <div class="row" id="r0" style="top:236px"><i style="background:#cfe3f5"></i><b>Nov</b><span>Cold. First snow possible</span></div><div class="row" id="r1" style="top:340px"><i style="background:#e05a47"></i><b>Dec–Mar</b><span>Under snow. Often shut to visitors</span></div><div class="row" id="r2" style="top:444px"><i style="background:#8fe3a5"></i><b>Apr–May</b><span>Best chance: snow and an open road</span></div><div class="row" id="r3" style="top:548px"><i style="background:#d4a24c"></i><b>Jun–Oct</b><span>Green valley, not snow</span></div>
+        <div class="warn" id="warn">Shut? Plan Solang or Sethan</div>
+        <div class="foot" id="foot">Schematic, not to scale · distances approximate · we check the road order the evening before</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const draw = (id, at, d) => { const el = document.querySelector(id); const L = el.getTotalLength(); el.style.strokeDasharray = L + " " + (L + 60); tl.fromTo(el, { strokeDashoffset: L + 30 }, { strokeDashoffset: 0, duration: d, ease: "sine.inOut" }, at); };
+      tl.from(["#kick", "#ttl"], { opacity: 0, y: 20, duration: 0.6, stagger: 0.15, ease: "power2.out" }, 0.1);
+      const fade = (id, at) => tl.from(id, { opacity: 0, y: 10, duration: 0.4, ease: "power2.out" }, at);
+      const car = document.getElementById("car");
+      const ride = (id, at, d) => { const el = document.querySelector(id), L = el.getTotalLength(), s = { k: 0 }; const f = () => { const p = el.getPointAtLength(L * s.k); car.setAttribute("cx", p.x.toFixed(1)); car.setAttribute("cy", p.y.toFixed(1)); }; tl.fromTo(s, { k: 0 }, { k: 1, duration: d, ease: "sine.inOut", immediateRender: false, onUpdate: f }, at); };
+      draw("#rv", 0.3, 1.0); tl.from("#rn", { opacity: 0, duration: 0.4 }, 1.0);
+      fade("#m1", 0.8); tl.from("#car", { opacity: 0, duration: 0.2 }, 1.2);
+      draw("#leg1", 1.3, 0.7); ride("#leg1", 1.3, 0.7); fade("#m2", 1.8);
+      tl.fromTo("#bar", { rotation: -70, svgOrigin: "420 659" }, { rotation: 0, duration: 0.4, ease: "back.out(1.4)" }, 2.0);
+      tl.to("#bar", { rotation: -70, svgOrigin: "420 659", duration: 0.4, ease: "power2.inOut" }, 2.9);
+      draw("#leg2", 3.2, 0.4); ride("#leg2", 3.2, 0.4);
+      tl.from("#tun", { opacity: 0, duration: 0.4 }, 3.5); fade("#m3", 3.4); ride("#tun", 3.6, 0.8);
+      draw("#leg3", 4.5, 0.7); fade("#m4", 5.0);
+      draw("#leg4", 5.2, 0.7); ride("#leg4", 5.2, 0.7); fade("#m5", 5.7);
+      [0, 1, 2, 3].forEach((i) => tl.from("#r" + i, { opacity: 0, x: 24, duration: 0.4, ease: "power2.out" }, 6.2 + i * 0.5));
+      tl.from("#warn", { opacity: 0, scale: 0.94, duration: 0.5, ease: "back.out(1.6)" }, 8.7);
+      tl.from("#foot", { opacity: 0, duration: 0.4 }, 9.2);
+      tl.to("#ov", { opacity: 1, duration: 0.01 }, 11.99);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
