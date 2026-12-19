@@ -106,6 +106,10 @@
     "From about 4 am until late night — exact hours are not published on an official source we could verify; confirm locally"
    ],
    [
+    "VIP and protocol darshan",
+    "Suspended <b>25 Dec 2026 – 5 Jan 2027</b> for the year-end rush; everyone joins the general queue (IANS, 19 Dec 2026, quoting a temple official; formal notice awaited)"
+   ],
+   [
     "Bhasma Aarti",
     "Starts about 4:00 am daily (MP Tourism) — prior online booking required; report at the time printed on your pass"
    ],
@@ -135,6 +139,11 @@
  "dates": {
   "h2": "Mahakaleshwar festivals and crowd days",
   "rows": [
+   [
+    "Christmas–New Year rush",
+    "25 Dec 2026 – 5 Jan 2027",
+    "No VIP or protocol darshan; expect long general queues (IANS, 19 Dec 2026)"
+   ],
    [
     "Mahashivratri 2027",
     "6 Mar 2027",
@@ -317,10 +326,14 @@
   [
    "Drik Panchang — Mahashivratri 2027",
    "https://www.drikpanchang.com/festivals/maha-shivaratri/maha-shivaratri-date-time.html?year=2027"
+  ],
+  [
+   "The Hawk (IANS) — no VIP darshan at Mahakal, 25 Dec – 5 Jan (19 Dec 2026)",
+   "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/no-vip-darshan-at-ujjain-mahakal-temple-during-christmas-new-year-holiday-period"
   ]
  ],
  "verified": "15 Oct 2026",
- "modified": "2026-10-15",
+ "modified": "2026-12-19",
  "photos": {
   "id": "our-pilgrims",
   "cls": "alt",

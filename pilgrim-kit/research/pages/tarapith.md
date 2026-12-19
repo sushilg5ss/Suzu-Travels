@@ -56,3 +56,11 @@
 3. Wikipedia — Tarapith temple (via data/shaktipeeth.json, as_of 2026-10-08; not re-fetched today): https://en.wikipedia.org/wiki/Tarapith_temple
 4. Wikipedia — Shakta pithas (lists): https://en.wikipedia.org/wiki/Shakta_pithas (data)
 5. Veena World — Tarapith Mandir (modified 17 Apr 2026, secondary: timings, distances, nearby): https://www.veenaworld.com/blog/tarapith-mandir (2026-12-01)
+
+## 7. Page Builder update 19 Dec 2026 (read tonight via web-fetch)
+- **Dress code:** shorts, Bermudas, lungis, gamchas refused; enforcement announced for after Kali Puja (The Statesman, 8 Nov 2026; Ei Muhurte, 6 Nov 2026).
+- **Phones:** banned inside since 17 Dec 2024, deposited at the gate (Millennium Post, 17 Dec 2024).
+- **Kaushiki Amavasya 2026** = 10 Sep (UNI, 8 Sep 2026). Special-queue paper coupons to app booking on trial (UNI, 4 Sep 2026; paywalled after the intro).
+- **Timings conflict:** open 4 / 5:30 / 6 am, close 9 / 10 pm, midday break somewhere between 12 and 4 pm, sandhya aarti 6-7 pm (Unbox Cage, Shubh Panchang, YatraDham, Bharat Temples) -> page says 'about', confirm locally. Rampurhat 4-9 km by source -> '~6 km'.
+- Bamakhepa 1837-1911; 13th-century origin (Wikipedia via Wikiwand); 1225 (rural.tourism.gov.in). 1818 rebuild by Jagannath Ray is single-source (Shubh Panchang) -> not on the page.
+- NOT re-read tonight (fetch not permitted): birbhum.gov.in/?p=29310, Veena World -> Kolkata ~260 km, Durgapur ~100 km, Bolpur ~80 km rest on the 1 Dec read. Veena World is refused by build.py as a competitor, so it is not listed as a source.
