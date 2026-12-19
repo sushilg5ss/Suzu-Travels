@@ -388,6 +388,22 @@ const { chromium, devices } = require('playwright');
       r.mp.ok = r.mp.ok && r.mp.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v5.3: Tirupati Balaji — Chennai round trips (3D, 4D), Vaikunta note only 20–29 Dec 2026, darshan-ticket note; HI
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
+      const open = async (d, p, l) => { const st = { v: 1, s: 'chennai', e: 'chennai', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
+      const full = [['mahabalipuram', 1], ['kanchipuram', 0], ['tirupati', 2], ['srikalahasti', 0]], V = /Vaikunta Dwara/, W = (o, re) => o.warns.some(t => re.test(t));
+      const jan = await open('2027-01-18', full), dec = await open('2026-12-19', [['tirupati', 2]]), b18 = await open('2026-12-17', [['tirupati', 2]]), a29 = await open('2026-12-28', full), a30 = await open('2026-12-30', [['tirupati', 2]]);
+      await p3.evaluate(() => SuzuTripPlanner.load('ap-tirupati')); await p3.waitForTimeout(900); const short = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.evaluate(() => SuzuTripPlanner.load('ap-tirupati-mahabalipuram')); await p3.waitForTimeout(900);
+      const near = await p3.$$eval('#b-sugg .chip small', x => x.map(y => parseInt(y.textContent.replace(/,/g, ''), 10))); const groups = await p3.$$eval('#h-place optgroup', x => x.map(g => g.label)); await p3.screenshot({ path: `${out}/${name}-4y-tirupati.png`, fullPage: true });
+      const hi = await open('2026-12-19', full, 'hi'); hi.englishLeft = (hi.days.join(' ') + hi.warns.join(' ')).match(/[A-Za-z]{4,}/g) || [];
+      await p3.screenshot({ path: `${out}/${name}-4y-tirupati-hi.png`, fullPage: true });
+      const main = jan.days.map(t => t.split('Also possible')[0]);
+      const checks = { len: jan.days.length === 4 && short.days.length === 3, shore: /Shore Temple/.test(main[0]), kanchi: /Kamakshi Amman/.test(main[1]) && /Padmavathi/.test(main[1]), tirumala: /Tirumala Balaji/.test(main[2]) && /not part of this estimate/.test(main[2]), kalahasti: /Srikalahasti Temple/.test(main[3]),
+        janNo: !W(jan, V), dec: W(dec, V), before: !W(b18, V), last: W(a29, V), after: !W(a30, V), near300: near.every(k => k <= 300), group: groups.includes('Andhra Pradesh'), hi: !hi.englishLeft.length && !hi.overflow, overflow: !jan.overflow };
+      r.tirupati = { checks, jan, dec: dec.warns, short, hi, ok: Object.values(checks).every(Boolean) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v5.2: Maharashtra — dated Trimbakeshwar closure (5 Dec 2026 – 31 Jan 2027), open in February, Ellora never on Tuesday, Kumbh note; HI
       const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 900)));
       const warns = () => p3.$$eval('#warns .warn', x => x.map(y => y.textContent));

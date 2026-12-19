@@ -176,3 +176,7 @@ Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's 
 | 2026-12-18 | Nashik 3★+ (same dates) | 3★ ₹3,505 / 4,335 / 4,427 / 6,272 / 9,869; 4★ ₹6,456 | new class nashik 6,200 (MAP) |
 | 2026-12-18 | Aurangabad 3★+ (same dates) | 3★ ₹2,214 / 3,505 / 4,519; 4★ ₹2,951–12,636 | new class aurangabad 5,400 (MAP) |
 | 2026-12-18 | Mumbai Andheri 3★+ (same dates) | 3★ ₹2,401 / 4,526; 4★ ₹2,956 / 6,650 / 10,345 / 11,268 | new class mumbai 8,500 (MAP) |
+| 2026-12-19 | Tirupati 3★+ (SlickTrip, 20–21 Jan 2027, 2 adults) | 3★ ₹1,570 / 1,847 / 3,417 / 3,694; 4★ ₹3,325 / 4,433; 5★ ₹6,557+ | new class tirupati 5,400 (MAP) |
+| 2026-12-19 | Mahabalipuram 3★+ (same dates) | 3★ ₹3,140 / 3,140 / 4,618 / 6,003 / 11,822; 4★ ₹4,341 / 9,051 / 12,745 | new class mahabalipuram 7,000 (MAP) |
+| 2026-12-19 | Chennai 3★+ (same dates) | 3★ ₹2,678 / 3,602 / 5,264; 4★ ₹6,650 / 7,758 | new class chennai 7,500 (MAP) |
+| 2026-12-19 | Kanchipuram / Srikalahasti | not searched (visit-on-the-way stops) | existing classes pilgrim_city 4,000 / pilgrim 3,480 |

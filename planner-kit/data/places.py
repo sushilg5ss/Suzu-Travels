@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad, chennai, tirupati, mahabalipuram
 """
 
 P = []
@@ -545,6 +545,34 @@ add("aurangabad", "Aurangabad (Chhatrapati Sambhajinagar)", "औरंगाब�
      ("Daulatabad Fort", 8, "Hill fort on the Ellora road; a steep climb to the top"),
      ("Ajanta Caves (closed Mondays)", 205, "World Heritage painted caves; a full day from the city")],
     tip="Ellora is closed on Tuesdays and Ajanta on Mondays — choose your dates around them", local_km=30)
+
+# v5.3 (19 Dec 2026): Tirupati Balaji — Chennai hub, Mahabalipuram, Kanchipuram, Tirupati, Srikalahasti. Sources research/festivals.md + rates-sources.md
+add("chennai", "Chennai", "चेन्नई", 13.0827, 80.2707, "tamilnadu", "hub", "chennai",
+    [("Marina Beach & Kapaleeshwarar Temple", 16, "Long city beach and the old Shiva temple of Mylapore; best in the evening")],
+    tip="Pickup from the airport, railway station or hotel — leave Chennai early, the morning traffic is heavy", local_km=40)
+
+add("mahabalipuram", "Mahabalipuram (Mamallapuram)", "महाबलीपुरम (मामल्लपुरम)", 12.6208, 80.1945, "tamilnadu", "stay", "mahabalipuram",
+    [("Shore Temple & Five Rathas", 6, "World Heritage stone temples by the sea; open about 6 AM to 6 PM"),
+     ("Arjuna's Penance & Krishna's Butterball", 3, "Giant rock carving and the famous balancing boulder, a short walk apart"),
+     ("Mahabalipuram beach at sunrise", 3)],
+    tip="The sea at Mahabalipuram is rough — enjoy the beach, do not swim; start the monuments early, there is little shade", local_km=20)
+
+add("kanchipuram", "Kanchipuram", "कांचीपुरम", 12.8342, 79.7036, "tamilnadu", "temple", "pilgrim_city",
+    [("Kamakshi Amman & Ekambareswarar temples", 6, "Two great temples of the old temple city; they close in the afternoon, so we go in the morning"),
+     ("Varadharaja Perumal Temple", 10, "Large Vishnu temple with a carved pillared hall"),
+     ("Kanchipuram silk weavers", 4, "Silk saree weaving town; shopping is optional")],
+    tip="Kanchipuram temples close for a few hours from about noon — reach before 11 AM", local_km=20)
+
+add("tirupati", "Tirupati (Tirumala Balaji)", "तिरुपति (तिरुमला बालाजी)", 13.6288, 79.4192, "andhra", "stay", "tirupati",
+    [("Padmavathi Temple, Tiruchanur", 10, "Temple of Goddess Padmavathi, about 5 km from Tirupati; many families visit her along with Balaji"),
+     ("Tirumala Balaji (Sri Venkateswara) darshan", 50, "Darshan tickets are booked in advance on the TTD website with photo ID and are not part of this estimate; free darshan can take many hours, so the day is kept for it"),
+     ("Kapila Theertham", 6, "Shiva temple and waterfall at the foot of the Tirumala hills"),
+     ("Govindaraja Swamy Temple", 3)],
+    tip="Book Tirumala darshan first and then fix the trip dates — TTD releases tickets online about two to three months ahead", local_km=30)
+
+add("srikalahasti", "Srikalahasti", "श्रीकालहस्ती", 13.7498, 79.6984, "andhra", "temple", "pilgrim",
+    [("Srikalahasti Temple darshan", 4, "Famous Shiva temple about 36 km from Tirupati; Rahu-Ketu puja runs about 6 AM to 6 PM with tokens at the temple counter")],
+    tip="Srikalahasti is usually visited after Tirumala, on the way back to Chennai", local_km=15)
 
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.

@@ -1595,5 +1595,57 @@
    "pilgrimage",
    "family"
   ]
+ },
+ {
+  "id": "ap-tirupati",
+  "cat": "pilgrim",
+  "name": "Tirupati Balaji & Srikalahasti, Chennai round trip",
+  "hi": "तिरुपति बालाजी और श्रीकालहस्ती, चेन्नई राउंड ट्रिप",
+  "start": "chennai",
+  "end": "chennai",
+  "stops": [
+   [
+    "tirupati",
+    2
+   ],
+   [
+    "srikalahasti",
+    0
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
+  "id": "ap-tirupati-mahabalipuram",
+  "cat": "pilgrim",
+  "name": "Mahabalipuram – Kanchipuram – Tirupati Balaji & Srikalahasti, Chennai round trip",
+  "hi": "महाबलीपुरम – कांचीपुरम – तिरुपति बालाजी और श्रीकालहस्ती, चेन्नई राउंड ट्रिप",
+  "start": "chennai",
+  "end": "chennai",
+  "stops": [
+   [
+    "mahabalipuram",
+    1
+   ],
+   [
+    "kanchipuram",
+    0
+   ],
+   [
+    "tirupati",
+    2
+   ],
+   [
+    "srikalahasti",
+    0
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
  }
 ]

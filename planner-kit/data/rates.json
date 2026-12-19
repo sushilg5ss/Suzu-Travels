@@ -42,7 +42,10 @@
       "shirdi": {"label": "Shirdi pilgrim-town hotel", "deluxe": 4800},
       "nashik": {"label": "Nashik city hotel", "deluxe": 6200},
       "aurangabad": {"label": "Aurangabad city hotel", "deluxe": 5400},
-      "mumbai": {"label": "Mumbai suburban hotel", "deluxe": 8500}
+      "mumbai": {"label": "Mumbai suburban hotel", "deluxe": 8500},
+      "chennai": {"label": "Chennai city hotel", "deluxe": 7500},
+      "tirupati": {"label": "Tirupati city hotel", "deluxe": 5400},
+      "mahabalipuram": {"label": "Mahabalipuram hotel / beach resort", "deluxe": 7000}
     },
     "tiers": [
       {"id": "standard", "name": "Standard (2★ / homestay)", "hi": "स्टैंडर्ड", "f": 0.7},
