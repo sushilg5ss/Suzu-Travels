@@ -3,7 +3,7 @@
 
     python3 tools/cmp_live.py <slug> [--url https://suzutravels.com/...]      (URL defaults to live.json path)
 
-Prints TEXT DIFFS / ATTR DIFFS (expect 0 and 0) and the JSON-LD types found. Fetches with a cache-busting ?v= so WP Rocket's
+Prints TEXT DIFFS / ATTR DIFFS (expect 0 and 0), WA NUMBER REWRITE (known, see below) and the JSON-LD types found. Fetches with a cache-busting ?v= so WP Rocket's
 cached copy is bypassed; run once more without it (--plain) to confirm the cache was purged too.
 """
 import difflib, html, json, pathlib, random, re, sys, time, urllib.error, urllib.request
@@ -50,6 +50,9 @@ def region(h):
     return h[i:(h.find("</script>", k) + 9) if k > 0 else len(h)]
 
 
+# Since 17 Dec 2026 the site plugin suzu-company-whatsapp.php rewrites this one wa.me number at render time, on every page.
+# The stored content is right, so it is not drift. It is counted on its own line (never hidden); any OTHER number is a diff.
+WA_STORED, WA_RENDERED = "wa.me/917087488961", "wa.me/919816746566"
 CHALLENGE = "Checking your browser"
 
 
@@ -92,9 +95,13 @@ def main():
     print("TEXT DIFFS:", len(d))
     print("\n".join(d[:40]))
     aa, al = [norm(x) for x in ps.a], [norm(x) for x in pl.a]
+    wa = sum(WA_RENDERED in x for x in al) - sum(WA_RENDERED in x for x in aa)
+    al = [x.replace(WA_RENDERED, WA_STORED) for x in al]
     d2 = [l for l in difflib.unified_diff(aa, al, lineterm="", n=0) if not l.startswith(("---", "+++", "@@"))]
     print("ATTR DIFFS:", len(d2))
     print("\n".join(d2[:40]))
+    if wa:
+        print(f"WA NUMBER REWRITE: {wa} links show {WA_RENDERED} (site plugin, not drift; Sushil's confirmation pending)")
     print("H1 count:", len(re.findall(r"<h1[\s>]", lh)), "| robots:", (re.search(r'<meta name="robots" content="([^"]*)"', lh) or [None, "?"])[1],
           "| title:", (re.search(r"<title>(.*?)</title>", lh, re.S) or [None, "?"])[1].strip()[:90])
     for m in re.finditer(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', region(lh), re.S):

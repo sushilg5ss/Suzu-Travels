@@ -8,7 +8,9 @@
 - If Hostinger answers with its 403 "Checking your browser" page, that is the bot challenge for THIS IP, not a broken
   link: the script stops checking suzutravels.com URLs, says so, and exits 3. Re-run later in the run.
 - Other sites that refuse bots (403/429/503) are listed as "blocked to bots" (confirm with WebFetch), not as failures.
-Exit codes: 0 all OK · 1 real failures · 3 bot challenge (nothing else failed).
+- jsDelivr answers 429 when this container's shared IP has asked for too many files (19 Dec 2026: other projects' files got
+  the same 429). It says nothing about the file: it is retried once after the other checks, then listed as RATE LIMITED.
+Exit codes: 0 all OK · 1 real failures · 3 incomplete: bot challenge or rate-limited media (nothing else failed).
 """
 import html, json, pathlib, re, subprocess, sys, tempfile, time
 from urllib.parse import urljoin
@@ -51,7 +53,7 @@ def main():
     media = sorted(u for u in pages if "cdn.jsdelivr.net" in u)
     ext = sorted(u for u in pages if u not in site and u not in media)
     print(f"{len(slugs)} page(s) · {len(pages)} unique URLs: {len(site)} site, {len(media)} media, {len(ext)} external")
-    fails, blocked, redirects, challenged = [], [], [], False
+    fails, blocked, redirects, limited, challenged = [], [], [], [], False
     for group, gap in ((media, 0.2), (site, 1.2), (ext, 0.3)):
         for u in group:
             if group is site and challenged:
@@ -67,6 +69,8 @@ def main():
             if code in ("200", "206"):
                 if group is site and final.split("#")[0].rstrip("/") != u.split("#")[0].rstrip("/"):
                     redirects.append((u, final))
+            elif group is media and code == "429":
+                limited.append(u)
             elif group is ext and code in ("403", "429", "503", "999"):
                 blocked.append((code, u))
             elif u in CONTAINER_ONLY:
@@ -74,15 +78,26 @@ def main():
             else:
                 fails.append((code, u, sorted(pages[u])))
             time.sleep(gap)
+    still = []
+    for u in limited:
+        code, _, _ = get(u)
+        if code == "429":
+            still.append(u)
+        elif code not in ("200", "206"):
+            fails.append((code, u, sorted(pages[u])))
+        time.sleep(2)
+    limited = still
     for u, f in redirects:
         print(f"REDIRECT  {u} -> {f}  (link straight to the final URL)")
     for c, u in blocked:
         print(f"BLOCKED TO BOTS ({c})  {u}  — confirm with WebFetch; not a failure")
+    for u in limited:
+        print(f"RATE LIMITED (429)  {u}  — not checked; re-run later")
     for c, u, s in fails:
         print(f"FAIL {c}  {u}  on {', '.join(s)}")
-    print(f"RESULT: {len(fails)} failures, {len(redirects)} redirects, {len(blocked)} blocked-to-bots"
+    print(f"RESULT: {len(fails)} failures, {len(redirects)} redirects, {len(blocked)} blocked-to-bots, {len(limited)} rate-limited"
           + (", BOT CHALLENGE (site URLs incomplete)" if challenged else ""))
-    raise SystemExit(1 if fails else 3 if challenged else 0)
+    raise SystemExit(1 if fails else 3 if challenged or limited else 0)
 
 
 if __name__ == "__main__":

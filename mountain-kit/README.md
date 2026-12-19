@@ -254,7 +254,8 @@ and description — two different "Hanuman Tibba"s exist: Manali 5,982 m vs the 
 - **Links and media:**
   - Every internal link returns 200.
   - Every video and poster URL returns 200.
-  - Check both with `python3 tools/linkcheck.py --all` (or `<slug>`). Exit code 0 means OK, 1 means a real failure, and 3 means the bot challenge (re-run later).
+  - Check both with `python3 tools/linkcheck.py --all` (or `<slug>`). Exit code 0 means OK, 1 means a real failure, and 3 means the bot challenge or rate-limited media (re-run later). A jsDelivr 429 is a limit on the container's shared IP, not a broken file.
+  - `cmp_live.py` counts the site plugin's wa.me number rewrite (17 Dec 2026) on its own line, `WA NUMBER REWRITE`: not drift. Any other number is still a diff.
   - External sources that refuse bots (403) are listed separately; confirm them with WebFetch.
   - The hero video plays at 390 px.
   - No horizontal overflow at 390 and 1440 px.
