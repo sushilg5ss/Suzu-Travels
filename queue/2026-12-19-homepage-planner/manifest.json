@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-19-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v5.3 Tirupati Balaji circuit + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "112bf074301ffd86c934ac1e29fcdd8035cf7e5017c59c87002812d9fb5ccaf9",
+   "base_sha256": "89d1aa9e3c1f99ac570ccf28b5caae93f8ef82a1ab793be71ccee21ff1a218d5",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 688056
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "17b524fe67202c9ab00bc0add2c8b3749ec5274bfb0615ff10ddcca82d7e37de",
+   "base_sha256": "e229276539bb3cd5b0e48ee8b4efa1c1116311be206045d9c718c6d55ae6276c",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 762534
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "312e4ba4e3dc1d8654078c69a004ea3c389bdd93f9975ef233a055becaf9ad82",
+   "base_sha256": "e00327db205a87ecab8eae89d15ae24a69074123d5c81cecc2c78036ad151cec",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 830269
+  }
+ ]
+}
