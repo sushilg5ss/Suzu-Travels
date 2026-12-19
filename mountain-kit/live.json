@@ -765,5 +765,14 @@
   "blurb": "15 ranges, their states and highest peaks",
   "added": "2026-12-18",
   "commercial": false
+ },
+ "dhauladhar-range": {
+  "id": 32525,
+  "path": "/mountains-of-india/dhauladhar-range/",
+  "kind": "guide",
+  "label": "Dhauladhar Range",
+  "blurb": "The white wall above Dharamshala: peaks, passes, treks",
+  "added": "2026-12-19",
+  "commercial": true
  }
 }

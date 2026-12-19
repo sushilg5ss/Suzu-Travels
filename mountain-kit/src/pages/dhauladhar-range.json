@@ -1,0 +1,226 @@
+{
+ "kind": "guide",
+ "path": "/mountains-of-india/dhauladhar-range/",
+ "title": "Dhauladhar Range: Peaks, Passes and Treks above Dharamshala",
+ "seo_title": "Dhauladhar Range: Peaks, Passes & Treks above Dharamshala",
+ "seo_desc": "Where the Dhauladhar Range is, its highest peak and why sources disagree, its passes and lakes with heights, the best treks, and the winter trekking ban.",
+ "focus": "dhauladhar range",
+ "commercial": true,
+ "trip_name": "Guided treks and peak climbs around the Dhauladhar, Himachal",
+ "label": "Dhauladhar Range",
+ "blurb": "The white wall above Dharamshala: peaks, passes, treks",
+ "verified": "19 Dec 2026",
+ "kicker": "Range guide · Himachal Pradesh",
+ "tag": "The White Range.",
+ "sub": "The snow wall you see from Dharamshala, explained: where the range runs, which peak is really the highest, the passes and lakes with heights in metres and feet, and the treks that take you up to it.",
+ "chips": [
+  [
+   "5,982 m",
+   "Hanuman Tibba, usually named the highest"
+  ],
+  [
+   "4,342 m",
+   "Indrahar Pass, Kangra to Chamba"
+  ],
+  [
+   "Himachal",
+   "almost entirely in one state"
+  ],
+  [
+   "May–Jun, Sep–Oct",
+   "usual trekking months"
+  ]
+ ],
+ "hero_alt": "The Dhauladhar range at sunrise from Dharamshala and under snow above Baijnath, then a boulder moraine and a night camp (generic stock footage); no individual peak is identified. Four statements: the White Range; 3,500 to about 6,000 m; passes and lakes; trek it in season",
+ "ladder_alt": "Animated chart of four Himachal summits at their true heights: Manimahesh Kailash 5,653 m, Hanuman Tibba 5,982 m, Deo Tibba 6,001 m and Indrasan 6,220 m",
+ "q": "Where is the Dhauladhar Range?",
+ "answer": "The <b>Dhauladhar Range</b> is a snow-capped range of the Lesser Himalaya, almost entirely in <b>Himachal Pradesh</b>. It runs from near Dalhousie, above Dharamshala and the Kangra valley, to the Beas river in Kullu, and meets the Pir Panjal near Manali. <a href=\"/mountains-of-india/hanuman-tibba/\">Hanuman Tibba</a> (5,982 m / 19,626 ft) is usually named its highest peak, though sources disagree.",
+ "facts": [
+  [
+   "Meaning",
+   "“The White Range”"
+  ],
+  [
+   "Part of",
+   "Lesser (Middle) Himalaya"
+  ],
+  [
+   "Where",
+   "Almost entirely in Himachal Pradesh"
+  ],
+  [
+   "Runs from and to",
+   "Near Dalhousie to the Beas in Kullu district"
+  ],
+  [
+   "Crest height",
+   "Mostly 3,500 m to about 6,000 m (11,500–19,700 ft)"
+  ],
+  [
+   "Usually named highest",
+   "Hanuman Tibba, 5,982 m / 19,626 ft"
+  ],
+  [
+   "Best-known pass",
+   "Indrahar Pass, 4,342 m / 14,245 ft"
+  ],
+  [
+   "Towns below",
+   "Dharamshala, McLeod Ganj, Palampur, Kangra"
+  ]
+ ],
+ "intro": [
+  "Few big ranges show themselves as plainly as this one. The Kangra valley floor lies at about 1,000 m (3,300 ft), and the Dhauladhar rises sharply behind it to summits above 5,000 m (16,400 ft). There is no long run of middle hills to hide the view, so from Dharamshala or Palampur you look straight up at one long, snowy wall.",
+  "The range starts near Dalhousie in the north-west and runs along the north side of the Kangra valley. It then curves towards Mandi and turns north through Bara Bhangal to join the <a href=\"/mountains-of-india/pir-panjal-range/\">Pir Panjal Range</a>. The crest is mostly granite. On its far side lies Chamba and the Ravi river; on the near side the streams run down to the Beas. Gaddi shepherds bring their flocks to its high meadows each summer. For the wider picture, start with our <a href=\"/mountains-of-india/\">mountains of India</a> guide."
+ ],
+ "extra_sections": [
+  {
+   "id": "highest",
+   "label": "Highest peak",
+   "kicker": "Why the answers differ",
+   "h2": "What is the highest peak of the Dhauladhar Range?",
+   "html": "<p>The usual answer is <b>Hanuman Tibba</b>, 5,982 m / 19,626 ft, above the Solang valley near Manali. You will also meet other figures, for three reasons.</p><ol class=\"szm-steps\"><li><b>1 · It stands on a junction</b>Hanuman Tibba rises where the Dhauladhar meets the Pir Panjal. Some lists give it to one range, some to the other.</li><li><b>2 · The name is used twice</b>Some study notes name a “Hanuman Tibba” of 5,639 m (18,501 ft) as the highest peak. That figure does not match the Manali summit, whose published heights run from 5,860 m to 5,982 m. A separate, lower Dhauladhar peak shares the name.</li><li><b>3 · Round numbers get repeated</b>You may also read that the range reaches “nearly 6,056 m”. We found no named Dhauladhar summit of that height.</li></ol><p>If you leave the junction peak out, <b>Manimahesh Kailash</b> (5,653 m / 18,547 ft) in Chamba is the next highest in our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India’s highest peaks</a>. It too stands between the two ranges.</p>"
+  },
+  {
+   "id": "peaks",
+   "label": "Peaks",
+   "kicker": "Twelve named summits",
+   "h2": "Dhauladhar peaks and their heights",
+   "html": "<p>The first two heights come from our own peak dataset. The others are published approximate figures, so treat them as a guide and not as survey values. Several carry playful names given by climbers.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>Peak</th><th>Height</th><th>Good to know</th></tr></thead><tbody><tr><td><b><a href=\"/mountains-of-india/hanuman-tibba/\">Hanuman Tibba</a></b></td><td class=\"n\">5,982 m / 19,626 ft</td><td>Above Manali, where the Dhauladhar meets the Pir Panjal. A technical climb</td></tr><tr><td><b><a href=\"/mountains-of-india/highest-peaks-in-india/#peak-manimahesh-kailash\">Manimahesh Kailash</a></b></td><td class=\"n\">5,653 m / 18,547 ft</td><td>Chamba side. Sacred, with no confirmed ascent; not a climbing goal</td></tr><tr><td><b>Lantern</b></td><td class=\"n\">about 5,100 m / 16,732 ft</td><td>The highest top on this list away from the two junction peaks</td></tr><tr><td><b>Gauri Jun</b> (Gaurijunda)</td><td class=\"n\">about 4,946 m / 16,227 ft</td><td>Nicknamed the “Dhauladhar Matterhorn”; near Talang Pass</td></tr><tr><td><b>Toral</b></td><td class=\"n\">about 4,686 m / 15,374 ft</td><td>A lesser-known top</td></tr><tr><td><b>Mun</b></td><td class=\"n\">about 4,610 m / 15,125 ft</td><td>Part of the skyline above Dharamshala</td></tr><tr><td><b>Christmas</b></td><td class=\"n\">about 4,581 m / 15,030 ft</td><td>Climbers’ name</td></tr><tr><td><b>Slab</b></td><td class=\"n\">about 4,570 m / 14,993 ft</td><td>Climbers’ name</td></tr><tr><td><b>Dromedary</b></td><td class=\"n\">about 4,553 m / 14,938 ft</td><td>Climbers’ name</td></tr><tr><td><b>Arthur’s Seat</b></td><td class=\"n\">about 4,525 m / 14,846 ft</td><td>Climbers’ name</td></tr><tr><td><b>Camel</b></td><td class=\"n\">about 4,520 m / 14,829 ft</td><td>Climbers’ name</td></tr><tr><td><b>Riflehorn</b></td><td class=\"n\">about 4,400 m / 14,436 ft</td><td>Climbers’ name</td></tr></tbody></table></div>"
+  },
+  {
+   "id": "passes",
+   "label": "Passes & lakes",
+   "kicker": "The ways across",
+   "h2": "Dhauladhar passes and lakes",
+   "html": "<p>The trails from Kangra to Chamba cross the wall through high, rocky notches. Near them lie small high-altitude lakes, some of them sacred.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>Place</th><th>Type</th><th>Height</th><th>Good to know</th></tr></thead><tbody><tr><td><b>Indrahar Pass</b></td><td>Pass</td><td class=\"n\">4,342 m / 14,245 ft</td><td>On the Kangra–Chamba border. See the <a href=\"/adventure/indrahar-pass-trek/\">Indrahar Pass trek</a></td></tr><tr><td><b>Minkiani Pass</b></td><td>Pass</td><td class=\"n\">4,250 m / 13,944 ft</td><td>Above Kareri Lake</td></tr><tr><td><b>Talang Pass</b></td><td>Pass</td><td>No agreed figure</td><td>Close to Gauri Jun</td></tr><tr><td><b>Kali Kund</b></td><td>Lake</td><td class=\"n\">about 3,900 m / 12,795 ft</td><td>About 150 m below Lam Dal</td></tr><tr><td><b>Lam Dal</b></td><td>Lake</td><td>Just above Kali Kund</td><td>The largest lake of the range, about 2.5 km around, and sacred</td></tr><tr><td><b>Kareri Lake</b></td><td>Lake</td><td class=\"n\">2,934 m / 9,626 ft</td><td>Below Minkiani Pass. See the <a href=\"/adventure/kareri-lake-trek/\">Kareri Lake trek</a></td></tr></tbody></table></div>"
+  },
+  {
+   "id": "treks",
+   "label": "Treks",
+   "kicker": "From a day walk to a high pass",
+   "h2": "Which Dhauladhar trek should you choose?",
+   "html": "<div class=\"szm-cols\"><div class=\"szm-col\"><h3>First taste: Triund</h3><p>A grassy ridge above McLeod Ganj, facing the wall. You can do it in a day. Route and rules are in our <a href=\"/adventure/triund-trek/\">Triund trek</a> guide.</p></div><div class=\"szm-col\"><h3>A lake and a forest trail: Kareri</h3><p>Two days from Kareri village to a clear, shallow lake at 2,934 m (9,626 ft). Details in the <a href=\"/adventure/kareri-lake-trek/\">Kareri Lake trek</a> guide.</p></div><div class=\"szm-col\"><h3>The high pass: Indrahar</h3><p>Three to four days past Triund to 4,342 m (14,245 ft), on the crest between Kangra and Chamba. For fit trekkers with a guide: see the <a href=\"/adventure/indrahar-pass-trek/\">Indrahar Pass trek</a>.</p></div></div><p><b>Ready for a summit?</b> The guided climbs start from the Manali end. <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft), just across in the Pir Panjal, is the classic first snow climb. Hanuman Tibba is a serious technical peak for experienced climbers. We pair you with a registered Himachal outfitter and certified guides. Manimahesh Kailash is sacred, and we do not offer climbs of it.</p>"
+  },
+  {
+   "id": "season",
+   "label": "Season & rules",
+   "kicker": "Checked 19 December 2026",
+   "h2": "Best time to visit, and the winter trekking ban",
+   "html": "<div class=\"szm-call\"><p><b>Winter 2026–27: trekking is banned at 2,500 m (8,200 ft) and above in Kangra district</b> from 20 December 2026 until further orders, under a District Magistrate’s order. Triund, Kareri and Adi Himani Chamunda need prior approval from the Superintendent of Police, Kangra, and walks there stop when the weather turns bad. The district expects to review the ban around February 2027.</p></div><div class=\"szm-cols\"><div class=\"szm-col\"><h3>May to June</h3><p>Usually the first good window for the high trails. Snow can linger near the passes.</p></div><div class=\"szm-col\"><h3>July to August</h3><p>The wettest months. The southern face catches the monsoon, so expect slippery trails and cloud.</p></div><div class=\"szm-col\"><h3>September to October</h3><p>Usually settled, clear weather after the rains, and good months for the passes.</p></div><div class=\"szm-col\"><h3>December to February</h3><p>Best enjoyed from below. The snow wall is at its whitest from Dharamshala and Palampur.</p></div></div><p>From 8 July to 15 October 2026 the district also made check-post registration compulsory on ten Dhauladhar routes, including Indrahar. Rules change with the season, so look for a fresh order before you trek. These are Kangra orders; for the rest of the Himalaya see the <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a>.</p>"
+  },
+  {
+   "id": "compare",
+   "label": "vs Pir Panjal",
+   "kicker": "Two neighbours",
+   "h2": "Dhauladhar and Pir Panjal: what is the difference?",
+   "html": "<p>Both belong to the Lesser Himalaya, and both reach Himachal’s Kullu district. This is how to tell them apart.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th></th><th>Dhauladhar</th><th>Pir Panjal</th></tr></thead><tbody><tr><td><b>Position</b></td><td>The outer, southern wall above Kangra</td><td>The next range north, beyond the Ravi and Chamba</td></tr><tr><td><b>States</b></td><td>Almost entirely Himachal Pradesh</td><td>Himachal Pradesh and Jammu and Kashmir</td></tr><tr><td><b>Usually named highest</b></td><td>Hanuman Tibba, 5,982 m</td><td><a href=\"/mountains-of-india/indrasan/\">Indrasan</a>, 6,220 m</td></tr><tr><td><b>Known pass</b></td><td>Indrahar, 4,342 m, on foot</td><td>Rohtang, 3,978 m, by road</td></tr><tr><td><b>Base town</b></td><td>Dharamshala</td><td>Manali</td></tr><tr><td><b>Best for</b></td><td>Views, treks and pass crossings</td><td>First snow peaks and expeditions</td></tr></tbody></table></div><p>See how all the ranges fit together in <a href=\"/mountains-of-india/mountain-ranges-of-india/\">mountain ranges of India</a>, or go to the <a href=\"/mountains-of-india/himachal-pradesh/\">Himachal Pradesh peaks</a> list.</p>"
+  }
+ ],
+ "ladder_kicker": "At true height",
+ "ladder_label": "At true height",
+ "ladder_h2": "Where the Dhauladhar meets the Pir Panjal",
+ "ladder_text": [
+  "The animation draws four summits at their true heights. Manimahesh Kailash (5,653 m) and Hanuman Tibba (5,982 m) stand where the two ranges come together.",
+  "<a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> (6,001 m) and Indrasan (6,220 m), across the Beas valley, belong to the Pir Panjal and show how much higher the next range goes."
+ ],
+ "quote_h2": "Plan a Dhauladhar trek or a first Himachal peak",
+ "quote_text": "Tell us your dates and experience. We check the current Kangra order, pair you with a registered Himachal outfitter and certified guides, and add your hotel and transfers: one plan, one quote.",
+ "wa": "Hi Suzu Travels, I want to plan a Dhauladhar trek or a Himachal peak climb (Triund / Kareri / Indrahar / Friendship Peak). Dates: ___ , people: ___ , nationality: ___",
+ "faq_h2": "Questions people ask about the Dhauladhar",
+ "faqs": [
+  [
+   "In which state is the Dhauladhar Range?",
+   "Almost entirely in Himachal Pradesh, north India. It runs from near Dalhousie, above the Kangra valley and Dharamshala, to the Beas river in Kullu district."
+  ],
+  [
+   "What does Dhauladhar mean?",
+   "“The White Range”. The name joins a word for white with dhar, a ridge or range."
+  ],
+  [
+   "What is the highest peak of the Dhauladhar Range?",
+   "Hanuman Tibba (5,982 m / 19,626 ft), above Manali, is usually named. It stands where the Dhauladhar meets the Pir Panjal. Some notes give 5,639 m, a figure that does not match the Manali summit."
+  ],
+  [
+   "Is the Dhauladhar part of the Himalaya?",
+   "Yes. It belongs to the Lesser, or Middle, Himalaya. It rises directly behind the low Shivalik hills and stands south of the Pir Panjal."
+  ],
+  [
+   "Can you see the Dhauladhar from Dharamshala?",
+   "Yes. Dharamshala sits on a southern spur of the range, and the snow wall fills the view to the north. McLeod Ganj and the Triund ridge are closer still."
+  ],
+  [
+   "Which passes cross the Dhauladhar?",
+   "Indrahar Pass (4,342 m / 14,245 ft), on the Kangra–Chamba border, is the best known. Minkiani (4,250 m / 13,944 ft) lies above Kareri Lake, and Talang is near Gauri Jun."
+  ],
+  [
+   "Can you trek in the Dhauladhar in winter?",
+   "Not on the high trails. Kangra district has banned trekking at 2,500 m and above from 20 December 2026 until further orders. Triund, Kareri and Adi Himani Chamunda need prior approval from the Superintendent of Police, Kangra."
+  ],
+  [
+   "What is the difference between the Dhauladhar and the Pir Panjal?",
+   "The Dhauladhar is the outer, southern wall above Kangra. The Pir Panjal is the next range north, beyond the Ravi and Chamba, and continues into Jammu and Kashmir. The two meet near Manali."
+  ]
+ ],
+ "links": [
+  [
+   "/mountains-of-india/",
+   "Mountains of India",
+   "The Indian Himalaya guide"
+  ],
+  [
+   "/mountains-of-india/highest-peaks-in-india/",
+   "Highest peaks in India",
+   "Full list of 168 peaks"
+  ],
+  [
+   "/adventure/himalayan-peak-expeditions/",
+   "Guided peak climbs",
+   "Friendship Peak to Deo Tibba"
+  ],
+  [
+   "/mountains-of-india/himachal-pradesh/",
+   "Himachal Pradesh peaks",
+   "The state list and climbing guide"
+  ],
+  [
+   "/adventure/triund-trek/",
+   "Triund trek",
+   "The first walk into the Dhauladhar"
+  ]
+ ],
+ "sources": [
+  [
+   "Wikipedia — Dhauladhar",
+   "https://en.wikipedia.org/wiki/Dhauladhar"
+  ],
+  [
+   "Wikipedia — Indrahar Pass",
+   "https://en.wikipedia.org/wiki/Indrahar_Pass"
+  ],
+  [
+   "Wikipedia — Hanuman Tibba",
+   "https://en.wikipedia.org/wiki/Hanuman_Tibba"
+  ],
+  [
+   "Wikipedia — Manimahesh Kailash Peak",
+   "https://en.wikipedia.org/wiki/Manimahesh_Kailash_Peak"
+  ],
+  [
+   "Incredible India (Ministry of Tourism) — Dhauladhar Wildlife Sanctuary",
+   "https://www.incredibleindia.gov.in/en/himachal-pradesh/kangra/dhauladhar-wildlife-sanctuary"
+  ],
+  [
+   "UNI — Kangra bans trekking above 2,500 metres (10 Dec 2026)",
+   "https://www.uniindia.com/north-india/himachal-kangra-trekking-ban/273362"
+  ],
+  [
+   "The North News — Kangra bans trekking above 2,500 meters during winter (12 Dec 2026)",
+   "https://www.thenorthnews.in/kangra-bans-trekking-above-2500-meters-during-winter/"
+  ],
+  [
+   "The Tribune — Kangra trekker registration (8 Jul 2026)",
+   "https://www.tribuneindia.com/news/himachal/kangra-administration-makes-registration-compulsory-for-trekkers/"
+  ]
+ ]
+}
