@@ -98,6 +98,7 @@ Re-ranked 2026-10-01 by Cab SEO/QA (Keyword Planner IN/English, 1 Oct; head-term
 | 81 | [ ] haldwani-to-delhi-taxi | haldwani to delhi taxi | 590 (MEDIUM) | NEW 18 Dec. Reverse of delhi-to-haldwani (same km/f); Kathgodam station + Nainital pickups (nainital to delhi 90) |
 | 82 | [ ] tempo-traveller-kashmir | tempo traveller srinagar | 390 (LOW; peak 590 Dec, Apr–May) + tempo traveller in kashmir 90 | NEW 18 Dec. Srinagar/Jammu group vehicle page; SERP = small local operators; union-taxi rule in the side valleys |
 | 83 | [ ] tempo-traveller-manali | tempo traveller manali | 390 (LOW) | NEW 18 Dec. Manali pickup + Delhi/Chandigarh to Manali group trips; keep distinct from tempo-traveller-chandigarh |
+| 96 | [ ] katra-to-srinagar-taxi | katra to srinagar taxi fare | 390 (MEDIUM) | NEW 19 Dec (Route Builder found it, QA ranked it). ~230 km via NH-44; live rows already on kashmir-taxi-service; market sources far apart (₹2,442–7,000), so collect 3+ sources first; keep distinct from jammu-to-srinagar |
 | 84 | [ ] rishikesh-to-mussoorie-taxi | rishikesh to mussoorie taxi | 390 (MEDIUM) | NEW 18 Dec. Via Dehradun; link rishikesh- and mussoorie-taxi-service; mention Haridwar to Mussoorie (320 MEDIUM) as a row |
 | 85 | [ ] mussoorie-to-dehradun-taxi | mussoorie to dehradun taxi | 390 (MEDIUM) | NEW 18 Dec. Reverse of dehradun-to-mussoorie (same km/f); Jolly Grant airport + station drops |
 | 86 | [ ] leh-to-manali-taxi | leh to manali taxi | 320 (MEDIUM) | NEW 18 Dec. Reverse of manali-to-leh; road shut in winter, so build by April |
