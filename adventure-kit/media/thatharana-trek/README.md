@@ -12,3 +12,5 @@ WP photo slots (all already in the library; all GENERIC except the Dhauladhar sh
 - Triund vs Thatharana card: https://suzutravels.com/wp-content/uploads/2026/10/dhauladhar-range-sunset-dharamshala.webp (portrait, real Dhauladhar)
 - winter row (Dec–Feb): https://suzutravels.com/wp-content/uploads/2026/10/snow-laden-conifer-forest-winter.webp
 - Kundli Pass card: https://suzutravels.com/wp-content/uploads/2026/10/trekkers-meadow-snow-peak-himalaya.webp (portrait, generic)
+
+Update 20 Dec 2026 (Visual Studio): videos re-rendered @ed25ab22885746dfcb89b8611c5dc4c097e53bba without the old "3,000 m" Kangra winter limit (order is now 2,500 m). No height or date in the frames, so a changed order does not make them wrong. Explainer poster: WP 32792.

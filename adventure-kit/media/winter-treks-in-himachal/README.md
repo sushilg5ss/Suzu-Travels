@@ -8,3 +8,5 @@ HyperFrames 0.8.85 (pin all URLs to @4ca8be92a7d7c8a876590948ad9914012103ca93 â€
 - reel-section.html = ready-made #reel section (one line) for the Page Builder.
 
 Facts only from the 16 Nov 2026 brief (statuses copied from Suzu's own live trek pages). No prices, no operators; generic photos carry no place label. Kalatop/Triund heights shown as approximate (~).
+
+Update 20 Dec 2026 (Visual Studio): videos re-rendered @ed25ab22885746dfcb89b8611c5dc4c097e53bba without the old "3,000 m" Kangra winter limit (order is now 2,500 m). No height or date in the frames, so a changed order does not make them wrong. Explainer poster: WP 32790.

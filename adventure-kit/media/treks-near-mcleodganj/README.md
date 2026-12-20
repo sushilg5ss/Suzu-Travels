@@ -15,3 +15,5 @@ Photo slots (all already in the WP library, all REAL Dharamshala/McLeodganj phot
 - camp / Thatharana-vs-Triund: 19181 tents at Triund at sunset (label as Triund, never as Thatharana)
 - winter row (Dec–Feb): 19188 snowy McLeodganj street · 19190 snow on McLeodganj rooftops
 - Indrahar / Kareri cards: reuse their live page posters 16263 (Indrahar) / 14399 (Kareri) — no verified lake photo used.
+
+Update 20 Dec 2026 (Visual Studio): videos re-rendered @ed25ab22885746dfcb89b8611c5dc4c097e53bba without the old "3,000 m" Kangra winter limit (order is now 2,500 m). No height or date in the frames, so a changed order does not make them wrong. Explainer poster: WP 32791.

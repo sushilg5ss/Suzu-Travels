@@ -4,7 +4,7 @@ Brief: Research Lead 16 Nov 2026 · media: Visual Studio night @4ca8be9. Kit v2.
 Run: python3 gen_winter-treks-in-himachal.py > winter-treks-in-himachal.html"""
 from urllib.parse import quote
 SLUG = "winter-treks-in-himachal"
-M = "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@4ca8be92a7d7c8a876590948ad9914012103ca93/adventure-kit/media/" + SLUG
+M = "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@ed25ab22885746dfcb89b8611c5dc4c097e53bba/adventure-kit/media/" + SLUG
 U = "https://suzutravels.com/wp-content/uploads/"
 Q = "/himachal-tour-packages-quote/?activity=" + quote("Winter treks in Himachal")
 
@@ -122,7 +122,7 @@ html = f"""<!-- {SLUG} — built by Page Builder (night) 17 Nov 2026 from the Re
 <p class="sza-lead">Every status comes from the season and safety notes on our own trek guides. Orders change each winter, so we re-check the current district order and the road for your dates before we book.</p>
 <div class="wt-f" role="group" aria-label="Filter treks by winter status"><input type="radio" name="wtf" id="wtf-all" checked><label for="wtf-all">All</label><input type="radio" name="wtf" id="wtf-open"><label for="wtf-open">Open</label><input type="radio" name="wtf" id="wtf-ask"><label for="wtf-ask">Ask first</label><input type="radio" name="wtf" id="wtf-closed"><label for="wtf-closed">Closed</label></div>
 <div class="sza-scroll"><table class="sza-tbl wt-tbl"><thead><tr><th>Trek</th><th>Winter status</th><th>Height / length</th><th>Why</th></tr></thead><tbody>{rows}</tbody></table></div>
-<div class="sza-media"><video autoplay muted loop playsinline preload="none" poster="{U}2026/11/winter-treks-in-himachal-explainer-poster.webp" width="1600" height="900" aria-label="How high, and is it open in winter: eight trek heights against the 3,000 m Kangra winter limit, coloured open, permission first or closed, with a December to February snow strip"><source src="{M}/explainer.webm" type="video/webm"><source src="{M}/explainer.mp4" type="video/mp4"></video><div><h3>How high, and is it open?</h3><ul><li><b>Below ~2,800 m</b> → the open snow walks: Jogini, Bijli Mahadev, Kalatop, Prashar, Dainkund, Sethan.</li><li><b>Around 3,000 m</b> → Triund, Kareri, Serolsar: ask first, permission or road.</li><li><b>Above 3,000 m</b> → Indrahar, Churdhar, Shikari Devi, Kamrunag and the passes: closed till spring.</li></ul><p style="margin-top:8px;font-size:14px">Heights are from our individual trek guides.</p></div></div>
+<div class="sza-media"><video autoplay muted loop playsinline preload="none" poster="{U}2026/12/winter-treks-in-himachal-explainer-poster-v2.webp" width="1600" height="900" aria-label="How high, and is it open in winter: eight trek heights coloured open, permission first or closed; Triund and Kareri Lake are marked under the Kangra winter order, with a December to February snow strip"><source src="{M}/explainer.webm" type="video/webm"><source src="{M}/explainer.mp4" type="video/mp4"></video><div><h3>How high, and is it open?</h3><ul><li><b>Below ~2,800 m</b> → the open snow walks: Jogini, Bijli Mahadev, Kalatop, Prashar, Dainkund, Sethan.</li><li><b>Around 3,000 m</b> → Triund, Kareri, Serolsar: ask first, permission or road.</li><li><b>Above 3,000 m</b> → Indrahar, Churdhar, Shikari Devi, Kamrunag and the passes: closed till spring.</li></ul><p style="margin-top:8px;font-size:14px">Heights are from our individual trek guides.</p></div></div>
 </section>
 
 <section class="sza-sec" id="spots">
