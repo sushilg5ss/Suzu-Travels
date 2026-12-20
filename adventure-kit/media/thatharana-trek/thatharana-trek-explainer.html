@@ -36,7 +36,7 @@
           <g id="m2"><circle cx="560" cy="616" r="11" fill="#fff" stroke="#d4a24c" stroke-width="4"/><text x="580" y="772" text-anchor="middle" font-size="34">Khadota check post</text><text x="580" y="812" text-anchor="middle" font-size="26" style="fill:#d4a24c">Register with ID</text></g>
           <g id="m3"><circle cx="760" cy="526" r="9" fill="#fff"/><text x="730" y="500" text-anchor="end" font-size="28">Oak &amp; rhododendron forest</text><text x="730" y="464" text-anchor="end" font-size="26" style="fill:#d4a24c">3–5 h up · carry 2 L water</text></g>
           <g id="m4"><circle cx="1300" cy="336" r="15" fill="#3f7d3a" stroke="#d4a24c" stroke-width="5"/><text x="1300" y="290" text-anchor="middle" font-size="34">Thatharana Top</text><text x="1300" y="252" text-anchor="middle" font-size="26" style="fill:#d4a24c">~2,500–2,750 m · camp 1 night</text></g>
-          <g id="m5"><circle cx="1760" cy="214" r="11" fill="#0b1f33" stroke="rgba(255,255,255,0.7)" stroke-width="4"/><text x="1760" y="176" text-anchor="end" font-size="28">Kundli Pass · summer only</text><rect x="1508" y="330" width="252" height="44" rx="22" fill="#b3412f"/><text x="1634" y="361" text-anchor="middle" font-size="24">above 3,000 m</text></g>
+          <g id="m5"><circle cx="1760" cy="214" r="11" fill="#0b1f33" stroke="rgba(255,255,255,0.7)" stroke-width="4"/><text x="1760" y="176" text-anchor="end" font-size="28">Kundli Pass · summer only</text><rect x="1508" y="330" width="252" height="44" rx="22" fill="#b3412f"/><text x="1634" y="361" text-anchor="middle" font-size="24">not in winter</text></g>
           <g id="hk"><circle r="16" fill="#d4a24c" stroke="#fff" stroke-width="5"/></g>
           <g transform="translate(160,880)"><g id="months">
             <text x="0" y="-20" font-size="26" style="fill:#d4a24c" letter-spacing="3">TRAIL BY MONTH</text>
@@ -62,7 +62,7 @@
         t.setAttribute("style", "fill:" + ((i === 6 || i === 7) ? "#fff" : "#0b1f33"));
         t.textContent = mon[i]; mb.appendChild(t);
       }
-      const leg = [["Best: Mar–Jun & Sep–Nov", 0], ["Monsoon, avoid: Jul–Aug", 520], ["Snow up top Dec–Feb: clear days only", 1000]];
+      const leg = [["Best: Mar–Jun & Sep–Nov", 0], ["Monsoon, avoid: Jul–Aug", 520], ["Dec–Feb: only if Kangra allows", 1000]];
       leg.forEach(([s, x]) => { const t = document.createElementNS(NS, "text"); t.setAttribute("x", x); t.setAttribute("y", 104); t.setAttribute("font-size", "26"); t.setAttribute("class", "lg"); t.textContent = s; mb.appendChild(t); });
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });

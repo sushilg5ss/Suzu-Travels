@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 30% 20%, #16324f 0%, #0b1f33 70%); }
+      .kick { position: absolute; left: 80px; top: 40px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 80px; top: 76px; color: #fff; font-weight: 800; font-size: 48px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; }
+      .pn { position: absolute; left: 80px; top: 706px; width: 1440px; height: 70px; }
+      #p2 { top: 786px; }
+      .pt { position: absolute; left: 0; top: 0; width: 280px; height: 64px; border-radius: 14px; font-weight: 800; font-size: 26px; line-height: 64px; text-align: center; white-space: nowrap; }
+      .pc { position: absolute; top: 0; width: 276px; height: 64px; border-radius: 32px; background: rgba(255,255,255,0.1); color: #fff; font-weight: 800; font-size: 24px; line-height: 64px; text-align: center; white-space: nowrap; }
+      .foot { position: absolute; left: 80px; top: 862px; color: rgba(255,255,255,0.8); font-weight: 500; font-size: 19px; white-space: nowrap; }
+      .row { position: absolute; left: 960px; width: 570px; height: 90px; border-radius: 14px; background: rgba(255,255,255,0.08); }
+      .row i { position: absolute; left: 0; top: 0; width: 10px; height: 90px; border-radius: 5px; }
+      .row b { position: absolute; left: 30px; top: 10px; color: #fff; font-weight: 800; font-size: 28px; white-space: nowrap; }
+      .row span { position: absolute; left: 30px; top: 48px; color: rgba(255,255,255,0.9); font-weight: 500; font-size: 24px; white-space: nowrap; }
+      .warn { position: absolute; left: 960px; top: 676px; width: 570px; height: 120px; border-radius: 14px; background: #e05a47; color: #0b1f33; font-weight: 800; font-size: 34px; line-height: 120px; text-align: center; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kick" id="kick">ON THE WAY TO CHAIL</div>
+        <div class="ttl" id="ttl">Sadhupul: where it is, and where to sit</div>
+        <svg class="map" viewBox="0 0 1600 900">
+          <path id="hw" d="M 110 780 C 130 690 210 650 250 590 S 340 480 420 430" fill="none" stroke="#d4a24c" stroke-width="11" stroke-linecap="round"/>
+          <path id="hs" d="M 420 430 C 500 370 560 300 690 250" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="9" stroke-linecap="round"/>
+          <path id="rv" d="M 650 330 C 560 400 660 470 590 550 S 660 680 560 770" fill="none" stroke="#4f9fd4" stroke-width="24" stroke-linecap="round"/>
+          <path id="br" d="M 420 430 C 460 500 520 540 590 550" fill="none" stroke="#d4a24c" stroke-width="11" stroke-linecap="round"/>
+          <path id="bc" d="M 590 550 C 690 560 720 500 790 450" fill="none" stroke="#d4a24c" stroke-width="11" stroke-linecap="round"/>
+          <g id="m1"><circle cx="110" cy="780" r="15" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="146" y="792" style="font-size:32px">Chandigarh</text></g>
+          <g id="m2"><circle cx="250" cy="590" r="12" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="222" y="588" text-anchor="end" style="font-size:28px">Solan</text></g>
+          <g id="m3"><circle cx="420" cy="430" r="15" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="392" y="412" text-anchor="end" style="font-size:32px">Kandaghat</text><text x="392" y="444" text-anchor="end" style="font-size:22px;fill:#f3d98f">leave the highway here</text></g>
+          <g id="m4"><circle cx="690" cy="250" r="13" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="718" y="260" style="font-size:28px">Shimla</text></g>
+          <g id="m5"><circle cx="590" cy="550" r="20" fill="#d4a24c" stroke="#0b1f33" stroke-width="4"/><rect x="330" y="574" width="220" height="80" rx="10" fill="#0b1f33"/><text x="540" y="608" text-anchor="end" style="font-size:36px;fill:#d4a24c">Sadhupul</text><text x="540" y="640" text-anchor="end" style="font-size:22px">~13–15 km on</text></g>
+          <g id="m6"><circle cx="790" cy="450" r="16" fill="#fff" stroke="#0b1f33" stroke-width="4"/><text x="790" y="420" text-anchor="middle" style="font-size:34px">Chail</text><text x="776" y="504" text-anchor="start" style="font-size:22px;fill:#f3d98f">~12 km more</text></g>
+          <circle id="car" cx="110" cy="780" r="13" fill="#d4a24c" stroke="#fff" stroke-width="5"/>
+          <text id="rn" x="610" y="760" style="font-size:24px;fill:#a9d6f5">Ashwani river</text>
+          <g id="pan"><clipPath id="cl"><rect x="920" y="190" width="600" height="400" rx="20"/></clipPath><g clip-path="url(#cl)">
+            <rect x="920" y="190" width="600" height="400" fill="#17354f"/>
+            <path d="M 920 330 L 1020 250 L 1110 310 L 1230 220 L 1360 310 L 1450 260 L 1520 310 L 1520 470 L 920 470 Z" fill="#1f4a4a"/>
+            <path d="M 920 420 C 1040 412 1150 420 1230 450 L 1270 590 L 920 590 Z" fill="#3c7d4e"/>
+            <path d="M 1230 450 C 1330 436 1440 440 1520 446 L 1520 590 L 1270 590 Z" fill="#4f9fd4"/>
+            <g id="wv" fill="none" stroke="#e3f3ff" stroke-width="4" stroke-linecap="round"><path d="M 1180 478 q 15 -9 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0" opacity="0.6"/><path d="M 1200 560 q 15 -9 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0" opacity="0.6"/></g>
+            <path d="M 920 420 C 1040 412 1150 420 1230 450 L 1270 590 L 920 590 Z" fill="#3c7d4e"/>
+          </g></g>
+          <g id="camp"><path d="M 950 500 L 1005 400 L 1060 500 Z" fill="#d4a24c"/><path d="M 990 500 L 1005 440 L 1020 500 Z" fill="#0b1f33"/><path d="M 1086 420 Q 1136 366 1186 420 Z" fill="#fff"/><path d="M 1136 396 V 500" stroke="#fff" stroke-width="6"/><path d="M 1100 466 H 1172 M 1112 466 V 500 M 1160 466 V 500" stroke="#f3d98f" stroke-width="8" stroke-linecap="round"/></g>
+          <g id="yes"><circle cx="1076" cy="250" r="34" fill="#8fe3a5"/><path d="M 1060 250 L 1072 263 L 1094 237" fill="none" stroke="#0b1f33" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="1076" y="562" text-anchor="middle" style="font-size:30px">On the bank</text></g>
+          <g id="chair"><path d="M 1362 400 V 520 M 1362 462 H 1422 V 520" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+          <g id="no"><circle cx="1392" cy="250" r="34" fill="#e05a47"/><path d="M 1379 237 L 1405 263 M 1405 237 L 1379 263" stroke="#fff" stroke-width="9" stroke-linecap="round"/><text x="1396" y="562" text-anchor="middle" style="font-size:30px;fill:#0b1f33">In the stream</text></g>
+          <g id="drop"><rect x="920" y="610" width="600" height="92" rx="16" fill="rgba(255,255,255,0.1)"/><path d="M 968 628 C 988 652 994 662 994 672 A 26 24 0 0 1 942 672 C 942 662 948 652 968 628 Z" fill="#4f9fd4"/><text x="1020" y="667" style="font-size:31px">It feeds Solan’s drinking water</text></g>
+        </svg>
+        <div class="warn" id="warn" style="left:920px;top:722px;width:600px;height:100px;line-height:100px;background:#d4a24c;font-size:31px">Best: Mar–Jun and Oct–Nov</div>
+        <div class="foot" id="foot">Schematic, not to scale · distances approximate · skip river banks in the monsoon</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const draw = (id, at, d) => { const el = document.querySelector(id); const L = el.getTotalLength(); el.style.strokeDasharray = L + " " + (L + 60); tl.fromTo(el, { strokeDashoffset: L + 30 }, { strokeDashoffset: 0, duration: d, ease: "sine.inOut" }, at); };
+      tl.from(["#kick", "#ttl"], { opacity: 0, y: 20, duration: 0.6, stagger: 0.15, ease: "power2.out" }, 0.1);
+      const fade = (id, at) => tl.from(id, { opacity: 0, y: 10, duration: 0.4, ease: "power2.out" }, at);
+      const car = document.getElementById("car");
+      const ride = (id, at, d) => { const el = document.querySelector(id), L = el.getTotalLength(), s = { k: 0 }; const f = () => { const p = el.getPointAtLength(L * s.k); car.setAttribute("cx", p.x.toFixed(1)); car.setAttribute("cy", p.y.toFixed(1)); }; tl.fromTo(s, { k: 0 }, { k: 1, duration: d, ease: "sine.inOut", immediateRender: false, onUpdate: f }, at); };
+      tl.set("#car", { opacity: 0 }, 0);
+      fade("#m1", 0.6); draw("#hw", 0.9, 1.3); ride("#hw", 0.9, 1.3); tl.to("#car", { opacity: 1, duration: 0.2 }, 0.95);
+      fade("#m2", 1.4); fade("#m3", 2.1); draw("#hs", 2.3, 0.6); fade("#m4", 2.8);
+      draw("#rv", 2.7, 0.9); fade("#rn", 3.4);
+      draw("#br", 3.1, 0.8); ride("#br", 3.1, 0.8); fade("#m5", 3.8);
+      draw("#bc", 4.5, 0.8); ride("#bc", 4.5, 0.8); fade("#m6", 5.2);
+      tl.from("#pan", { opacity: 0, duration: 0.5 }, 5.3);
+      fade("#camp", 5.7); tl.from("#yes", { opacity: 0, scale: 0.8, svgOrigin: "1076 400", duration: 0.4, ease: "back.out(1.6)" }, 6.2);
+      fade("#chair", 6.9); tl.from("#no", { opacity: 0, scale: 0.8, svgOrigin: "1392 400", duration: 0.4, ease: "back.out(1.6)" }, 7.4);
+      tl.fromTo("#wv", { x: 0 }, { x: -60, duration: 6.7, ease: "none" }, 5.3);
+      fade("#drop", 8.0);
+      tl.from("#warn", { opacity: 0, scale: 0.94, duration: 0.5, ease: "back.out(1.6)" }, 8.8);
+      tl.from("#foot", { opacity: 0, duration: 0.4 }, 9.2);
+      tl.to("#ov", { opacity: 1, duration: 0.01 }, 11.99);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

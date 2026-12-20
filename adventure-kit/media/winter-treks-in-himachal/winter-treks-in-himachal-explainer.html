@@ -36,8 +36,8 @@
         </div>
         <svg class="ch" viewBox="0 0 1920 1080">
           <g id="grid"></g>
-          <line id="lim" x1="140" y1="0" x2="1800" y2="0" stroke="#e5484d" stroke-width="5" stroke-dasharray="18 12" />
-          <g id="limlab"><rect id="limrect" x="190" y="0" width="420" height="44" rx="10" fill="#e5484d" /><text id="limtxt" x="400" y="0" text-anchor="middle" font-size="24" fill="#fff">3,000 m · Kangra winter limit</text></g>
+          <line id="lim" x1="990" y1="0" x2="1340" y2="0" stroke="#e5484d" stroke-width="5" stroke-dasharray="18 12" />
+          <g id="limlab"><rect id="limrect" x="1010" y="0" width="310" height="44" rx="10" fill="#e5484d" /><text id="limtxt" x="1165" y="0" text-anchor="middle" font-size="24" fill="#fff">Kangra: winter order</text></g>
           <g id="bars"></g>
         </svg>
         <div class="months" id="months"></div>
@@ -78,14 +78,14 @@
         tl.to(r, { attr: { fill: d[3] }, duration: 0.4, ease: "sine.inOut" }, 5.6 + i * 0.12);
       });
       // limit line
-      const ly = y(3000);
+      const ly = 372;
       document.getElementById("lim").setAttribute("y1", ly); document.getElementById("lim").setAttribute("y2", ly);
       document.getElementById("limrect").setAttribute("y", ly - 62);
       document.getElementById("limtxt").setAttribute("y", ly - 31);
       const lim = document.getElementById("lim");
-      gsap.set(lim, { attr: { x2: 140 } });
+      gsap.set(lim, { attr: { x2: 990 } });
       gsap.set("#limlab", { opacity: 0 });
-      tl.to(lim, { attr: { x2: 1800 }, duration: 1, ease: "power2.inOut" }, 3.9);
+      tl.to(lim, { attr: { x2: 1340 }, duration: 1, ease: "power2.inOut" }, 3.9);
       tl.to("#limlab", { opacity: 1, duration: 0.4 }, 4.7);
 
       gsap.set(["#kick", "#ttl", "#leg"], { opacity: 0, y: 20 });

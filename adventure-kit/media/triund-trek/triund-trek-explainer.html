@@ -33,7 +33,6 @@
         <div class="ctr" id="ckm" style="left:1180px"><div class="cv" id="vkm">0 km</div><div class="cl">DISTANCE</div></div>
         <div class="ctr" id="chr" style="left:1500px"><div class="cv" id="vhr">0 h</div><div class="cl">TIME UP</div></div>
         <svg class="ch" viewBox="0 0 1920 1080">
-          <line id="wline" x1="140" y1="386" x2="1780" y2="386" stroke="rgba(255,255,255,0.55)" stroke-width="3" stroke-dasharray="10 10" />
           <path id="base" d="M 160 860 L 1780 860" stroke="rgba(255,255,255,0.25)" stroke-width="3" />
           <path id="ext" d="M 1420 451 C 1520 420, 1600 360, 1700 322" fill="none" stroke="#8a97a5" stroke-width="7" stroke-dasharray="12 12" stroke-linecap="round" />
           <path id="trail" d="M 160 817 C 260 806, 340 790, 420 774 C 500 758, 560 726, 650 709 C 760 690, 820 640, 930 623 C 1020 610, 1080 590, 1140 580 C 1240 560, 1330 470, 1420 451" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
@@ -53,7 +52,7 @@
         <div class="lab" id="l4" style="left:1090px; top:606px;">"22 curves"<span class="sub">last ~2 km, steep + rocky</span></div>
         <div class="lab" id="l5" style="left:1455px; top:462px; color:#d4a24c; font-size:44px;">Triund<span class="sub">about 2,850 m</span></div>
         <div class="lab" id="l6" style="left:1560px; top:228px; color:#c3ccd5;">Snowline<span class="sub">add-on, ~2 km more</span></div>
-        <div class="wl" id="wl">3,000 m · winter-order line</div>
+        <div class="wl" id="wl">Winter: Kangra order decides, permission first</div>
         <div class="chip" id="chip">Day hike or one night · Get Quote</div>
         <div class="note" id="note">Heights and distances are approximate · schematic profile, not to scale · winter trekking needs district permission</div>
       </div>
@@ -88,7 +87,6 @@
       });
       tl.fromTo("#ext", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 8.2);
       tl.from(["#m6", "#l6"], { opacity: 0, duration: 0.4 }, 8.5);
-      tl.fromTo("#wline", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 8.8);
       tl.from("#wl", { opacity: 0, y: 12, duration: 0.4 }, 8.9);
       tl.from("#chip", { opacity: 0, y: 40, duration: 0.6, ease: "back.out(1.6)" }, 9.6);
       tl.from("#note", { opacity: 0, duration: 0.5 }, 9.8);
