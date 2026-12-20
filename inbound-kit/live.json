@@ -682,5 +682,14 @@
   "blurb": "Coffee hills, waterfalls and mist in Karnataka",
   "added": "2026-12-19",
   "focus": "coorg"
+ },
+ "valley-of-flowers": {
+  "id": 32862,
+  "path": "/india-tours/valley-of-flowers/",
+  "kind": "guide",
+  "label": "Valley of Flowers",
+  "blurb": "A UNESCO alpine valley on foot, in Uttarakhand",
+  "added": "2026-12-20",
+  "focus": "valley of flowers india"
  }
 }
