@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-20-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v5.4 Odisha: Puri Jagannath, Konark, Bhubaneswar, Chilika + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "a4e933a505969032f97a140f73b8fa8bff99d2843934b025bb400595a9234f51",
+   "base_sha256": "112bf074301ffd86c934ac1e29fcdd8035cf7e5017c59c87002812d9fb5ccaf9",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "f081f56038ab696ca68f017741d256d913a97d70d2262b164db15254ec1a9b9e",
+   "base_sha256": "17b524fe67202c9ab00bc0add2c8b3749ec5274bfb0615ff10ddcca82d7e37de",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "0a9902b2f312b5ad8975b0baea36d79d5676dda519fad36a7e1c675346924cf9",
+   "base_sha256": "12669d488bc142fa6a42888d0034ca9152a23b60298573d7891cd6efaf8b6ea7",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-20T06:50:34Z",
+ "status": "waiting",
+ "last_error": "could not fetch live https://suzutravels.com/plan-your-trip/ (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+}
