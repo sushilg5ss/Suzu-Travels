@@ -1199,5 +1199,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "uttarakhand-taxi-service": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@adc346907629f42b87743ea316f2e18c1b3d6357/cab-kit/media/uttarakhand-taxi-service/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@adc346907629f42b87743ea316f2e18c1b3d6357/cab-kit/media/uttarakhand-taxi-service/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@adc346907629f42b87743ea316f2e18c1b3d6357/cab-kit/media/uttarakhand-taxi-service/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
