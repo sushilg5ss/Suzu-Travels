@@ -54,3 +54,8 @@ Seasonal: peaks Oct–Dec.
 
 ## Sources to list
 IMD Shimla climatology · hpshimla.nic.in · himachaltourism.gov.in Manali · incredibleindia.gov.in (Jodhpur, Jaisalmer) · keralatourism.org · dip.goa.gov.in · gov.uk FCDO · corbettonline.uk.gov.in · jktdc.co.in · indianvisaonline.gov.in
+
+## Reviewer update, 20 Dec 2026
+- FCDO (current at 20 Dec 2026): against all travel to J&K, except flying to and from Jammu city and travel within it. US: "Do not travel to this area except for visits to the eastern Ladakh region and its capital, Leh" (travel.state.gov/…/destination.ind.html).
+- Atal Tunnel: more than 200 vehicles guided out of snow near the tunnel; Rohtang closed (Free Press Journal, agencies, 5 Dec 2026). Never write that the tunnel "keeps the road open".
+- NOT re-read: IMD Shimla, hpshimla.nic.in, Kerala Tourism, tajmahal.gov.in (fetch refused).

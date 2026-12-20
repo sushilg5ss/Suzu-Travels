@@ -72,3 +72,9 @@ Not found / not verified (do not print): Delhi–Varanasi km and flight duration
 
 ## Sources to list on the page
 incredibleindia.gov.in (Dashashwamedh Ghat) · shrikashivishwanath.org FAQ · PIB (Sarnath UNESCO, 26 Aug 2026) · cag.gov.in 2026 holiday list · gov.uk/foreign-travel-advice/india · indianvisaonline.gov.in
+
+## Reviewer update, 20 Dec 2026
+- Dev Deepawali 2027: Sat 13 Nov 2027 (drikpanchang.com); Kartik Purnima listed as 14 Nov (prokerala.com), full moon 13 Nov 09:55 to 14 Nov 08:55. Calendar dates, no official announcement → "confirm locally".
+- Winter: fog at night and early morning Nov–Jan, sunrise about 6:40 am in Dec/Jan (kashimarg.com, vendor guide, updated 14 Sep 2026). No report found of boats being stopped for fog.
+- Manikarnika: rebuilding in 2026; what was open could not be verified on 12 Dec 2026 (hellobanaras.com, 13 Dec 2026).
+- NOT re-read: Kashi Vishwanath Trust FAQ (fetch refused).
