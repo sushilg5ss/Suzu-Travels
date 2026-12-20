@@ -1647,5 +1647,53 @@
    "pilgrimage",
    "family"
   ]
+ },
+ {
+  "id": "od-puri-konark",
+  "cat": "pilgrim",
+  "name": "Jagannath Puri & Konark, Bhubaneswar round trip",
+  "hi": "जगन्नाथ पुरी और कोणार्क, भुवनेश्वर राउंड ट्रिप",
+  "start": "bhubaneswar",
+  "end": "bhubaneswar",
+  "stops": [
+   [
+    "konark",
+    0
+   ],
+   [
+    "puri",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
+  "id": "od-puri-chilika",
+  "cat": "pilgrim",
+  "name": "Bhubaneswar – Konark – Jagannath Puri & Chilika Lake, Bhubaneswar round trip",
+  "hi": "भुवनेश्वर – कोणार्क – जगन्नाथ पुरी और चिल्का झील, भुवनेश्वर राउंड ट्रिप",
+  "start": "bhubaneswar",
+  "end": "bhubaneswar",
+  "stops": [
+   [
+    "bhubaneswar",
+    2
+   ],
+   [
+    "konark",
+    0
+   ],
+   [
+    "puri",
+    3
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
  }
 ]

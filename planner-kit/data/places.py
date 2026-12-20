@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad, chennai, tirupati, mahabalipuram
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad, chennai, tirupati, mahabalipuram, bhubaneswar, puri
 """
 
 P = []
@@ -574,9 +574,31 @@ add("srikalahasti", "Srikalahasti", "श्रीकालहस्ती", 13.7
     [("Srikalahasti Temple darshan", 4, "Famous Shiva temple about 36 km from Tirupati; Rahu-Ketu puja runs about 6 AM to 6 PM with tokens at the temple counter")],
     tip="Srikalahasti is usually visited after Tirumala, on the way back to Chennai", local_km=15)
 
+# v5.4 (20 Dec 2026): Odisha — Bhubaneswar hub, Konark, Puri (Jagannath, Chilika). Sources research/festivals.md + rates-sources.md
+add("bhubaneswar", "Bhubaneswar", "भुवनेश्वर", 20.2700, 85.8333, "odisha", "hub", "bhubaneswar",
+    [("Lingaraj Temple", 8, "The great Shiva temple of the old city; it closes for a few hours in the afternoon and only Hindus may go inside"),
+     ("Udayagiri & Khandagiri Caves", 16, "Ancient Jain rock-cut caves on two small hills; open about 9 AM to 5 PM"),
+     ("Mukteswara & Rajarani temples", 6, "Two small, finely carved old temples close to each other"),
+     ("Dhauli Shanti Stupa", 18, "White peace pagoda by the Daya river, where Ashoka's rock edicts stand"),
+     ("Nandankanan Zoo (closed Mondays)", 40, "Large forest zoo north of the city; keep half a day")],
+    tip="Pickup from the airport, railway station or hotel — Puri is about 1½ hours away", local_km=40)
+
+add("konark", "Konark", "कोणार्क", 19.8876, 86.0945, "odisha", "stay", "pilgrim",
+    [("Konark Sun Temple", 4, "World Heritage temple shaped like the chariot of the Sun God; entry ticket is separate"),
+     ("Chandrabhaga Beach", 7, "Quiet beach close to the Sun Temple")],
+    tip="Konark is visited on the way between Bhubaneswar and Puri by the sea road; start early, there is little shade", local_km=15)
+
+add("puri", "Puri (Jagannath Dham)", "पुरी (जगन्नाथ धाम)", 19.8050, 85.8245, "odisha", "stay", "puri",
+    [("Puri beach at sunset", 4, "Wide sea beach near the hotels; the sea is rough, so bathe only with a lifeguard near you"),
+     ("Jagannath Temple darshan", 5, "One of the four Dhams; darshan is through the public queue and can take a few hours on busy days"),
+     ("Gundicha Temple", 6, "Garden temple where the deities stay during Rath Yatra"),
+     ("Chilika Lake boat ride, Satapada", 100, "About 50 km from Puri; dolphins are often seen but not assured, and the boat is paid at the jetty")],
+    tip="Go for Jagannath darshan early in the morning, and try the Mahaprasad at Ananda Bazar inside the temple", local_km=25)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
+    "Nandankanan Zoo (closed Mondays)": [1],           # research/festivals.md, 20 Dec 2026
     "Akshardham": [1],                                 # akshardham.com visitor info: closed every Monday
     "Viceregal Lodge": [1],                            # iias.ac.in/for-tourists: closed Mondays & national holidays
     "Bhuri Singh Museum": [1],                         # bhurisinghmuseumchamba.in/visit: closed Mondays & gazetted holidays
@@ -605,6 +627,7 @@ assert sum(1 for _p in P for _s in _p["sights"] if "cl" in _s) == len(CLOSED_DAY
 # v5.2 dated closures [from, to] (ISO, inclusive): the day planner leaves the sight out on these dates and shows a red note.
 # Remove / update an entry when the official date changes (sources research/festivals.md).
 DATED_CLOSED = {
+    "Jagannath Temple darshan": ["2027-06-19", "2027-07-16"],   # Anasara after Snana Purnima (18 Jun) + Rath Yatra (5 Jul) until the deities return; almanac dates, add 2028
     "Trimbakeshwar Jyotirlinga darshan": ["2026-12-05", "2027-01-31"],   # Nashik collector's order, 2 Dec 2026 (Kumbh works); daily puja continues
 }
 for _p in P:

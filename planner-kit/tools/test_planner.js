@@ -388,6 +388,22 @@ const { chromium, devices } = require('playwright');
       r.mp.ok = r.mp.ok && r.mp.hi.ok;
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v5.4: Odisha — Bhubaneswar round trips (3D, 6D), Anasara / Rath Yatra 2027 closure with date edges, Nandankanan Mondays; HI
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
+      const open = async (d, p, l) => { const st = { v: 1, s: 'bhubaneswar', e: 'bhubaneswar', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
+      const long = [['bhubaneswar', 2], ['konark', 0], ['puri', 3]], shortP = [['konark', 0], ['puri', 2]], J = /Snana Purnima/, W = (o, re) => o.warns.some(t => re.test(t)), M = o => o.days.map(t => t.split('Also possible')[0]).join(' | ');
+      const jan = await open('2027-01-19', long), mon = await open('2027-01-17', long), b18 = await open('2027-06-16', shortP), a19 = await open('2027-06-19', shortP), l16 = await open('2027-07-15', shortP), a17 = await open('2027-07-17', shortP);
+      await p3.evaluate(() => SuzuTripPlanner.load('od-puri-konark')); await p3.waitForTimeout(900); const short = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.evaluate(() => SuzuTripPlanner.load('od-puri-chilika')); await p3.waitForTimeout(900);
+      const groups = await p3.$$eval('#h-place optgroup', x => x.map(g => g.label)); await p3.screenshot({ path: `${out}/${name}-4z-odisha.png`, fullPage: true });
+      const hi = await open('2027-06-30', long, 'hi'); hi.englishLeft = (hi.days.join(' ') + hi.warns.join(' ')).match(/[A-Za-z]{4,}/g) || [];
+      await p3.screenshot({ path: `${out}/${name}-4z-odisha-hi.png`, fullPage: true });
+      const m = jan.days.map(t => t.split('Also possible')[0]);
+      const checks = { len: jan.days.length === 6 && short.days.length === 3, lingaraj: /Lingaraj/.test(m[0]), caves: /Udayagiri/.test(m[1]), konark: /Konark Sun Temple/.test(m[2]) && /Puri beach/.test(m[2]), jagannath: /Jagannath Temple darshan/.test(m[3]), chilika: /Chilika/.test(m[4]),
+        zooMon: !/Nandankanan/.test(M(mon)), janNo: !W(jan, J), before: !W(b18, J) && /Jagannath Temple darshan/.test(M(b18)), closed: W(a19, J) && !/Jagannath Temple darshan/.test(M(a19)), last: W(l16, J) && !/Jagannath Temple darshan/.test(M(l16)), konarkText: /Stop at Konark — Konark Sun Temple on the way/.test(m[2]), after: !W(a17, J) && /Jagannath Temple darshan/.test(M(a17)), group: groups.includes('Odisha'), hi: !hi.englishLeft.length && !hi.overflow, overflow: !jan.overflow };
+      r.odisha = { checks, jan, a19, short, hi, ok: Object.values(checks).every(Boolean) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v5.3: Tirupati Balaji — Chennai round trips (3D, 4D), Vaikunta note only 20–29 Dec 2026, darshan-ticket note; HI
       const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
       const open = async (d, p, l) => { const st = { v: 1, s: 'chennai', e: 'chennai', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
