@@ -69,3 +69,8 @@
 6. AIR News — Noida International Airport flights from 15 Jun 2026 https://newsonair.gov.in/indigo-airline-to-begin-commercial-flight-services-from-noida-international-airport-at-jewar-from-june-15/
 7. Wikipedia — Banke Bihari Temple https://en.wikipedia.org/wiki/Banke_Bihari_Temple
 8. Google Ads Keyword Planner India-EN (2026-10-31); Nominatim + OSRM (2026-10-31)
+
+## 7. Update 20 Dec 2026 — winter timings are known
+- **From 11 Nov 2026 (winter):** morning opens **8:00 am**, Shringar aarti 8:10 am, Rajbhog aarti 1:25 pm, closes **1:30 pm**; evening opens **4:00 pm**, Shayan Bhog aarti 8:55 pm, closes **9:00 pm** — acting manager Umesh Saraswat, in two reports of 10 Nov 2026: IND24 https://www.ind24.tv/uttar-pradesh/banke-bihari-temple-new-darshan-timing-from-11-november ; Janbhawna Times https://www.thejbt.com/india/uttar-pradesh/banke-bihari-temple-darshan-timings-changed-with-arrival-of-winter-news-321535 (as_of 2026-12-20).
+- CONFLICT: Amar Ujala, 4 Nov 2026, quoting a sevayat, gave 8:45 am–1:30 pm and 4:30–8:30 pm. The manager's later statement is preferred. bihariji.org was not re-read today.
+- **Page change:** answer, first stat tile (summer 7:45 am), darshan row "Winter (now)" (it says hours are not listed), timings FAQ + LD, sources. Keep "confirm locally". New Year rush rules for 2026–27: none found (January 2026 advisories are last year's).

@@ -63,3 +63,6 @@
 4. OpenStreetMap / Nominatim — Murudeshwara Temple (way 178482057): https://www.openstreetmap.org/way/178482057 (2026-12-02)
 5. OSRM public router (road km, approximate): https://project-osrm.org/ (2026-12-02)
 6. Indian Railways / Konkan Railway — Murdeshwar station (rail line only; schedule not checked): https://konkanrailway.com/ (not fetched)
+
+## Note 20 Dec 2026 — the five Atmalinga shrines
+- Karnataka Tourism's Gokarna temple page (reviewed 14 Dec 2026) lists the five coastal shrines: Gokarna, Sajjeshwar, Dhareshwar, Gunavanteshwar, Murudeshwar — https://karnatakatourism.org/attractions/mahabaleshwar-temple-gokarna (as_of 2026-12-20). So the grouping may now be printed "as tradition". Which piece fell where is still told differently.
