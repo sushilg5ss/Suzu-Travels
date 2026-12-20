@@ -774,5 +774,14 @@
   "blurb": "The white wall above Dharamshala: peaks, passes, treks",
   "added": "2026-12-19",
   "commercial": true
+ },
+ "karakoram-range": {
+  "id": 32913,
+  "path": "/mountains-of-india/karakoram-range/",
+  "kind": "guide",
+  "label": "Karakoram Range",
+  "blurb": "India's side: 25 peaks, Siachen and the old passes",
+  "added": "2026-12-20",
+  "commercial": false
  }
 }
