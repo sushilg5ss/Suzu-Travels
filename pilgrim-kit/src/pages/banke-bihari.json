@@ -14,12 +14,12 @@
  "sub": "In the old lanes of Vrindavan, near Nidhivan, Shri Banke Bihari Ji is worshipped as Radha and Krishna in one dark image. Here is the story of Swami Haridas as the temple tells it, the customs you will notice — the curtain, the silent bells — the darshan timings for summer and winter, the festivals worth planning around, crowd advice for families and how to reach from Mathura, Agra and Delhi.",
  "chips": [
   [
-   "7:45 am",
-   "summer opening (temple website)"
+   "8 am–1:30 pm",
+   "winter morning darshan (reported)"
   ],
   [
-   "11 Nov 2026",
-   "winter timings began (Bhai Dooj)"
+   "4–9 pm",
+   "winter evening darshan (reported)"
   ],
   [
    "No VIP",
@@ -31,7 +31,7 @@
   ]
  ],
  "q": "What are the Banke Bihari temple timings, and what should you know before darshan?",
- "answer": "Per the temple website's summer schedule, <b>Banke Bihari temple</b> in Vrindavan opens <b>7:45 am–12 noon</b> and <b>5:30–9:30 pm</b>. <b>Winter timings began on Bhai Dooj, 11 Nov 2026</b>, and hours have been changed by a court-appointed committee since 2025 — <b>confirm locally</b>. There is no VIP or online darshan; a curtain is drawn every few minutes, and weekday mornings are calmest.",
+ "answer": "In winter, <b>Banke Bihari temple</b> in Vrindavan is open <b>8:00 am–1:30 pm</b> and <b>4:00–9:00 pm</b>. These hours began on <b>Bhai Dooj, 11 Nov 2026</b>, according to the temple's acting manager in news reports. They run until Holi and can change, so <b>confirm locally</b>. There is no VIP or online darshan; a curtain is drawn every few minutes, and weekday mornings are calmest.",
  "facts": [
   [
    "1862",
@@ -83,8 +83,16 @@
   "h2": "Banke Bihari temple timings",
   "rows": [
    [
-    "Winter (now)",
-    "From <b>Bhai Dooj, 11 Nov 2026</b>, until Holi. Winter hours are not yet listed on the temple website — <b>confirm locally</b>"
+    "Winter (now) · morning",
+    "Opens <b>8:00 am</b> · Shringar aarti 8:10 am · Rajbhog aarti 1:25 pm · closes <b>1:30 pm</b>"
+   ],
+   [
+    "Winter (now) · evening",
+    "Opens <b>4:00 pm</b> · Shayan bhog aarti 8:55 pm · closes <b>9:00 pm</b>"
+   ],
+   [
+    "Winter season",
+    "From <b>Bhai Dooj, 11 Nov 2026</b>, until Holi (March 2027). Some guides still print 8:45 am and 4:30 pm openings, so <b>confirm locally</b>"
    ],
    [
     "Summer · morning",
@@ -107,7 +115,7 @@
     "Only <b>once a year</b>, in the early hours after Janmashtami, with limited entry passes"
    ]
   ],
-  "note": "Summer schedule from the temple's own website, bihariji.org (read 31 Oct 2026). Timings are subject to change and differ on festival days — confirm locally before you go."
+  "note": "Winter hours as given by the temple's acting manager in two news reports of 10 Nov 2026. Summer schedule from the temple's own website, bihariji.org (read 31 Oct 2026). Timings are subject to change and differ on festival days — confirm locally before you go."
  },
  "extra_sections": [
   {
@@ -236,7 +244,7 @@
  "faqs": [
   [
    "What are Banke Bihari temple timings?",
-   "Per the temple website's summer schedule (till 10 Nov), it opens 7:45 am–12 noon and 5:30–9:30 pm. Winter timings began on Bhai Dooj, 11 Nov 2026, and run till Holi. The court-appointed committee has also extended hours since 2025, so confirm locally on the day."
+   "In winter, 8:00 am to 1:30 pm and 4:00 to 9:00 pm, from 11 November 2026 until Holi, according to the temple's acting manager in news reports. The temple website's summer schedule is 7:45 am to 12 noon and 5:30 to 9:30 pm. Hours can change, so confirm locally on the day."
   ],
   [
    "Why is the curtain drawn again and again at Banke Bihari?",
@@ -293,6 +301,14 @@
    "https://www.livelaw.in/amp/high-court/allahabad-high-court/allahabad-hc-banke-bihari-darshan-timings-rejects-contempt-sc-panel-pilgrim-pressure-521715"
   ],
   [
+   "IND24 — Banke Bihari winter darshan timings from 11 November (10 Nov 2026)",
+   "https://www.ind24.tv/uttar-pradesh/banke-bihari-temple-new-darshan-timing-from-11-november"
+  ],
+  [
+   "Janbhawna Times — Banke Bihari winter darshan timings (10 Nov 2026)",
+   "https://www.thejbt.com/india/uttar-pradesh/banke-bihari-temple-darshan-timings-changed-with-arrival-of-winter-news-321535"
+  ],
+  [
    "Amar Ujala — winter timings after Bhai Dooj",
    "https://www.amarujala.com/uttar-pradesh/mathura/banke-bihari-mandir-darshan-and-aarti-new-time-table-after-bhai-dooj-2025-2025-10-18"
   ],
@@ -305,5 +321,5 @@
    "https://en.wikipedia.org/wiki/Banke_Bihari_Temple"
   ]
  ],
- "verified": "2 Dec 2026"
+ "verified": "20 Dec 2026"
 }

@@ -66,3 +66,8 @@
 
 ## Note 20 Dec 2026 — the five Atmalinga shrines
 - Karnataka Tourism's Gokarna temple page (reviewed 14 Dec 2026) lists the five coastal shrines: Gokarna, Sajjeshwar, Dhareshwar, Gunavanteshwar, Murudeshwar — https://karnatakatourism.org/attractions/mahabaleshwar-temple-gokarna (as_of 2026-12-20). So the grouping may now be printed "as tradition". Which piece fell where is still told differently.
+
+## 7. Update 20 Dec 2026 (Page Builder re-check)
+- Karnataka Tourism page "last reviewed and updated 14 December 2026": https://karnatakatourism.org/en/destinations/murudeshwara/ — hours unchanged (6 am–1 pm, 3–8:30 pm), entry free, abhisheka from 6:30 am. NEW: shorts, sleeveless tops and ripped jeans "strictly prohibited"; photography free in the outer complex, restricted in the sanctum; water sports and Netrani trips suspended June–September.
+- Conflicts not printed: lift destination (top vs 18th floor), lift hours 7 am–1 pm / 3–8 pm (commercial sites only), evening close 8:15 pm (commercial sites), Idagunji 19–35 km, station 1.5–2.5 km.
+- No car-festival date found. No 2026 beach closure notice found.
