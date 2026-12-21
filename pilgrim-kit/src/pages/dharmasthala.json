@@ -48,7 +48,7 @@
    ["Children", "Children below 2 years are not allowed into the sanctum"],
    ["Not allowed", "Bags, eatables and smoking. <b>Mobile phone use is prohibited</b> in the temple premises"]
   ],
-  "note": "Timings and rules as published on the temple's official website shridharmasthala.org (Temple Routine and Darshana pages, read 7 Dec 2026). The temple notes that darshan, meals and rooms can vary on crowded days, so please confirm locally."
+  "note": "Timings and rules as published on the temple's official website shridharmasthala.org (Temple Routine page, read 7 Dec 2026 and re-checked 21 Dec 2026). The temple notes that darshan, meals and rooms can vary on crowded days, so please confirm locally."
  },
  "dates": {
   "h2": "Festivals and the best time to visit Dharmasthala",
@@ -123,12 +123,12 @@
   ["Is Dharmasthala the same as Dharamshala?", "No. Dharmasthala is a temple town in Dakshina Kannada, Karnataka. Dharamshala is a hill town in Kangra, Himachal Pradesh, at the other end of India."]
  ],
  "sources": [
-  ["Shri Kshetra Dharmasthala (official) — Temple Routine", "https://www.shridharmasthala.org/temple-routine/"],
-  ["Shri Kshetra Dharmasthala (official) — Darshana guidelines", "https://www.shridharmasthala.org/darshana/"],
-  ["Shri Kshetra Dharmasthala (official) — History", "https://www.shridharmasthala.org/history/"],
-  ["Shri Kshetra Dharmasthala (official) — Accommodation", "https://www.shridharmasthala.org/accommodation/"],
-  ["Shri Kshetra Dharmasthala (official) — Places to visit", "https://www.shridharmasthala.org/places-to-visit/"],
-  ["Shri Kshetra Dharmasthala (official) — Lord Bahubali statue", "https://www.shridharmasthala.org/lord-bahubali-statue/"],
+  ["Shri Kshetra Dharmasthala (official) — Temple Routine", "https://www.shridharmasthala.org/routine.php"],
+  ["Shri Kshetra Dharmasthala (official) — Darshana rules and dress code", "https://www.shridharmasthala.org/routine.php"],
+  ["Shri Kshetra Dharmasthala (official) — History", "https://www.shridharmasthala.org/history.php"],
+  ["Shri Kshetra Dharmasthala (official) — Accommodation", "https://www.shridharmasthala.org/accommodation.php"],
+  ["Shri Kshetra Dharmasthala (official) — Places to visit", "https://www.shridharmasthala.org/place-to-visit.php"],
+  ["Shri Kshetra Dharmasthala (official) — Lord Bahubali statue", "https://www.shridharmasthala.org/bahubali.php"],
   ["Wikipedia — Dharmasthala Temple", "https://en.wikipedia.org/wiki/Dharmasthala_Temple"],
   ["OSRM — road distances (approximate)", "https://project-osrm.org/"]
  ],

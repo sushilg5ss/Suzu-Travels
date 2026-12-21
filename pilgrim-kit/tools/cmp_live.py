@@ -21,6 +21,10 @@ class P(HTMLParser):
     def handle_starttag(s, tag, attrs):
         if tag in ("script", "style"):
             s.skip += 1
+        # WP Rocket lazyload (cached copy only): the lazy <img data-lazy-src> is followed by a <noscript><img> with the
+        # real attributes; compare the noscript copy and skip the lazy one, so cached pages show 0 attr diffs
+        if tag == "img" and any(k == "data-lazy-src" for k, _ in attrs):
+            return
         for k, v in attrs:
             if k in KEEP and v:
                 # WP Rocket lazyload (cached copy only): ignore the blank SVG placeholder it puts in img.src

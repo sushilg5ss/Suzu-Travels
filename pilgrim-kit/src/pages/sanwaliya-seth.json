@@ -118,7 +118,7 @@
  "links": ["nathdwara", "khatu-shyam", "salasar-balaji", "mehandipur-balaji", "dwarkadhish"],
  "trip_name": "Sanwaliya Seth, Nathdwara and Udaipur — 3 days",
  "media_slug": "sanwaliya-seth",
- "place": {"type": "HinduTemple", "name": "Shri Sanwaliya Seth Temple", "alt": "सांवलिया जी मंदिर", "town": "Mandaphiya", "state": "Rajasthan", "lat": 24.7182, "lon": 74.3802, "sameAs": ["https://en.wikipedia.org/wiki/Sawariya_Seth_Temple"]},
+ "place": {"type": "HinduTemple", "name": "Shri Sanwaliya Seth Temple", "alt": "सांवलिया जी मंदिर", "town": "Mandaphiya", "state": "Rajasthan", "lat": 24.7182, "lon": 74.3802},
  "faqs": [
   ["What are Sanwaliya Seth temple darshan timings?", "About 5:30 am to 12 noon and 2:30 to 11 pm. Mangla aarti is at 5:30 am and the evening aarti at 8 pm. Times can change on Amavasya, Ekadashi and festivals, so confirm before you travel."],
   ["Where is Sanwaliya Seth temple?", "At Mandaphiya in Chittorgarh district, Rajasthan, off the Chittorgarh–Udaipur highway."],
@@ -134,8 +134,7 @@
   ["Incredible India, Ministry of Tourism — Sanwaliya Ji Temple", "https://incredibleindia.gov.in/en/rajasthan/chittorgarh/sanwaliya-ji-temple"],
   ["Incredible India — Jaljhulni Ekadashi, Chittorgarh", "https://www.incredibleindia.gov.in/en/festivals-and-events/rajasthan/jaljhulni-ekadashi-chittorgarh"],
   ["Jaivardhan News — history, darshan and offerings (9 Dec 2026, Hindi)", "https://jaivardhannews.com/sanwariya-seth-temple-history-darshan-aarti/"],
-  ["Badhaaido — Sanwariya Seth timings and distances", "https://badhaaido.com/blog/sanwariya-seth-aarti-darshan-timings/"],
-  ["Wikipedia — Sawariya Seth Temple", "https://en.wikipedia.org/wiki/Sawariya_Seth_Temple"]
+  ["Badhaaido — Sanwariya Seth timings and distances", "https://badhaaido.com/blog/sanwariya-seth-aarti-darshan-timings/"]
  ],
  "verified": "18 Dec 2026",
  "published": "2026-12-18",
