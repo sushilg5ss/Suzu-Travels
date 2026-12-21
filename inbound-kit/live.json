@@ -691,5 +691,14 @@
   "blurb": "A UNESCO alpine valley on foot, in Uttarakhand",
   "added": "2026-12-20",
   "focus": "valley of flowers india"
+ },
+ "lucknow": {
+  "id": 33107,
+  "path": "/india-tours/lucknow/",
+  "kind": "guide",
+  "label": "Lucknow",
+  "blurb": "The old Nawabi capital of Awadh and a UNESCO Creative City of Gastronomy, between Agra and Varanasi",
+  "added": "2026-12-21",
+  "focus": "lucknow"
  }
 }
