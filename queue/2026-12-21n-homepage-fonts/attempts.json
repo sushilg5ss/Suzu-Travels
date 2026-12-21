@@ -1,0 +1,6 @@
+{
+ "attempts": 1,
+ "errors": [
+  "2026-12-21T18:02:42Z could not fetch live https://suzutravels.com/nz/fonts/PJS-italic-latin.ac2c2fe4.woff2 (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+ ]
+}
