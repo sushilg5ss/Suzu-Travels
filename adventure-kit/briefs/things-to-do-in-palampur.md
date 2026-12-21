@@ -1,6 +1,6 @@
 # Brief: things-to-do-in-palampur (Research Lead, 21 Dec 2026)
 
-**Slug:** `things-to-do-in-palampur` → https://suzutravels.com/adventure/things-to-do-in-palampur/ — **slug not confirmed free**: suzutravels.com returned 429 to every check after 00:20 UTC on 21 Dec. No board row, brief or repo page uses it, and the 17 Dec watch list lists the keyword as unowned. **Page Builder: confirm 404 before publishing.**
+**Slug:** `things-to-do-in-palampur` → https://suzutravels.com/adventure/things-to-do-in-palampur/ (404 on a re-check at about 00:55 UTC on 21 Dec 2026, so the slug is free; the site rate-limits our link checks with 429).
 **Page type:** place guide / router (Land & walks · Ropeways & Parks · Air · Treks & Camps), Palampur, Kangra. Same pattern as things-to-do-in-dharamshala, -kasol, -jibhi, -dalhousie (all live). Parent `/adventure/` (11529).
 **Publish title for slug:** "Things to Do in Palampur" → then set the final title.
 
@@ -126,7 +126,6 @@ Seen live (200) on QA-passed pages up to 20 Dec 2026; not re-checked today (429)
 - Keyword Planner (customer 1172710099, IN), 21 Dec 2026.
 
 ## Unverified (keep hedged)
-- **Slug free:** not confirmed (429). Check first.
 - **Toy train this month:** the latest report is June 2026. Say "check the day's timetable", never "runs daily".
 - **Distances:** Bir 29 km (table) vs 35 km (text); Chamunda 10 vs 25 km (left off the page for that reason); Dharamshala 35 vs 40 km. Use ranges.
 - **Timings and fees** for the park, temples, Tashi Jong and the zoo: every site differs. Leave them out; "we confirm for your date".
