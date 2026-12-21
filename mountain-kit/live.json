@@ -783,5 +783,14 @@
   "blurb": "India's side: 25 peaks, Siachen and the old passes",
   "added": "2026-12-20",
   "commercial": false
+ },
+ "siachen-glacier": {
+  "id": 33138,
+  "path": "/mountains-of-india/siachen-glacier/",
+  "kind": "guide",
+  "label": "Siachen Glacier",
+  "blurb": "76 km of ice, its peaks, passes and the 2019 opening",
+  "added": "2026-12-21",
+  "commercial": false
  }
 }

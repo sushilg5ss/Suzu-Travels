@@ -1,0 +1,217 @@
+{
+ "kind": "guide",
+ "path": "/mountains-of-india/siachen-glacier/",
+ "title": "Siachen Glacier: Location, Length, History & Can You Visit?",
+ "seo_title": "Siachen Glacier: Location, Length, Facts & Tourism",
+ "seo_desc": "Where the Siachen Glacier is, how long it is, the river it feeds, Operation Meghdoot, the peaks around it and what the 2019 tourism opening really allows.",
+ "focus": "siachen glacier",
+ "commercial": false,
+ "label": "Siachen Glacier",
+ "blurb": "76 km of ice, its peaks, passes and the 2019 opening",
+ "verified": "14 Dec 2026",
+ "kicker": "Glacier guide · Ladakh",
+ "tag": "The longest ice.",
+ "sub": "The Siachen Glacier is famous as a battlefield, but it is first a river of ice: about 76 km long, falling from 5,753 m at the China border to the source of the Nubra. This guide covers where it is, why its length is quoted three ways, the peaks and passes around it, its history since 1984, and what “open for tourism” means today.",
+ "chips": [
+  [
+   "About 76 km",
+   "47 miles, longest route"
+  ],
+  [
+   "5,753 m",
+   "18,875 ft, the head at Indira Col"
+  ],
+  [
+   "Nubra",
+   "the river its meltwater starts"
+  ],
+  [
+   "13 Apr 1984",
+   "Operation Meghdoot"
+  ]
+ ],
+ "hero_alt": "Crevassed glacier, climbers on a snow ridge, a snowy range and tents on snow (generic stock footage, not the Siachen Glacier) with four statements: 76 km of ice; head at 5,753 m; feeds the Nubra; dips below −50 °C",
+ "ladder_alt": "Animated chart of six peaks around the Siachen Glacier at their true heights: Singhi Kangri 7,202 m, Apsarasas I 7,245 m, Ghent Kangri 7,401 m, K12 7,428 m, Teram Kangri I 7,462 m and Saltoro Kangri 7,742 m",
+ "q": "Where is the Siachen Glacier?",
+ "answer": "The <b>Siachen Glacier</b> lies in the eastern <a href=\"/mountains-of-india/karakoram-range/\">Karakoram</a>, in the Nubra area of <a href=\"/mountains-of-india/ladakh/\">Ladakh</a>. India administers it; Pakistan claims it. It runs about 76 km (47 miles) from Indira Col on the China border, at 5,753 m (18,875 ft), down to a snout near 3,620 m. Its meltwater starts the Nubra River, which flows to the Shyok and the Indus.",
+ "facts": [
+  [
+   "Range",
+   "Eastern Karakoram (Siachen Muztagh to the east, Saltoro ridge to the west)"
+  ],
+  [
+   "Administered by",
+   "India (Ladakh); Pakistan claims it"
+  ],
+  [
+   "Length",
+   "About 76 km (47 miles); 70 km (43 miles) from Indira Col"
+  ],
+  [
+   "Head",
+   "Indira Col, India–China border, 5,753 m / 18,875 ft"
+  ],
+  [
+   "Snout",
+   "About 3,620 m / 11,877 ft (some sources say 3,723 m)"
+  ],
+  [
+   "Width",
+   "A trough roughly 2 km (1.2 miles) wide"
+  ],
+  [
+   "Main tributaries",
+   "Lolofond and Teram Shehr glaciers"
+  ],
+  [
+   "River",
+   "Source of the Nubra → Shyok → Indus"
+  ],
+  [
+   "Name means",
+   "“Land of abundant roses”, from Balti"
+  ]
+ ],
+ "intro": [
+  "Siachen is the longest glacier in the Karakoram and the second-longest anywhere outside the polar regions. It flows south-east from <b>Indira Col</b>, a saddle on the border with China, through a rock-strewn trough about 2 km wide. The <b>Lolofond</b> and <b>Teram Shehr</b> glaciers join it on the way. At its snout the meltwater becomes the <b>Nubra River</b>, which meets the Shyok near Diskit and later the Indus.",
+  "Why do the lengths differ? Wikipedia gives <b>76 km</b> by the longest flow line and <b>70 km</b> measured from Indira Col; NASA says “more than 70 kilometers”. We use about 76 km. Sources disagree even more on its area, so we give none. The name comes from Balti: <i>sia</i> is a plant of the wild-rose family and <i>chen</i> means abundant. For the wider picture see our <a href=\"/mountains-of-india/\">mountains of India</a> guide and the full list of <a href=\"/mountains-of-india/highest-peaks-in-india/\">highest peaks in India</a>."
+ ],
+ "table": {
+  "ids": [
+   "saltoro-kangri",
+   "teram-kangri-i",
+   "k12",
+   "teram-kangri-ii",
+   "ghent-kangri",
+   "teram-kangri-iii",
+   "apsarasas-kangri-i",
+   "apsarasas-kangri-ii",
+   "singhi-kangri"
+  ],
+  "h2": "Peaks around the Siachen Glacier: 9 summits above 7,200 m",
+  "label": "Peaks",
+  "text": [
+   "The animation sets six of these peaks side by side at their true heights, from Singhi Kangri (7,202 m / 23,629 ft) up to <a href=\"/mountains-of-india/saltoro-kangri/\">Saltoro Kangri</a> (7,742 m / 25,400 ft), the highest on the Saltoro ridge west of the glacier.",
+   "Every peak in the table stands in a restricted military zone; “climbed” records a past ascent, not an open route. The Teram Kangri, Apsarasas and Singhi peaks line the glacier's eastern side, on the border with China. Read more on <a href=\"/mountains-of-india/apsarasas-kangri/\">Apsarasas Kangri</a>, or compare them with the rest of the country on our <a href=\"/mountains-of-india/7000m-peaks/\">7,000 m peaks</a> page."
+  ]
+ },
+ "extra_sections": [
+  {
+   "id": "passes",
+   "label": "Passes",
+   "kicker": "The Saltoro ridge",
+   "h2": "The passes west of the glacier",
+   "html": "<p>The Saltoro ridge rises from Sia Kangri on the China border and runs along the glacier's western side. Three high passes cross it. Indian troops have held posts along this line since 1984.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>Pass</th><th>Height</th><th>Status</th></tr></thead><tbody><tr><td><b>Gyong La</b></td><td class=\"n\">5,689 m / 18,665 ft</td><td>Military zone</td></tr><tr><td><b>Sia La</b></td><td class=\"n\">5,589 m / 18,337 ft</td><td>Military zone</td></tr><tr><td><b>Bilafond La</b></td><td class=\"n\">5,450 m / 17,881 ft</td><td>Military zone</td></tr></tbody></table></div><p>All three are closed to civilians.</p>"
+  },
+  {
+   "id": "history",
+   "label": "History",
+   "kicker": "Since 1984",
+   "h2": "Operation Meghdoot and the “highest battleground”",
+   "html": "<p>On <b>13 April 1984</b> India launched <b>Operation Meghdoot</b>, which gave it control of the whole glacier and its tributaries. India marks 13 April as Siachen Day. Since then Indian and Pakistani troops have faced each other across the Saltoro ridge, with posts above 6,000 m. NASA calls Siachen “long known as the world's highest battleground”.</p><div class=\"szm-call\"><p><b>Weather is the main enemy here.</b> Winter snowfall tops 1,000 cm (about 33 ft), and temperatures can fall below −50 °C (−58 °F). Hundreds of soldiers have died since 1984, most from the weather and the altitude rather than combat.</p></div><p>The Indian Army's base camp is at <b>Dzingrulma</b>, about 72 km below the head of the glacier. Warshi, about 10 miles further downstream, is the nearest civilian village.</p>"
+  },
+  {
+   "id": "visit",
+   "label": "Can you visit?",
+   "kicker": "Access, as of December 2026",
+   "h2": "Can tourists visit the Siachen Glacier?",
+   "html": "<div class=\"szm-cols\"><div class=\"szm-col\"><h3>The 2019 opening</h3><p>On 21 October 2019 Defence Minister Rajnath Singh announced: “From Siachen Base to Kumar Post, the entire area has been opened for Tourism purposes.” Access stays under Army control, and we found no 2025–26 source describing how visits run now. Check the current rules before you plan.</p></div><div class=\"szm-col\"><h3>Getting near</h3><p>The Nubra valley is the road approach. Indian citizens have not needed an Inner Line Permit for Ladakh's protected areas since August 2021; foreign visitors need a Protected Area Permit.</p></div><div class=\"szm-col\"><h3>Climbing</h3><p>Since September 2007 India has allowed limited, Army-run mountaineering and trekking expeditions in the area. These are not ordinary permits. Elsewhere in the East Karakoram the IMF allows foreign climbers only on joint expeditions; see our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit guide</a>.</p></div></div><p>We do not sell any trip to the Siachen Glacier.</p><h3>Alternatives you can climb</h3><p>Himachal Pradesh has big glaciated summits with simple access. <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft) is the classic first climb. <a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> (6,001 m / 19,688 ft) is the next step up. <a href=\"/mountains-of-india/reo-purgyil/\">Reo Purgyil</a>, the highest mountain in Himachal, is for experienced teams.</p>"
+  }
+ ],
+ "ladder_kicker": "At true height",
+ "ladder_label": "At true height",
+ "quote_h2": "Want to walk on a Himalayan glacier you can actually reach?",
+ "quote_text": "Siachen is for the Army. Himachal has glaciated peaks open to guided climbers. Tell us your dates and experience: we pair you with a registered Himachal outfitter and certified guides, and add your hotel and transfers.",
+ "faq_h2": "Questions people ask about the Siachen Glacier",
+ "faqs": [
+  [
+   "Where is the Siachen Glacier located?",
+   "In the eastern Karakoram, in the Nubra area of Ladakh. India administers it and Pakistan claims it. Its head, Indira Col, is on the border with China."
+  ],
+  [
+   "How long is the Siachen Glacier?",
+   "About 76 km (47 miles) by its longest route, or 70 km (43 miles) measured from Indira Col. It is the longest glacier in the Karakoram and the second-longest outside the polar regions."
+  ],
+  [
+   "Which river originates from the Siachen Glacier?",
+   "The Nubra River. It joins the Shyok near Diskit, and the Shyok later flows into the Indus."
+  ],
+  [
+   "Why is Siachen called the highest battlefield?",
+   "Since 1984 Indian and Pakistani troops have held posts along the Saltoro ridge, many above 6,000 m. NASA calls it “long known as the world's highest battleground”."
+  ],
+  [
+   "What was Operation Meghdoot?",
+   "The Indian operation launched on 13 April 1984 that gave India control of the whole Siachen Glacier and its tributaries. India observes 13 April as Siachen Day."
+  ],
+  [
+   "Can tourists visit Siachen?",
+   "In October 2019 the government announced that the area from Siachen Base Camp to Kumar Post was open for tourism. Access is controlled by the Army, so check the current rules before planning."
+  ],
+  [
+   "How cold does it get on the Siachen Glacier?",
+   "Temperatures can fall below −50 °C (−58 °F), and winter snowfall exceeds 1,000 cm (about 33 ft)."
+  ],
+  [
+   "What does Siachen mean?",
+   "It comes from Balti: “sia” is a plant of the wild-rose family and “chen” means abundant, so “a land with an abundance of roses”."
+  ]
+ ],
+ "links": [
+  [
+   "/mountains-of-india/",
+   "Mountains of India",
+   "The Indian Himalaya guide"
+  ],
+  [
+   "/mountains-of-india/highest-peaks-in-india/",
+   "Highest peaks in India",
+   "Full list of 168 peaks"
+  ],
+  [
+   "/adventure/himalayan-peak-expeditions/",
+   "Guided peak climbs",
+   "Friendship Peak to Deo Tibba"
+  ],
+  [
+   "/mountains-of-india/karakoram-range/",
+   "Karakoram Range",
+   "India's side of the range"
+  ],
+  [
+   "/mountains-of-india/saltoro-kangri/",
+   "Saltoro Kangri",
+   "Highest on the Saltoro ridge"
+  ]
+ ],
+ "sources": [
+  [
+   "Wikipedia — Siachen Glacier",
+   "https://en.wikipedia.org/wiki/Siachen_Glacier"
+  ],
+  [
+   "NASA Earth Observatory — Siachen Glacier",
+   "https://science.nasa.gov/earth/earth-observatory/siachen-glacier-6490/"
+  ],
+  [
+   "Wikipedia — Nubra River",
+   "https://en.wikipedia.org/wiki/Nubra_River"
+  ],
+  [
+   "Press Information Bureau, 13 Apr 2024 — Operation Meghdoot",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=2017834"
+  ],
+  [
+   "All India Radio News, 13 Apr 2026 — Siachen Day",
+   "https://www.newsonair.gov.in/siachen-day-being-observed-today"
+  ],
+  [
+   "ThePrint, 21 Oct 2019 — Siachen area open to tourists",
+   "https://theprint.in/india/siachen-area-worlds-highest-battlefield-now-open-to-tourists-rajnath-singh/309161"
+  ],
+  [
+   "Voice of Ladakh, Aug 2021 — Indian nationals no longer need a permit for protected areas",
+   "https://voiceofladakh.in/2021/08/indian-nationals-no-longer-need-permit-to-visit-protected-areas-of-ladakh/"
+  ]
+ ]
+}
