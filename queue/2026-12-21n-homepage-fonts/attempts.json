@@ -1,6 +1,7 @@
 {
- "attempts": 1,
+ "attempts": 2,
  "errors": [
-  "2026-12-21T18:02:42Z could not fetch live https://suzutravels.com/nz/fonts/PJS-italic-latin.ac2c2fe4.woff2 (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+  "2026-12-21T18:02:42Z could not fetch live https://suzutravels.com/nz/fonts/PJS-italic-latin.ac2c2fe4.woff2 (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')",
+  "2026-12-21T18:09:02Z could not fetch live https://suzutravels.com/nz/fonts/PJS-italic-latin.ac2c2fe4.woff2 (HTTP 404 b'<!DOCTYPE html>\\n<html lang=\"en-IN\" prefix=\"og: https://ogp.me/ns#\">\\n\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, in')"
  ]
 }
