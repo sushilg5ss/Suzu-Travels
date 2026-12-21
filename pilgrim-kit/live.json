@@ -69,5 +69,6 @@
  "ambaji": {"id": 31883, "path": "/pilgrimage-tours/ambaji/", "kind": "temple", "label": "Ambaji Temple, Gujarat", "blurb": "Shakti Peeth of the heart, in the Arasur hills", "added": "2026-12-17", "shrine": "ambaji-banaskantha"},
  "sanwaliya-seth": {"id": 32233, "path": "/pilgrimage-tours/sanwaliya-seth/", "kind": "temple", "label": "Sanwaliya Seth, Mandaphiya", "blurb": "Krishna as the traders' partner, near Chittorgarh", "added": "2026-12-18"},
  "tarapith": {"id": 32605, "path": "/pilgrimage-tours/tarapith/", "kind": "temple", "label": "Tarapith, Birbhum", "blurb": "Maa Tara on the Dwarka river, and her saint Bamakhepa", "added": "2026-12-19", "shrine": "tarapith-birbhum"},
- "murudeshwar": {"id": 32960, "path": "/pilgrimage-tours/murudeshwar/", "kind": "temple", "label": "Murudeshwar, Karnataka", "blurb": "Shiva by the Arabian Sea, and the Atmalinga story", "added": "2026-12-20"}
+ "murudeshwar": {"id": 32960, "path": "/pilgrimage-tours/murudeshwar/", "kind": "temple", "label": "Murudeshwar, Karnataka", "blurb": "Shiva by the Arabian Sea, and the Atmalinga story", "added": "2026-12-20"},
+ "dharmasthala": {"id": 33185, "path": "/pilgrimage-tours/dharmasthala/", "kind": "temple", "label": "Dharmasthala, Karnataka", "blurb": "Manjunatha on the Netravati, free meals for all", "added": "2026-12-21"}
 }
