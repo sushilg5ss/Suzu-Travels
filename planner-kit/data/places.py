@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad, chennai, tirupati, mahabalipuram, bhubaneswar, puri
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad, chennai, tirupati, mahabalipuram, bhubaneswar, puri, pondicherry
 """
 
 P = []
@@ -594,6 +594,22 @@ add("puri", "Puri (Jagannath Dham)", "पुरी (जगन्नाथ धा
      ("Gundicha Temple", 6, "Garden temple where the deities stay during Rath Yatra"),
      ("Chilika Lake boat ride, Satapada", 100, "About 50 km from Puri; dolphins are often seen but not assured, and the boat is paid at the jetty")],
     tip="Go for Jagannath darshan early in the morning, and try the Mahaprasad at Ananda Bazar inside the temple", local_km=25)
+
+# v5.5 (21 Dec 2026): Pondicherry & Tiruvannamalai (Tamil Nadu, from the Chennai hub). Sources research/festivals.md + rates-sources.md
+add("pondicherry", "Pondicherry (Puducherry)", "पांडिचेरी (पुदुच्चेरी)", 11.9340, 79.8300, "tamilnadu", "stay", "pondicherry",
+    [("Promenade Beach & French Quarter walk", 4, "Seafront promenade and the yellow colonial streets of White Town; best in the early morning or evening"),
+     ("Sri Aurobindo Ashram", 3, "Quiet ashram with the Samadhi in the old town; visitors keep silence, and it closes for a few hours at midday"),
+     ("Auroville & Matrimandir viewing point", 25, "The golden Matrimandir is seen from the viewing point near the visitor centre; going inside needs a booking on the Auroville website a few days ahead, it is closed to visitors on Sundays and Tuesdays, and children under 10 are not allowed inside"),
+     ("Manakula Vinayagar Temple", 3, "Old Ganesh temple in the French Quarter"),
+     ("Paradise Beach by boat, Chunnambar", 18, "Sandy beach reached by a short boat ride from Chunnambar; the boat is paid at the jetty and does not run in rough weather")],
+    tip="Pondicherry gets its heavy rain from October to December — keep a spare half day; the sea at the Promenade is rocky, so do not go into the water there", local_km=25)
+
+add("tiruvannamalai", "Tiruvannamalai (Arunachala)", "तिरुवन्नामलई (अरुणाचल)", 12.2253, 79.0747, "tamilnadu", "stay", "pilgrim_city",
+    [("Arunachaleswarar Temple darshan", 3, "One of the five great Shiva temples of the elements, the temple of fire; open from early morning till night, quietest early in the morning"),
+     ("Sri Ramana Ashram", 4, "Ashram of Ramana Maharshi at the foot of the hill; visitors sit in silence in the old hall"),
+     ("Girivalam — 14 km round of Arunachala hill", 14, "Pilgrims walk the 14 km path round the hill barefoot, mostly at night on full-moon days; we can also drive the road round the hill"),
+     ("Skandashram & Virupaksha Cave walk", 4, "Steep walk of about 30–45 minutes up the hill to the caves where Ramana Maharshi stayed; go early, before the heat")],
+    tip="Full-moon days and Karthigai Deepam (November–December) bring lakhs of pilgrims for Girivalam — rooms fill up and the roads close to cars; plan on another day if you want a calm visit", local_km=20)
 
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.

@@ -183,3 +183,7 @@ Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's 
 | 2026-12-20 | Puri 3★+ (SlickTrip, 20–21 Jan 2027, 2 adults) | 3★ ₹2,862 / 2,955 / 3,139 / 3,416 / 3,878 / 6,740 / 7,017; 4★ ₹2,401 / 7,017 / 13,942; 5★ ₹22,991 | new class puri 6,500 (MAP) |
 | 2026-12-20 | Bhubaneswar 3★+ (same dates) | 3★ ₹3,878 / 4,248 / 4,432; 4★ ₹4,709 / 5,356 / 6,187; 5★ ₹8,587+ | new class bhubaneswar 6,800 (MAP) |
 | 2026-12-20 | Konark | not searched (visit-on-the-way stop) | existing class pilgrim 3,480 |
+
+## 2026-12-21 (v5.5) SlickTrip, 15–16 Jan 2027, 2 adults, 3★+
+- Pondicherry: 3★ ₹3,510 / ₹10,067; 4★ ₹4,064, 5,357, 5,542, 7,019, 11,268; 5★ ₹10,437+ → new class pondicherry 6,500 (higher side).
+- Tiruvannamalai: 3★ ₹1,570–4,064; 4★ ₹3,879, 9,790 → pilgrim_city 4,000 (higher side of 3★).

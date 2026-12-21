@@ -1649,6 +1649,55 @@
   ]
  },
  {
+  "id": "tn-pondy-tiruvannamalai",
+  "cat": "pilgrim",
+  "name": "Mahabalipuram – Pondicherry – Tiruvannamalai (Arunachala), Chennai round trip",
+  "hi": "महाबलीपुरम – पांडिचेरी – तिरुवन्नामलई (अरुणाचल), चेन्नई राउंड ट्रिप",
+  "start": "chennai",
+  "end": "chennai",
+  "stops": [
+   [
+    "mahabalipuram",
+    1
+   ],
+   [
+    "pondicherry",
+    2
+   ],
+   [
+    "tiruvannamalai",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
+  "id": "tn-pondy-weekend",
+  "cat": "honeymoon",
+  "name": "Pondicherry & Auroville via Mahabalipuram, Chennai round trip",
+  "hi": "महाबलीपुरम होते हुए पांडिचेरी और ऑरोविल, चेन्नई राउंड ट्रिप",
+  "start": "chennai",
+  "end": "chennai",
+  "stops": [
+   [
+    "mahabalipuram",
+    0
+   ],
+   [
+    "pondicherry",
+    2
+   ]
+  ],
+  "tags": [
+   "honeymoon",
+   "family",
+   "weekend"
+  ]
+ },
+ {
   "id": "od-puri-konark",
   "cat": "pilgrim",
   "name": "Jagannath Puri & Konark, Bhubaneswar round trip",

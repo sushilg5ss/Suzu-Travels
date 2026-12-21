@@ -47,7 +47,8 @@
       "tirupati": {"label": "Tirupati city hotel", "deluxe": 5400},
       "mahabalipuram": {"label": "Mahabalipuram hotel / beach resort", "deluxe": 7000},
       "bhubaneswar": {"label": "Bhubaneswar city hotel", "deluxe": 6800},
-      "puri": {"label": "Puri beach-side hotel", "deluxe": 6500}
+      "puri": {"label": "Puri beach-side hotel", "deluxe": 6500},
+      "pondicherry": {"label": "Pondicherry town / beach hotel", "deluxe": 6500}
     },
     "tiers": [
       {"id": "standard", "name": "Standard (2★ / homestay)", "hi": "स्टैंडर्ड", "f": 0.7},

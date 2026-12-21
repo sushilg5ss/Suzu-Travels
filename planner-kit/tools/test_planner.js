@@ -404,6 +404,21 @@ const { chromium, devices } = require('playwright');
       r.odisha = { checks, jan, a19, short, hi, ok: Object.values(checks).every(Boolean) };
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v5.5: Pondicherry & Tiruvannamalai — Chennai round trips (5D, 3D); HI
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
+      const open = async (d, p, l) => { const st = { v: 1, s: 'chennai', e: 'chennai', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
+      const full = [['mahabalipuram', 1], ['pondicherry', 2], ['tiruvannamalai', 1]];
+      const jan = await open('2027-01-14', full);
+      await p3.evaluate(() => SuzuTripPlanner.load('tn-pondy-weekend')); await p3.waitForTimeout(900); const short = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.evaluate(() => SuzuTripPlanner.load('tn-pondy-tiruvannamalai')); await p3.waitForTimeout(900); const tpl = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.screenshot({ path: `${out}/${name}-4za-pondy.png`, fullPage: true });
+      const hi = await open('2027-01-14', full, 'hi'); hi.englishLeft = (hi.days.join(' ') + hi.warns.join(' ')).match(/[A-Za-z]{4,}/g) || [];
+      await p3.screenshot({ path: `${out}/${name}-4za-pondy-hi.png`, fullPage: true });
+      const m = jan.days.map(t => t.split('Also possible')[0]), all = m.join(' | ');
+      const checks = { len: jan.days.length === 5 && short.days.length === 3 && tpl.days.length === 5, shore: /Shore Temple/.test(m[0]), promenade: /Promenade Beach/.test(all), auroville: /Auroville/.test(all), arunachala: /Arunachaleswarar/.test(m[3]) || /Arunachaleswarar/.test(m[4]), chennaiEnd: /Chennai/.test(m[4]), weekendPondy: /Pondicherry/.test(short.days.join(' ')), hi: !hi.englishLeft.length && !hi.overflow, overflow: !jan.overflow };
+      r.pondy = { checks, jan, short, tpl, hi, ok: Object.values(checks).every(Boolean) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v5.3: Tirupati Balaji — Chennai round trips (3D, 4D), Vaikunta note only 20–29 Dec 2026, darshan-ticket note; HI
       const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
       const open = async (d, p, l) => { const st = { v: 1, s: 'chennai', e: 'chennai', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };

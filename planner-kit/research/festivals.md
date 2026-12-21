@@ -146,3 +146,9 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Satapada ~50 km from Puri, boats by the local boat association — https://incredibleindia.gov.in/en/odisha/puri/satpada-dolphin-sanctuary
 - Bhubaneswar–Puri ~60 km ≈ 1½ h — hurryupcabs page above + airport taxi times 1 h 28–1 h 35 on SlickTrip hotel listings. Konark legs = OSRM × 1.7, not benchmarked.
 - Not source-checked (general knowledge): Hindus-only rule at Lingaraj, Mukteswara/Rajarani, Dhauli, Gundicha, Chandrabhaga, rough sea and lifeguards at Puri, Mahaprasad, best months.
+
+## Pondicherry & Tiruvannamalai (v5.5, 21 Dec 2026)
+- Matrimandir inner chamber: book at https://mmaccess.auroville.org.in/visitors/new (7 AM–12 PM, not Tuesdays; next 5 working days; closed to visitors Sundays & Tuesdays; children under 10 not permitted; closed in rain). Viewing point days not confirmed — re-check.
+- Matrimandir hours 9 AM–6 PM, ~20 min from Puducherry: https://www.incredibleindia.gov.in/en/puducherry/puducherry/matrimandir
+- Girivalam path 14 km; full moon + Karthigai + Tamil New Year crowds: https://tiruvannamalai.nic.in/girivalam/
+- Arunachaleswarar 5:30 AM – 8:30 PM (page FAQ says 9:30 PM — conflicting): https://temple.yatradham.org/temple/arunachaleswarar-temple
