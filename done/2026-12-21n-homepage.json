@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-21n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "Self-hosted Sora/Jakarta fonts (no Google Fonts hop, fixed stale desktop preloads) + 38 Explore links",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "deddaf9f8cf2f2028189dbf14aaf0e58f6cfc1b4d43c246e6373d3da917d0de2",
+   "base_sha256": "75d6c89b46cf4d02af9def0af9fefdfff792b84dc75b9b449af4107e8d144b50",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-21T18:11:57Z",
+ "status": "deployed"
+}
