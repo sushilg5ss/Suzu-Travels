@@ -1,4 +1,4 @@
-# Suzu Adventure Kit v1.8 (9 Nov 2026)
+# Suzu Adventure Kit v2.1 (21 Dec 2026)
 
 Design system + build tool for every page under `suzutravels.com/adventure/`.
 Owner: Suzu Travels (Sushil Kumar). Used by the scheduled "Suzu Adventure …" agents.
@@ -36,6 +36,7 @@ Each activity card has a unique id `act-<slug>` and a unique WhatsApp link; when
 Hero (montage video) → sticky menu of categories (Air · Water · Snow · Land & Rides · Treks & Camps · Ropeways & Parks · Rentals & Services · By destination) → `.sza-cats` category tiles → one `.sza-sec` per category with a `.sza-grid` of every activity in it (live pages link "Explore →", not-yet-built ones show only "Get Quote →") → "By destination" grid (Manali–Solang, Bir–Kangra, Kullu, Shimla–Kufri–Narkanda, Dharamshala, Bilaspur, Chamba–Dalhousie, Tirthan–Jibhi, Lahaul–Spiti) → safety band → how booking works → quote block → FAQ.
 
 ## Changelog
+- v2.1 (21 Dec 2026, Adventure QA): phone hero overlay darkened in `kit.css` (`@media (max-width:640px) .sza-hero:after`). Same readability defect needed per-page fixes on naddi-view-point-dal-lake (.sza-nd), kufri-adventure-activities (.sza-kufri) and sethan-valley-manali (QA patch, page 18335). Existing pages keep their inlined CSS: the Builder re-inlines kit.css when it next touches a page.
 - v2.0 (7 Nov 2026, alignment pass — Sushil: "videos are different sizes, stuck to images, not aligned with the page"): SUZU-MEDIA-ALIGN block (also live site-wide in Additional CSS between BEGIN/END SUZU-MEDIA-ALIGN markers). Every in-page video/photo row = one 16:9 frame, media 7/12 left + text 5/12 right, 48px gap, 40px vertical rhythm, left edge on the heading line. Stand-alone explainers (`style="…max-width:880px"`, figure or div) no longer float centred: same row, caption on the right with a gold rule. 15-second reel = framed card. **New pages: use `.sza-media` rows for every video; do not centre explainers at 880px.**
 - v1.9 (7 Nov 2026, visual pass): `.sza-cathead>p:empty,.sza-cathead>br{display:none}` — wpautop leaves an empty `<p>` after the category-head image (and WP Rocket a `<noscript>`), which took the right grid column and dropped the heading/text under the image on every hub category (big empty gap). Patched live on hub 11529 by targeted replace the same day.
 - v1.8 (17 Oct 2026, Visual Studio): hub `#treks` category-head photo → Suzu's own trip photo of Prashar Lake (WP 13994, `treks-cathead-prashar-lake-768x480-1.webp`, 104 KB, 16:10) replacing the generic hikers stock shot; `pages/adventure.py` updated. Undo = swap the src/alt back to `hikers-uphill-snow-peaks-768x512.webp`.
