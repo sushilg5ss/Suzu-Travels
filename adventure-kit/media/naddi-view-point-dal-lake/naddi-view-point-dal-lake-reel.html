@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; background:#0b1f33; }
+      .scene img { position: absolute; left: -60px; top: -100px; width: 1200px; height: 2120px; object-fit: cover; }
+      .grad { position:absolute; inset:0; background: linear-gradient(180deg, rgba(11,31,51,0.0) 30%, rgba(11,31,51,0.55) 55%, rgba(11,31,51,0.94) 78%); }
+      .cap { position:absolute; left:80px; width:920px; color:#fff; font-weight:800; font-size:96px; line-height:1.04; letter-spacing:-0.02em; }
+      .sub { position:absolute; left:80px; width:920px; color:#d4a24c; font-weight:800; font-size:52px; line-height:1.15; }
+      .lab { position:absolute; left:80px; top:120px; padding:8px 18px; border-radius:10px; background:rgba(11,31,51,0.82); color:#fff; font-weight:500; font-size:30px; white-space:nowrap; }
+      .goldbar { position:absolute; left:80px; top:1180px; width:140px; height:10px; background:#d4a24c; border-radius:5px; }
+      svg text { font-family:"PJS",sans-serif; font-weight:800; fill:#fff; font-size:40px; }
+      .end { position:absolute; inset:0; background:#0b1f33; }
+      .btn { position:absolute; left:80px; top:1060px; width:920px; height:150px; border-radius:75px; background:#d4a24c; color:#0b1f33; font-weight:800; font-size:62px; line-height:150px; text-align:center; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.4" data-track-index="0"><img id="im1" src="assets/triund.jpg" alt="" style="object-position:58% 50%" /><div class="grad"></div>
+        <div class="lab">Triund ridge, above McLeodganj</div>
+        <div class="cap" style="top:1240px">No Triund permit this winter?</div>
+        <div class="sub" style="top:1560px">Go up to Naddi instead</div></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="3.0" data-duration="3.6" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" src="assets/peaks-gold.jpg" alt="" style="object-position:62% 50%" /><div class="grad"></div>
+        <div class="lab">Dhauladhar from the Dharamshala side</div>
+        <svg style="position:absolute;left:80px;top:1000px;width:920px;height:260px;overflow:visible" viewBox="0 0 920 260">
+          <path d="M 20 220 C 200 210 300 170 440 140 C 580 110 700 70 880 40" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="12" stroke-linecap="round" />
+          <path id="gold" d="M 20 220 C 200 210 300 170 440 140 C 580 110 700 70 880 40" fill="none" stroke="#d4a24c" stroke-width="12" stroke-linecap="round" />
+          <circle cx="20" cy="220" r="16" fill="#fff" /><circle cx="440" cy="140" r="16" fill="#0b1f33" stroke="#fff" stroke-width="6" /><circle cx="880" cy="40" r="20" fill="#0b1f33" stroke="#d4a24c" stroke-width="8" />
+          <g id="dot"><circle r="20" fill="#fff" stroke="#d4a24c" stroke-width="8" /></g>
+        </svg>
+        <div class="cap" style="top:1300px">Naddi · ~2,000 m</div>
+        <div class="sub" style="top:1420px">About 3 km above McLeodganj, easy walk or short drive</div></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="6.2" data-duration="3.4" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/peaks-sunset.jpg" alt="" style="object-position:55% 40%" /><div class="grad"></div>
+        <div class="lab">Dhauladhar at sunset, Dharamshala side</div>
+        <div class="cap" style="top:1300px">Come for the sunset</div>
+        <div class="sub" style="top:1530px">The light falls on the Dhauladhar wall</div></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="9.2" data-duration="3.2" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" src="assets/hills.jpg" alt="" style="object-position:45% 50%" /><div class="grad"></div>
+        <div class="lab">Hills above Dharamshala</div>
+        <div class="cap" style="top:1300px">Dal Lake temple on the way</div>
+        <div class="sub" style="top:1530px">Stop, then sunset at Naddi</div></div></div>
+      <div id="sc5" class="clip" data-start="12" data-duration="3" data-track-index="4" style="position:absolute;inset:0"><div id="fd5" class="end">
+        <div style="position:absolute;left:80px;top:420px;color:#d4a24c;font-weight:800;font-size:40px;letter-spacing:0.12em;white-space:nowrap">NADDI &amp; DAL LAKE</div>
+        <div class="cap" style="top:500px">Plan it with your Dharamshala stay</div>
+        <div class="sub" style="top:820px;color:#fff;font-weight:500;font-size:44px">Hotel + cab + Naddi at sunset</div>
+        <div class="btn">Get Quote on WhatsApp</div>
+        <div style="position:absolute;left:80px;top:1290px;width:920px;color:#fff;font-weight:800;font-size:44px;line-height:1.25">suzutravels.com/adventure/<br>naddi-view-point-dal-lake</div>
+        <div style="position:absolute;left:80px;top:1600px;width:920px;color:rgba(255,255,255,0.85);font-weight:500;font-size:30px;line-height:1.35">HP Tourism registered travel agent<br><span style="white-space:nowrap">Reg. No. DTO-MND-11-243/2022</span></div>
+      </div></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#im1", { scale: 1, y: 0 }, { scale: 1.08, y: -30, duration: 3.4, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.08, x: 0 }, { scale: 1, x: -30, duration: 3.6, ease: "none" }, 3.0);
+      tl.fromTo("#im3", { scale: 1, y: 0 }, { scale: 1.08, y: 20, duration: 3.4, ease: "none" }, 6.2);
+      tl.fromTo("#im4", { scale: 1.08, y: 0 }, { scale: 1, y: -20, duration: 3.2, ease: "none" }, 9.2);
+      ["#fd2", "#fd3", "#fd4", "#fd5"].forEach((id, i) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, [3.0, 6.2, 9.2, 12][i]));
+      const gold = document.getElementById("gold"), dot = document.getElementById("dot");
+      const L = gold.getTotalLength(); gold.style.strokeDasharray = L + " " + L;
+      function route(k) { gold.style.strokeDashoffset = (L * (1 - k)).toFixed(1); const p = gold.getPointAtLength(Math.max(0.01, L * k)); dot.setAttribute("transform", "translate(" + p.x.toFixed(1) + "," + p.y.toFixed(1) + ")"); }
+      route(0);
+      const rt = { k: 0 };
+      tl.fromTo(rt, { k: 0 }, { k: 1, duration: 2.4, ease: "sine.inOut", immediateRender: false, onUpdate: () => route(rt.k) }, 3.4);
+      tl.fromTo(".btn", { scale: 0.92 }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 12.3);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

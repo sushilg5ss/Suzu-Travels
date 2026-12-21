@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,51,0) 0%, rgba(11,31,51,0.1) 34%, rgba(11,31,51,0.86) 51%, #0b1f33 60%); }
+      .panel { position: absolute; left: 1020px; top: 0; width: 860px; height: 1080px; }
+      .kicker { position: absolute; left: 0; top: 96px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; white-space: nowrap; }
+      .t1 { position: absolute; left: 0; top: 146px; color: #fff; font-weight: 800; font-size: 150px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t2 { position: absolute; left: 0; top: 316px; color: #d4a24c; font-weight: 800; font-size: 50px; line-height: 1.1; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.alt { position: absolute; left: 0; top: 380px; width: 840px; height: 340px; overflow: visible; }
+      svg text { font-family: "PJS", sans-serif; font-weight: 800; fill: #fff; font-size: 28px; }
+      .bar { position: absolute; left: 0; top: 900px; width: 120px; height: 8px; background: #d4a24c; border-radius: 4px; }
+      .lab { position:absolute; left:40px; top:986px; padding:8px 18px; border-radius:10px; background:rgba(11,31,51,0.82); color:#fff; font-weight:500; font-size:26px; white-space:nowrap; }
+      .facts { position: absolute; left: 0; top: 926px; width: 860px; height: 80px; }
+      .fact { position: absolute; left: 0; top: 0; width: 860px; color: #fff; font-weight: 800; font-size: 44px; white-space: nowrap; }
+      .ctr { position:absolute; left:0; top:738px; line-height:1; color:#fff; font-weight:800; font-size:96px; letter-spacing:-0.02em; white-space:nowrap; }
+      .ctrl { position:absolute; left:0; top:852px; line-height:1; color:#d4a24c; font-weight:800; font-size:24px; letter-spacing:3px; white-space:nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.2" data-track-index="0"><img id="im1" src="assets/peaks-gold.jpg" alt="" style="left:-420px;object-position:50% 40%" /></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="2.6" data-duration="3.2" data-track-index="1"><div id="fd2" style="position:absolute;inset:0;background:#0b1f33"><img id="im2" src="assets/deodar.jpg" alt="" style="left:-560px" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="5.2" data-duration="3.2" data-track-index="2"><div id="fd3" style="position:absolute;inset:0;background:#0b1f33"><img id="im3" src="assets/peaks-sunset.jpg" alt="" style="left:-420px;object-position:50% 38%" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="7.8" data-duration="3.2" data-track-index="3"><div id="fd4" style="position:absolute;inset:0;background:#0b1f33"><img id="im4" src="assets/snow.jpg" alt="" style="left:-560px" /></div></div>
+      <div id="sc5" class="scene clip" data-layout-allow-overflow data-start="10.6" data-duration="1.4" data-track-index="4"><div id="fd5" style="position:absolute;inset:0;background:#0b1f33"><img id="im5" src="assets/peaks-gold.jpg" alt="" style="left:-420px;object-position:50% 40%" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="5" style="position:absolute;inset:0">
+        <div class="shade"></div>
+        <div class="panel">
+          <div class="kicker">DHARAMSHALA · ABOVE McLEODGANJ</div>
+          <div class="t1">Naddi</div>
+          <div class="t2">The Dhauladhar, up close</div>
+          <svg class="alt" viewBox="0 0 840 340">
+            <path d="M 20 300 L 150 210 L 230 250 L 360 120 L 450 180 L 560 60 L 660 150 L 760 90 L 840 170" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="6" stroke-linejoin="round" />
+            <path d="M 20 300 C 160 300 230 270 300 250 C 380 228 430 190 520 150" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="10" stroke-linecap="round" />
+            <path id="gold" d="M 20 300 C 160 300 230 270 300 250 C 380 228 430 190 520 150" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+            <circle cx="300" cy="250" r="14" fill="#0b1f33" stroke="#fff" stroke-width="6" />
+            <circle cx="520" cy="150" r="14" fill="#0b1f33" stroke="#d4a24c" stroke-width="6" />
+            <g id="dot"><circle r="18" fill="#fff" stroke="#d4a24c" stroke-width="8" /></g>
+            <text x="20" y="335">McLeodganj</text>
+            <text x="250" y="300">Dal Lake</text>
+            <text x="470" y="112" style="fill:#d4a24c">Naddi</text>
+          </svg>
+          <div class="ctr">~2,000 m</div>
+          <div class="ctrl">NADDI · ~3 KM ABOVE McLEODGANJ</div>
+          <div class="bar"></div>
+          <div class="facts">
+            <div class="fact" id="f1">Best in the late afternoon</div>
+            <div class="fact" id="f2">Dal Lake temple on the way</div>
+            <div class="fact" id="f3">Easy walk or a short drive</div>
+            <div class="fact" id="f4">Hotel + cab + Naddi sunset</div>
+          </div>
+        </div>
+        <div class="lab" id="l1">Dhauladhar from the Dharamshala side</div><div class="lab" id="l2">Deodar forest road (representative)</div><div class="lab" id="l3">Dhauladhar at sunset, Dharamshala side</div><div class="lab" id="l4">Snow in McLeod Ganj</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#im1", { scale: 1, x: 0 }, { scale: 1.07, x: -30, duration: 3.2, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.06, y: 0 }, { scale: 1, y: -24, duration: 3.2, ease: "none" }, 2.6);
+      tl.fromTo("#im3", { scale: 1, x: 0 }, { scale: 1.07, x: 30, duration: 3.2, ease: "none" }, 5.2);
+      tl.fromTo("#im4", { scale: 1.07, y: 10 }, { scale: 1, y: -10, duration: 3.2, ease: "none" }, 7.8);
+      tl.fromTo("#im5", { scale: 1, x: 0 }, { scale: 1, x: 0, duration: 1.4, ease: "none" }, 10.6);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 2.6);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 5.2);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 7.8);
+      tl.fromTo("#fd5", { opacity: 0 }, { opacity: 1, duration: 1.35, ease: "sine.inOut" }, 10.6);
+      const gold = document.getElementById("gold");
+      const dot = document.getElementById("dot");
+      const L = gold.getTotalLength();
+      gold.style.strokeDasharray = L + " " + L;
+      function route(k) {
+        gold.style.strokeDashoffset = (L * (1 - k)).toFixed(1);
+        const p = gold.getPointAtLength(Math.max(0.01, L * k));
+        dot.setAttribute("transform", "translate(" + p.x.toFixed(1) + "," + p.y.toFixed(1) + ")");
+      }
+      route(0);
+      const rt = { k: 0 };
+      tl.fromTo(rt, { k: 0 }, { k: 1, duration: 7.5, ease: "sine.inOut", immediateRender: false, onUpdate: () => route(rt.k) }, 0.8);
+      tl.to(["#gold", "#dot"], { opacity: 0, duration: 0.4, ease: "power1.in" }, 10.5);
+      const rs = { k: 1 };
+      tl.fromTo(rs, { k: 1 }, { k: 0, duration: 0.01, immediateRender: false, onUpdate: () => route(rs.k) }, 11.0);
+      tl.to(["#gold", "#dot"], { opacity: 1, duration: 0.55, ease: "power1.out" }, 11.3);
+      tl.set(["#f2", "#f3", "#f4"], { opacity: 0 }, 0);
+      [["#f1", "#f2", 2.7], ["#f2", "#f3", 5.3], ["#f3", "#f4", 7.9], ["#f4", "#f1", 11.1]].forEach(([a, b, t]) => {
+        tl.to(a, { opacity: 0, y: -20, duration: 0.35, ease: "power2.in" }, t);
+        tl.fromTo(b, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.35);
+      });
+      tl.set(["#l2", "#l3", "#l4"], { opacity: 0 }, 0);
+      [["#l1", "#l2", 2.8], ["#l2", "#l3", 5.4], ["#l3", "#l4", 8.0], ["#l4", "#l1", 11.0]].forEach(([a, b, t]) => { tl.to(a, { opacity: 0, duration: 0.2 }, t); tl.to(b, { opacity: 1, duration: 0.2 }, t + 0.2); });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

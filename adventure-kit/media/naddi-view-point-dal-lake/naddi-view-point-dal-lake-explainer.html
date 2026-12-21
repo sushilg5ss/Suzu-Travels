@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: #0b1f33; }
+      .h { position:absolute; left:120px; top:70px; color:#fff; font-weight:800; font-size:64px; letter-spacing:-0.02em; white-space:nowrap; line-height:1.1; }
+      .k { position:absolute; left:120px; top:40px; color:#d4a24c; font-weight:800; font-size:26px; letter-spacing:0.14em; white-space:nowrap; line-height:1; }
+      svg { position:absolute; left:0; top:0; width:1920px; height:1080px; overflow:visible; }
+      svg text { font-family:"PJS",sans-serif; font-weight:800; fill:#fff; font-size:34px; }
+      .s { font-weight:500; font-size:26px; fill:rgba(255,255,255,0.8); }
+      .step { position:absolute; width:380px; top:560px; text-align:center; color:#fff; }
+      .step b { display:block; font-weight:800; font-size:38px; line-height:1.15; }
+      .step i { display:block; font-style:normal; font-weight:500; font-size:26px; color:rgba(255,255,255,0.82); margin-top:10px; line-height:1.3; }
+      .note { position:absolute; left:120px; top:930px; width:1680px; color:#d4a24c; font-weight:800; font-size:36px; white-space:nowrap; line-height:1.2; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="pa" class="clip" data-start="0" data-duration="6.6" data-track-index="0" style="position:absolute;inset:0">
+        <div class="k">HOW HIGH IS IT?</div>
+        <div class="h">Naddi sits below the winter trek limit</div>
+        <svg viewBox="0 0 1920 1080">
+          <path d="M 0 1000 L 0 820 C 300 800 420 760 620 700 C 820 640 980 600 1180 560 C 1360 520 1500 380 1640 300 L 1920 240 L 1920 1000 Z" fill="#12304d" />
+          <line id="lim" x1="80" y1="430" x2="1860" y2="430" stroke="#e5534b" stroke-width="6" stroke-dasharray="26 18" />
+          <text id="limt" x="90" y="408" style="fill:#ff8a80;font-size:32px">WINTER TREK LIMIT · KANGRA ORDER</text>
+          <path id="gold" d="M 160 815 C 340 800 440 760 620 700 C 800 640 980 600 1180 560" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+          <path d="M 1180 560 C 1360 520 1480 380 1600 300" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="8" stroke-dasharray="14 14" stroke-linecap="round" />
+          <g id="p1"><circle cx="160" cy="815" r="16" fill="#fff" /><text x="130" y="880">Dharamshala</text><text class="s" x="130" y="916">lower town</text></g>
+          <g id="p2"><circle cx="420" cy="770" r="16" fill="#fff" /><text x="400" y="740">McLeodganj</text></g>
+          <g id="p3"><circle cx="760" cy="652" r="18" fill="#0b1f33" stroke="#fff" stroke-width="6" /><text x="700" y="740">Dal Lake</text><text class="s" x="700" y="776">~1,775 m</text></g>
+          <g id="p4"><circle cx="1180" cy="560" r="22" fill="#0b1f33" stroke="#d4a24c" stroke-width="8" /><text x="1060" y="650" style="fill:#d4a24c;font-size:44px">Naddi</text><text class="s" x="1060" y="690">~2,000 m · the viewpoint</text></g>
+          <g id="p5"><rect x="1560" y="250" width="44" height="36" rx="6" fill="#e5534b" /><path d="M 1570 252 L 1570 236 A 12 12 0 0 1 1594 236 L 1594 252" fill="none" stroke="#e5534b" stroke-width="6" /><text x="1450" y="200">Triund</text><text class="s" x="1622" y="278">permission needed</text></g>
+          <g id="dot"><circle r="16" fill="#fff" stroke="#d4a24c" stroke-width="7" /></g>
+        </svg>
+      </div>
+      <div id="pb" class="clip" data-start="6.6" data-duration="5.4" data-track-index="1" style="position:absolute;inset:0">
+        <div class="k">DAL LAKE, DHARAMSHALA</div>
+        <div class="h">Is the lake full right now?</div>
+        <svg viewBox="0 0 1920 1080">
+          <line x1="310" y1="420" x2="1610" y2="420" stroke="rgba(255,255,255,0.25)" stroke-width="6" />
+          <g id="g1"><rect x="230" y="300" width="160" height="220" rx="16" fill="#0b1f33" stroke="#fff" stroke-width="6" /><rect x="236" y="492" width="148" height="22" fill="#7a5b3a" /></g>
+          <g id="g2"><rect x="663" y="300" width="160" height="220" rx="16" fill="#0b1f33" stroke="#fff" stroke-width="6" /><rect id="w2" x="669" y="380" width="148" height="134" fill="#4f9fd4" /></g>
+          <g id="g3"><rect x="1096" y="300" width="160" height="220" rx="16" fill="#0b1f33" stroke="#fff" stroke-width="6" /><rect x="1102" y="360" width="148" height="154" fill="#4f9fd4" /><rect x="1102" y="360" width="148" height="8" fill="#d4a24c" /></g>
+          <g id="g4"><rect x="1529" y="300" width="160" height="220" rx="16" fill="#0b1f33" stroke="#d4a24c" stroke-width="6" stroke-dasharray="18 12" /><text x="1585" y="440" style="fill:#d4a24c;font-size:90px">?</text></g>
+        </svg>
+        <div class="step" id="s1" style="left:120px"><b>Used to leak</b><i>often a muddy basin</i></div>
+        <div class="step" id="s2" style="left:553px"><b>Refilled 2025</b><i>leak plugged, wall rebuilt</i></div>
+        <div class="step" id="s3" style="left:986px"><b>Restored 2026</b><i>ghat and silt work</i></div>
+        <div class="step" id="s4" style="left:1419px"><b>This month?</b><i>we check before you go</i></div>
+        <div class="note" id="nt">The view from Naddi does not depend on the lake.</div>
+      </div>
+      <div id="fo" class="clip" data-start="11.4" data-duration="0.6" data-track-index="2" style="position:absolute;inset:0;background:#0b1f33"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const gold = document.getElementById("gold"), dot = document.getElementById("dot");
+      const L = gold.getTotalLength();
+      gold.style.strokeDasharray = L + " " + L;
+      function route(k) { gold.style.strokeDashoffset = (L * (1 - k)).toFixed(1); const p = gold.getPointAtLength(Math.max(0.01, L * k)); dot.setAttribute("transform", "translate(" + p.x.toFixed(1) + "," + p.y.toFixed(1) + ")"); }
+      route(0);
+      const rt = { k: 0 };
+      tl.fromTo(rt, { k: 0 }, { k: 1, duration: 3.6, ease: "sine.inOut", immediateRender: false, onUpdate: () => route(rt.k) }, 0.6);
+      tl.fromTo(["#p2"], { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.2);
+      tl.fromTo(["#p3"], { opacity: 0 }, { opacity: 1, duration: 0.4 }, 2.4);
+      tl.fromTo(["#p4"], { opacity: 0, scale: 0.8, transformOrigin: "1180px 560px" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, 3.9);
+      tl.fromTo(["#lim", "#limt"], { opacity: 0 }, { opacity: 1, duration: 0.5 }, 4.4);
+      tl.fromTo(["#p5"], { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 4.9);
+      tl.fromTo(["#g1", "#s1"], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 6.8);
+      tl.fromTo(["#g2", "#s2"], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 7.6);
+      tl.fromTo("#w2", { attr: { y: 514, height: 0 } }, { attr: { y: 380, height: 134 }, duration: 0.8, ease: "power2.out" }, 7.8);
+      tl.fromTo(["#g3", "#s3"], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 8.4);
+      tl.fromTo(["#g4", "#s4"], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 9.2);
+      tl.fromTo("#nt", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 9.9);
+      tl.fromTo("#fo", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "sine.in" }, 11.4);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
