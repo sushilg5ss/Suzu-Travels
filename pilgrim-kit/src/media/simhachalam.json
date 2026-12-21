@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "hills",
+  "sky": "saffron",
+  "deva": "सिंहाचलम",
+  "kicker": "Varaha Narasimha · Visakhapatnam",
+  "beats": [
+   "Prahlada is thrown towards the sea",
+   "Vishnu saves him at the lion's hill",
+   "Pururavas uncovers the buried image",
+   "Sandal paste hides him all year"
+  ]
+ },
+ "story": {
+  "title": "The legend of Simhachalam",
+  "beats": [
+   {"arch": "gopuram-sea", "sky": "night", "line": "Tradition says Prahlada was flung from a hill towards the sea"},
+   {"arch": "hills", "sky": "dawn", "line": "Vishnu is said to have saved the young devotee"},
+   {"arch": "pillar", "sky": "saffron", "line": "Ages later, King Pururavas uncovered the buried image"},
+   {"arch": "hills", "sky": "dusk", "line": "Sandal paste covers the Lord, except on Chandanotsavam"}
+  ]
+ }
+}

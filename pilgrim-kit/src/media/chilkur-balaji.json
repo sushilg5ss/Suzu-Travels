@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "gopuram",
+  "sky": "dawn",
+  "deva": "चिलकुर बालाजी",
+  "kicker": "Balaji · Near Hyderabad, Telangana",
+  "beats": [
+   "A devotee falls too ill for Tirupati",
+   "Balaji comes to him in a dream",
+   "An image rises from the forest earth",
+   "Eleven rounds in prayer, 108 in thanks"
+  ]
+ },
+ "story": {
+  "title": "The legend of Chilkur Balaji",
+  "beats": [
+   {"arch": "pillar", "sky": "night", "line": "Tradition says a devotee grew too ill to walk to Tirupati"},
+   {"arch": "hills", "sky": "dawn", "line": "In a dream, Balaji said he was close by, in the forest"},
+   {"arch": "gopuram", "sky": "saffron", "line": "An image of the Lord rose from the forest earth"},
+   {"arch": "gopuram", "sky": "dusk", "line": "Devotees walk 11 rounds in prayer and 108 in thanks"}
+  ]
+ }
+}
