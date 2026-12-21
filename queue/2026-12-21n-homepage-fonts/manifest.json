@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-21n-homepage-fonts",
+ "agent": "Homepage Enhancement",
+ "summary": "Self-hosted Sora + Plus Jakarta Sans woff2 (new files only)",
+ "files": [
+  {
+   "target": "nz/fonts/PJS-italic-latin.ac2c2fe4.woff2",
+   "source": "nz__fonts__PJS-italic-latin.ac2c2fe4.woff2",
+   "sha256": "ac2c2fe4c841b3b10c693dd90dca6bcac6c2ad86e2bc8578d7e13c96a794745d",
+   "base_sha256": null,
+   "backup": null,
+   "url": "https://suzutravels.com/nz/fonts/PJS-italic-latin.ac2c2fe4.woff2",
+   "bytes": 12572
+  },
+  {
+   "target": "nz/fonts/PJS-italic-latinext.a3cee807.woff2",
+   "source": "nz__fonts__PJS-italic-latinext.a3cee807.woff2",
+   "sha256": "a3cee807362a1158903da7b77ece20cb2643537a21a04994a78bd5fc66772007",
+   "base_sha256": null,
+   "backup": null,
+   "url": "https://suzutravels.com/nz/fonts/PJS-italic-latinext.a3cee807.woff2",
+   "bytes": 11200
+  },
+  {
+   "target": "nz/fonts/PJS-latin.cd8db90c.woff2",
+   "source": "nz__fonts__PJS-latin.cd8db90c.woff2",
+   "sha256": "cd8db90cd950e26bc8761f65d323588bd5cd112d326d6d322bc7c8ea86771215",
+   "base_sha256": null,
+   "backup": null,
+   "url": "https://suzutravels.com/nz/fonts/PJS-latin.cd8db90c.woff2",
+   "bytes": 27272
+  },
+  {
+   "target": "nz/fonts/PJS-latinext.0303e02b.woff2",
+   "source": "nz__fonts__PJS-latinext.0303e02b.woff2",
+   "sha256": "0303e02b53b0298fb26a0193941a2e8754f0f9a9fce50d90b178d8da3424873f",
+   "base_sha256": null,
+   "backup": null,
+   "url": "https://suzutravels.com/nz/fonts/PJS-latinext.0303e02b.woff2",
+   "bytes": 21688
+  },
+  {
+   "target": "nz/fonts/Sora-latin.d2909123.woff2",
+   "source": "nz__fonts__Sora-latin.d2909123.woff2",
+   "sha256": "d2909123a6a8ed2f928055f002c32f63ee93496b470c1a344873f955111fca53",
+   "base_sha256": null,
+   "backup": null,
+   "url": "https://suzutravels.com/nz/fonts/Sora-latin.d2909123.woff2",
+   "bytes": 33672
+  },
+  {
+   "target": "nz/fonts/Sora-latinext.df4fca18.woff2",
+   "source": "nz__fonts__Sora-latinext.df4fca18.woff2",
+   "sha256": "df4fca18912e29202b16286ab514798de8357c416b5e1f2dd31703994bec7a78",
+   "base_sha256": null,
+   "backup": null,
+   "url": "https://suzutravels.com/nz/fonts/Sora-latinext.df4fca18.woff2",
+   "bytes": 15556
+  }
+ ]
+}
