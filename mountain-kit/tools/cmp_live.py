@@ -3,7 +3,7 @@
 
     python3 tools/cmp_live.py <slug> [--url https://suzutravels.com/...]      (URL defaults to live.json path)
 
-Prints TEXT DIFFS / ATTR DIFFS (expect 0 and 0), WA NUMBER REWRITE (known, see below) and the JSON-LD types found. Fetches with a cache-busting ?v= so WP Rocket's
+Prints TEXT DIFFS / ATTR DIFFS (expect 0 and 0), WA NUMBER REWRITE and WP ROCKET LAZYLOAD (known, see below) and the JSON-LD types found. Fetches with a cache-busting ?v= so WP Rocket's
 cached copy is bypassed; run once more without it (--plain) to confirm the cache was purged too.
 """
 import difflib, html, json, pathlib, random, re, sys, time, urllib.error, urllib.request
@@ -16,11 +16,20 @@ KEEP = ("href", "src", "data-src", "poster", "id", "class", "data-band", "data-s
 class P(HTMLParser):
     def __init__(s):
         super().__init__()
-        s.t, s.a, s.skip = [], [], 0
+        s.t, s.a, s.skip, s.nos, s.lazy = [], [], 0, 0, 0
 
     def handle_starttag(s, tag, attrs):
         if tag in ("script", "style"):
             s.skip += 1
+        if tag == "noscript":
+            s.nos += 1
+        if s.nos:
+            return  # WP Rocket LazyLoad's <noscript> fallback copy of an image: not in the build
+        d = dict(attrs)
+        if tag == "img" and (d.get("src") or "").startswith("data:image/svg") and d.get("data-lazy-src"):
+            # WP Rocket LazyLoad (cached copy only): placeholder src + real URL in data-lazy-src. Compare the real URL.
+            attrs = [(k, d["data-lazy-src"] if k == "src" else v) for k, v in attrs]
+            s.lazy += 1
         for k, v in attrs:
             if k in KEEP and v:
                 s.a.append(f"{tag}.{k}={v}")
@@ -28,6 +37,8 @@ class P(HTMLParser):
     def handle_endtag(s, tag):
         if tag in ("script", "style"):
             s.skip -= 1
+        if tag == "noscript" and s.nos:
+            s.nos -= 1
 
     def handle_data(s, d):
         if not s.skip and d.strip():
@@ -102,6 +113,8 @@ def main():
     print("\n".join(d2[:40]))
     if wa:
         print(f"WA NUMBER REWRITE: {wa} links show {WA_RENDERED} (site plugin, not drift; Sushil's confirmation pending)")
+    if pl.lazy:
+        print(f"WP ROCKET LAZYLOAD: {pl.lazy} images (placeholder src, real URL in data-lazy-src compared; noscript copies skipped; not drift)")
     print("H1 count:", len(re.findall(r"<h1[\s>]", lh)), "| robots:", (re.search(r'<meta name="robots" content="([^"]*)"', lh) or [None, "?"])[1],
           "| title:", (re.search(r"<title>(.*?)</title>", lh, re.S) or [None, "?"])[1].strip()[:90])
     for m in re.finditer(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', region(lh), re.S):
