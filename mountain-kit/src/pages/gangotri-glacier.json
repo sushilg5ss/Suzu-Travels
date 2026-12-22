@@ -1,0 +1,102 @@
+{
+ "kind": "guide",
+ "path": "/mountains-of-india/gangotri-glacier/",
+ "title": "Gangotri Glacier & Gaumukh: Length, Retreat and the Peaks Above",
+ "seo_title": "Gangotri Glacier & Gaumukh: Length, Retreat, Peaks",
+ "seo_desc": "How long the Gangotri Glacier is, where Gaumukh and the Bhagirathi begin, how far the ice has retreated since 1935, the park rules and the peaks around it.",
+ "focus": "gangotri glacier",
+ "commercial": false,
+ "label": "Gangotri Glacier",
+ "blurb": "30 km of ice, Gaumukh, its retreat and the peaks above",
+ "verified": "22 Dec 2026",
+ "kicker": "Glacier guide · Uttarakhand",
+ "tag": "Where the Ganga begins.",
+ "sub": "The Gangotri Glacier is a 30 km river of ice in the Garhwal Himalaya. At its snout, Gaumukh, the Bhagirathi pours out of the ice and starts its journey to becoming the Ganga. This guide covers where the glacier is, why its size is quoted in different ways, its tributaries, how far it has retreated, the 2026 park rules and the climbing peaks that ring it.",
+ "chips": [
+  ["About 30 km", "19 miles of ice"],
+  ["3,950 m", "12,959 ft, Gaumukh snout"],
+  ["Bhagirathi", "the river it starts"],
+  ["~1,700 m", "retreat, 1935–2022"]
+ ],
+ "hero_alt": "A blue ice cave, a hiker on scree below a glacier, an aerial view of a hanging glacier and a hiker on a snowfield (generic stock footage, not the Gangotri Glacier) with four statements: 30 km long; snout at 3,950 m; feeds the Ganga; receding since 1780",
+ "ladder_alt": "Animated chart of seven peaks around the Gangotri Glacier at their true heights: Shivling 6,543 m, Meru South 6,660 m, Kedar Dome 6,831 m, Bhagirathi I 6,856 m, Thalay Sagar 6,904 m, Satopanth 7,075 m and Chaukhamba I 7,138 m",
+ "q": "Where is the Gangotri Glacier?",
+ "answer": "The <b>Gangotri Glacier</b> lies in Uttarkashi district of Uttarakhand, in the Garhwal Himalaya. It runs about 30 km (19 miles) from a cirque below Chaukhamba down to its snout, <b>Gaumukh</b>, at about 3,950 m (12,959 ft). There the Bhagirathi River emerges; it becomes the Ganga at Devprayag. See the <a href=\"/mountains-of-india/uttarakhand/\">peaks of Uttarakhand</a> for the wider range.",
+ "facts": [
+  ["State / district", "Uttarakhand, Uttarkashi district"],
+  ["Range", "Garhwal Himalaya (Gangotri group)"],
+  ["Length", "About 30 km / 19 miles (NASA: 30.2 km in 2004)"],
+  ["Width", "Up to about 2.5 km / 1.6 miles (NASA: 0.5–2.5 km)"],
+  ["Head", "A cirque below Chaukhamba; ice from about 7,000 m / 22,966 ft"],
+  ["Snout", "Gaumukh, about 3,950 m / 12,959 ft"],
+  ["River", "Source of the Bhagirathi → joins the Alaknanda at Devprayag → Ganga"],
+  ["Main tributaries", "Chaturangi, Raktvarn and Kirti glaciers"],
+  ["Protected area", "Gangotri National Park, 1,553 km² / 600 sq mi"]
+ ],
+ "intro": [
+  "The glacier begins in a cirque below <a href=\"/mountains-of-india/chaukhamba/\">Chaukhamba</a>, the highest summit of the Gangotri group, and flows for about 30 km. Its ice spans roughly 4,120 m to 7,000 m (13,517 to 22,966 ft). It ends at <b>Gaumukh</b>, “the cow's mouth”, an ice face where meltwater bursts out as the Bhagirathi. Gaumukh is the precise source of that river, which meets the Alaknanda at <b>Devprayag</b> and from there is called the Ganga.",
+  "Why do the numbers differ? NASA measured 30.2 km in 2004 and gives a width of 0.5–2.5 km; Wikipedia gives about 30 km but a width of 2–4 km. We use about 30 km long and up to about 2.5 km wide. Published areas and ice volumes disagree even more, so we give none. It is one of the largest glaciers in the Himalaya, but not the longest in India: that is the <a href=\"/mountains-of-india/siachen-glacier/\">Siachen Glacier</a>. For the bigger picture see our <a href=\"/mountains-of-india/\">mountains of India</a> guide and the full list of <a href=\"/mountains-of-india/highest-peaks-in-india/\">highest peaks in India</a>."
+ ],
+ "table": {
+  "ids": ["chaukhamba-i", "satopanth", "kedarnath", "thalay-sagar", "bhagirathi-parbat-i", "kedar-dome", "meru-south", "shivling", "bhagirathi-parbat-ii", "bhagirathi-parbat-iii", "meru-north", "meru-central"],
+  "h2": "Peaks around the Gangotri Glacier: 12 summits above 6,300 m",
+  "label": "Peaks",
+  "text": [
+   "The animation sets seven of these peaks side by side at their true heights, from <a href=\"/mountains-of-india/shivling-peak/\">Shivling</a> (6,543 m / 21,467 ft) above the Tapovan meadow to Chaukhamba I (7,138 m / 23,419 ft) at the glacier's head.",
+   "The ice that feeds the glacier falls from these walls. <a href=\"/mountains-of-india/satopanth/\">Satopanth</a> and Chaukhamba stand at the top, the <a href=\"/mountains-of-india/bhagirathi-peaks/\">Bhagirathi peaks</a> line one side, and <a href=\"/mountains-of-india/meru-peak/\">Meru</a>, <a href=\"/mountains-of-india/kedar-dome/\">Kedar Dome</a> and <a href=\"/mountains-of-india/thalay-sagar/\">Thalay Sagar</a> rise on the other. All are in Uttarakhand; climbing them needs state and IMF permits."
+  ]
+ },
+ "extra_sections": [
+  {
+   "id": "tributaries",
+   "label": "Tributaries",
+   "kicker": "A glacier system",
+   "h2": "The tributary glaciers that join the Gangotri",
+   "html": "<p>The Gangotri is the trunk of a whole system of glaciers. Three big tributaries flow into it, and several smaller ones drain into the Bhagirathi valley.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>Glacier</th><th>Length</th><th>Type</th></tr></thead><tbody><tr><td><b>Chaturangi</b></td><td class=\"n\">22.45 km / 13.9 mi</td><td>Tributary, includes the Kalindi bamak</td></tr><tr><td><b>Raktvarn</b></td><td class=\"n\">15.90 km / 9.9 mi</td><td>Tributary</td></tr><tr><td><b>Kirti</b></td><td class=\"n\">11.05 km / 6.9 mi</td><td>Tributary</td></tr></tbody></table></div><p>The Maitri, Meru, Bhrigupanth and Manda glaciers also drain into the Bhagirathi.</p>"
+  },
+  {
+   "id": "retreat",
+   "label": "Retreat",
+   "kicker": "Since 1780",
+   "h2": "How fast is the Gangotri Glacier retreating?",
+   "html": "<p>NASA notes that the glacier has been receding since 1780, and that the pace quickened after 1971. Over 25 years it lost more than 850 m, including 76 m between 1996 and 1999.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>Period</th><th>What the study found</th><th>Source</th></tr></thead><tbody><tr><td class=\"n\">1935–2022</td><td>About 1,700 m (5,577 ft) of retreat; about 20 m a year to 1996, up to 38 m a year after</td><td>Wadia Institute study, reported by Hindustan Times (2022)</td></tr><tr><td class=\"n\">1996–1999</td><td>76 m of retreat</td><td>NASA Earth Observatory</td></tr><tr><td class=\"n\">2006–2015</td><td>Retreat slowed to about 9 m a year</td><td>Journal of Glaciology (2016)</td></tr></tbody></table></div><div class=\"szm-call\"><p><b>No single rate tells the story.</b> Different studies measure different periods and methods, so we show each figure with its source rather than one number. The 1935–2022 figure comes from a study that was not yet published when it was reported.</p></div>"
+  },
+  {
+   "id": "visit",
+   "label": "Visiting",
+   "kicker": "Park rules, as of 2026",
+   "h2": "Visiting Gaumukh: permits, season and the daily cap",
+   "html": "<div class=\"szm-cols\"><div class=\"szm-col\"><h3>Distance</h3><p>Gaumukh is about 18 km (11 miles) on foot from Gangotri town. Beyond the snout, the Tapovan meadow sits above 4,000 m (13,100 ft) at the foot of Shivling; Outlook Traveller puts the Gaumukh–Tapovan walk at roughly 18–22 km.</p></div><div class=\"szm-col\"><h3>Season</h3><p>Gangotri National Park closes for winter from 30 November to 31 March. It reopened on 1 April 2026, so it is closed as of December 2026. Check-posts open at 6 am.</p></div><div class=\"szm-col\"><h3>Permits</h3><p>You need a park permit, booked online on the Pathik portal or at the Uttarkashi Forest Office. In 2026 the Gaumukh–Tapovan route was capped at 150 visitors a day.</p></div></div><p>We do not sell treks or climbs in Uttarakhand. Climbing the peaks above the glacier needs Uttarakhand's mountaineering permit and, for foreigners, IMF clearance: see our <a href=\"/mountains-of-india/mountaineering-in-india/\">how to climb in India</a> guide.</p><h3>Glacier climbs you can do from Himachal</h3><p><a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft) above Manali is the classic first glaciated summit. <a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> (6,001 m / 19,688 ft) is the next step up.</p>"
+  }
+ ],
+ "ladder_kicker": "At true height",
+ "ladder_label": "At true height",
+ "quote_h2": "Want to stand on a Himalayan glacier yourself?",
+ "quote_text": "We arrange guided climbs in Himachal, with glaciated summits a day's drive from Manali. Tell us your dates and experience: we pair you with a registered Himachal outfitter and certified guides, and add your hotel and transfers.",
+ "faq_h2": "Questions people ask about the Gangotri Glacier",
+ "faqs": [
+  ["Where is the Gangotri Glacier located?", "In Uttarkashi district of Uttarakhand, in the Garhwal Himalaya. It lies inside Gangotri National Park, about 18 km above Gangotri town."],
+  ["How long is the Gangotri Glacier?", "About 30 km (19 miles). NASA measured 30.2 km in 2004. Its width is up to about 2.5 km (1.6 miles)."],
+  ["What is Gaumukh?", "Gaumukh, “the cow's mouth”, is the snout of the Gangotri Glacier, where the Bhagirathi River emerges from the ice at about 3,950 m (12,959 ft)."],
+  ["Is the Gangotri Glacier the source of the Ganga?", "It is the source of the Bhagirathi. The Bhagirathi meets the Alaknanda at Devprayag, and from there the river is called the Ganga."],
+  ["How fast is the Gangotri Glacier retreating?", "A Wadia Institute study reported in 2022 found about 1,700 m of retreat between 1935 and 2022. A 2016 study in the Journal of Glaciology found the rate slowed to about 9 m a year in 2006–2015."],
+  ["How far is Gaumukh from Gangotri?", "About 18 km (11 miles) on foot. Tapovan, at the foot of Shivling, lies beyond the snout."],
+  ["Do I need a permit to visit Gaumukh?", "Yes, a Gangotri National Park permit from the Pathik portal or the Uttarkashi Forest Office. The park is open from 1 April to 30 November, and in 2026 the Gaumukh–Tapovan route was capped at 150 visitors a day."],
+  ["Which peaks surround the Gangotri Glacier?", "Chaukhamba stands at its head, with Satopanth, Kedarnath and Kedar Dome, the Bhagirathi peaks, Thalay Sagar, Meru and Shivling around it."]
+ ],
+ "links": [
+  ["/mountains-of-india/", "Mountains of India", "The Indian Himalaya guide"],
+  ["/mountains-of-india/highest-peaks-in-india/", "Highest peaks in India", "Full list of 168 peaks"],
+  ["/adventure/himalayan-peak-expeditions/", "Guided peak climbs", "Friendship Peak to Deo Tibba"],
+  ["/mountains-of-india/uttarakhand/", "Peaks of Uttarakhand", "The Garhwal and Kumaon summits"],
+  ["/mountains-of-india/shivling-peak/", "Shivling", "The peak above Tapovan"]
+ ],
+ "sources": [
+  ["Wikipedia — Gangotri Glacier", "https://en.wikipedia.org/wiki/Gangotri_Glacier"],
+  ["NASA Earth Observatory — Retreat of the Gangotri Glacier", "https://science.nasa.gov/earth/earth-observatory/retreat-of-the-gangotri-glacier-4594"],
+  ["The Business Standard / Hindustan Times, 22 Sep 2022 — Gangotri retreat since 1935", "https://www.tbsnews.net/node/501226"],
+  ["Journal of Glaciology 62(236), 2016 — Gangotri Glacier retreat", "https://www.cambridge.org/core/product/24EA754D329C883D47CC7B61D13841DD/core-reader"],
+  ["Outlook Traveller, 4 Apr 2026 — Gangotri National Park reopens", "https://www.outlooktraveller.com/News/gangotri-national-park-reopens-for-trek-date-permits-and-what-travellers-need-to-know"],
+  ["Incredible India — Gangotri National Park", "https://www.incredibleindia.gov.in/en/uttarakhand/uttarkashi/gangotri-national-park"]
+ ]
+}
