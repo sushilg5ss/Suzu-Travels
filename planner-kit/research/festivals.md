@@ -152,3 +152,10 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Matrimandir hours 9 AM–6 PM, ~20 min from Puducherry: https://www.incredibleindia.gov.in/en/puducherry/puducherry/matrimandir
 - Girivalam path 14 km; full moon + Karthigai + Tamil New Year crowds: https://tiruvannamalai.nic.in/girivalam/
 - Arunachaleswarar 5:30 AM – 8:30 PM (page FAQ says 9:30 PM — conflicting): https://temple.yatradham.org/temple/arunachaleswarar-temple
+
+## Chola temples — Trichy & Thanjavur (22 Dec 2026, v5.6)
+- Saraswathi Mahal Library, Thanjavur: "Timings: 10.00 am to 1.00 pm and 1.30 pm to 5.30 pm." "Closed on Wednesdays and Govt.Holidays" — https://thanjavur.nic.in/tourist-place/saraswathi-mahal-library/ (same on https://www.incredibleindia.gov.in/en/tamil-nadu/thanjavur/saraswathi-mahal-library) → CLOSED_DAYS [3].
+- Brihadeeswarar Temple: 06:00–12:30 and 16:00–20:30 — https://www.incredibleindia.gov.in/en/tamil-nadu/thanjavur/brihadeeswarar-temple (read partly as summary; re-check).
+- Sri Ranganathaswamy, Srirangam: 06:00–07:15, 09:00–12:00, 13:15–18:00, 18:45–21:00 — https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/sri-ranganathaswamy-temple (summary; re-check).
+- Rockfort Ucchi Pillayar: 6:30 AM–8 PM, ~400–437 steps, photography not allowed (booking site, secondary) — https://temple.yatradham.org/temple/rock-fort-temple. Not used for any rule.
+- Gaps: Kumbakonam temple hours "noon to 4 PM" closure is general guidance, not source-checked per temple; Jambukeswarar timings not checked.

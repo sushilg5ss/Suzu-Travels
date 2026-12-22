@@ -1698,6 +1698,64 @@
   ]
  },
  {
+  "id": "tn-chola-temples",
+  "cat": "pilgrim",
+  "name": "Chola temples — Srirangam, Thanjavur Big Temple & Madurai Meenakshi, Trichy to Madurai",
+  "hi": "चोल मंदिर — श्रीरंगम, तंजावुर बृहदेश्वर और मदुरै मीनाक्षी, त्रिची से मदुरै",
+  "start": "trichy",
+  "end": "madurai",
+  "stops": [
+   [
+    "trichy",
+    1
+   ],
+   [
+    "thanjavur",
+    2
+   ],
+   [
+    "madurai",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family",
+   "heritage"
+  ]
+ },
+ {
+  "id": "tn-chennai-chola",
+  "cat": "pilgrim",
+  "name": "Pondicherry – Thanjavur – Srirangam – Madurai temple trail, Chennai to Madurai",
+  "hi": "पांडिचेरी – तंजावुर – श्रीरंगम – मदुरै मंदिर यात्रा, चेन्नई से मदुरै",
+  "start": "chennai",
+  "end": "madurai",
+  "stops": [
+   [
+    "pondicherry",
+    1
+   ],
+   [
+    "thanjavur",
+    2
+   ],
+   [
+    "trichy",
+    1
+   ],
+   [
+    "madurai",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family",
+   "heritage"
+  ]
+ },
+ {
   "id": "od-puri-konark",
   "cat": "pilgrim",
   "name": "Jagannath Puri & Konark, Bhubaneswar round trip",

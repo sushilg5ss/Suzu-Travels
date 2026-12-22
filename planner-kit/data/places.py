@@ -611,10 +611,25 @@ add("tiruvannamalai", "Tiruvannamalai (Arunachala)", "तिरुवन्न�
      ("Skandashram & Virupaksha Cave walk", 4, "Steep walk of about 30–45 minutes up the hill to the caves where Ramana Maharshi stayed; go early, before the heat")],
     tip="Full-moon days and Karthigai Deepam (November–December) bring lakhs of pilgrims for Girivalam — rooms fill up and the roads close to cars; plan on another day if you want a calm visit", local_km=20)
 
+# v5.6 (22 Dec 2026): Chola temple country — Trichy (Srirangam) hub and Thanjavur. Sources research/festivals.md + rates-sources.md
+add("trichy", "Trichy (Tiruchirappalli)", "त्रिची (तिरुचिरापल्ली)", 10.7905, 78.7047, "tamilnadu", "hub", "pilgrim_city",
+    [("Srirangam Sri Ranganathaswamy Temple", 14, "Huge Vishnu temple on an island in the Kaveri with seven walls and towering gopurams; open from about 6 AM to 9 PM with short breaks at midday and in the evening — keep two to three hours"),
+     ("Jambukeswarar Temple, Thiruvanaikaval", 12, "Shiva temple of the element water, close to Srirangam"),
+     ("Rockfort Ucchi Pillayar Temple", 6, "Ganesh temple on top of the rock; about 400 steps, partly cut inside the rock — go in the late afternoon for the view at sunset")],
+    tip="Trichy airport and Tiruchirappalli Junction pickup; Thanjavur is about 1½ hours away", local_km=40)
+
+add("thanjavur", "Thanjavur (Tanjore)", "तंजावुर (तंजौर)", 10.7870, 79.1378, "tamilnadu", "stay", "pilgrim_city",
+    [("Brihadeeswarar Temple — the Big Temple", 4, "World Heritage Chola temple with its 66 m tower, open about 6 AM to 12:30 PM and 4 PM to 8:30 PM; the evening light on the tower is the best time"),
+     ("Airavatesvara Temple, Darasuram & Kumbakonam temples", 72, "Finely carved World Heritage Chola temple near Kumbakonam; most Kumbakonam temples close from about noon to 4 PM"),
+     ("Thanjavur Palace & Saraswathi Mahal Library (closed Wednesdays)", 4, "Maratha palace with the old palm-leaf manuscript library and the Chola bronze gallery; the library opens 10 AM to 5:30 PM"),
+     ("Gangaikonda Cholapuram", 140, "Third great Chola temple, about 70 km from Thanjavur; keep most of a day for it")],
+    tip="Temples in Thanjavur and Kumbakonam close from about noon to 4 PM — we see them in the morning and evening and rest in the afternoon", local_km=30)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
     "Nandankanan Zoo (closed Mondays)": [1],           # research/festivals.md, 20 Dec 2026
+    "Thanjavur Palace & Saraswathi Mahal Library (closed Wednesdays)": [3],   # thanjavur.nic.in/tourist-place/saraswathi-mahal-library: "Closed on Wednesdays and Govt.Holidays"
     "Akshardham": [1],                                 # akshardham.com visitor info: closed every Monday
     "Viceregal Lodge": [1],                            # iias.ac.in/for-tourists: closed Mondays & national holidays
     "Bhuri Singh Museum": [1],                         # bhurisinghmuseumchamba.in/visit: closed Mondays & gazetted holidays

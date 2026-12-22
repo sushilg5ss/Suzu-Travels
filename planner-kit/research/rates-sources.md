@@ -187,3 +187,8 @@ Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's 
 ## 2026-12-21 (v5.5) SlickTrip, 15–16 Jan 2027, 2 adults, 3★+
 - Pondicherry: 3★ ₹3,510 / ₹10,067; 4★ ₹4,064, 5,357, 5,542, 7,019, 11,268; 5★ ₹10,437+ → new class pondicherry 6,500 (higher side).
 - Tiruvannamalai: 3★ ₹1,570–4,064; 4★ ₹3,879, 9,790 → pilgrim_city 4,000 (higher side of 3★).
+
+## 22 Dec 2026 — Thanjavur & Trichy (v5.6), SlickTrip public listings, 15–16 Jan 2027, 2 adults, 3★+
+- Thanjavur: 3★ ₹1,850–3,052 (median ≈ ₹2,400); 4★ ₹3,607–8,601 (Tanjore Inn 3,607, La Orchid 3,699, Lakshmi 4,809, Sangam 8,601).
+- Trichy: 3★ ₹2,127–5,826 (median ≈ ₹3,500); 4★ ₹4,439–6,566 (Hotel Tamilnadu Rockfort 4,439, Red Fox 6,566).
+- Decision: both use class pilgrim_city (deluxe 4,000) — above the 3★ medians, inside the 4★ band → higher side kept, no new class.
