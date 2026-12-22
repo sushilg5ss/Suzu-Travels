@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-22-assistant",
+ "agent": "Suzu Assistant",
+ "summary": "Suzu v1.17: car/date typed with a cab route are noted; honest answers for inclusions, hotel level, guide; winter/summer/monsoon understood",
+ "files": [
+  {
+   "target": "suzu-assistant.js",
+   "source": "suzu-assistant.js",
+   "sha256": "b39b6fa523aefb413f423e0c811651a8506a18f57a7d23c2314e750d55566798",
+   "base_sha256": "b0711065a9f3a73a26d9a83443ade7be71d1f3a60b1ec254bb84b5de9107774c",
+   "backup": "suzu-assistant-previous.js",
+   "url": "https://suzutravels.com/suzu-assistant.js",
+   "bytes": 158195
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "cd9394dd21c0288ac484daf1ed5aae68fc2ae4ffa75db0a7c3308ce134e9efc0",
+   "base_sha256": "19b4b0a2c2641220d58c56490df0976445d034a4cb3c3bf9b12e21b2ffec50c0",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 836944
+  }
+ ]
+}
