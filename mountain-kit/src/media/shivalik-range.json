@@ -1,0 +1,108 @@
+{
+ "hero": {
+  "kicker": "THE SHIVALIK RANGE",
+  "size": 110,
+  "words": [
+   [
+    "2,400 KM",
+    "LONG."
+   ],
+   [
+    "YOUNGEST",
+    "HIMALAYA."
+   ],
+   [
+    "350–1,500 M",
+    "IN HIMACHAL."
+   ],
+   [
+    "TRESSES",
+    "OF SHIVA."
+   ]
+  ],
+  "scenes": [
+   {
+    "img": "px-33048359.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     0,
+     3.8
+    ],
+    "from": {
+     "scale": 1.02
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -40
+    }
+   },
+   {
+    "img": "px-35151745.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     3.2,
+     7.0
+    ],
+    "from": {
+     "y": 1300
+    },
+    "to": {
+     "y": 1700
+    }
+   },
+   {
+    "img": "px-28617624.jpg",
+    "kind": "tilt",
+    "h": 2560,
+    "t": [
+     6.4,
+     10.2
+    ],
+    "from": {
+     "y": 150
+    },
+    "to": {
+     "y": 650
+    }
+   },
+   {
+    "img": "px-38747545.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     9.6,
+     13.0
+    ],
+    "from": {
+     "scale": 1.02
+    },
+    "to": {
+     "scale": 1.08,
+     "x": -40
+    }
+   }
+  ]
+ },
+ "ladder": {
+  "kicker": "SHIVALIKS · AND THE RANGES BEHIND",
+  "title": "The higher ranges behind the Shivaliks",
+  "peaks": [
+   "friendship-peak",
+   "indrasan",
+   "mount-yunam",
+   "kangchenjunga"
+  ],
+  "names": {
+   "mount-yunam": "Yunam"
+  },
+  "subs": {
+   "friendship-peak": "Pir Panjal",
+   "indrasan": "Pir Panjal",
+   "mount-yunam": "Great Himalaya",
+   "kangchenjunga": "Great Himalaya"
+  },
+  "end": "The Shivaliks: mostly under 1,500 m"
+ }
+}

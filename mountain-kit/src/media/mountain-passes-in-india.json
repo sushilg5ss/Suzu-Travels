@@ -1,0 +1,113 @@
+{
+ "hero": {
+  "kicker": "INDIA'S MOUNTAIN PASSES",
+  "size": 110,
+  "words": [
+   [
+    "HIGHEST ROAD:",
+    "5,913 M."
+   ],
+   [
+    "ONE PASS,",
+    "TWO HEIGHTS."
+   ],
+   [
+    "ROAD PASS",
+    "OR TREK PASS?"
+   ],
+   [
+    "OPEN IN",
+    "SUMMER."
+   ]
+  ],
+  "scenes": [
+   {
+    "img": "px-15148510.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     0,
+     3.8
+    ],
+    "from": {
+     "scale": 1.02
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -40
+    }
+   },
+   {
+    "img": "px-35905430.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     3.2,
+     7.0
+    ],
+    "from": {
+     "y": 0,
+     "scale": 1.3,
+     "x": -260
+    },
+    "to": {
+     "y": 300,
+     "scale": 1.3,
+     "x": -280
+    }
+   },
+   {
+    "img": "px-33044220.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     6.4,
+     10.2
+    ],
+    "from": {
+     "y": 0
+    },
+    "to": {
+     "y": 380
+    }
+   },
+   {
+    "img": "px-14100743.jpg",
+    "kind": "tilt",
+    "h": 2560,
+    "t": [
+     9.6,
+     13.0
+    ],
+    "from": {
+     "y": 600
+    },
+    "to": {
+     "y": 1000
+    }
+   }
+  ]
+ },
+ "ladder": {
+  "kicker": "HIMACHAL · PEAKS BY THE PASSES",
+  "title": "Climbs near Himachal's passes",
+  "peaks": [
+   "friendship-peak",
+   "deo-tibba",
+   "mount-yunam",
+   "indrasan",
+   "cb-13"
+  ],
+  "names": {
+   "mount-yunam": "Yunam"
+  },
+  "subs": {
+   "friendship-peak": "Below Rohtang",
+   "deo-tibba": "Hampta side",
+   "mount-yunam": "Near Baralacha La",
+   "indrasan": "Hampta side",
+   "cb-13": "Near Kunzum"
+  },
+  "end": "Five climbs that start near the passes"
+ }
+}
