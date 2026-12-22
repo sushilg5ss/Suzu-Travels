@@ -461,7 +461,8 @@ def build_vehicle(p):
     else:
         top = [r for r in ROUTES if r["a"] in ("Delhi", "Chandigarh", "Pathankot", "Jammu")][:12]
     dests = [dict(l=f'{r["a"]} → {r["b"]}', km=r["km"], f=r["f"]) for r in top]
-    rate_rows = "".join(f'<tr><td><b>{x["name"]}</b><br><small>{x["model"]}</small></td><td>{x["seats"]}</td><td class="num">{pkm(x["hire"])}</td><td>250 km/day</td><td class="num">₹{x["night"]}/night</td></tr>' for x in vs)
+    rate_rows = "".join(f'<tr><td><b>{x["name"]}</b><br><small>{x["model"]}</small></td><td>{x["seats"]}</td><td class="num">On quote</td><td>Per trip</td><td>In the quote</td></tr>' for x in [FLEET_BY_ID[q] for q in p.get("quote_vs", [])])  # 22 Dec 2026: on-quote classes (e.g. 26-seat mini coach) listed first, no fare
+    rate_rows += "".join(f'<tr><td><b>{x["name"]}</b><br><small>{x["model"]}</small></td><td>{x["seats"]}</td><td class="num">{pkm(x["hire"])}</td><td>250 km/day</td><td class="num">₹{x["night"]}/night</td></tr>' for x in vs)
     rate_tbl = f'<div class="szc-scroll"><table class="szc-tbl"><thead><tr><th>Vehicle</th><th>Seats</th><th>Round trip rate</th><th>Minimum</th><th>Driver allowance</th></tr></thead><tbody>{rate_rows}</tbody></table></div>'
     ow_rows = "".join(
         f'<tr><td><b>{("<a href=" + chr(34) + page_url(r["slug"]) + chr(34) + ">" + r["a"] + " → " + r["b"] + "</a>") if r["slug"] and is_live(r["slug"]) else r["a"] + " → " + r["b"]}</b></td><td>{r["km"]} km</td>'
@@ -471,10 +472,10 @@ def build_vehicle(p):
     body = hero(p, chips) + nav([("overview", "Overview"), ("fares", "Rates"), ("route", "Trips"), ("cars", "Fleet"), ("tips", "Tips"), ("faq", "FAQ")])
     body += (f'<section class="szc-sec" id="overview"><span class="szc-kicker">At a glance</span><h2>{p["title"]}: rates and what you get</h2>'
              f'<div class="szc-answer">{p["answer"]}</div>{facts(p["facts"])}</section>')
-    body += (f'<section class="szc-sec alt" id="fares"><span class="szc-kicker">Rates 2026</span><h2>{v["name"]} rent per km and per day</h2>{rate_tbl}'
+    body += (f'<section class="szc-sec alt" id="fares"><span class="szc-kicker">Rates 2026</span><h2>{p.get("fares_h") or v["name"] + " rent per km and per day"}</h2>{rate_tbl}'
              f'<h3 style="margin-top:34px">{p.get("ow_h") or "One-way drops from Delhi, Chandigarh, Pathankot & Jammu"}</h3>{ow_tbl}{includes()}'
              f'<h3 style="margin-top:34px">Fare calculator</h3>{calculator(dests, p["slug"], default_vehicle=v["id"])}</section>')
-    body += route_media(p["slug"], p["stops"], f"Where groups take our {v['name']}", p.get("trips_lead") or "The trips this vehicle does most, from Delhi NCR and Chandigarh.")
+    body += route_media(p["slug"], p["stops"], p.get("trips_h") or f"Where groups take our {v['name']}", p.get("trips_lead") or "The trips this vehicle does most, from Delhi NCR and Chandigarh.")
     body += f'<section class="szc-sec alt" id="cars"><span class="szc-kicker">Our fleet</span><h2>Compare every car we run</h2>{vehicle_cards(p["slug"], "my trip", dests[0])}</section>'
     body += f'<section class="szc-sec" id="tips"><span class="szc-kicker">Know before you go</span><h2>Good to know before you book</h2>{tips(p["tips"])}</section>'
     body += f'<section class="szc-sec alt" id="booking"><span class="szc-kicker">How booking works</span><h2>Booked in four simple steps</h2>{steps()}</section>'

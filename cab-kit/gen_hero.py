@@ -170,6 +170,7 @@ VARIANTS = {
   "ertiga-on-rent": dict(routes=[("Delhi","Haridwar")], kicker="6 SEATS · WITH DRIVER"),
   "fortuner-on-rent": dict(routes=[("Delhi","Shimla")], kicker="PREMIUM SUV · WITH DRIVER"),
   "tempo-traveller-17-seater": dict(routes=[("Delhi","Haridwar")], kicker="17 SEATS · WITH DRIVER"),
+  "tempo-traveller-26-seater": dict(routes=[("Delhi","Agra")], kicker="20–26 SEATS · WITH DRIVER"),
   "chandigarh-to-manali-taxi": dict(routes=[("Chandigarh","Manali")], kicker="ONE-WAY · ROUND TRIP"),
   "chandigarh-to-shimla-taxi": dict(routes=[("Chandigarh","Shimla")], kicker="ONE-WAY · ROUND TRIP"),
   "delhi-to-chandigarh-taxi": dict(routes=[("Delhi","Chandigarh")], kicker="ONE-WAY · BOTH WAYS"),
