@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; color: #fff; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -54px; top: -96px; width: 1188px; height: 2112px; object-fit: cover; }
+      .grad { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,31,51,0.55) 0%, rgba(11,31,51,0) 22%, rgba(11,31,51,0) 48%, rgba(11,31,51,0.88) 76%, rgba(11,31,51,0.95) 100%); }
+      .cap { position: absolute; left: 90px; width: 900px; top: 1240px; }
+      .k { color: #d4a24c; font-weight: 800; font-size: 40px; letter-spacing: 0.14em; }
+      .h { font-weight: 800; font-size: 96px; line-height: 1.04; letter-spacing: -0.02em; margin-top: 18px; }
+      .s { font-weight: 800; font-size: 50px; line-height: 1.2; margin-top: 26px; color: rgba(255,255,255,0.94); }
+      .gb { height: 10px; width: 0; background: #d4a24c; border-radius: 5px; margin-bottom: 28px; }
+      .brand { position: absolute; left: 70px; top: 96px; padding: 14px 26px; border-radius: 40px; background: rgba(11,31,51,0.82); font-weight: 800; font-size: 40px; letter-spacing: 0.04em; }
+      .brand b { color: #d4a24c; }
+      .rep { position: absolute; left: 90px; top: 1830px; font-weight: 500; font-size: 28px; color: rgba(255,255,255,0.8); }
+      .meter { position: absolute; right: 60px; top: 230px; width: 300px; height: 760px; padding: 26px 22px; border-radius: 28px; background: rgba(11,31,51,0.78); }
+      .mlab { font-weight: 800; font-size: 30px; color: rgba(255,255,255,0.9); }
+      .mval { font-weight: 800; font-size: 52px; color: #d4a24c; letter-spacing: -0.01em; margin-top: 8px; white-space: nowrap; }
+      svg.mline { position: absolute; left: 22px; top: 170px; width: 206px; height: 560px; overflow: visible; }
+      .tick { font-family: "PJS", sans-serif; font-weight: 800; font-size: 26px; fill: #fff; }
+      .endc { position: absolute; inset: 0; background: #0b1f33; }
+      .eh { position: absolute; left: 90px; top: 480px; width: 900px; font-weight: 800; font-size: 100px; line-height: 1.04; letter-spacing: -0.02em; }
+      .btn { position: absolute; left: 90px; top: 1010px; height: 130px; line-height: 130px; padding: 0 64px; border-radius: 65px; background: #d4a24c; color: #0b1f33; font-weight: 800; font-size: 64px; }
+      .url { position: absolute; left: 90px; top: 1220px; width: 900px; font-weight: 800; font-size: 46px; line-height: 1.3; }
+      .reg { position: absolute; left: 90px; top: 1560px; width: 900px; font-weight: 500; font-size: 36px; line-height: 1.4; color: rgba(255,255,255,0.88); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.8" data-track-index="0"><img id="im1" src="assets/deodar.jpg" alt="" style="object-position:45% 50%" /></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="3.4" data-duration="3.8" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" src="assets/road.jpg" alt="" style="object-position:72% 50%" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="6.8" data-duration="3.8" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/bathers.jpg" alt="" style="object-position:50% 30%" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="10.2" data-duration="2.4" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" src="assets/raft.jpg" alt="" style="object-position:35% 50%" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12.6" data-track-index="4" data-layout-allow-overlap style="position:absolute;inset:0">
+        <div class="grad"></div>
+        <div class="brand">SUZU <b>TRAVELS</b></div>
+        <div class="meter" id="meter">
+          <div class="mlab">ALTITUDE</div>
+          <div class="mval" id="mval">2,200 m</div>
+          <svg class="mline" viewBox="0 0 206 560">
+            <path d="M 40 10 L 40 540" stroke="rgba(255,255,255,0.35)" stroke-width="6" stroke-linecap="round" />
+            <path id="fill" d="M 40 10 L 40 540" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" />
+            <circle cx="40" cy="10" r="12" fill="#fff" /><text class="tick" x="66" y="20">Shimla</text>
+            <circle cx="40" cy="80" r="10" fill="#fff" /><text class="tick" x="66" y="90">Naldehra</text>
+            <circle cx="40" cy="540" r="14" fill="#d4a24c" stroke="#fff" stroke-width="5" /><text class="tick" x="66" y="550">Tattapani</text>
+            <circle id="mdot" cx="40" cy="10" r="18" fill="#fff" />
+          </svg>
+        </div>
+        <div class="cap" id="c1"><div class="gb"></div><div class="k">SHIMLA IN WINTER</div><div class="h">Shimla is freezing?</div><div class="s">Go 1,500 m down to the Sutlej</div></div>
+        <div class="cap" id="c2"><div class="gb"></div><div class="k">THE DRIVE</div><div class="h">Via Naldehra · ~2 h</div><div class="s">~52–56 km by cab from Shimla</div></div>
+        <div class="cap" id="c3"><div class="gb"></div><div class="k">TATTAPANI HOT SPRINGS</div><div class="h">Soak in warm sulphur water</div><div class="s">Pools beside the Kol Dam lake</div></div>
+        <div class="cap" id="c4"><div class="gb"></div><div class="k">ADD-ONS</div><div class="h">Raft or a lake ride</div><div class="s">Back in Shimla by dark</div></div>
+        <div class="rep">Representative photos</div>
+      </div>
+      <div id="end" class="clip" data-start="12.4" data-duration="2.6" data-track-index="5" style="position:absolute;inset:0">
+        <div class="endc" id="endbg">
+          <div class="brand">SUZU <b>TRAVELS</b></div>
+          <div class="eh" id="eh">Shimla hotel + cab + <span style="color:#d4a24c">Tattapani day</span></div>
+          <div class="btn" id="btn">Get Quote</div>
+          <div class="url" id="url">suzutravels.com/adventure/<br />tattapani-hot-springs-shimla</div>
+          <div class="reg" id="reg">HP Tourism registered travel agent<br />Reg. No. DTO-MND-11-243/2022</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#im1", { scale: 1, y: 0 }, { scale: 1.08, y: -30, duration: 3.8, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.06, y: 0 }, { scale: 1, y: -24, duration: 3.8, ease: "none" }, 3.4);
+      tl.fromTo("#im3", { scale: 1, x: 0 }, { scale: 1.07, x: -30, duration: 3.8, ease: "none" }, 6.8);
+      tl.fromTo("#im4", { scale: 1.06, y: 0 }, { scale: 1, y: -20, duration: 2.4, ease: "none" }, 10.2);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, 3.4);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, 6.8);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, 10.2);
+      tl.set(["#c2", "#c3", "#c4"], { opacity: 0 }, 0);
+      const caps = [["#c1", 0.2, 3.3], ["#c2", 3.6, 6.7], ["#c3", 7.0, 10.1], ["#c4", 10.4, 12.3]];
+      caps.forEach(([c, a, b]) => {
+        tl.fromTo(c, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, a);
+        tl.to(c, { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, b);
+        tl.fromTo(c + " .gb", { width: 0 }, { width: 360, duration: 0.8, ease: "power2.out", immediateRender: false }, a);
+      });
+      // altitude meter: Shimla 2,200 m -> Naldehra ~2,000 m -> Tattapani ~700 m
+      const mval = document.getElementById("mval"); const mdot = document.getElementById("mdot");
+      const st = { t: 0 };
+      const up = () => {
+        const t = st.t;
+        const ease = (x) => x * x * (3 - 2 * x);
+        let y, v;
+        if (t < 3.6) { y = 10; v = 2200; }
+        else if (t < 6.6) { const k = ease(Math.min(1, (t - 3.6) / 2.6)); y = 10 + 70 * k; v = 2200 - 200 * k; }
+        else { const k = ease(Math.min(1, (t - 6.8) / 2.4 > 0 ? (t - 6.8) / 2.4 : 0)); y = 80 + 460 * k; v = 2000 - 1300 * k; }
+        mdot.setAttribute("cy", y.toFixed(1));
+        const r = Math.round(v / 50) * 50; mval.textContent = (v < 2200 ? "~" : "") + r.toLocaleString("en-US") + " m";
+      };
+      tl.fromTo(st, { t: 0 }, { t: 12.6, duration: 12.6, ease: "none", onUpdate: up }, 0);
+      tl.to("#fill", { attr: { "stroke-dashoffset": 1 - 70 / 530 }, duration: 2.6, ease: "power1.inOut" }, 3.6);
+      tl.to("#fill", { attr: { "stroke-dashoffset": 0 }, duration: 2.4, ease: "power1.inOut" }, 6.8);
+      tl.fromTo("#meter", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.5, ease: "power2.out" }, 0.3);
+      tl.fromTo("#endbg", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, 12.4);
+      tl.from("#eh", { opacity: 0, y: 40, duration: 0.5, ease: "power3.out" }, 12.6);
+      tl.from("#btn", { opacity: 0, scale: 0.9, duration: 0.45, ease: "back.out(2)" }, 12.9);
+      tl.from(["#url", "#reg"], { opacity: 0, y: 20, duration: 0.45, ease: "power2.out", stagger: 0.15 }, 13.1);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+      up();
+    </script>
+  </body>
+</html>

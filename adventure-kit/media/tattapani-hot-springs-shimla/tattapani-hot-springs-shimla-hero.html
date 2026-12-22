@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,51,0) 0%, rgba(11,31,51,0.12) 38%, rgba(11,31,51,0.8) 56%, rgba(11,31,51,0.93) 100%); }
+      #mist { position: absolute; inset: 0; }
+      .wp { position: absolute; left: 0; top: 0; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0) 70%); }
+      .panel { position: absolute; left: 1040px; top: 0; width: 820px; height: 1080px; }
+      .kicker { position: absolute; left: 0; top: 92px; color: #d4a24c; font-weight: 800; font-size: 32px; letter-spacing: 0.16em; white-space: nowrap; }
+      .t1 { position: absolute; left: 0; top: 150px; color: #fff; font-weight: 800; font-size: 116px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t2 { position: absolute; left: 0; top: 272px; color: #d4a24c; font-weight: 800; font-size: 104px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t3 { position: absolute; left: 0; top: 394px; color: #fff; font-weight: 500; font-size: 46px; white-space: nowrap; }
+      svg.prof { position: absolute; left: 0; top: 470px; width: 820px; height: 250px; overflow: visible; }
+      .pl { font-family: "PJS", sans-serif; font-weight: 800; font-size: 30px; fill: #fff; }
+      .big { position: absolute; left: 0; top: 730px; color: #fff; font-weight: 800; font-size: 92px; letter-spacing: -0.02em; white-space: nowrap; }
+      .biglab { position: absolute; left: 440px; top: 752px; width: 380px; text-align: right; color: rgba(255,255,255,0.92); font-weight: 800; font-size: 36px; line-height: 1.15; }
+      .bar { position: absolute; left: 0; top: 870px; width: 120px; height: 8px; background: #d4a24c; border-radius: 4px; }
+      .facts { position: absolute; left: 0; top: 894px; width: 820px; height: 80px; }
+      .fact { position: absolute; left: 0; top: 0; width: 820px; color: #fff; font-weight: 800; font-size: 50px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.8" data-track-index="0"><div style="position:absolute;inset:0"><img id="im1" src="assets/bathers.jpg" alt="" style="object-position:50% 38%" /></div></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="3" data-duration="3.8" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" src="assets/river.jpg" alt="" style="object-position:30% 72%" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="6" data-duration="3.8" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/raft.jpg" alt="" style="object-position:30% 50%" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="9" data-duration="3" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" src="assets/jetski.jpg" alt="" style="object-position:20% 60%" /></div></div>
+      <div id="sc5" class="scene clip" data-layout-allow-overflow data-start="10.8" data-duration="1.2" data-track-index="4"><div id="fd5" style="position:absolute;inset:0"><img id="im5" src="assets/bathers.jpg" alt="" style="object-position:50% 38%" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="5" style="position:absolute;inset:0">
+        <div id="mist" data-layout-allow-overflow></div>
+        <div class="shade"></div>
+        <div style="position:absolute;left:60px;top:1010px;color:rgba(255,255,255,0.85);font-weight:500;font-size:26px;letter-spacing:0.04em">Representative photos</div>
+        <div class="panel">
+          <div class="kicker">WATER · SUTLEJ · NEAR SHIMLA</div>
+          <div class="t1">Tattapani</div>
+          <div class="t2">hot springs</div>
+          <div class="t3">a warm winter day out</div>
+          <svg class="prof" viewBox="0 0 820 250">
+            <path id="drop" d="M 10 40 C 140 44 220 58 300 76 C 420 104 520 196 640 214 C 700 222 760 222 810 222" fill="none" stroke="#d4a24c" stroke-width="7" stroke-linecap="round" />
+            <path d="M 10 40 C 140 44 220 58 300 76 C 420 104 520 196 640 214 C 700 222 760 222 810 222 L 810 250 L 10 250 Z" fill="rgba(212,162,76,0.14)" />
+            <circle cx="10" cy="40" r="11" fill="#fff" /><circle cx="300" cy="76" r="11" fill="#fff" /><circle cx="740" cy="220" r="13" fill="#d4a24c" stroke="#fff" stroke-width="5" />
+            <text class="pl" x="0" y="20">Shimla</text><text class="pl" x="262" y="56">Naldehra</text><text class="pl" x="640" y="192">Tattapani</text>
+            <circle id="dot" cx="10" cy="40" r="15" fill="#fff" opacity="0" />
+          </svg>
+          <div class="big" id="alt">2,200 m</div>
+          <div class="biglab">Shimla is cold.<br />Go 1,500 m down.</div>
+          <div class="bar"></div>
+          <div class="facts">
+            <div class="fact" id="f1">~52–56 km from Shimla</div>
+            <div class="fact" id="f2">~2 h by road via Naldehra</div>
+            <div class="fact" id="f3">Sankranti dip · mid-January</div>
+            <div class="fact" id="f4">Add a raft or a lake ride</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const D = 12;
+      tl.fromTo("#im1", { scale: 1, x: 0 }, { scale: 1.08, x: -30, duration: 3.8, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.08, x: 20 }, { scale: 1, x: -20, duration: 3.8, ease: "none" }, 3);
+      tl.fromTo("#im3", { scale: 1, y: 0 }, { scale: 1.06, y: -20, duration: 3.8, ease: "none" }, 6);
+      tl.fromTo("#im4", { scale: 1.07, x: 10 }, { scale: 1, x: -10, duration: 3, ease: "none" }, 9);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 3);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 6);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 9);
+      tl.fromTo("#fd5", { opacity: 0 }, { opacity: 1, duration: 1.15, ease: "sine.inOut" }, 10.8);
+      const altEl = document.getElementById("alt");
+      const drop = document.getElementById("drop");
+      const dot = document.getElementById("dot");
+      const L = drop.getTotalLength();
+      const fmt = (n) => n.toLocaleString("en-US");
+      const st = { t: 0 };
+      const upd = () => {
+        let t = st.t; if (t >= 11.55) t = 0;
+        let k = (t - 0.8) / 3.2; k = Math.max(0, Math.min(1, k)); const s = k * k * (3 - 2 * k);
+        const v = Math.round((2200 - 1500 * s) / 50) * 50;
+        altEl.textContent = (s >= 1 ? "~" : "") + fmt(v) + " m";
+        const p = drop.getPointAtLength(L * 0.91 * s);
+        dot.setAttribute("cx", p.x.toFixed(1)); dot.setAttribute("cy", p.y.toFixed(1));
+        let o = 0; if (t > 0.6 && t < 4.6) o = Math.min(1, (t - 0.6) / 0.3, (4.6 - t) / 0.4);
+        dot.setAttribute("opacity", o.toFixed(3));
+      };
+      tl.fromTo(st, { t: 0 }, { t: D, duration: D, ease: "none", onUpdate: upd }, 0);
+      tl.to("#alt", { opacity: 0, duration: 0.3, ease: "power1.in" }, 11.2);
+      tl.fromTo("#alt", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.out", immediateRender: false }, 11.55);
+      // rising steam puffs, seeded, seamless over D
+      let seed = 73;
+      const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+      const mist = document.getElementById("mist");
+      const pf = [];
+      for (let i = 0; i < 22; i++) {
+        const el = document.createElement("div"); el.className = "wp"; const r = 90 + rnd() * 160;
+        el.style.width = r + "px"; el.style.height = r + "px"; el.style.opacity = (0.08 + rnd() * 0.14).toFixed(2); mist.appendChild(el);
+        pf.push({ el, x: rnd() * 1100 - 80, y: rnd() * 1300, c: 1 + Math.floor(rnd() * 2), w: rnd() * 6.28, r });
+      }
+      const fx = { t: 0 };
+      const fxUpd = () => {
+        const p = fx.t / D;
+        pf.forEach((f) => {
+          const y = 1180 - ((f.y + p * f.c * 1300) % 1300);
+          const x = f.x + Math.sin(p * 6.2832 * f.c + f.w) * 40;
+          f.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
+        });
+      };
+      tl.fromTo(fx, { t: 0 }, { t: D, duration: D, ease: "none", onUpdate: fxUpd }, 0);
+      tl.set(["#f2", "#f3", "#f4"], { opacity: 0 }, 0);
+      const seq = [["#f1", "#f2", 2.6], ["#f2", "#f3", 5.4], ["#f3", "#f4", 8.2], ["#f4", "#f1", 11.0]];
+      seq.forEach(([a, b, t]) => {
+        tl.to(a, { opacity: 0, y: -20, duration: 0.35, ease: "power2.in" }, t);
+        tl.fromTo(b, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.35);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+      upd(); fxUpd();
+    </script>
+  </body>
+</html>

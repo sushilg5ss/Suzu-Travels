@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 50% 15%, #16365a 0%, #0b1f33 65%); color: #fff; }
+      .kicker { position: absolute; left: 130px; top: 76px; color: #d4a24c; font-weight: 800; font-size: 32px; letter-spacing: 0.16em; white-space: nowrap; }
+      .title { position: absolute; left: 130px; top: 124px; font-weight: 800; font-size: 84px; letter-spacing: -0.02em; line-height: 1.05; white-space: nowrap; }
+      svg.big { position: absolute; left: 130px; top: 280px; width: 1660px; height: 620px; overflow: visible; }
+      .lab { font-family: "PJS", sans-serif; font-weight: 800; font-size: 50px; fill: #fff; }
+      .sub { font-family: "PJS", sans-serif; font-weight: 800; font-size: 38px; fill: #d4a24c; }
+      .sm { font-family: "PJS", sans-serif; font-weight: 800; font-size: 38px; fill: rgba(255,255,255,0.9); }
+      .feel { position: absolute; left: 130px; top: 930px; display: flex; align-items: center; gap: 26px; font-weight: 800; font-size: 44px; }
+      .feelbar { width: 520px; height: 26px; border-radius: 13px; background: linear-gradient(90deg, #7fb8e6 0%, #d4a24c 100%); }
+      .step { position: absolute; left: 130px; top: 930px; width: 1660px; font-weight: 800; font-size: 50px; white-space: nowrap; }
+      .step b { color: #d4a24c; }
+      .end { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #0b1f33; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 34px; opacity: 0; }
+      .etitle { font-size: 104px; font-weight: 800; letter-spacing: -0.02em; }
+      .etitle span { color: #d4a24c; }
+      .endnote { font-size: 44px; font-weight: 500; color: rgba(255,255,255,0.92); }
+      .pq { font-size: 46px; font-weight: 800; color: #0b1f33; background: #d4a24c; padding: 18px 46px; border-radius: 50px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="main" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div id="p1">
+          <div class="kicker">TATTAPANI · HOW FAR DOWN?</div>
+          <div class="title">Shimla to the Sutlej: 1,500 m down</div>
+          <svg class="big" viewBox="0 0 1660 620">
+            <path id="road" pathLength="1" d="M 60 90 C 300 96 420 120 560 150 C 820 210 1040 470 1300 520 C 1420 540 1520 544 1600 544" fill="none" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 1" stroke-dashoffset="1" />
+            <g id="s1"><circle cx="60" cy="90" r="20" fill="#fff" /><text class="lab" x="0" y="50">Shimla</text><text class="sub" x="200" y="50">~2,200 m · cold</text></g>
+            <g id="s2"><circle cx="560" cy="150" r="20" fill="#fff" /><text class="lab" x="470" y="100">Naldehra</text><text class="sub" x="400" y="225">~2,000 m</text></g>
+            <g id="s3"><circle cx="1360" cy="530" r="26" fill="#d4a24c" stroke="#fff" stroke-width="7" /><text class="lab" x="1150" y="440">Tattapani</text><text class="sub" x="1150" y="610">~665–700 m · mild</text></g>
+            <text class="sm" id="km" x="60" y="420">~52–56 km · ~2 h by cab</text>
+          </svg>
+          <div class="feel" id="feel"><span>cold</span><div class="feelbar"></div><span style="color:#d4a24c">mild</span></div>
+        </div>
+        <div id="p2" style="opacity:0">
+          <div class="kicker">WHERE DID THE SPRINGS GO?</div>
+          <div class="title">Riverbed springs → pools by the lake</div>
+          <svg class="big" viewBox="0 0 1660 620">
+            <defs><clipPath id="valley"><path d="M 0 40 L 420 40 L 560 520 L 1100 520 L 1240 40 L 1660 40 L 1660 620 L 0 620 Z M 420 40 L 560 520 L 1100 520 L 1240 40 Z" clip-rule="evenodd" /></clipPath></defs>
+            <path d="M 0 40 L 420 40 L 560 520 L 1100 520 L 1240 40 L 1660 40" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="8" stroke-linejoin="round" />
+            <path d="M 0 40 L 420 40 L 560 520 L 1100 520 L 1240 40 L 1660 40 L 1660 620 L 0 620 Z" fill="rgba(255,255,255,0.06)" />
+            <rect id="river" x="560" y="496" width="540" height="24" fill="#4f8fc4" />
+            <g id="springs"><circle cx="700" cy="518" r="12" fill="#d4a24c" /><circle cx="830" cy="518" r="12" fill="#d4a24c" /><circle cx="960" cy="518" r="12" fill="#d4a24c" /></g>
+            <g id="wisp"></g>
+            <rect id="lake" x="380" y="160" width="900" height="360" fill="rgba(79,143,196,0.75)" />
+            <path d="M 0 40 L 420 40 L 560 520 L 1100 520 L 1240 40 L 1660 40 L 1660 620 L 1100 620 L 1100 520 L 560 520 L 560 620 L 0 620 Z" fill="#0f2840" />
+            <path d="M 0 40 L 420 40 L 560 520 L 1100 520 L 1240 40 L 1660 40" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="8" stroke-linejoin="round" />
+            <text class="sm" id="lakelab" x="700" y="240" style="fill:#fff">Kol Dam lake</text>
+            <g id="bore">
+              <path id="pipe" pathLength="1" d="M 1400 600 L 1400 96" fill="none" stroke="#d4a24c" stroke-width="12" stroke-dasharray="1 1" stroke-dashoffset="1" />
+              <rect id="pool" x="1330" y="46" width="220" height="50" rx="12" fill="rgba(212,162,76,0.9)" />
+              <g id="pwisp"></g>
+              <text class="sm" x="1450" y="170" style="fill:#fff">bathing pools</text>
+            </g>
+          </svg>
+          <div class="step" id="st1"><b>Before Kol Dam:</b> hot springs on the Sutlej riverbed</div>
+          <div class="step" id="st2" style="opacity:0"><b>Mid-2010s:</b> the lake rises over them</div>
+          <div class="step" id="st3" style="opacity:0"><b>Now:</b> bore wells lift hot water into pools</div>
+        </div>
+        <div class="end" id="end">
+          <div class="etitle">Sankranti dip · <span>mid-January</span></div>
+          <div class="endnote">Day trip from Shimla with cab · add a raft or lake ride</div>
+          <div class="pq">Price: Get Quote</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from("#p1 .kicker", { opacity: 0, y: 20, duration: 0.5, ease: "power2.out" }, 0.1);
+      tl.from("#p1 .title", { opacity: 0, y: 30, duration: 0.6, ease: "power2.out" }, 0.25);
+      tl.from("#s1", { opacity: 0, duration: 0.4 }, 0.7);
+      tl.to("#road", { attr: { "stroke-dashoffset": 0 }, duration: 2.2, ease: "power1.inOut" }, 0.9);
+      tl.from("#s2", { opacity: 0, y: -10, duration: 0.4 }, 1.5);
+      tl.from("#s3", { opacity: 0, scale: 0.6, svgOrigin: "1360 530", duration: 0.5, ease: "back.out(2)" }, 2.9);
+      tl.from("#km", { opacity: 0, duration: 0.4 }, 2.2);
+      tl.from("#feel", { opacity: 0, y: 20, duration: 0.5, ease: "power2.out" }, 3.2);
+      tl.to("#p1", { opacity: 0, duration: 0.4, ease: "sine.in" }, 4.9);
+      tl.to("#p2", { opacity: 1, duration: 0.4, ease: "sine.out" }, 5.2);
+      tl.set("#lake", { scaleY: 0, transformOrigin: "50% 100%" }, 0);
+      tl.set("#lakelab", { opacity: 0 }, 0);
+      tl.set("#bore", { opacity: 0 }, 0);
+      tl.to("#st1", { opacity: 0, duration: 0.25 }, 6.75);
+      tl.to("#st2", { opacity: 1, duration: 0.3 }, 7.0);
+      tl.to("#lake", { scaleY: 1, duration: 1.0, ease: "power1.inOut" }, 7.0);
+      tl.to("#lakelab", { opacity: 1, duration: 0.3 }, 7.8);
+      tl.to("#st2", { opacity: 0, duration: 0.25 }, 8.35);
+      tl.to("#st3", { opacity: 1, duration: 0.3 }, 8.6);
+      tl.to("#bore", { opacity: 1, duration: 0.2 }, 8.6);
+      tl.to("#pipe", { attr: { "stroke-dashoffset": 0 }, duration: 0.6, ease: "power2.out" }, 8.6);
+      tl.from("#pool", { scaleX: 0, transformOrigin: "50% 50%", duration: 0.4, ease: "power2.out" }, 9.1);
+      // steam wisps: riverbed springs (before) and the pool (now)
+      const NS = "http://www.w3.org/2000/svg";
+      const mk = (g, xs, y0) => xs.map((x, i) => { const p = document.createElementNS(NS, "path"); p.setAttribute("fill", "none"); p.setAttribute("stroke", "rgba(255,255,255,0.8)"); p.setAttribute("stroke-width", "7"); p.setAttribute("stroke-linecap", "round"); document.getElementById(g).appendChild(p); return { p, x, y0, o: i / xs.length }; });
+      const w1 = mk("wisp", [700, 830, 960], 500);
+      const w2 = mk("pwisp", [1380, 1440, 1500], 40);
+      const st = { t: 0 };
+      const draw = (w, vis) => { const ph = ((st.t / 1.6) + w.o) % 1; const y = w.y0 - ph * 80; let d = ""; for (let k = 0; k <= 6; k++) { const yy = y - k * 12; const xx = w.x + Math.sin(yy / 20 + ph * 6.283) * (6 + k * 2); d += (k ? " L " : "M ") + xx.toFixed(1) + " " + yy.toFixed(1); } w.p.setAttribute("d", d); w.p.setAttribute("opacity", (vis * Math.sin(ph * Math.PI)).toFixed(3)); };
+      const up = () => {
+        const v1 = st.t < 5.4 ? 0 : st.t < 7.0 ? 1 : Math.max(0, 1 - (st.t - 7.0) / 0.5);
+        const v2 = st.t < 9.4 ? 0 : Math.min(1, (st.t - 9.4) / 0.3);
+        w1.forEach((w) => draw(w, v1)); w2.forEach((w) => draw(w, v2));
+      };
+      tl.fromTo(st, { t: 0 }, { t: 12, duration: 12, ease: "none", onUpdate: up }, 0);
+      tl.to("#p2", { opacity: 0, duration: 0.4, ease: "sine.in" }, 10.2);
+      tl.to("#end", { opacity: 1, duration: 0.45, ease: "sine.inOut" }, 10.4);
+      tl.from(".etitle", { opacity: 0, y: 30, duration: 0.45, ease: "power3.out" }, 10.6);
+      tl.from([".endnote", ".pq"], { opacity: 0, y: 20, duration: 0.4, stagger: 0.2 }, 10.9);
+      window.__timelines["main"] = tl;
+      tl.seek(0); up();
+    </script>
+  </body>
+</html>
