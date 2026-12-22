@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-22-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v5.6 Chola temples: Trichy (Srirangam) + Thanjavur, 2 templates; homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "0edcdd9d906a9af033fb00b60e16efab3ed634f79d8c7430d54da2bae3b774d4",
+   "base_sha256": "f6d6ef3413267907de4d1f0a7181b9086fa4e559299bc89c7329f98a4670e3a3",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "0d0ba43277da71ba9fe92d2c086b6b5de09ce4ed9586c5ab1cf8aba35bf40abd",
+   "base_sha256": "31a89ea75546f3e641d7007b04d8583de917211ce95fd33d9281a5a858c6b3ef",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "19b4b0a2c2641220d58c56490df0976445d034a4cb3c3bf9b12e21b2ffec50c0",
+   "base_sha256": "deddaf9f8cf2f2028189dbf14aaf0e58f6cfc1b4d43c246e6373d3da917d0de2",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-22T06:55:31Z",
+ "status": "deployed"
+}
