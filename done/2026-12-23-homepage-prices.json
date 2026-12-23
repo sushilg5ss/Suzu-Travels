@@ -16,8 +16,7 @@
    "url": "https://suzutravels.com/index.md"
   }
  ],
- "attempts": 1,
- "finished_at": "2026-12-23T04:40:22Z",
- "status": "waiting",
- "last_error": "could not fetch live https://suzutravels.com/ (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+ "attempts": 2,
+ "finished_at": "2026-12-23T04:49:55Z",
+ "status": "deployed"
 }
