@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-24-index-md-visitors",
+ "agent": "Interactive",
+ "summary": "Text version of the homepage: US-dollar tours, car and guide prices, payment from abroad, language pages",
+ "files": [
+  {
+   "target": "index.md",
+   "sha256": "02fb4ab57912e675cbeae5f52b881fe0b047969a9e8cd4ee89e324cbae2d0f86",
+   "base_sha256": "9a8ec79555cdc6d38c96d7f5142104a89c57eafeefcde3e880c45b36e4516732",
+   "url": "https://suzutravels.com/index.md"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-23T23:47:07Z",
+ "status": "deployed"
+}
