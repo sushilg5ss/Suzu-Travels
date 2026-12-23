@@ -19,7 +19,7 @@ import json, pathlib, re, sys
 KIT = pathlib.Path(__file__).resolve().parent
 BANNED = [r"our vendor network", r"partner (?:company|companies|vendor|operator)s?", r"verified vendors", r"authori[sz]ed vendors",
           r"Everest summiteers? on our team", r"our own (?:guides|sherpas|team of climbers)", r"\bin-house guides\b"]
-COMPETITORS = ["veenaworld", "thomascook", "sotc.in", "makemytrip", "yatra.com", "trivenicabs", "tourtravelworld", "triptotemples", "thrillophilia",
+COMPETITORS = ["yatradham", "rajasthantourplanner", "veenaworld", "thomascook", "sotc.in", "makemytrip", "yatra.com", "trivenicabs", "tourtravelworld", "triptotemples", "thrillophilia",
                "tripoto", "indianholiday", "irctctourism.com", "discoverwithdheeraj", "wanderon", "holidify", "ujjaindarshan", "bhaktibharat", "ttrikon"]
 FACT_TRAPS = [
     (r"Kedarnath[^.<]{0,60}(?:opened|opens|opening)[^.<]{0,30}19 April 2026", "Kedarnath opened on 22 Apr 2026 (Yamunotri/Gangotri opened 19 Apr)"),
