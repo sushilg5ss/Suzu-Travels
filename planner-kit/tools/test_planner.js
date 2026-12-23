@@ -404,6 +404,22 @@ const { chromium, devices } = require('playwright');
       r.odisha = { checks, jan, a19, short, hi, ok: Object.values(checks).every(Boolean) };
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v5.7: Chidambaram on the Pondicherry → Thanjavur day; Vellore Golden Temple on the Tirupati → Tiruvannamalai day; HI
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
+      const open = async (d, p, l) => { const st = { v: 1, s: 'chennai', e: 'chennai', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
+      const gt = [['tirupati', 2], ['vellore', 0], ['tiruvannamalai', 1]];
+      const jan = await open('2027-01-19', gt);
+      await p3.evaluate(() => SuzuTripPlanner.load('ap-tirupati-golden-temple')); await p3.waitForTimeout(900); const tpl = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.screenshot({ path: `${out}/${name}-4zc-golden.png`, fullPage: true });
+      await p3.evaluate(() => SuzuTripPlanner.load('tn-chennai-chola')); await p3.waitForTimeout(900); const chola = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.screenshot({ path: `${out}/${name}-4zc-chidambaram.png`, fullPage: true });
+      const hi = await open('2027-01-19', gt, 'hi'); hi.englishLeft = (hi.days.join(' ') + hi.warns.join(' ')).match(/[A-Za-z]{4,}/g) || [];
+      await p3.screenshot({ path: `${out}/${name}-4zc-golden-hi.png`, fullPage: true });
+      const m = jan.days.map(t => t.split('Also possible')[0]), c = chola.days.map(t => t.split('Also possible')[0]);
+      const checks = { len: jan.days.length === 4 && tpl.days.length === 4 && chola.days.length === 6, golden: /Sripuram Golden Temple/.test(m[2]), goldenStop: /Stop at Vellore/.test(m[2]), tiruvannamalai: /Arunachaleswarar/.test(m[2] + m[3]), tirumala: /Tirumala|Balaji|Venkateswara/.test(m[1]), chidambaram: /Thillai Nataraja/.test(c[1]) && /Stop at Chidambaram/.test(c[1]), hi: !hi.englishLeft.length && !hi.overflow, overflow: !jan.overflow };
+      r.vellore = { checks, jan, tpl, chola, hi, ok: Object.values(checks).every(Boolean) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v5.6: Chola temples — Trichy (Srirangam) hub + Thanjavur; Trichy → Madurai 5D, Chennai → Madurai 6D; Saraswathi Mahal never on Wednesday; HI
       const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
       const open = async (d, p, l) => { const st = { v: 1, s: 'trichy', e: 'madurai', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };

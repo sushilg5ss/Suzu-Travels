@@ -1649,6 +1649,32 @@
   ]
  },
  {
+  "id": "ap-tirupati-golden-temple",
+  "cat": "pilgrim",
+  "name": "Tirupati Balaji – Vellore Golden Temple – Tiruvannamalai, Chennai round trip",
+  "hi": "तिरुपति बालाजी – वेल्लोर स्वर्ण मंदिर – तिरुवन्नामलई, चेन्नई राउंड ट्रिप",
+  "start": "chennai",
+  "end": "chennai",
+  "stops": [
+   [
+    "tirupati",
+    2
+   ],
+   [
+    "vellore",
+    0
+   ],
+   [
+    "tiruvannamalai",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
   "id": "tn-pondy-tiruvannamalai",
   "cat": "pilgrim",
   "name": "Mahabalipuram – Pondicherry – Tiruvannamalai (Arunachala), Chennai round trip",
@@ -1727,14 +1753,18 @@
  {
   "id": "tn-chennai-chola",
   "cat": "pilgrim",
-  "name": "Pondicherry – Thanjavur – Srirangam – Madurai temple trail, Chennai to Madurai",
-  "hi": "पांडिचेरी – तंजावुर – श्रीरंगम – मदुरै मंदिर यात्रा, चेन्नई से मदुरै",
+  "name": "Pondicherry – Chidambaram – Thanjavur – Srirangam – Madurai temple trail, Chennai to Madurai",
+  "hi": "पांडिचेरी – चिदंबरम – तंजावुर – श्रीरंगम – मदुरै मंदिर यात्रा, चेन्नई से मदुरै",
   "start": "chennai",
   "end": "madurai",
   "stops": [
    [
     "pondicherry",
     1
+   ],
+   [
+    "chidambaram",
+    0
    ],
    [
     "thanjavur",

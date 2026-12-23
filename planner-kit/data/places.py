@@ -625,6 +625,17 @@ add("thanjavur", "Thanjavur (Tanjore)", "तंजावुर (तंजौर)
      ("Gangaikonda Cholapuram", 140, "Third great Chola temple, about 70 km from Thanjavur; keep most of a day for it")],
     tip="Temples in Thanjavur and Kumbakonam close from about noon to 4 PM — we see them in the morning and evening and rest in the afternoon", local_km=30)
 
+# v5.7 (23 Dec 2026): Chidambaram (Nataraja, on the Pondicherry–Thanjavur road) and Vellore (Sripuram Golden Temple, on the Tirupati–Tiruvannamalai road). Sources research/festivals.md
+add("chidambaram", "Chidambaram (Nataraja)", "चिदंबरम (नटराज)", 11.3993, 79.6936, "tamilnadu", "stay", "pilgrim_city",
+    [("Thillai Nataraja Temple darshan", 3, "Shiva as the cosmic dancer, the temple of the element sky; open about 6 AM to 12 noon and 5 PM to 10 PM, closed in the afternoon — men in dhoti or trousers, no shorts or sleeveless tops"),
+     ("Pichavaram mangrove boat ride", 32, "Rowing boats through the mangrove channels about 16 km away; the boat is paid at the jetty")],
+    tip="Chidambaram is usually seen on the way between Pondicherry and Thanjavur; reach before noon, as the temple closes from about 12 noon to 5 PM", local_km=20)
+
+add("vellore", "Vellore (Golden Temple)", "वेल्लोर (स्वर्ण मंदिर)", 12.9165, 79.1325, "tamilnadu", "stay", "pilgrim_city",
+    [("Sripuram Golden Temple (Sri Lakshmi Narayani)", 16, "Mahalakshmi temple covered in gold, reached by a star-shaped garden path of about 1.8 km; open about 8 AM to 8 PM — modest dress, and phones are deposited before going in"),
+     ("Vellore Fort & Jalakandeswarar Temple", 4, "16th-century moat fort with the carved Jalakandeswarar Shiva temple inside")],
+    tip="Vellore is about 2½ hours from Chennai and 2 hours from Tirupati — the Golden Temple fits on the way; it looks best after dark when the gold is lit", local_km=25)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
