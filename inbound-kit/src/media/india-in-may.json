@@ -1,0 +1,62 @@
+{
+ "_note": "Media for /india-tours/india-in-may/ (guide). Hero only, from the licensed library in hf/photos/CREDITS.md - no new photos. Captions use each photo's allowed caption only. Poster = Mussoorie hill town (the page's answer: May is for the mountains; differs from the April poster). No Kashmir frame (advisory), no route/cost video (fact pack).",
+ "hero": {
+  "kicker": "INDIA IN MAY",
+  "scenes": [
+   {
+    "img": "us-uV7UxLPnruU.jpg",
+    "kind": "tilt",
+    "from": {
+     "y": 400
+    },
+    "to": {
+     "y": 1000
+    }
+   },
+   {
+    "img": "px-30550228.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.04,
+     "x": 40,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.12,
+     "x": -30,
+     "y": -10
+    }
+   },
+   {
+    "img": "px-33777272.jpg",
+    "kind": "tilt",
+    "from": {
+     "y": 760
+    },
+    "to": {
+     "y": 1080
+    }
+   },
+   {
+    "img": "px-26870963.jpg",
+    "kind": "land",
+    "from": {
+     "scale": 1.12,
+     "x": -30,
+     "y": 0
+    },
+    "to": {
+     "scale": 1.05,
+     "x": 30,
+     "y": 0
+    }
+   }
+  ],
+  "steps": [
+   "MUSSOORIE",
+   "SHIMLA HILLS",
+   "TAJ MAHAL",
+   "LADAKH"
+  ]
+ }
+}
