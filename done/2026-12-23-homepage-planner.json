@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-23-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v5.7 Chidambaram + Vellore Golden Temple, new Tirupati\u2013Golden Temple\u2013Tiruvannamalai trip, homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "0a45971fc96af4bca0fb37a14471c9fec8d2a39141c3bdc26b77b880fd74c08d",
+   "base_sha256": "0edcdd9d906a9af033fb00b60e16efab3ed634f79d8c7430d54da2bae3b774d4",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "05e9a813bfeb8b6c80ca74f9861e873df33a2ef6f0af9394a932ee211fca193d",
+   "base_sha256": "0d0ba43277da71ba9fe92d2c086b6b5de09ce4ed9586c5ab1cf8aba35bf40abd",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "c378461aee22713792bbd903ad1be342e469853e555c1e6d88b994d42b3f22a0",
+   "base_sha256": "6518cf563b8c4c5a8f7d413b85ec64c7f91b9c8d72c35bd3988f35634752e835",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-23T06:45:19Z",
+ "status": "deployed"
+}
