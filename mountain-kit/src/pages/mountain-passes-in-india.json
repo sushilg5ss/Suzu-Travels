@@ -1,0 +1,239 @@
+{
+ "kind": "guide",
+ "path": "/mountains-of-india/mountain-passes-in-india/",
+ "title": "Mountain Passes in India: Heights, States and Open Months",
+ "seo_title": "Mountain Passes in India: List, Heights & Open Months",
+ "seo_desc": "A sourced list of India's mountain passes: heights in m and ft, state, road or trek, open months, the new highest road at Mig La and the tunnels beneath.",
+ "focus": "mountain passes in india",
+ "commercial": false,
+ "label": "Mountain passes in India",
+ "blurb": "Heights, road or trek, open months and tunnels",
+ "verified": "18 Dec 2026",
+ "kicker": "Pass guide · Indian Himalaya",
+ "tag": "Where the roads cross the mountains.",
+ "sub": "A pass is the low point that lets a road or a trail cross a range. This guide lists India's main mountain passes with one sourced height each, in metres and feet, and explains why other lists disagree. It also shows which passes are roads and which are treks, when they open, the tunnels being dug beneath them and the climbs that start near Himachal's passes.",
+ "chips": [
+  [
+   "5,913 m",
+   "Mig La, highest motorable (BRO)"
+  ],
+  [
+   "5,359 m",
+   "Khardung La by survey, not 5,602"
+  ],
+  [
+   "10 passes",
+   "in Himachal Pradesh"
+  ],
+  [
+   "9.02 km",
+   "Atal Tunnel, open since 2020"
+  ]
+ ],
+ "hero_alt": "Roped climbers on a snowfield, hikers on a moraine, an empty high-valley road and a meadow camp (generic stock footage, not named passes) with four statements: highest road 5,913 m; one pass, two heights; road pass or trek pass; open in summer",
+ "ladder_alt": "Animated chart of five Himachal peaks near the passes at their true heights: Friendship Peak 5,289 m, Deo Tibba 6,001 m, Yunam 6,111 m, Indrasan 6,220 m and CB-13 6,264 m",
+ "q": "What is a mountain pass, and which is India's highest?",
+ "answer": "A <b>mountain pass</b> is a low point on a ridge that lets a road, trail or trade route cross a range. India's highest motorable pass is <b>Mig La</b> in Ladakh, at 19,400 ft (5,913 m) according to the BRO; Umling La (5,799 m) held the record before it. Most high passes are in the <a href=\"/mountains-of-india/\">Indian Himalaya</a>, in Ladakh and Himachal Pradesh.",
+ "facts": [
+  [
+   "Highest motorable pass",
+   "Mig La, Ladakh: 5,913 m / 19,400 ft (BRO, Oct 2025)"
+  ],
+  [
+   "Previous record",
+   "Umling La, Ladakh: 5,799 m / 19,024 ft"
+  ],
+  [
+   "Most famous height mistake",
+   "Khardung La: about 5,359 m surveyed, 5,602 m on its signs"
+  ],
+  [
+   "Passes in our table",
+   "26, from Mig La to the Palakkad Gap"
+  ],
+  [
+   "Himachal passes listed",
+   "10 (Pin Parvati to Jalori)"
+  ],
+  [
+   "Usual season",
+   "High road passes about May to October; most close in winter"
+  ],
+  [
+   "Tunnels open",
+   "Atal (2020) and Sela (2024)"
+  ],
+  [
+   "Border trade passes",
+   "Nathu La and Shipki La, trade resumed 1 Aug 2026"
+  ]
+ ],
+ "intro": [
+  "Every pass in this guide is a crossing point: the lowest practical gap in a range. Some carry highways, some are trekking routes, and some are border points you cannot cross at all. That is why we mark each one as a road, a trek or a border pass.",
+  "Why do lists disagree on heights? Signboards, old surveys and modern GPS or satellite data give different figures, and exam notes copy each other. We give one sourced height per pass and show the other figures you will meet. For the summits around these passes, see the full list of <a href=\"/mountains-of-india/highest-peaks-in-india/\">highest peaks in India</a>."
+ ],
+ "extra_sections": [
+  {
+   "id": "list",
+   "label": "List",
+   "kicker": "26 passes, highest first",
+   "h2": "List of mountain passes in India with heights",
+   "html": "<p>Heights are in metres and feet, highest first. The \"also quoted\" column shows the other figures you will meet in books, signboards and exam notes; the main figure is the one our sources support. Jelep La (Sikkim, roughly 4,250–4,400 m) is left out of the table because no single height is agreed.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>Pass</th><th>State / UT</th><th>Height</th><th>Also quoted (m)</th><th>Connects</th><th>Type</th></tr></thead><tbody><tr><td><b>Mig La</b></td><td>Ladakh</td><td class=\"n\">5,913 m / 19,400 ft</td><td class=\"n\">–</td><td>Likaru (Hanle side) and Fukche</td><td>Road (BRO)</td></tr><tr><td><b><a href=\"/umling-la/\">Umling La</a></b></td><td>Ladakh</td><td class=\"n\">5,799 m / 19,026 ft</td><td class=\"n\">5,798 · 5,883 · 5,900</td><td>Chisumle and Demchok</td><td>Road</td></tr><tr><td><b>Mana Pass</b></td><td>Uttarakhand</td><td class=\"n\">5,545 m / 18,192 ft</td><td class=\"n\">5,632</td><td>Garhwal and Tibet</td><td>Border pass</td></tr><tr><td><b>Karakoram Pass</b></td><td>Ladakh</td><td class=\"n\">5,540 m / 18,176 ft</td><td class=\"n\">–</td><td>Depsang plains and Xinjiang</td><td>Border pass, closed to visitors</td></tr><tr><td><b>Chang La</b></td><td>Ladakh</td><td class=\"n\">5,360 m / 17,585 ft</td><td class=\"n\">5,036</td><td>Leh and Pangong / Changthang</td><td>Road</td></tr><tr><td><b><a href=\"/khardung-la/\">Khardung La</a></b></td><td>Ladakh</td><td class=\"n\">5,359 m / 17,582 ft</td><td class=\"n\">5,602 (signboard)</td><td>Leh and the Nubra valley</td><td>Road</td></tr><tr><td><b>Taglang La</b></td><td>Ladakh</td><td class=\"n\">5,328 m / 17,480 ft</td><td class=\"n\">5,359</td><td>Leh–Manali highway</td><td>Road</td></tr><tr><td><b><a href=\"/adventure/pin-parvati-pass-trek/\">Pin Parvati</a></b></td><td>Himachal Pradesh</td><td class=\"n\">5,319 m / 17,451 ft</td><td class=\"n\">4,802</td><td>Parvati valley and Pin valley (Spiti)</td><td>Trek</td></tr><tr><td><b>Lipulekh</b></td><td>Uttarakhand</td><td class=\"n\">5,110 m / 16,765 ft</td><td class=\"n\">5,300 · 4,400</td><td>Pithoragarh and Tibet</td><td>Border pass / yatra route</td></tr><tr><td><b>Shinku La (Shingo La)</b></td><td>Himachal Pradesh / Ladakh</td><td class=\"n\">5,091 m / 16,703 ft</td><td class=\"n\">5,555</td><td>Lahaul and Zanskar</td><td>Road</td></tr><tr><td><b>Lachulung La</b></td><td>Ladakh</td><td class=\"n\">5,065 m / 16,617 ft</td><td class=\"n\">5,100</td><td>Leh–Manali highway</td><td>Road</td></tr><tr><td><b>Baralacha La</b></td><td>Himachal Pradesh</td><td class=\"n\">4,850 m / 15,912 ft</td><td class=\"n\">4,889 · 5,000 · 4,512</td><td>Lahaul and Ladakh</td><td>Road</td></tr><tr><td><b>Kunzum</b></td><td>Himachal Pradesh</td><td class=\"n\">4,551 m / 14,931 ft</td><td class=\"n\">4,590</td><td>Lahaul and Spiti</td><td>Road</td></tr><tr><td><b>Sach (Saach)</b></td><td>Himachal Pradesh</td><td class=\"n\">4,414 m / 14,482 ft</td><td class=\"n\">4,400</td><td>Chamba and Pangi</td><td>Road, unpaved</td></tr><tr><td><b><a href=\"/adventure/indrahar-pass-trek/\">Indrahar</a></b></td><td>Himachal Pradesh</td><td class=\"n\">4,342 m / 14,245 ft</td><td class=\"n\">4,300 · 4,411</td><td>Kangra and Chamba</td><td>Trek</td></tr><tr><td><b>Nathu La</b></td><td>Sikkim</td><td class=\"n\">4,310 m / 14,140 ft</td><td class=\"n\">4,340</td><td>Sikkim and the Chumbi valley, Tibet</td><td>Road, permit</td></tr><tr><td><b><a href=\"/adventure/hampta-pass-trek/\">Hampta</a></b></td><td>Himachal Pradesh</td><td class=\"n\">4,270 m / 14,009 ft</td><td class=\"n\">–</td><td>Kullu and the Chandra valley (Lahaul)</td><td>Trek, 3–4 days</td></tr><tr><td><b>Sela</b></td><td>Arunachal Pradesh</td><td class=\"n\">4,170 m / 13,681 ft</td><td class=\"n\">4,200–4,300</td><td>West Kameng and Tawang</td><td>Road</td></tr><tr><td><b><a href=\"/rohtang-pass-permit-himachal-road-status/\">Rohtang</a></b></td><td>Himachal Pradesh</td><td class=\"n\">3,978 m / 13,051 ft</td><td class=\"n\">3,973 · 3,980</td><td>Kullu and Lahaul</td><td>Road, permit</td></tr><tr><td><b>Shipki La</b></td><td>Himachal Pradesh</td><td class=\"n\">3,930 m / 12,894 ft</td><td class=\"n\">3,900 · 4,500</td><td>Kinnaur and Tibet</td><td>Border trade pass</td></tr><tr><td><b><a href=\"/zojila-pass/\">Zoji La</a></b></td><td>Jammu and Kashmir / Ladakh</td><td class=\"n\">3,528 m / 11,575 ft</td><td class=\"n\">3,500 · 3,800</td><td>Kashmir valley and Dras</td><td>Road</td></tr><tr><td><b><a href=\"/mountains-of-india/pir-panjal-range/\">Pir Panjal Pass</a></b></td><td>Jammu and Kashmir</td><td class=\"n\">3,490 m / 11,450 ft</td><td class=\"n\">3,494</td><td>Shopian and Poonch (Mughal Road)</td><td>Road</td></tr><tr><td><b><a href=\"/jalori-pass/\">Jalori</a></b></td><td>Himachal Pradesh</td><td class=\"n\">3,120 m / 10,236 ft</td><td class=\"n\">3,135</td><td>Banjar and Ani (NH-305)</td><td>Road</td></tr><tr><td><b>Banihal</b></td><td>Jammu and Kashmir</td><td class=\"n\">2,832 m / 9,291 ft</td><td class=\"n\">2,739</td><td>Jammu and Kashmir</td><td>Road, now under tunnels</td></tr><tr><td><b>Haldighati</b></td><td>Rajasthan</td><td class=\"n\">374 m / 1,227 ft</td><td class=\"n\">–</td><td>Aravalli hills near Udaipur</td><td>Road</td></tr><tr><td><b>Palakkad Gap</b></td><td>Kerala / Tamil Nadu</td><td class=\"n\">230 m / 755 ft</td><td class=\"n\">–</td><td>Kerala and Tamil Nadu</td><td>Road and rail, a lowland gap</td></tr></tbody></table></div><p>The last two rows are a reminder that a pass need not be high: Haldighati is a gap in the Aravallis, and the Palakkad Gap is a wide break in the Western Ghats that carries a highway and a railway. For the ranges these passes cross, see our <a href=\"/mountains-of-india/mountain-ranges-of-india/\">mountain ranges of India</a> guide.</p>"
+  },
+  {
+   "id": "highest",
+   "label": "Highest",
+   "kicker": "Road records",
+   "h2": "Which is the highest motorable pass in India?",
+   "html": "<p>The Border Roads Organisation (BRO) announced in October 2025 that its new road over <b>Mig La</b>, on the Likaru–Mig La–Fukche route in eastern Ladakh, reaches <b>19,400 ft (5,913 m)</b>. According to the BRO, that makes it the highest motorable pass in India, and in the world. It beat the BRO's own record at <a href=\"/umling-la/\">Umling La</a>, 19,024 ft (5,799 m), which Guinness listed as the highest motorable road in 2021.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>Pass</th><th>Height</th><th>Status</th></tr></thead><tbody><tr><td><b>Mig La</b></td><td class=\"n\">5,913 m / 19,400 ft</td><td>Highest motorable pass, according to the BRO (Oct 2025)</td></tr><tr><td><b><a href=\"/umling-la/\">Umling La</a></b></td><td class=\"n\">5,799 m / 19,024 ft</td><td>The previous record (Guinness, 2021)</td></tr><tr><td><b><a href=\"/khardung-la/\">Khardung La</a></b></td><td class=\"n\">5,359 m / 17,582 ft</td><td>Surveyed height; the summit sign says 5,602 m</td></tr></tbody></table></div><div class=\"szm-call\"><p><b>Khardung La is not the highest.</b> For decades its signboards have claimed 5,602 m (18,379 ft). GPS and satellite (SRTM) surveys put it at about 5,359 m, roughly 240 m lower. Many exam lists still repeat the old claim. It remains one of the best-known high roads in India, but it is below both Umling La and Mig La.</p></div>"
+  },
+  {
+   "id": "himachal",
+   "label": "Himachal",
+   "kicker": "Road or trek",
+   "h2": "Passes in Himachal Pradesh",
+   "html": "<p>Himachal Pradesh has ten passes in our table, and they work in two very different ways. Five are <b>road passes</b> on the highways into Lahaul, Spiti, Pangi and Ladakh. Three are <b>trek passes</b> that you cross on foot. Shipki La is a border trade pass, and Jalori is a low road pass in the Kullu hills.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>Pass</th><th>Height</th><th>Type</th><th>Usually open</th></tr></thead><tbody><tr><td><b><a href=\"/adventure/pin-parvati-pass-trek/\">Pin Parvati</a></b></td><td class=\"n\">5,319 m / 17,451 ft</td><td>Trek, Parvati to Spiti</td><td>Summer</td></tr><tr><td><b>Shinku La</b></td><td class=\"n\">5,091 m / 16,703 ft</td><td>Road, Lahaul to Zanskar</td><td>Snowbound about October to April</td></tr><tr><td><b>Baralacha La</b></td><td class=\"n\">4,850 m / 15,912 ft</td><td>Road, Leh–Manali highway</td><td>About May to October</td></tr><tr><td><b>Kunzum</b></td><td class=\"n\">4,551 m / 14,931 ft</td><td>Road, Lahaul to Spiti</td><td>Summer, about June/July to October</td></tr><tr><td><b>Sach</b></td><td class=\"n\">4,414 m / 14,482 ft</td><td>Road, Chamba to Pangi</td><td>June / early July to mid-October</td></tr><tr><td><b><a href=\"/adventure/indrahar-pass-trek/\">Indrahar</a></b></td><td class=\"n\">4,342 m / 14,245 ft</td><td>Trek, Kangra to Chamba</td><td>April to October (see the Kangra order below)</td></tr><tr><td><b><a href=\"/adventure/hampta-pass-trek/\">Hampta</a></b></td><td class=\"n\">4,270 m / 14,009 ft</td><td>Trek, Kullu to Lahaul</td><td>Summer</td></tr><tr><td><b><a href=\"/rohtang-pass-permit-himachal-road-status/\">Rohtang</a></b></td><td class=\"n\">3,978 m / 13,051 ft</td><td>Road, Manali to Lahaul (permit)</td><td>About May to November</td></tr><tr><td><b>Shipki La</b></td><td class=\"n\">3,930 m / 12,894 ft</td><td>Border trade, Kinnaur to Tibet</td><td>Trade season only</td></tr><tr><td><b><a href=\"/jalori-pass/\">Jalori</a></b></td><td class=\"n\">3,120 m / 10,236 ft</td><td>Road, Banjar to Ani</td><td>See the Jalori guide</td></tr></tbody></table></div><p>Rohtang and Sach cross the <a href=\"/mountains-of-india/pir-panjal-range/\">Pir Panjal Range</a>; Indrahar crosses the <a href=\"/mountains-of-india/dhauladhar-range/\">Dhauladhar</a>. Baralacha La and Shinku La lead over the Great Himalaya towards Ladakh and Zanskar. For every summit in the state, see the <a href=\"/mountains-of-india/himachal-pradesh/\">peaks of Himachal Pradesh</a>.</p>"
+  },
+  {
+   "id": "ladakh",
+   "label": "Ladakh",
+   "kicker": "The high roads",
+   "h2": "Passes in Ladakh and on the Leh–Manali highway",
+   "html": "<p>Most of India's highest road passes are in Ladakh. The <b>Leh–Manali highway</b>, about 428 km (266 miles) long, crosses four of them: Baralacha La (4,850 m), Lachulung La (5,065 m) and Taglang La (5,328 m) on the Ladakh side, after Rohtang or the Atal Tunnel at the Manali end. The road is usually open from the first week of May to October.</p><div class=\"szm-cols\"><div class=\"szm-col\"><h3>From Leh</h3><p><a href=\"/khardung-la/\">Khardung La</a> (about 5,359 m) leads north to the Nubra valley and has no fixed winter closure, only short closures after snow. Chang La (about 5,360 m) is the road to Pangong.</p></div><div class=\"szm-col\"><h3>From Kashmir</h3><p><a href=\"/zojila-pass/\">Zoji La</a> (about 3,528 m) joins the Kashmir valley to Dras and Kargil. It is often closed by snow in winter, which is why a tunnel is being built beneath it.</p></div><div class=\"szm-col\"><h3>The far east of Ladakh</h3><p>Umling La (5,799 m) and Mig La (5,913 m) are new BRO roads near Hanle and Demchok, close to the border. Umling La is closed to civilians in winter.</p></div></div><p>For the peaks of the region, see our <a href=\"/mountains-of-india/ladakh/\">Ladakh peaks</a> page.</p>"
+  },
+  {
+   "id": "tunnels",
+   "label": "Tunnels",
+   "kicker": "Going underneath",
+   "h2": "The tunnels under India's passes",
+   "html": "<p>Snow shuts the high passes for months, so India has started going underneath them. Two tunnels are open and two are still being built.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>Tunnel</th><th>Under / near</th><th>Length</th><th>Status</th></tr></thead><tbody><tr><td><b><a href=\"/atal-tunnel-kahan-hai/\">Atal Tunnel</a></b></td><td>Bypasses Rohtang</td><td class=\"n\">9.02 km</td><td>Open since 3 October 2020</td></tr><tr><td><b>Sela Tunnel</b></td><td>About 400 m below Sela Pass</td><td class=\"n\">–</td><td>Inaugurated 9 March 2024</td></tr><tr><td><b>Zojila Tunnel</b></td><td>Zoji La</td><td class=\"n\">13.153 km</td><td>Breakthrough 9 June 2026; not open yet (lining, electrical and safety work remain)</td></tr><tr><td><b>Shinku La Tunnel</b></td><td>Shinku La</td><td class=\"n\">About 4.1 km, twin tube</td><td>Under construction, at about 15,800 ft</td></tr></tbody></table></div><p>No firm opening date for the Zojila or Shinku La tunnels has been confirmed, so treat any date you see as a target, not a promise.</p>"
+  },
+  {
+   "id": "border",
+   "label": "Border passes",
+   "kicker": "Trade and borders",
+   "h2": "Border and trade passes",
+   "html": "<p>Some passes are borders rather than roads you can drive. On <b>1 August 2026</b>, India–China border trade resumed after six years through <b>Nathu La</b> in Sikkim and <b>Shipki La</b> in Himachal Pradesh. <b>Lipulekh</b> in Uttarakhand is the third trading point the two countries agreed on; we have not seen a firm report that trade has restarted there. Nepal also claims territory around Lipulekh.</p><p>The Karakoram Pass (5,540 m) and Mana Pass (5,545 m) are border passes closed to visitors. Nathu La can be visited by Indian citizens only, with a permit arranged in Gangtok; check the current permit days there before you plan.</p>"
+  },
+  {
+   "id": "season",
+   "label": "Season",
+   "kicker": "Open months and permits",
+   "h2": "When are the passes open?",
+   "html": "<div class=\"szm-cols\"><div class=\"szm-col\"><h3>Winter closures</h3><p>Most high road passes close from about November to May. In mid-November 2026, snow brought high-altitude travel in Himachal to a halt. Sela and Khardung La usually stay open, with short closures after snowfall. Always check the day's police or district advisory before you set out.</p></div><div class=\"szm-col\"><h3>Trek passes in Himachal</h3><p>Since June 2026, Lahaul-Spiti requires trekkers to register before they start. In Kangra, a ban on trekking at 2,500 m and above has applied since 20 December 2026 until further orders, and it covers Indrahar.</p></div><div class=\"szm-col\"><h3>Road permits</h3><p>Rohtang needs a permit; the rules are in our <a href=\"/rohtang-pass-permit-himachal-road-status/\">Rohtang permit and road status guide</a>.</p></div></div><p>Climbing a peak near a pass needs its own permits: see our <a href=\"/mountains-of-india/mountaineering-in-india/\">how to climb in India</a> guide.</p>"
+  }
+ ],
+ "ladder_kicker": "Climbs near the passes",
+ "ladder_label": "Climbs near passes",
+ "ladder_h2": "Climbs that start near Himachal's passes",
+ "ladder_text": [
+  "The high passes are also the gateways to Himachal's climbs. <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft) rises above Solang, below the Rohtang side, and is the classic first snow peak. From the Hampta side come <a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> (6,001 m / 19,688 ft) and the technical <a href=\"/mountains-of-india/indrasan/\">Indrasan</a> (6,220 m / 20,407 ft).",
+  "<a href=\"/mountains-of-india/yunam-peak/\">Yunam</a> (6,111 m / 20,049 ft) starts from Bharatpur below Baralacha La, and <a href=\"/mountains-of-india/cb-13/\">CB-13</a> (6,264 m / 20,551 ft), a technical climb, starts from Batal near Kunzum. We pair you with a registered Himachal outfitter and certified guides for these climbs."
+ ],
+ "quote_h2": "Crossed the passes? Now climb above them",
+ "quote_text": "We arrange guided climbs in Himachal, from Friendship Peak above Solang to Yunam by Baralacha La. Tell us your dates and experience: we pair you with a registered Himachal outfitter and certified guides, and add your hotel and transfers.",
+ "faq_h2": "Questions people ask about mountain passes in India",
+ "faqs": [
+  [
+   "What is a mountain pass?",
+   "A low point on a ridge or range that lets a road, trail or trade route cross it."
+  ],
+  [
+   "Which is the highest motorable pass in India?",
+   "Mig La in Ladakh, at 19,400 ft (5,913 m), according to the Border Roads Organisation (October 2025). Umling La, 19,024 ft (5,799 m), held the record before it."
+  ],
+  [
+   "Is Khardung La the highest motorable road in the world?",
+   "No. Its signboards say 5,602 m (18,379 ft), but surveys put it at about 5,359 m (17,582 ft), below both Umling La and Mig La."
+  ],
+  [
+   "Why do pass heights differ between lists?",
+   "Signboards, old surveys and satellite or GPS data disagree, and lists copy each other. Khardung La's sign is about 240 m higher than its surveyed height."
+  ],
+  [
+   "Which passes are in Himachal Pradesh?",
+   "Pin Parvati, Shinku La, Baralacha La, Kunzum, Sach, Indrahar, Hampta, Rohtang, Shipki La and Jalori are the ten in our table."
+  ],
+  [
+   "Which pass links Lahaul and Spiti?",
+   "Kunzum Pass, at about 4,551 m (14,931 ft). It is usually open only in summer."
+  ],
+  [
+   "Which pass connects Kashmir and Ladakh?",
+   "Zoji La, at about 3,528 m (11,575 ft), between the Kashmir valley and Dras. A 13.153 km tunnel beneath it broke through on 9 June 2026 but is not open yet."
+  ],
+  [
+   "Which passes are used for trade with China?",
+   "India–China border trade resumed on 1 August 2026 through Nathu La (Sikkim) and Shipki La (Himachal Pradesh). Lipulekh in Uttarakhand is the third agreed trading point."
+  ]
+ ],
+ "links": [
+  [
+   "/mountains-of-india/",
+   "Mountains of India",
+   "The Indian Himalaya guide"
+  ],
+  [
+   "/mountains-of-india/highest-peaks-in-india/",
+   "Highest peaks in India",
+   "Full list of 168 peaks"
+  ],
+  [
+   "/adventure/himalayan-peak-expeditions/",
+   "Guided peak climbs",
+   "Friendship Peak to Indrasan"
+  ],
+  [
+   "/mountains-of-india/mountain-ranges-of-india/",
+   "Mountain ranges of India",
+   "The ranges these passes cross"
+  ],
+  [
+   "/mountains-of-india/himachal-pradesh/",
+   "Himachal Pradesh peaks",
+   "The state list and climbing guide"
+  ]
+ ],
+ "sources": [
+  [
+   "Wikipedia — List of mountain passes of India",
+   "https://en.wikipedia.org/wiki/List_of_mountain_passes_of_India"
+  ],
+  [
+   "News On AIR, 4 Oct 2025 — BRO builds the world's highest motorable road at 19,400 ft (Mig La)",
+   "https://www.newsonair.gov.in/bro-breaks-its-own-record-builds-worlds-highest-motorable-road-at-19400-ft-in-ladakh"
+  ],
+  [
+   "Wikipedia — Umling La",
+   "https://en.wikipedia.org/wiki/Umling_La"
+  ],
+  [
+   "Wikipedia — Khardung La",
+   "https://en.wikipedia.org/wiki/Khardung_La"
+  ],
+  [
+   "Wikipedia — Leh–Manali Highway",
+   "https://en.wikipedia.org/wiki/Leh%E2%80%93Manali_Highway"
+  ],
+  [
+   "Wikipedia — Sela Pass",
+   "https://en.wikipedia.org/wiki/Sela_Pass"
+  ],
+  [
+   "News24, 9 Jun 2026 — Zojila tunnel final breakthrough",
+   "https://news24online.com/india/zojila-tunnel-achieves-final-breakthrough-worlds-longest-high-altitude-road-tunnel-nears-completion/859306/"
+  ],
+  [
+   "LawStreet, 4 Aug 2026 — India–China border trade resumes through Nathu La and Shipki La",
+   "https://lawstreet.co/executive/india-china-border-trade-resumes-through-nathu-la-and-shipki-la-after-six-years"
+  ],
+  [
+   "The Tribune, 14 Nov 2026 — Snowfall brings high-altitude travel to a halt in Himachal",
+   "https://www.tribuneindia.com/news/himachal/snowfall-brings-high-altitude-travel-to-a-halt-in-himachal"
+  ],
+  [
+   "UNI, 10 Dec 2026 — Kangra trekking ban",
+   "https://www.uniindia.com/north-india/himachal-kangra-trekking-ban/273362"
+  ]
+ ]
+}

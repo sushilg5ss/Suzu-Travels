@@ -801,5 +801,14 @@
   "blurb": "30 km of ice, Gaumukh, its retreat and the peaks above",
   "added": "2026-12-22",
   "commercial": false
+ },
+ "mountain-passes-in-india": {
+  "id": 34437,
+  "path": "/mountains-of-india/mountain-passes-in-india/",
+  "kind": "guide",
+  "label": "Mountain passes in India",
+  "blurb": "Heights, road or trek, open months and tunnels",
+  "added": "2026-12-23",
+  "commercial": false
  }
 }
