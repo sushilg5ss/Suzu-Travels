@@ -1,0 +1,191 @@
+{
+ "path": "/india-tours/india-in-may/",
+ "parent": 11411,
+ "kind": "guide",
+ "title": "India in May 2027: Weather, Heat and Where to Go",
+ "seo_title": "India in May 2027: Weather, Heat & Where to Go",
+ "seo_desc": "India in May: the plains' hottest month, the hills at their best, Ladakh's roads opening. Official weather figures, May 2027 dates and a heat plan.",
+ "focus": "india in may",
+ "label": "India in May",
+ "blurb": "Hot plains, hill towns at their best, Ladakh's roads opening and the May 2027 dates",
+ "kicker": "Guide · India in May",
+ "tag": "May is for the mountains.",
+ "sub": "May is the hottest month on India's northern plains and one of the best in its hills. This guide gives the official hill-town weather figures, the May 2027 holiday dates, which mountain roads usually open, and how to see the Taj Mahal before the heat. Written by a travel company based in Himachal.",
+ "hero_alt": "Houses on a forested Mussoorie hillside, the ridges of Shimla at sunrise, the Taj Mahal reflected in its long pool and the blue water of Pangong Lake in Ladakh",
+ "cta1": "Weather by region",
+ "chips": [
+  ["Hills", "Shimla 24 °C (75 °F) highs"],
+  ["Plains", "dawn and evening only"],
+  ["Mid-May", "Manali–Leh road usually opening"],
+  ["Checked", "Oct–Dec 2026"]
+ ],
+ "q": "Is May a good time to visit India?",
+ "answer": "Yes, if you go up. <b>May is India's hottest month on the plains and among its best in the hills</b>: Shimla averages 14.5–23.8 °C (58–75 °F). See Delhi, Agra and Jaipur at dawn, then spend most of the trip in Himachal or Uttarakhand; Ladakh's roads usually start opening from mid-May. Send us your dates for a day-by-day plan and a US-dollar quote.",
+ "facts": [
+  ["14.5–23.8 °C", "58–75 °F — Shimla's May average (IMD)"],
+  ["12.1–24.2 °C", "54–76 °F — Mukteshwar, Kumaon hills (IMD)"],
+  ["42–44 °C", "108–111 °F — Delhi on one April day, 28 Apr 2026 (IMD)"],
+  ["20 May 2027", "Buddha Purnima (Thursday)"]
+ ],
+ "sections": [
+  {
+   "id": "weather",
+   "nav": "Weather",
+   "h2": "India weather in May, region by region",
+   "kind": "table",
+   "lead": "In May, height matters more than anything else. Where we have an official figure, we give it; where we don't, we say so in words.",
+   "head": ["Region", "May weather", "What it suits"],
+   "rows": [
+    ["<b>Himachal hills</b>", "Shimla averages 14.5–23.8 °C (58–75 °F), with 79 mm (3.1 in) of rain. The district calls March to June its best season", "Hill towns, walks and the toy train — see <a href=\"/india-tours/best-time-to-visit-himachal/\">the best time to visit Himachal</a>"],
+    ["<b>Uttarakhand hills</b>", "Mukteshwar, in the Kumaon hills, averages 12.1–24.2 °C (54–76 °F), with 64 mm (2.5 in) of rain on about 6 days", "<a href=\"/india-tours/nainital/\">Nainital</a> and <a href=\"/india-tours/mussoorie/\">Mussoorie</a>"],
+    ["<b>Ladakh</b>", "Ladakh Police describe May to September as pleasant (10–25 °C, 50–77 °F) with cold nights", "The start of the season — see the roads below"],
+    ["<b>Delhi, Agra, Jaipur</b>", "Very hot; May is normally hotter than April here, and heatwaves are possible", "The <a href=\"/golden-triangle-tour/\">Golden Triangle</a> only with dawn starts and slow afternoons"],
+    ["<b>Rajasthan desert</b>", "Hot; we have no official May average to quote", "Better from November to March — our <a href=\"/india-tours/rajasthan-tour/\">Rajasthan tour</a>"],
+    ["<b>Kerala</b>", "Kerala Tourism calls March–May hot and humid; the monsoon normally arrives around 1 June", "Short stays early in the month; we arrange Kerala trips"]
+   ],
+   "note": "Figures from the India Meteorological Department (Shimla, Mukteshwar; 1991–2020 normals for Mukteshwar), Shimla district, Ladakh Police and Kerala Tourism. We do not print May averages for Delhi, Agra, Jaipur or Goa because we have no official figure for them. Weather varies from year to year — confirm before travel. Figures read between 18 Oct and 23 Dec 2026."
+  },
+  {
+   "id": "heat",
+   "nav": "Heat",
+   "h2": "How hot does it get, and how do you plan for it?",
+   "kind": "cards",
+   "style": "alt",
+   "lead": "May brings heatwaves on India's plains. Check the India Meteorological Department's forecast, plan sightseeing for early morning and evening, and consult your doctor or the CDC / NHS Fit for Travel pages before you travel.",
+   "items": [
+    ["One real day in 2026", "On 28 April 2026 the India Meteorological Department reported 42–44 °C (108–111 °F) in Delhi, and 47.6 °C (118 °F) at Banda in Uttar Pradesh. That was one day in late April, not an average — and May is normally hotter still on the northern plains."],
+    ["Watch the forecast", "The department publishes heat warnings and daily forecasts. Read them in the week before you travel and again each morning in India."],
+    ["Keep the plains short", "If you have two weeks, give the cities three or four days and the hills the rest."],
+    ["How we shape a hot day", "Monuments at opening time, a long indoor break in the middle of the day, and a second outing in the evening. The Taj Mahal opens 30 minutes before sunrise and is closed on Fridays."]
+   ]
+  },
+  {
+   "id": "where",
+   "nav": "Where to go",
+   "h2": "Best places to visit in India in May",
+   "kind": "cards",
+   "lead": "In the order we would suggest them for most first-time visitors. Indian schools are on summer holiday, so hill towns get busy — book hill stays early.",
+   "items": [
+    ["Shimla, Manali and Dharamshala", "Our home state, at its best. Take the <a href=\"/india-tours/shimla-toy-train/\">Kalka–Shimla toy train</a> up, then continue by road. Our <a href=\"/india-tours/himachal-10-day-itinerary/\">10-day Himachal itinerary</a> shows a full route."],
+    ["Nainital, Mussoorie and the Uttarakhand hills", "Mukteshwar's May highs average 24.2 °C (76 °F). Pair the hills with Corbett's forests below."],
+    ["Ladakh, from mid-May", "Fly to Leh and the season begins as the roads open. Fly in and rest for 48 hours; ask your doctor about altitude before you travel (CDC/NHS Fit for Travel). Our <a href=\"/india-tours/ladakh-trip-guide/\">Ladakh trip guide</a> has the permits."],
+    ["Spiti, the long way", "In May the Manali side over Kunzum Pass is usually still shut, so Spiti is reached through Shimla and Kinnaur. See our <a href=\"/india-tours/spiti-valley-trip-guide/\">Spiti guide</a>."],
+    ["Tiger reserves", "Central India's reserves are best from October to June, and Corbett's Dhikala zone is open until 15 June. It is very hot, so safaris run early and late. Tiger sightings are never guaranteed. See our <a href=\"/india-tours/tiger-safari-india/\">tiger safari guide</a>."],
+    ["Darjeeling and Sikkim", "Cool tea hills in the east, which we arrange. Our <a href=\"/india-tours/darjeeling-sikkim-tour/\">Darjeeling and Sikkim guide</a> covers the permits and the route."]
+   ]
+  },
+  {
+   "id": "roads",
+   "nav": "Mountain roads",
+   "h2": "Which mountain roads open in May",
+   "kind": "table",
+   "style": "alt",
+   "lead": "Hill towns are open all month. The high passes open as snow is cleared, and the day changes from year to year.",
+   "head": ["Road or place", "What usually happens", "What it means for you"],
+   "rows": [
+    ["<b>Manali to Leh by road</b>", "Reopened in mid-May 2026 and on 12 May 2025; the Leh district gives the season as May/June to September/October", "Possible from late May — confirm before you book; flying to Leh is the safer plan"],
+    ["<b>Srinagar to Leh by road</b>", "From May", "Read the Kashmir advice below first"],
+    ["<b>Manali to Spiti over Kunzum Pass</b>", "Usually opens around mid-June", "In May, go to Spiti via Shimla and Kinnaur"],
+    ["<b>Rohtang Pass</b>", "Closed by snow from late November and reopens by May; a permit is needed", "The Atal Tunnel keeps Lahaul reachable, with short closures after snow"],
+    ["<b>Gangotri and Yamunotri</b>", "Open on Akshaya Tritiya (19 April in 2026); Akshaya Tritiya falls on Saturday 8 May in 2027", "2027 opening dates are announced by the temple committees; confirm before you book. See our <a href=\"/char-dham-yatra-for-nri/\">Char Dham page</a>"]
+   ],
+   "note": "Typical patterns, not promises. Confirm road status before travel."
+  },
+  {
+   "id": "dates",
+   "nav": "May 2027 dates",
+   "h2": "Holidays and festivals in May 2027",
+   "kind": "table",
+   "lead": "May is quiet for big festivals. These are the dates worth knowing:",
+   "head": ["Date", "What happens", "Where"],
+   "rows": [
+    ["<b>Sat 8 May</b>", "Akshaya Tritiya — the usual day Gangotri and Yamunotri open (2027 dates not yet announced)", "Uttarakhand"],
+    ["<b>Mon 17 May</b>", "Id-ul-Zuha (Bakrid), a public holiday", "Across India"],
+    ["<b>Thu 20 May</b>", "Buddha Purnima, a public holiday", "Across India, and Buddhist sites such as Bodh Gaya and Sarnath"]
+   ],
+   "note": "Holiday dates from the Government of India's 2027 list (DoPT, 16 Jul 2026); Akshaya Tritiya from Drik Panchang. The full year is in our <a href=\"/india-tours/india-festivals-calendar/\">India festivals calendar</a>."
+  },
+  {
+   "id": "kashmir",
+   "nav": "Kashmir",
+   "h2": "Kashmir in May: read this first",
+   "kind": "callout",
+   "style": "dark",
+   "text": "The UK FCDO advises against all travel to Jammu and Kashmir except Jammu city, and the US State Department says 'Do not travel' to J&K except eastern Ladakh and Leh (advice checked 21 Dec 2026). Your travel insurance could be invalidated if you travel against FCDO advice. Check the latest before you book. Our <a href=\"/india-tours/best-time-to-visit-kashmir/\">Kashmir season guide</a> has the month-by-month detail."
+  },
+  {
+   "id": "two-weeks",
+   "nav": "Sample plan",
+   "h2": "How we would shape a two-week May trip",
+   "kind": "steps",
+   "lead": "A starting point, not a fixed package. We change it to fit your dates and pace.",
+   "items": [
+    ["Days 1–3: the cities, at dawn", "Delhi, then Agra for a sunrise Taj Mahal visit (not on a Friday), and Jaipur or straight back north. Afternoons are for the hotel."],
+    ["Days 4–5: up to the hills", "Travel to Kalka for the toy train to Shimla, or go all the way by car."],
+    ["Days 6–12: Himachal at its best", "Shimla, then Manali or Dharamshala. From late May, if the road is open, you could add Ladakh by air instead."],
+    ["Days 13–14: back to Delhi", "A night near Delhi before your flight gives you a margin if the road or the weather slows you down."]
+   ]
+  },
+  {
+   "id": "basics",
+   "nav": "Before you go",
+   "h2": "Before you go",
+   "kind": "cards",
+   "style": "alt",
+   "items": [
+    ["Visa", "Apply yourself only at the official site indianvisaonline.gov.in — beware look-alike sites that charge extra. We are not a visa agency. Our <a href=\"/india-tours/india-e-visa-guide/\">e-Visa guide</a> walks through it."],
+    ["Health", "Talk to your doctor about hot weather and high altitude, especially with young children, older relatives or a medical condition. See CDC or NHS Fit for Travel."],
+    ["The monsoon", "It normally reaches Kerala around 1 June (in 2026 it arrived on 4 June) and moves north through June. The 2027 forecast comes out in mid-May — see our <a href=\"/india-tours/best-time-to-visit-india/\">best time to visit India</a> guide."],
+    ["Your driver", "With a <a href=\"/india-tours/private-driver-india/\">private car and driver</a>, your driver's name, photo and car number are shared with you before the trip."]
+   ]
+  }
+ ],
+ "prices": {
+  "h2": "Prices",
+  "lead": "We quote most May trips for your exact dates, because the route depends on how many days you give the hills. The Golden Triangle has published prices:",
+  "rows": [
+   ["Your May trip in India", "on request", "Route, private car and driver, hotels with breakfast and guides as you choose — a day-by-day plan and US-dollar total before you pay"],
+   ["Golden Triangle — 4 days (Delhi, Agra, Jaipur)", "from US$299", "Per person, two sharing: private air-conditioned car and driver, hotels with breakfast, airport pick-up and drop, local guides at the main monuments"],
+   ["Golden Triangle — classic 6 days", "from US$449", "Per person, two sharing: private air-conditioned car and driver, hotels with breakfast, airport pick-up and drop, local guides at the main monuments"]
+  ]
+ },
+ "faqs": [
+  ["Is May a good time to visit India?", "Yes for the hills, with care for the plains. Shimla averages 14.5–23.8 °C (58–75 °F) in May. Delhi, Agra and Jaipur are very hot, so keep them short and see them at dawn."],
+  ["How hot is India in May?", "It depends on height. May is normally the hottest month on the northern plains: on one late-April day in 2026 the India Meteorological Department reported 42–44 °C (108–111 °F) in Delhi. In the hills, Shimla's May highs average 23.8 °C (75 °F)."],
+  ["Where is it cool in India in May?", "The Himalayan hill towns: Shimla, Manali and Dharamshala in Himachal, and Nainital and Mussoorie in Uttarakhand. Mukteshwar in the Kumaon hills averages 12.1–24.2 °C (54–76 °F)."],
+  ["Can I still see the Taj Mahal and Jaipur in May?", "Yes, with an early start. The Taj Mahal opens 30 minutes before sunrise and is closed on Fridays. Plan a long indoor break in the middle of the day."],
+  ["Is Ladakh open in May?", "Leh is reachable by air. The Manali–Leh road reopened in mid-May 2026 and on 12 May 2025, and Srinagar–Leh opens from May, but the day varies — confirm before you book. Rest for 48 hours after you land."],
+  ["Is May good for a tiger safari?", "It can be, if you can take the heat. Central India's reserves are best from October to June, and Corbett's Dhikala zone is open until 15 June. Tiger sightings are never guaranteed."],
+  ["What holidays are in May 2027?", "Id-ul-Zuha (Bakrid) on Monday 17 May and Buddha Purnima on Thursday 20 May. Akshaya Tritiya, when Gangotri and Yamunotri usually open, is on 8 May."],
+  ["Are Kerala and Goa good in May?", "They are hot and humid before the monsoon, which normally reaches Kerala around 1 June. For cooler days in May, choose the Himalayan hills."]
+ ],
+ "sources": [
+  ["India Meteorological Department — climate of Shimla", "https://mausamaudit.imd.gov.in/shimla/mcdata/cli_shimla.pdf"],
+  ["India Meteorological Department — climate table for Mukteshwar", "https://mausam.imd.gov.in/dehradun//mcdata/MUKTESHWAR_EXTREME.pdf"],
+  ["India Meteorological Department — press release, 28 Apr 2026", "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2028.04.2026.pdf"],
+  ["India Meteorological Department — monsoon onset over Kerala, 4 Jun 2026", "https://internal.imd.gov.in/press_release/20260604_pr_5049.pdf"],
+  ["Shimla district — general information", "https://hpshimla.nic.in/general-information/"],
+  ["Leh district — how to reach", "https://leh.nic.in/tourism/how-to-reach/"],
+  ["Leh district — 48 hours acclimatisation for tourists", "https://leh.nic.in/48-hours-acclimatization-for-tourists-arriving-in-leh/"],
+  ["Ladakh Police — tourist safety", "https://police.ladakh.gov.in/pages/touristsafety.html"],
+  ["The Tribune — Manali–Leh road reopens via Baralacha La (May 2026)", "https://www.tribuneindia.com/news/himachal/manali-leh-road-reopens-for-light-vehicles-via-baralacha-la/"],
+  ["The Tribune — Leh–Manali highway opens after BRO clears snow (12 May 2025)", "https://www.tribuneindia.com/news/himachal/leh-manali-national-highway-opens-to-traffic-after-bro-clears-snow"],
+  ["Government of India — List of holidays 2027, gazetted (DoPT O.M. 16 Jul 2026, republished by staffnews.in)", "https://www.staffnews.in/2026/07/list-of-holidays-for-the-year-2027-gazetted.html"],
+  ["All India Radio News — Gangotri and Yamunotri open on Akshaya Tritiya (Apr 2026)", "https://newsonair.gov.in/portals-of-gangotri-dham-and-yamunotri-dham-open-for-devotees-on-akshaya-tritiya/"],
+  ["Drik Panchang — Akshaya Tritiya 2027", "https://www.drikpanchang.com/festivals/akshaya-tritiya/akshaya-tritiya-date-time.html?year=2027"],
+  ["Kerala Tourism — climate of Kerala", "https://www.keralatourism.org/faq/what-is-the-climate-of-kerala"],
+  ["Corbett Tiger Reserve — official portal", "https://corbettonline.uk.gov.in/crbt_junglesafari.aspx"],
+  ["UK FCDO — India travel advice", "https://www.gov.uk/foreign-travel-advice/india"],
+  ["US State Department — India travel advisory", "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/india-travel-advisory.html"],
+  ["Indian e-Visa — official site", "https://indianvisaonline.gov.in/"]
+ ],
+ "verified": "Oct–Dec 2026",
+ "modified": "2026-12-23",
+ "cta": {
+  "h2": "Planning India this May?",
+  "text": "Tell us your dates, how many days you have and how you feel about heat and altitude. We reply within two hours (9 am–9 pm IST) with a route and a US-dollar quote.",
+  "wa": "Hello Suzu Travels, I'm planning a trip to India in May. Dates: ___ , travellers: ___ , country: ___"
+ },
+ "links": ["india-in-april", "best-time-to-visit-himachal", "ladakh-trip-guide", "himachal-10-day-itinerary"],
+ "talk": true
+}
