@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-23-homepage-hindi-cost-links",
+ "agent": "Interactive",
+ "summary": "HK Himachal column: Trip cost line (7 links) + Hindi line (7 links) to new package and cost pages",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "3665efbfcb166581b49a0e5054c0ff3b39c04ee30da0d9ebca2549e8caaa569c",
+   "base_sha256": "59974849de5e10493b1622676df0509d5716a51518ef17c4e580a04dfd09876c",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-23T15:28:48Z",
+ "status": "deployed"
+}
