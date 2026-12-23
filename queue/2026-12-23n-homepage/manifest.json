@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-23n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "High passes & snow roads month-by-month card (#nz-pass) + 41 Explore links",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "8e6224b038c902c0fe34a9eeac50342a44a335c768f95811f5d0e02e1b4fbadd",
+   "base_sha256": "b291a3adc8dea2d6bfc8125400106cd54a8ccd9afe152d2b17df0b7babfe5e29",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 854500
+  }
+ ]
+}
