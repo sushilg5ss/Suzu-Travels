@@ -255,6 +255,7 @@ ROUTES = [
     dict(slug="jammu-to-delhi-taxi", a="Jammu", b="Delhi", km=590, t="10–11 hrs", f=0.85),   # 14 Dec 2026: page live; reverse of delhi-to-jammu (same km/f so fares agree); NH44 via Samba–Kathua–Lakhanpur–Pathankot–Mukerian–Dasuya–Jalandhar–Ludhiana–Ambala–Karnal–Panipat (CabBazar 590 km 10.5 h, oneway.cab ~598 km 10 h 46 m, EMT 614 km)
     dict(slug="shimla-to-chandigarh-taxi", a="Shimla", b="Chandigarh", km=115, t="3–3.5 hrs", f=1.1),   # 15 Dec 2026: page live; reverse of chandigarh-to-shimla (same km/f so fares agree); NH5 via Shoghi–Kandaghat–Solan–Dharampur–Parwanoo–Kalka–Pinjore–Panchkula (Triveni upd. 26 Nov 2026 115 km 3–4 h, Sardar 108–112 km ~3 h, Ceera 113–116 km 3.5–4 h, Mahajan 110–120 km)
     dict(slug="srinagar-to-leh-taxi", a="Srinagar", b="Leh", km=420, t="2 days (Apr–Nov)", f=1.7),   # 16 Dec 2026: page live; NH1 via Ganderbal–Sonamarg–Zojila–Drass–Kargil–Mulbekh–Lamayuru–Khaltse (Triveni upd. 26 Nov 2026 420 km 2 days, CabBazar 418, EMT 416–419, Goibibo 420, others 434); same km/f as the leh-taxi-service Srinagar row
+    dict(slug="haldwani-to-delhi-taxi", a="Haldwani", b="Delhi", km=285, t="6–7 hrs", f=0.85),   # 23 Dec 2026: page live; reverse of delhi-to-haldwani (same km/f so fares agree); NH-109 Lalkuan–Pantnagar–Rudrapur, then NH-9 via Rampur–Moradabad bypass–Gajraula–Garhmukteshwar–Hapur–Ghaziabad (MMT 284 km 5 h 18 m, Sushant ~293 km, oneway.cab ~296 km 5 h 41 m, EMT 298 km, CabBazar 300 km NH9)
 ]
 ROUTE_BY_SLUG = {r["slug"]: r for r in ROUTES if r["slug"]}
 
