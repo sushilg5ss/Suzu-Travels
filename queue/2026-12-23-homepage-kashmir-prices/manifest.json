@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-23-homepage-kashmir-prices",
+ "agent": "Interactive",
+ "summary": "Kashmir trip prices",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "66a4d4a956f94d2090091276c58cc6c803392b0aae2885ccdefcf758cebf54b0",
+   "base_sha256": "8abbfb4b572512d9acddcefd6017d0a0c5af769d86013089327bf5fea1c9d177",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 836936
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "98bd71893202928491fec0a31513701815b4204b2196197d275d8535f3ee6848",
+   "base_sha256": "f9383666617882f043164c649335abd7cf3ac1ab5eb52fb36f6a27f058f51fcb",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 15903
+  }
+ ]
+}
