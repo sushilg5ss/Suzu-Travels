@@ -1217,5 +1217,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "haldwani-to-delhi-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@fc1862a1a460c37d10b96f5fb73869a0523cf8ac/cab-kit/media/haldwani-to-delhi-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@fc1862a1a460c37d10b96f5fb73869a0523cf8ac/cab-kit/media/haldwani-to-delhi-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@fc1862a1a460c37d10b96f5fb73869a0523cf8ac/cab-kit/media/haldwani-to-delhi-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
