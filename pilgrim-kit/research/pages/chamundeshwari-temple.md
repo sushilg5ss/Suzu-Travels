@@ -1,0 +1,64 @@
+# Fact pack: chamundeshwari-temple
+
+*Research & Data agent, 23 Dec 2026. Read today (as summaries): Karnataka Tourism (Govt of Karnataka, page "last reviewed 14 Dec 2026"), Incredible India (Govt of India — partial read, temple text from an extracted summary → treat as "about"), Star of Mysore (3 Jul 2025, Ashada Friday darshan). `data/shaktipeeth.json` record `chamundeshwari-mysuru` (as_of 2026-10-08: legend, 1659 stairway, Nandi, Ashtadasha list, coords from Wikipedia). OSM/OSRM distances 2026-12-23. Keyword Planner historical metrics 2026-12-23 (1172710099, India-EN). Owner check: public wp-json search 2026-12-23.*
+
+**NOT READ:** the temple's own site http://srichamundeshwaridevi.in/ (fetch permission not answered in this unattended run) and en.wikipedia.org (same) → no official timetable, no booking URL, no dress-code text. NativePlanet "Vardhanti 2026" guide returned 4xx. Page Builder: link the official site only after it loads and shows the temple's name; otherwise "book special darshan only at the temple counter or the temple authority's official website; beware look-alike sites".
+
+## 1. Page
+- Slug `chamundeshwari-temple` · path **`/pilgrimage-tours/chamundeshwari-temple/`** · parent **hub 12541** · kind **temple** · `place` {name "Sri Chamundeshwari Temple", alt ["Chamundi Hills Temple", "Chamundi Temple, Mysuru", "Chamundeshwari Temple Mysore"], town Mysuru (Chamundi Hills), state Karnataka, lat **12.272474**, lon **76.670611** (data/shaktipeeth.json, from Wikipedia — OSM "Chamundeshwari Temple" hit is a different temple at Hejjige, Nanjangud taluk → don't use), type **HinduTemple**, sameAs https://en.wikipedia.org/wiki/Chamundeshwari_Temple (not opened today — check it resolves)}.
+- Focus: **chamundeshwari temple — 165,000/mo** (Oct 246,000 Dasara; May–Aug 201,000; Dec 165,000). Same 165,000 cluster: 'chamundi temple', 'mysore chamundi temple', 'chamundeshwari temple mysore' → put **"Chamundi Hills"** and **"Mysuru (Mysore)"** in H1/title — 'chamundi hills' 165,000 (Oct 301,000, May 246,000).
+- Secondary: **chamundeshwari temple timings 27,100** (May 40,500; Dec 33,100) → darshan H2 · chamundi hills temple timings 2,400 → same H2 · **chamundi hills steps 4,400** (Jul–Aug 8,100 = Ashada Fridays) → own H2 "The 1,000 steps and the Nandi" · chamundi hills nandi 480 → H3 in that section.
+- Intent: timings, steps vs road, Ashada Fridays, Navratri/Dasara, story. Steady all year; peaks Oct (Dasara), May–Aug (summer + Ashada).
+- **Owner check (2026-12-23):** unowned as a temple head. Mentions: post 29286 `/places-to-visit-in-mysore/` (city sights guide) → link once, no city list on our page; page 27109 `/india-tours/mysore/` (Mysore town page) → link once; post 12682 `/mysore-dasara-2026-dates-tickets-and-schedule/` **owns Mysore Dasara** → our page gives Dasara only as one festival row + link, never a Dasara schedule/tickets section; post 27066 (palace tickets), 31443 (zoo) — no link needed. `packages: []`.
+- Links: `51-shakti-peeth` (table row 54: "18 list only; not in the 51" — match exactly), `chamunda-devi` (Kangra — **disambiguation line**: different temple, same goddess name), `kanchi-kamakshi-temple` (another 18-list seat, when live), `mahalaxmi-kolhapur`, hub.
+
+## 2. Facts
+- Names: **Sri Chamundeshwari Temple**, Chamundi Hills; Devanagari **श्री चामुंडेश्वरी मंदिर** — data/shaktipeeth.json (as_of 2026-10-08).
+- Location: on top of **Chamundi Hills**, south-east of Mysuru city, Mysuru district, Karnataka; 12.2725, 76.6706 — data/shaktipeeth.json (2026-10-08). Hill "about 1,000 m above sea level" — Karnataka Tourism https://karnatakatourism.org/attractions/chamundeshwari-temple/ (2026-12-23). (The dataset's "3,000-foot hill" ≈ the same → print "about 1,000 m (over 3,000 ft)".)
+- Deity: **Chamundeshwari**, a fierce form of Durga worshipped as **Mahishasura Mardini**; the idol wears a famous **golden nose ring said to be a royal gift** — Karnataka Tourism (2026-12-23). The goddess is the **family deity of the Mysuru royal family (Wodeyars)** — Karnataka Tourism says the temple rose to prominence under the Wodeyars (2026-12-23); "kuldevi of the Wodeyars" is common knowledge, not read today → print "revered by the Mysuru royal family".
+- **Legend (our words, as tradition; ~120 words):** It is believed that the buffalo-headed demon Mahishasura, made almost invincible by a boon, ruled this land and harassed gods and people alike. The gods pooled their powers, and from that light arose the Goddess, who rode out on her lion and fought him on this hill. When she slew him, she came to be honoured as Chamundeshwari, Mahishasura Mardini, and the hill became her seat. Tradition holds that the region took the demon's name — Mahishuru, "Mahisha's town" — which over time became Mysuru. A painted statue of Mahishasura with sword and serpent greets visitors near the hilltop. — Karnataka Tourism; data/shaktipeeth.json (2026-12-23). The Mahishasura statue rests on Incredible India (summary) → "a large Mahishasura statue stands near the temple" (well known; keep one line). The Devi Mahatmya (Markandeya Purana) is the scripture for the Mahishasura story; it does not name Mysuru → say "local tradition links the story to this hill".
+- **History (dated only where sourced):** worship here "over 1,000 years" — Karnataka Tourism (2026-12-23); grew under the **Wodeyar** kings, who added to the temple; Dravidian style with a **seven-tiered gopuram** — Karnataka Tourism. Incredible India (summary) says the shrine dates to the Hoysala period — **single summary-level source → leave out or "believed to go back to the Hoysala era"**. The **stone stairway (about 1,000 steps) was built in 1659** — data/shaktipeeth.json (Wikipedia, as_of 2026-10-08). Gopuram year / builder (commonly "Krishnaraja Wodeyar III, 19th century") **NOT verified today → no year on the page**.
+- **Darshan timings (government tourism sites, not the temple):** **7:30 am – 2:00 pm and 3:30 pm – 6:00 pm**; special poojas and festivals extended — Karnataka Tourism (2026-12-23). Incredible India (summary) adds **7:30 pm – 9:00 pm** → conflict → print "about 7:30 am–2 pm, 3:30–6 pm and 7:30–9 pm (evening slot per Incredible India) — confirm locally". Abhisheka/pooja times: **not found → "confirm at the temple"**.
+- **Ashada Fridays:** the four (sometimes five) Fridays of the Kannada month Ashada (Jun–Jul) draw the biggest crowds; in 2025 the authority gave darshan **5 am – 6 pm** for devotees climbing the steps, with special arrangements — Star of Mysore https://starofmysore.com/ashada-friday-puja-at-chamundi-hill-temple-darshan-of-deity-from-5-am-to-6-pm-for-devotees-climbing-hill-steps/ (article 3 Jul 2025; read 2026-12-23). **Ashada 2027 Fridays: not announced yet / not computed** → "Ashada Fridays (June–July); the authority announces timings each year". This is why 'chamundi hills steps' peaks in Jul–Aug.
+- Management: Star of Mysore names the **Sri Chamundeshwari Temple Development Authority** (press release, 2025) → "managed by the state's temple development authority" (name as in Star of Mysore).
+- **Steps & Nandi:** stairway of **about 1,000 steps** (Karnataka Tourism "1,008"; Star of Mysore "1,001" → print "about 1,000 steps"); a huge **Nandi carved from a single granite block about halfway up** — Karnataka Tourism (2026-12-23); dataset says near the **700th step** (Wikipedia, 2026-10-08). Nandi height/year (often "4.9 m, 1659") **not verified today → no number**. Barefoot climb is a common vow (common practice; say "many devotees climb barefoot").
+- **Festivals:** **Navratri / Mysuru Dasara** (Sharad Navratri; the temple is the spiritual centre of Mysuru during Navaratri — Karnataka Tourism) — **2027 dates: Sharad Navratri not in our data yet → "not announced yet / check the panchang"**; Dasara 2026 already past (Vijayadashami 20 Oct 2026 per data). **Ashada Fridays** (Jun–Jul) · **Chamundeshwari Vardhanti** (the goddess's birthday in Ashada, Krishna Saptami-type date) — 2027 date not verified (NativePlanet 2026 guide failed) → "not announced yet" · Teppotsava/Rathotsava (after Dasara) — **not verified today → leave out**. Chaitra Navratri 2027 starts **7 Apr** (README / data).
+- **Shakti Peeth status:** named in the **Ashtadasha (18 Maha) Shakti Peetha hymn** ("Chamunda, Krauncha pattane"), traditionally attributed to Adi Shankara (attribution uncertain); Wikipedia's table gives the body part as **hair** — data/shaktipeeth.json (2026-10-08). **Not in the classical 51 lists** — must match 51-shakti-peeth row 54 ("18 list only; not in the 51").
+- Booking / special darshan: tickets for special darshan exist at the temple (common knowledge; no official page read) → "special-darshan queues may be available; buy only at the counter or the official site". **No ₹.**
+- Rules: dress code / phones **not verified** → "traditional, modest clothing; follow the notices at the entrance on phones and cameras". Plastic restrictions on the hill — not verified → leave out.
+- **How to reach** (OSRM 2026-12-23, by road from the hilltop): **Mysuru Palace ~12 km** (Incredible India summary "7 km" is straight-line-ish → print "about 12 km by road") · **Mysuru Junction (MYS) ~13 km** · **Mysuru airport (MYQ) ~13 km** (few flights) · **Bengaluru Kempegowda airport (BLR) ~185 km**, ~3 h · **Srirangapatna ~26 km**. City buses run up the hill (common; KSRTC not verified → "city buses and taxis go up the hill road").
+- Nearby: Mysuru Palace (12 km), the Nandi (on the steps / hill road), Srirangapatna (26 km) — data/shaktipeeth.json; OSRM.
+- Elders: the hill road goes to the top (no climb needed); queues long on Ashada Fridays, Navratri and weekends; go early on weekdays.
+
+## 3. Disputes & fact traps
+- **Not one of the 51** — only the 18 (Ashtadasha) list; body part "hair" is one compiled reading. Never write "one of the 51 Shakti Peeths".
+- **Chamunda Devi (Kangra, HP) ≠ Chamundeshwari (Mysuru)** — disambiguate; our Kangra page is live.
+- Step count: 1,000 / 1,001 / 1,008 across sources → "about 1,000".
+- Timings: tourism sites differ (evening 7:30–9 pm slot only on Incredible India) → "confirm locally".
+- Hoysala origin / exact gopuram year / Nandi height → unverified today, no numbers.
+- Mysore Dasara schedule & Jamboo Savari belong to post 12682 → link, don't duplicate.
+- Fake "online darshan booking" sites exist for big temples → warn generally.
+
+## 4. Questions people ask
+1. *What are Chamundeshwari temple timings?* About 7:30 am–2 pm and 3:30–6 pm (Karnataka Tourism); Incredible India adds an evening slot to 9 pm — confirm locally.
+2. *How many steps are there on Chamundi Hills?* About 1,000 stone steps (built in 1659); the hill road reaches the top too.
+3. *Where is the Nandi on Chamundi Hills?* About halfway up the steps (near the 700th step) — a monolithic granite bull.
+4. *Is Chamundeshwari temple a Shakti Peeth?* It is named in the 18 Maha (Ashtadasha) Shakti Peetha hymn, not in the classical 51 lists.
+5. *How did Mysuru get its name?* Tradition links it to Mahishasura — Mahishuru, the demon's town, slain by the goddess.
+6. *What is special on Ashada Fridays?* The biggest days of the year at the temple; long queues, special darshan hours announced each year.
+7. *How far is Chamundi Hills from Mysore Palace?* About 12 km by road (about 15 minutes).
+8. *Is Chamundeshwari the same as Chamunda Devi of Himachal?* No — same goddess name, different temples (Mysuru vs Kangra).
+
+## 5. Media notes
+- `arch`: **gopuram-hill** (south-Indian tower below a sacred hill — the seven-tiered gopuram on the hilltop fits better than `devi`; caption "a south-Indian temple tower on a sacred hill", never a likeness) — alternative `devi`. Sky **saffron** (Dasara) or **dusk**; Visual Studio picks one different from its last render.
+- Devanagari title **चामुंडेश्वरी** · kicker "Chamundi Hills · Mysuru, Karnataka".
+- Beats (≤ 8 words): "Mahishasura terrorises the land below" → "The Goddess rides out on her lion" → "She slays him on this hill" → "Mahishuru becomes Mysuru, her city".
+- Story-strip (optional): pillar/night (gods' combined light) → devi/dusk (battle) → gopuram-hill/saffron (victory) → ghats/dawn (city lamps). No route map.
+
+## 6. Sources
+1. Karnataka Tourism (Govt of Karnataka) — https://karnatakatourism.org/attractions/chamundeshwari-temple/
+2. Incredible India (Govt of India) — https://www.incredibleindia.gov.in/en/karnataka/mysuru/chamundi-hill-temple
+3. Star of Mysore — Ashada Friday darshan 5 am–6 pm (3 Jul 2025) — https://starofmysore.com/ashada-friday-puja-at-chamundi-hill-temple-darshan-of-deity-from-5-am-to-6-pm-for-devotees-climbing-hill-steps/
+4. data/shaktipeeth.json `chamundeshwari-mysuru` (Wikipedia: Chamundeshwari Temple, Shakta pithas) — https://en.wikipedia.org/wiki/Chamundeshwari_Temple
+5. Temple's own site (not opened today) — http://srichamundeshwaridevi.in/
+6. OpenStreetMap / OSRM; Google Ads Keyword Planner (2026-12-23)
