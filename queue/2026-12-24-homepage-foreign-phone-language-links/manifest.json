@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-24-homepage-foreign-phone-language-links",
+ "agent": "Interactive",
+ "summary": "Enquiry form accepts foreign phone numbers and no longer reports success when sending fails; 23 visitor pages and 12 language tour pages linked",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "686b8d9200408fd853b45656cdba6c7e1dd9bb6cd5911b7313eef9053072dce7",
+   "base_sha256": "88b45e3d9aebcd649443da626ff8ddf8e852811fdc74179f80df5048f97cfe30",
+   "backup": "index-nz-before-20261224b.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 860273
+  }
+ ]
+}
