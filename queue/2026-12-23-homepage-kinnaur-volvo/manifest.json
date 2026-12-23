@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-23-homepage-kinnaur-volvo",
+ "agent": "Interactive",
+ "summary": "Kinnaur from Shimla 19,999; Volvo and Jibhi rates; link to 4-day Manali page",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "6518cf563b8c4c5a8f7d413b85ec64c7f91b9c8d72c35bd3988f35634752e835",
+   "base_sha256": "66a4d4a956f94d2090091276c58cc6c803392b0aae2885ccdefcf758cebf54b0",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 837057
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "9a8ec79555cdc6d38c96d7f5142104a89c57eafeefcde3e880c45b36e4516732",
+   "base_sha256": "98bd71893202928491fec0a31513701815b4204b2196197d275d8535f3ee6848",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 15896
+  }
+ ]
+}
