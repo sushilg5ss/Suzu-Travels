@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-23-homepage-prices",
+ "agent": "Interactive",
+ "summary": "Himachal prices matched to package pages: Manali Delhi 12,999, circuit Chandigarh 18,499, Amritsar 23,999",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "8abbfb4b572512d9acddcefd6017d0a0c5af769d86013089327bf5fea1c9d177",
+   "base_sha256": "cd9394dd21c0288ac484daf1ed5aae68fc2ae4ffa75db0a7c3308ce134e9efc0",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 836944
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "f9383666617882f043164c649335abd7cf3ac1ab5eb52fb36f6a27f058f51fcb",
+   "base_sha256": "3948ec6feb481e3ab43812f42714a5bda560f66b4daeba19873cb23c02af04ff",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 15917
+  }
+ ]
+}
