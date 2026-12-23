@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-24-homepage-visitor-links",
+ "agent": "Interactive",
+ "summary": "13 links to new pages for international visitors in the Explore fold",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "88b45e3d9aebcd649443da626ff8ddf8e852811fdc74179f80df5048f97cfe30",
+   "base_sha256": "8e6224b038c902c0fe34a9eeac50342a44a335c768f95811f5d0e02e1b4fbadd",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-23T20:42:19Z",
+ "status": "deployed"
+}
