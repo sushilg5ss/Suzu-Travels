@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-23-homepage-prices",
+ "agent": "Interactive",
+ "summary": "Himachal prices matched to package pages: Manali Delhi 12,999, circuit Chandigarh 18,499, Amritsar 23,999",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "8abbfb4b572512d9acddcefd6017d0a0c5af769d86013089327bf5fea1c9d177",
+   "base_sha256": "cd9394dd21c0288ac484daf1ed5aae68fc2ae4ffa75db0a7c3308ce134e9efc0",
+   "url": "https://suzutravels.com/"
+  },
+  {
+   "target": "index.md",
+   "sha256": "f9383666617882f043164c649335abd7cf3ac1ab5eb52fb36f6a27f058f51fcb",
+   "base_sha256": "3948ec6feb481e3ab43812f42714a5bda560f66b4daeba19873cb23c02af04ff",
+   "url": "https://suzutravels.com/index.md"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-23T04:40:22Z",
+ "status": "waiting",
+ "last_error": "could not fetch live https://suzutravels.com/ (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+}
