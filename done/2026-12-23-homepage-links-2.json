@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-23-homepage-links-2",
+ "agent": "Interactive",
+ "summary": "HK Himachal column: + Shimla Manali trip cost and Hindi Kashmir package links",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "b291a3adc8dea2d6bfc8125400106cd54a8ccd9afe152d2b17df0b7babfe5e29",
+   "base_sha256": "3665efbfcb166581b49a0e5054c0ff3b39c04ee30da0d9ebca2549e8caaa569c",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-23T15:39:02Z",
+ "status": "deployed"
+}
