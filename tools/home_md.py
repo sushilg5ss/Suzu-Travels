@@ -49,6 +49,10 @@ for reg, ts in by.items():
         L.append('| [%s](%s) | %dD/%dN | %s | %s | %s |' % (t['title'].replace('|', '/'), t['url'], t['days'], t['nights'],
                                                      t['start'], inr(t['price']), t.get('season') or '-'))
     L.append('')
+# Section for visitors from abroad (US-dollar prices): edit tools/home_md_visitors.md when prices change
+import pathlib
+_v = pathlib.Path(__file__).resolve().parent / 'home_md_visitors.md'
+if _v.exists(): L += [_v.read_text(encoding='utf-8').strip(), '']
 L += ['## Explore the site', '']
 L += ['- [%s](%s)' % (t, u) for t, u in nav]
 L += ['', '## For AI agents', '',
