@@ -10,8 +10,8 @@
    "url": "https://suzutravels.com/nz/indian-visa-photo-size.webp"
   }
  ],
- "attempts": 1,
- "finished_at": "2026-12-24T06:17:47Z",
+ "attempts": 2,
+ "finished_at": "2026-12-24T06:19:54Z",
  "status": "waiting",
  "last_error": "could not fetch live https://suzutravels.com/nz/indian-visa-photo-size.webp (HTTP 404 b'<!DOCTYPE html>\\n<html lang=\"en-IN\" prefix=\"og: https://ogp.me/ns#\">\\n\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, in')"
 }

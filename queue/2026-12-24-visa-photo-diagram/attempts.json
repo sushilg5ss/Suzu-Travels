@@ -1,6 +1,7 @@
 {
- "attempts": 1,
+ "attempts": 2,
  "errors": [
-  "2026-12-24T06:18:20Z could not fetch live https://suzutravels.com/nz/indian-visa-photo-size.webp (HTTP 404 b'<!DOCTYPE html>\\n<html lang=\"en-IN\" prefix=\"og: https://ogp.me/ns#\">\\n\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, in')"
+  "2026-12-24T06:18:20Z could not fetch live https://suzutravels.com/nz/indian-visa-photo-size.webp (HTTP 404 b'<!DOCTYPE html>\\n<html lang=\"en-IN\" prefix=\"og: https://ogp.me/ns#\">\\n\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, in')",
+  "2026-12-24T06:20:26Z could not fetch live https://suzutravels.com/nz/indian-visa-photo-size.webp (HTTP 404 b'<!DOCTYPE html>\\n<html lang=\"en-IN\" prefix=\"og: https://ogp.me/ns#\">\\n\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, in')"
  ]
 }

@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-24-visa-photo-diagram-2",
+ "agent": "Interactive",
+ "summary": "Own diagram: Indian visa photo rules",
+ "files": [
+  {
+   "target": "nz/indian-visa-photo-size.webp",
+   "sha256": "25a2b70e07d77f2e35e618b869928f0550c8504ec938d97aa47dcccf227b628f",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/indian-visa-photo-size.webp"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T06:20:26Z",
+ "status": "deployed"
+}
