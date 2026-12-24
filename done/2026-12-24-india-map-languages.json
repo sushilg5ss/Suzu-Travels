@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-24-india-map-languages",
+ "agent": "Interactive",
+ "summary": "India map in seven languages",
+ "files": [
+  {
+   "target": "nz/india-map-base-plain.svg",
+   "sha256": "52c906d00be633157af24591fef0b09e8acb6fb9449192b5213239b8cdf88a7b",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/india-map-base-plain.svg"
+  },
+  {
+   "target": "nz/indien-karte.webp",
+   "sha256": "23b7b24871b76753db97717ee5b7f6bd00647f6011c4f4782b26a3bf895fcc38",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/indien-karte.webp"
+  },
+  {
+   "target": "nz/indien-karte.pdf",
+   "sha256": "d82077d44f09cc12f668de645db9b36f3a30fb75f75a0a309f8ddcce71225ba9",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/indien-karte.pdf"
+  },
+  {
+   "target": "nz/carte-inde.webp",
+   "sha256": "687cab46fb5503a9a609bcdb8633c2ccbadfd459e7c510dcfb04ad1663a88bbc",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/carte-inde.webp"
+  },
+  {
+   "target": "nz/carte-inde.pdf",
+   "sha256": "5167664f3410968482815a9783917fdcec87d2fd6070c4d18860e9296e621ac5",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/carte-inde.pdf"
+  },
+  {
+   "target": "nz/mapa-india.webp",
+   "sha256": "8ec1bd172da814f52091c3253f887fefefc3e973b8c1f57d99257d98165504bc",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/mapa-india.webp"
+  },
+  {
+   "target": "nz/mapa-india.pdf",
+   "sha256": "e982f594bfee5215d781bab7be9ada4184c1a1b017224b6b33ab9f2b1296d3c8",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/mapa-india.pdf"
+  },
+  {
+   "target": "nz/mapa-da-india.webp",
+   "sha256": "7184da4801e05022af85e661758fdf89921141e402229fdf25dcf58448823baa",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/mapa-da-india.webp"
+  },
+  {
+   "target": "nz/mapa-da-india.pdf",
+   "sha256": "14efc6afc28ad431e0cda995b46ca87b8abeceb9aad72f02f21bf36859470907",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/mapa-da-india.pdf"
+  },
+  {
+   "target": "nz/cartina-india.webp",
+   "sha256": "dfbc3a5076d868148927e89543672fff44c0c78e86587454df22c265c040d6c2",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/cartina-india.webp"
+  },
+  {
+   "target": "nz/cartina-india.pdf",
+   "sha256": "990dca0ca0527b261f44774a25192324a4166a5a9d9fe9d161f0041807468721",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/cartina-india.pdf"
+  },
+  {
+   "target": "nz/karta-indii.webp",
+   "sha256": "cf554bbb3b7d307c9a9bb55dc9bc8b37107d270aae0cac6eca7fc91579e62643",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/karta-indii.webp"
+  },
+  {
+   "target": "nz/karta-indii.pdf",
+   "sha256": "1aa4c97ff406f5913c5a7b76928e180d4faf7e25a1967bd10467e7b5262b65a7",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/karta-indii.pdf"
+  },
+  {
+   "target": "nz/indo-chizu.webp",
+   "sha256": "face2c24caa66b7510a243551aca52e1774c9093c8df7a5a822a37b018535b64",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/indo-chizu.webp"
+  },
+  {
+   "target": "nz/indo-chizu.pdf",
+   "sha256": "820a97503d6139841c4891fad50dca3ca64db138921790b5912b8b7a5201318d",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/indo-chizu.pdf"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T08:06:14Z",
+ "status": "deployed"
+}
