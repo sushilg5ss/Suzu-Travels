@@ -1,0 +1,64 @@
+{
+ "id": "2026-12-24-state-maps-4",
+ "agent": "Interactive",
+ "summary": "Maps: Ganges, Taj Mahal location, states of India",
+ "files": [
+  {
+   "target": "nz/map-ganges.webp",
+   "sha256": "00fcf8f193e983b316b1b16a0c753feda2d0a35864bca2b940139e7f0013f1ad",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/map-ganges.webp"
+  },
+  {
+   "target": "nz/map-ganges.pdf",
+   "sha256": "f890e4067fd83d35a9e0eb3cfd19fee8c8d56143b4d0a93b483d99759421d251",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/map-ganges.pdf"
+  },
+  {
+   "target": "nz/map-ganges-base.webp",
+   "sha256": "8ca7bd83a357e1e7c2e66cb318ffc11dc5bdde9eaf675e1f7954ff63d49d8574",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/map-ganges-base.webp"
+  },
+  {
+   "target": "nz/map-taj-mahal.webp",
+   "sha256": "0779ea749303a2665532dc0064b09659d7a67ab1f7478e1dad6c9ab5635c2357",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/map-taj-mahal.webp"
+  },
+  {
+   "target": "nz/map-taj-mahal.pdf",
+   "sha256": "8f682563f9bd93dd1ace5076009123574bce6c63a28fdee0c4bab88d400e502d",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/map-taj-mahal.pdf"
+  },
+  {
+   "target": "nz/map-taj-mahal-base.webp",
+   "sha256": "9dc74e7bd2754a8ab8a5411a04f3ae28d493a31af947a0934121365d68a0cf5d",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/map-taj-mahal-base.webp"
+  },
+  {
+   "target": "nz/map-states.webp",
+   "sha256": "56a521ac823156a3f20fe0b21b37650157aa66881c16db0013562cef8fdc183b",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/map-states.webp"
+  },
+  {
+   "target": "nz/map-states.pdf",
+   "sha256": "bc167d97f347e6fcfbd97d30386c4ccec1167d2934b9c0cef8c95b52a38b8200",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/map-states.pdf"
+  },
+  {
+   "target": "nz/map-states-base.svg",
+   "sha256": "3f3847dee2b8bed509c78e1b4bf33ac732b75830c4898d1bfac8c689ace98cf5",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/map-states-base.svg"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T07:56:03Z",
+ "status": "deployed"
+}
