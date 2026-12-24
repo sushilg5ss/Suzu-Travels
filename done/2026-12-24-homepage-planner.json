@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-24-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v5.8 Hampi + Badami (Aihole, Pattadakal), 2 Bengaluru round trips + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "59eff27112640139d20e0d91d4cce8f41755f34425208a9c702298b4cee40cb3",
+   "base_sha256": "0a45971fc96af4bca0fb37a14471c9fec8d2a39141c3bdc26b77b880fd74c08d",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "be3da5ec757c7f17d1b00fb6216d1d0ceaf2379f949ab5f5e65b3f6379416334",
+   "base_sha256": "05e9a813bfeb8b6c80ca74f9861e873df33a2ef6f0af9394a932ee211fca193d",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "e18d7579cf77d418d724a57829c9f011e867e10cbb94bfc5de03c7af2c76c750",
+   "base_sha256": "906b5fbf209c5169b760bc98fac549eee4d45757bb5b662a57eddccd4e4c96b2",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T06:46:59Z",
+ "status": "deployed"
+}
