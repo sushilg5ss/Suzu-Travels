@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 70% 20%, #16365a 0%, #0b1f33 62%); color: #fff; }
+      .kicker { position: absolute; left: 120px; top: 84px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.16em; }
+      .title { position: absolute; left: 120px; top: 132px; font-weight: 800; font-size: 84px; letter-spacing: -0.02em; white-space: nowrap; }
+      .title span { color: #d4a24c; }
+      svg.map { position: absolute; left: 0; top: 300px; width: 1920px; height: 360px; overflow: visible; }
+      .nm { font-family: "PJS", sans-serif; font-weight: 800; font-size: 34px; fill: #fff; }
+      .ds { font-family: "PJS", sans-serif; font-weight: 500; font-size: 28px; fill: rgba(255,255,255,0.8); }
+      .chips { position: absolute; left: 120px; top: 700px; width: 1680px; height: 230px; }
+      .chip { position: absolute; top: 0; width: 396px; height: 220px; border-radius: 22px; border: 3px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.04); padding: 26px 28px; }
+      .chip .h { font-weight: 800; font-size: 46px; color: #fff; }
+      .chip .d { margin-top: 12px; font-weight: 500; font-size: 29px; line-height: 1.3; color: rgba(255,255,255,0.9); }
+      .chipon { position: absolute; inset: -3px; border-radius: 22px; border: 3px solid #d4a24c; background: rgba(212,162,76,0.16); }
+      .winter { position: absolute; left: 120px; top: 700px; width: 1680px; height: 230px; border-radius: 22px; background: #fff; color: #0b1f33; padding: 30px 40px; }
+      .winter .wk { font-weight: 800; font-size: 30px; letter-spacing: 0.14em; color: #a8761f; }
+      .wrow { position: absolute; left: 40px; top: 92px; width: 1600px; height: 110px; }
+      .wi { position: absolute; top: 0; width: 520px; font-weight: 800; font-size: 40px; line-height: 1.2; }
+      .wi small { display: block; font-weight: 500; font-size: 28px; color: #3a4b5c; margin-top: 6px; }
+      .foot { position: absolute; left: 120px; top: 982px; font-weight: 500; font-size: 28px; color: rgba(255,255,255,0.85); white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="0" style="position:absolute;inset:0">
+        <div class="kicker">THINGS TO DO IN KULLU</div>
+        <div class="title">Plan by <span>distance from town</span></div>
+        <svg class="map" viewBox="0 0 1920 360">
+          <line x1="180" y1="170" x2="1700" y2="170" stroke="rgba(255,255,255,0.3)" stroke-width="6" stroke-dasharray="3 16" stroke-linecap="round" />
+          <line id="prog" x1="180" y1="170" x2="1700" y2="170" stroke="#d4a24c" stroke-width="8" stroke-linecap="round" />
+          <g id="s0"><circle cx="180" cy="170" r="16" fill="#fff" /><circle id="g0" cx="180" cy="170" r="24" fill="none" stroke="#d4a24c" stroke-width="7" /><text class="nm" x="180" y="120" text-anchor="middle">Kullu</text><text class="ds" x="180" y="236" text-anchor="middle">~1,230 m · rafting</text></g>
+          <g id="s1"><circle cx="460" cy="170" r="16" fill="#fff" /><circle id="g1" cx="460" cy="170" r="24" fill="none" stroke="#d4a24c" stroke-width="7" /><text class="nm" x="460" y="120" text-anchor="middle">Dobhi</text><text class="ds" x="460" y="236" text-anchor="middle">paragliding</text></g>
+          <g id="s2"><circle cx="760" cy="170" r="16" fill="#fff" /><circle id="g2" cx="760" cy="170" r="24" fill="none" stroke="#d4a24c" stroke-width="7" /><text class="nm" x="760" y="120" text-anchor="middle">Bijli Mahadev</text><text class="ds" x="760" y="236" text-anchor="middle">2,460 m · ~3 km walk</text></g>
+          <g id="s3"><circle cx="1060" cy="170" r="16" fill="#fff" /><circle id="g3" cx="1060" cy="170" r="24" fill="none" stroke="#d4a24c" stroke-width="7" /><text class="nm" x="1060" y="120" text-anchor="middle">Naggar</text><text class="ds" x="1060" y="236" text-anchor="middle">~22 km</text></g>
+          <g id="s4"><circle cx="1340" cy="170" r="16" fill="#fff" /><circle id="g4" cx="1340" cy="170" r="24" fill="none" stroke="#d4a24c" stroke-width="7" /><text class="nm" x="1340" y="120" text-anchor="middle">Kasol</text><text class="ds" x="1340" y="236" text-anchor="middle">~40 km</text></g>
+          <g id="s5"><circle cx="1700" cy="170" r="18" fill="#d4a24c" /><circle id="g5" cx="1700" cy="170" r="27" fill="none" stroke="#d4a24c" stroke-width="7" /><text class="nm" x="1700" y="120" text-anchor="middle">Jibhi</text><text class="ds" x="1700" y="236" text-anchor="middle">~60 km</text></g>
+        </svg>
+        <div class="chips" id="chips">
+          <div class="chip" style="left:0"><div class="chipon" id="c0"></div><div style="position:relative"><div class="h">In town</div><div class="d">Beas rafting from Pirdi or Babeli</div></div></div>
+          <div class="chip" style="left:428px"><div class="chipon" id="c1"></div><div style="position:relative"><div class="h">~20–25 km</div><div class="d">Bijli Mahadev climb or Naggar Castle</div></div></div>
+          <div class="chip" style="left:856px"><div class="chipon" id="c2"></div><div style="position:relative"><div class="h">~40–45 km</div><div class="d">Kasol &amp; Manikaran, or Manali snow</div></div></div>
+          <div class="chip" style="left:1284px"><div class="chipon" id="c3"></div><div style="position:relative"><div class="h">~60 km</div><div class="d">Jibhi &amp; Tirthan forest walks</div></div></div>
+        </div>
+        <div class="winter" id="winter">
+          <div class="wk">WHAT SHUTS WHEN</div>
+          <div class="wrow">
+            <div class="wi" style="left:0">15 Jul – 15 Sep<small>rafting + paragliding closed</small></div>
+            <div class="wi" style="left:560px">1 Nov – end Feb<small>trout fishing closed</small></div>
+            <div class="wi" style="left:1100px">Dec – Feb<small>snow on ridges, rare in town</small></div>
+          </div>
+        </div>
+        <div class="foot">Hotel + cab + stops on one quote · schematic, not to scale · suzutravels.com</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const xs = [180, 460, 760, 1060, 1340, 1700];
+      tl.set(["#g0", "#g1", "#g2", "#g3", "#g4", "#g5", "#c0", "#c1", "#c2", "#c3"], { opacity: 0 }, 0);
+      tl.set("#prog", { attr: { x2: 180 } }, 0);
+      tl.set("#winter", { opacity: 0, y: 40 }, 0);
+      tl.from(".title", { opacity: 0, y: 30, duration: 0.6, ease: "power2.out" }, 0.1);
+      tl.from(".map", { opacity: 0, duration: 0.6, ease: "power1.out" }, 0.3);
+      tl.from(".chip", { opacity: 0, y: 30, duration: 0.5, stagger: 0.1, ease: "power2.out" }, 0.5);
+      // step 1: 2–3 h
+      const step = (i, t, toX, lights) => {
+        if (i > 0) tl.to("#c" + (i - 1), { opacity: 0, duration: 0.3, ease: "power1.in" }, t);
+        tl.to("#c" + i, { opacity: 1, duration: 0.35, ease: "power2.out" }, t);
+        tl.to("#prog", { attr: { x2: toX }, duration: 0.8, ease: "power2.inOut" }, t);
+        lights.forEach((s, k) => tl.to("#g" + s, { opacity: 1, duration: 0.3, ease: "power2.out" }, t + 0.2 + k * 0.2));
+      };
+      step(0, 1.2, xs[0], [0]);
+      step(1, 2.9, xs[3], [1, 2, 3]);
+      step(2, 4.6, xs[4], [4]);
+      step(3, 6.3, xs[5], [5]);
+      tl.to(["#chips"], { opacity: 0, y: -20, duration: 0.4, ease: "power2.in" }, 8.2);
+      tl.to("#winter", { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 8.6);
+      tl.from(".wi", { opacity: 0, y: 20, duration: 0.4, stagger: 0.35, ease: "power2.out" }, 8.9);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

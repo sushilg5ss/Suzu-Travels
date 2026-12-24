@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,51,0) 0%, rgba(11,31,51,0.1) 38%, rgba(11,31,51,0.8) 56%, rgba(11,31,51,0.93) 100%); }
+      .panel { position: absolute; left: 1040px; top: 0; width: 820px; height: 1080px; }
+      .kicker { position: absolute; left: 0; top: 92px; color: #d4a24c; font-weight: 800; font-size: 32px; letter-spacing: 0.16em; white-space: nowrap; }
+      .t1 { position: absolute; left: 0; top: 150px; color: #fff; font-weight: 800; font-size: 124px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t2 { position: absolute; left: 0; top: 280px; color: #d4a24c; font-weight: 800; font-size: 96px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t3 { position: absolute; left: 0; top: 396px; color: #fff; font-weight: 500; font-size: 44px; white-space: nowrap; }
+      svg.route { position: absolute; left: 0; top: 476px; width: 820px; height: 240px; overflow: visible; }
+      .pl { font-family: "PJS", sans-serif; font-weight: 800; font-size: 28px; fill: #fff; }
+      .pk { font-family: "PJS", sans-serif; font-weight: 500; font-size: 24px; fill: rgba(255,255,255,0.85); }
+      .big { position: absolute; left: 0; top: 730px; color: #fff; font-weight: 800; font-size: 92px; letter-spacing: -0.02em; white-space: nowrap; }
+      .biglab { position: absolute; left: 420px; top: 752px; width: 400px; text-align: right; color: rgba(255,255,255,0.92); font-weight: 800; font-size: 36px; line-height: 1.15; }
+      .bar { position: absolute; left: 0; top: 870px; width: 120px; height: 8px; background: #d4a24c; border-radius: 4px; }
+      .facts { position: absolute; left: 0; top: 894px; width: 820px; height: 80px; }
+      .fact { position: absolute; left: 0; top: 0; width: 820px; color: #fff; font-weight: 800; font-size: 50px; white-space: nowrap; }
+      .credit { position: absolute; left: 48px; top: 1008px; padding: 6px 14px; border-radius: 8px; background: rgba(11,31,51,0.78); color: #fff; font-weight: 500; font-size: 22px; letter-spacing: 0.02em; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.8" data-track-index="0"><div style="position:absolute;inset:0"><img id="im1" src="assets/raft.jpg" alt="" style="object-position:30% 55%" /></div></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="3" data-duration="3.8" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" src="assets/naggar.jpg" alt="" style="object-position:30% 50%" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="6" data-duration="3.8" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/kasol.jpg" alt="" style="object-position:30% 50%" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="9" data-duration="3" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" src="assets/pines.jpg" alt="" style="object-position:40% 62%" /></div></div>
+      <div id="sc5" class="scene clip" data-layout-allow-overflow data-start="10.8" data-duration="1.2" data-track-index="4"><div id="fd5" style="position:absolute;inset:0"><img id="im5" src="assets/raft.jpg" alt="" style="object-position:30% 55%" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="5" style="position:absolute;inset:0">
+        <div class="shade"></div>
+        <div class="credit">Naggar balcony photo: Vyacheslav Argenberg (CC BY 4.0) · raft, river &amp; forest: representative</div>
+        <div class="panel">
+          <div class="kicker">PLACE GUIDE · KULLU VALLEY</div>
+          <div class="t1">Kullu</div>
+          <div class="t2">by distance</div>
+          <div class="t3">the Beas valley town at ~1,230 m</div>
+          <svg class="route" viewBox="0 0 820 240">
+            <path id="rt" d="M 14 120 C 160 60 260 180 420 122 S 690 64 806 116" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14" />
+            <path id="rtg" d="M 14 120 C 160 60 260 180 420 122 S 690 64 806 116" fill="none" stroke="#d4a24c" stroke-width="7" stroke-linecap="round" />
+            <g id="stops"></g>
+            <circle id="dot" cx="14" cy="120" r="15" fill="#fff" stroke="#d4a24c" stroke-width="5" />
+          </svg>
+          <div class="big" id="km">0 km</div>
+          <div class="biglab">rafting to forests,<br />one quote</div>
+          <div class="bar"></div>
+          <div class="facts">
+            <div class="fact" id="f1">Beas rafting · from town</div>
+            <div class="fact" id="f2">Naggar Castle · ~22 km</div>
+            <div class="fact" id="f3">Kasol &amp; Manikaran · ~40 km</div>
+            <div class="fact" id="f4">Jibhi forests · ~60 km</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const D = 12;
+      tl.fromTo("#im1", { scale: 1, x: 0 }, { scale: 1.08, x: -30, duration: 3.8, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.08, x: 20 }, { scale: 1, x: -20, duration: 3.8, ease: "none" }, 3);
+      tl.fromTo("#im3", { scale: 1, y: 0 }, { scale: 1.06, y: -20, duration: 3.8, ease: "none" }, 6);
+      tl.fromTo("#im4", { scale: 1.07, x: 10 }, { scale: 1, x: -10, duration: 3, ease: "none" }, 9);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 3);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 6);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 9);
+      tl.fromTo("#fd5", { opacity: 0 }, { opacity: 1, duration: 1.15, ease: "sine.inOut" }, 10.8);
+
+      // route stops placed along the path by distance from town (0, 3, 13, 16, ~30 km)
+      const rt = document.getElementById("rt");
+      const rtg = document.getElementById("rtg");
+      const L = rt.getTotalLength();
+      const NS = "http://www.w3.org/2000/svg";
+      const stops = [[0, "Kullu", "", -1], [22, "Naggar", "~22 km", 1], [40, "Kasol", "~40 km", -1], [60, "Jibhi", "~60 km", 1]];
+      const g = document.getElementById("stops");
+      const kmToLen = (k) => L * (k / 60);
+      stops.forEach(([k, name, d, side]) => {
+        const p = rt.getPointAtLength(kmToLen(k));
+        const c = document.createElementNS(NS, "circle");
+        c.setAttribute("cx", p.x); c.setAttribute("cy", p.y); c.setAttribute("r", k === 60 ? 13 : 10);
+        c.setAttribute("fill", k === 60 ? "#d4a24c" : "#fff"); g.appendChild(c);
+        const anchor = k === 0 ? "start" : k === 60 ? "end" : "middle";
+        const x = k === 0 ? p.x - 10 : k === 60 ? p.x + 12 : p.x;
+        const t = document.createElementNS(NS, "text"); t.setAttribute("class", "pl"); t.setAttribute("text-anchor", anchor);
+        t.setAttribute("x", x); t.setAttribute("y", side < 0 ? p.y - 30 : p.y + 50); t.textContent = name; g.appendChild(t);
+        if (d) { const s = document.createElementNS(NS, "text"); s.setAttribute("class", "pk"); s.setAttribute("text-anchor", anchor); s.setAttribute("x", x); s.setAttribute("y", side < 0 ? p.y - 62 : p.y + 80); s.textContent = d; g.appendChild(s); }
+      });
+      rtg.setAttribute("stroke-dasharray", L + " " + L);
+      const kmEl = document.getElementById("km");
+      const dot = document.getElementById("dot");
+      const st = { t: 0 };
+      const upd = () => {
+        const t = st.t;
+        // dot steps stop to stop in step with the facts, then runs home for a seamless loop
+        const K = [[0, 0], [2.8, 0], [3.6, 22], [5.6, 22], [6.4, 40], [8.3, 40], [9.2, 60], [11.0, 60], [11.6, 0], [12, 0]];
+        let km = 0;
+        for (let i = 0; i < K.length - 1; i++) {
+          const [t0, a] = K[i], [t1, b] = K[i + 1];
+          if (t >= t0 && t <= t1) { let k = (t - t0) / (t1 - t0); k = k * k * (3 - 2 * k); km = a + (b - a) * k; break; }
+        }
+        const prog = km / 60;
+        rtg.setAttribute("stroke-dashoffset", (L * (1 - prog)).toFixed(1));
+        const p = rt.getPointAtLength(L * prog);
+        dot.setAttribute("cx", p.x.toFixed(1)); dot.setAttribute("cy", p.y.toFixed(1));
+        const v = Math.round(60 * prog);
+        kmEl.textContent = ((v===22||v===40||v===60) ? "~"+v : v) + " km";
+      };
+      tl.fromTo(st, { t: 0 }, { t: D, duration: D, ease: "none", onUpdate: upd }, 0);
+      tl.set(["#f2", "#f3", "#f4"], { opacity: 0 }, 0);
+      const seq = [["#f1", "#f2", 2.6], ["#f2", "#f3", 5.4], ["#f3", "#f4", 8.2], ["#f4", "#f1", 11.0]];
+      seq.forEach(([a, b, t]) => {
+        tl.to(a, { opacity: 0, y: -20, duration: 0.35, ease: "power2.in" }, t);
+        tl.fromTo(b, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.35);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+      upd();
+    </script>
+  </body>
+</html>
