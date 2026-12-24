@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-24-nepal-map-home",
+ "agent": "Interactive",
+ "summary": "Nepal map files, homepage list and text version with new maps, language sitemap with map cluster",
+ "files": [
+  {
+   "target": "nz/map-nepal-base.webp",
+   "source": "nz__map-nepal-base.webp",
+   "sha256": "db2f1eda2c4367a1c3c4f4a4526a3422ae1a638b823b95d232e151e1ad40f7df",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-nepal-base.webp",
+   "bytes": 166962
+  },
+  {
+   "target": "nz/map-nepal.webp",
+   "source": "nz__map-nepal.webp",
+   "sha256": "b655e72b14a8ec01643d9f72a6a68f9783d825727a116e6aa43df73af391c438",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-nepal.webp",
+   "bytes": 165994
+  },
+  {
+   "target": "nz/map-nepal.pdf",
+   "source": "nz__map-nepal.pdf",
+   "sha256": "c8cc69f75177aabf68882c234d5451835867af215afcba667d53041cd8642c50",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-nepal.pdf",
+   "bytes": 2604749
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "deba980de2bbf5d4dfff62d897104430185bd65e6e7ca0f2d6993cd8060278a2",
+   "base_sha256": "b137d1a14fb33d7c16b41ebc249621edf24b1cf2ce854171f821b40a8c896a4d",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 872509
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "69fb632102b2afa9ba3078156840d93557dd8701e6e0cc42f18270329ba4bc41",
+   "base_sha256": "c46485b114745e39f9c2efd7207aa30085125734bd450c096260f7040c92bbfc",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 25871
+  },
+  {
+   "target": "nz/sitemap-languages.xml",
+   "source": "nz__sitemap-languages.xml",
+   "sha256": "bc9d59f85b7bbb40b0ec1aca7e593402dfe6b7b4f378d6954d0f18193480bd0e",
+   "base_sha256": "e356c5b3a12a8ce99956c7323667ff9dca0fa12ebe222a42941dfb32762d3429",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/sitemap-languages.xml",
+   "bytes": 221853
+  }
+ ]
+}
