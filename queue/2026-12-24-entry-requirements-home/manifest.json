@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-24-entry-requirements-home",
+ "agent": "Interactive",
+ "summary": "Homepage list and text version with the India entry requirements page",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "10d04952eab06980acacde33bd212667918aad78f7d06e8dadf96e93f6bc7bbc",
+   "base_sha256": "3ea2b09317f3e46bccbd05e0465f4e76f8d3b9689f71371b6aad13b07a1e326a",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 873129
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "0887663d03fa47961fe6fc2162ac179b0e28817a3c759d289264c81974d8f99e",
+   "base_sha256": "ac8bdf709bf682b3bd22b0627b4c1890164d4120b64a43e4be958b32447f4e34",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 26926
+  }
+ ]
+}
