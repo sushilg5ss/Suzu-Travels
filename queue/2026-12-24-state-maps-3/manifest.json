@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-24-state-maps-3",
+ "agent": "Interactive",
+ "summary": "Relief maps of North and South India",
+ "files": [
+  {
+   "target": "nz/map-north-india.webp",
+   "source": "nz__map-north-india.webp",
+   "sha256": "311993c70fcf6522c076ead80c4004de28454c735d479aa3d9bdb2d37e6cde32",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-north-india.webp",
+   "bytes": 239464
+  },
+  {
+   "target": "nz/map-north-india.pdf",
+   "source": "nz__map-north-india.pdf",
+   "sha256": "6470e80e1cb5a4460866e90a15633924e2fb0b03cbe334e3f26adab5ce8a42e4",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-north-india.pdf",
+   "bytes": 3257759
+  },
+  {
+   "target": "nz/map-north-india-base.webp",
+   "source": "nz__map-north-india-base.webp",
+   "sha256": "3a6081a751101df2f047b592ab4f44553ee7e48707919db709b76bf439ecd7c9",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-north-india-base.webp",
+   "bytes": 250676
+  },
+  {
+   "target": "nz/map-south-india.webp",
+   "source": "nz__map-south-india.webp",
+   "sha256": "f2a584769d17d69a93127ca706345dddfcacc7b99e42eec300cbcbc9a5887517",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-south-india.webp",
+   "bytes": 149352
+  },
+  {
+   "target": "nz/map-south-india.pdf",
+   "source": "nz__map-south-india.pdf",
+   "sha256": "f87b9c2d041aaba2137b840b9d0de9609c082fb80fa38e6bd0bc35f29d30a1e0",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-south-india.pdf",
+   "bytes": 2187304
+  },
+  {
+   "target": "nz/map-south-india-base.webp",
+   "source": "nz__map-south-india-base.webp",
+   "sha256": "83520f6cb11a06254bc2e86208c3ccf476a59169af18f9e3a26324f673ee6175",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-south-india-base.webp",
+   "bytes": 138418
+  }
+ ]
+}
