@@ -84,7 +84,7 @@
    "label": "Monsoon dates",
    "kicker": "IMD normals",
    "h2": "When the monsoon arrives and leaves the Himalaya",
-   "html": "<p>The IMD publishes normal dates for the onset and withdrawal of the south-west monsoon at each station (new normals, IMD paper of 2020). They explain the climbing calendar better than any rule of thumb: the monsoon side has its windows before the onset and after the withdrawal.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>IMD station</th><th>Normal monsoon onset</th><th>Normal withdrawal</th></tr></thead><tbody><tr><td><b>Itanagar (Arunachal Pradesh)</b></td><td>5 June</td><td>14 October</td></tr><tr><td><b>Gangtok (Sikkim)</b></td><td>8 June</td><td>12 October</td></tr><tr><td><b>Dehradun (Uttarakhand)</b></td><td>20 June</td><td>27 September</td></tr><tr><td><b>Shimla (Himachal Pradesh)</b></td><td>22 June</td><td>24 September</td></tr><tr><td><b>Leh (Ladakh)</b></td><td>24 June</td><td>22 September</td></tr><tr><td><b>Jammu</b></td><td>28 June</td><td>21 September</td></tr></tbody></table></div><p>Across extreme north-west India the monsoon normally covers the whole region by 8 July. Real years differ from the normals. In 2026 the monsoon entered Himachal Pradesh on 30 June and left on 3 October, about a week later than normal, with season rainfall 11% below normal (IMD Shimla).</p>"
+   "html": "<p>The IMD publishes normal dates for the onset and withdrawal of the south-west monsoon at each station (new normals, IMD paper of 2020). They explain the climbing calendar better than any rule of thumb: the monsoon side has its windows before the onset and after the withdrawal.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>IMD station</th><th>Normal monsoon onset</th><th>Normal withdrawal</th></tr></thead><tbody><tr><td><b>Itanagar (Arunachal Pradesh)</b></td><td>5 June</td><td>14 October</td></tr><tr><td><b>Gangtok (Sikkim)</b></td><td>8 June</td><td>12 October</td></tr><tr><td><b>Dehradun (Uttarakhand)</b></td><td>20 June</td><td>27 September</td></tr><tr><td><b>Shimla (Himachal Pradesh)</b></td><td>22 June</td><td>24 September</td></tr><tr><td><b>Leh (Ladakh)</b></td><td>24 June</td><td>22 September</td></tr><tr><td><b>Jammu</b></td><td>28 June</td><td>21 September</td></tr></tbody></table></div><p>Across extreme north-west India the monsoon normally covers the whole region by 8 July. Real years differ from the normals. In 2026 the monsoon entered Himachal Pradesh on 30 June and left on 3 October, about a week later than normal, with season rainfall 11% below normal (IMD Shimla figures, as reported by IANS and ANI).</p>"
   },
   {
    "id": "rain-shadow",
@@ -182,12 +182,12 @@
    "https://mausamjournal.imd.gov.in/index.php/MAUSAM/article/view/33"
   ],
   [
-   "IMD Meteorological Centre Shimla — Himachal Pradesh Monsoon Report 2026",
-   "https://mausam.imd.gov.in/Forecast/mcmarq/mcmarq_data/HP%20Monsoon%20Report%202026.pdf"
+   "IANS (via NewKerala) — Himachal records 41st lowest monsoon rainfall since 1901 (3 Oct 2026, quotes IMD Shimla)",
+   "https://www.newkerala.com/news/a/himachal-records-41st-lowest-monsoon-rainfall-since-1901-827.htm"
   ],
   [
-   "IMD Shimla — Press release: withdrawal of the monsoon 2026",
-   "https://mausam.imd.gov.in/Forecast/mcmarq/mcmarq_data/Press%20release%20for%20withdrawal%20of%20Monsoon%202026.pdf"
+   "ANI (via WebIndia123) — Himachal records 11 per cent monsoon rainfall deficit (6 Oct 2026, quotes IMD Shimla)",
+   "https://news.webindia123.com/news/articles/India/20261006/4507530.html"
   ],
   [
    "Central Ground Water Board — Leh district profile (climate and rain shadow)",
