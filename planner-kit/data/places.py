@@ -636,6 +636,27 @@ add("vellore", "Vellore (Golden Temple)", "वेल्लोर (स्वर�
      ("Vellore Fort & Jalakandeswarar Temple", 4, "16th-century moat fort with the carved Jalakandeswarar Shiva temple inside")],
     tip="Vellore is about 2½ hours from Chennai and 2 hours from Tirupati — the Golden Temple fits on the way; it looks best after dark when the gold is lit", local_km=25)
 
+# v5.8 (24 Dec 2026): Hampi (Vijayanagara ruins) and Badami (Chalukya caves, Aihole, Pattadakal) — Karnataka heritage. Sources research/festivals.md + rates-sources.md
+add("hampi", "Hampi (Vijayanagara)", "हम्पी (विजयनगर)", 15.3350, 76.4600, "karnataka", "stay", "hampi",
+    [("Virupaksha Temple & Hampi Bazaar", 3, "Living Shiva temple, open sunrise to sunset; the old stone bazaar street runs east from its gopuram"),
+     ("Vittala Temple — stone chariot & musical pillars", 12, "Open about 6 AM to 6 PM; battery carts run the last stretch from the parking; the musical pillars may not be touched"),
+     ("Lotus Mahal, Zenana Enclosure & Elephant Stables", 10, "Royal centre near Kamalapura, open about 6 AM to 6 PM; one ASI ticket also covers the Vittala Temple"),
+     ("Hazara Rama Temple, Queen's Bath & Mahanavami Dibba", 12, "Carved Ramayana panels and the royal platform, all on the royal-centre road"),
+     ("Hemakuta Hill sunset", 3, "Easy rock walk above the Virupaksha Temple — a gentle sunset point"),
+     ("Matanga Hill sunrise", 4, "Steep rock-cut steps of about 30 minutes; go only with a local guide and good shoes"),
+     ("Anjanadri Hill (Hanuman birthplace) & Anegundi", 30, "About 575 white steps to the hilltop Hanuman temple across the Tungabhadra; coracle rides near Anegundi are paid on the spot"),
+     ("Archaeological Museum, Kamalapura (closed Fridays)", 10, "Open about 10 AM to 5 PM"),
+     ("Tungabhadra Dam & garden", 34, "Near Hosapete; the dam is lit on some evenings")],
+    tip="Hampi has no airport of its own — Hosapete (Hospet) railway station is 13 km away and Bengaluru about 6 hours by road; March to May is very hot, so walk the ruins early morning and late afternoon. Hampi is a vegetarian, no-alcohol village around the temple", local_km=40)
+
+add("badami", "Badami (Aihole & Pattadakal)", "बादामी (ऐहोले और पट्टदकल)", 15.9186, 75.6761, "karnataka", "stay", "hampi",
+    [("Badami cave temples & Agastya lake", 3, "Four rock-cut cave temples of the 6th century; open about 9 AM to 5:30 PM, with steps between the caves and monkeys around"),
+     ("Pattadakal temple group (UNESCO)", 46, "About 22 km away; open about 8 AM to 6 PM — Chalukya temples in both north and south Indian styles"),
+     ("Aihole — Durga Temple & 'cradle of temple architecture'", 70, "About 35 km away; open about 6 AM to 6 PM — usually seen together with Pattadakal in one half day"),
+     ("Bhutanatha temples & Badami Fort", 4, "Lake-side temples below the north fort; the fort climb is short but steep"),
+     ("Archaeological Museum, Badami (closed Fridays)", 3, "Open about 9 AM to 5 PM")],
+    tip="Badami is about 3 hours from Hampi; Aihole and Pattadakal are seen in one day from Badami. Bengaluru is about 8 hours away — the return day is long, so start right after breakfast", local_km=40)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -656,6 +677,8 @@ CLOSED_DAYS = {
     "Devalia Safari Park (closed Wednesdays)": [3],   # girlion.gujarat.gov.in/TermsConditions.aspx: closed every Wednesday
     "Ellora Caves & Kailasa Temple (closed Tuesdays)": [2],   # research/festivals.md, 18 Dec 2026
     "Ajanta Caves (closed Mondays)": [1],              # incredibleindia.gov.in ajanta-caves: closed on Mondays
+    "Archaeological Museum, Kamalapura (closed Fridays)": [5],   # hampi.in/hampi-monument-timings: "10am to 5pm Closed on Friday" (24 Dec 2026)
+    "Archaeological Museum, Badami (closed Fridays)": [5],      # incredibleindia.gov.in/en/karnataka/badami/archaeological-museum: "(Friday closed)" (24 Dec 2026)
     "Padmanabhapuram Palace (closed Mondays)": [1],    # keralatourism.org / Kerala Archaeology: palace closed on Mondays  # keralatourism.org/destination/napier-museum-thiruvananthapuram/327: Monday holiday; Wed opens 1 PM
 }
 for _p in P:

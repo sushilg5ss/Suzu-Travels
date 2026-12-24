@@ -192,3 +192,9 @@ Base 5,600 is above both 3★ medians (higher side); peak ×1.25 only on Suzu's 
 - Thanjavur: 3★ ₹1,850–3,052 (median ≈ ₹2,400); 4★ ₹3,607–8,601 (Tanjore Inn 3,607, La Orchid 3,699, Lakshmi 4,809, Sangam 8,601).
 - Trichy: 3★ ₹2,127–5,826 (median ≈ ₹3,500); 4★ ₹4,439–6,566 (Hotel Tamilnadu Rockfort 4,439, Red Fox 6,566).
 - Decision: both use class pilgrim_city (deluxe 4,000) — above the 3★ medians, inside the 4★ band → higher side kept, no new class.
+
+## 24 Dec 2026 — Hampi / Badami (new class `hampi` 5,400 deluxe MAP)
+SlickTrip (Google Hotels data), 15–16 Jan 2027, 2 adults, room only:
+- Hampi 3★+: ₹1,300 (homestay) · ₹1,857 · ₹3,528 (Rocky GH 4★) · ₹5,292 (Hampi Delmont Resort, most reviewed) · ₹6,313
+- Badami: ₹2,228 (Rajsangam 3★) · ₹2,971 (Clarks Inn 3★, breakfast) · ₹4,270 (Badami Court 3★) · ₹5,292 (Heritage Resort 3★) · ₹5,663 (Krishna Heritage 3★)
+→ 3★ with breakfast + dinner ≈ ₹4,000–6,000; class set at 5,400 (higher side).

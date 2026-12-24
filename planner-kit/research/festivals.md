@@ -163,3 +163,12 @@ Taj Mahal Friday keeps its own warning (unchanged).
 ## Chidambaram & Vellore (23 Dec 2026, v5.7)
 - Thillai Nataraja, Chidambaram: "6 AM to 12:30 PM and 4:30 PM to 10 PM" and "6:00AM to 12:00Noon and 5:00PM to 10:00PM" on the same page — https://www.tnurbantree.tn.gov.in/chidambaram/places-of-interest/ ; trawell 6 AM–12 PM & 5–10 PM daily, dress code (dhoti/trousers, saree/salwar; no shorts/sleeveless) — https://www.trawell.in/tamilnadu/chidambaram/nataraja-temple . Planner text: "about 6 AM to 12 noon and 5 PM to 10 PM".
 - Sripuram Golden Temple, Vellore: 8 AM–8 PM daily, star path ~1.8 km, ~6–10 km from Vellore — https://www.trawell.in/tamilnadu/vellore/sripuram ; "Electronic devices and mobile phones are not allowed inside the temple" (also says 4 AM–7 PM elsewhere on the page) — https://www.makemytrip.com/tripideas/attractions/sri-lakshmi-narayani-golden-temple . Not checked against the temple's own site.
+
+## v5.8 — Hampi & Badami (24 Dec 2026)
+- Hampi monuments: "In general Hampi is open to visit and explore from sunrise to sunset. Except the museums, the rest of the attractions are open on all days of the week." Vittala Temple, Zenana Enclosure/Lotus Mahal, Queen's Bath 6 am–6 pm; "Archeology Museum @ Kamalapura, 10am to 5pm Closed on Friday" — https://hampi.in/hampi-monument-timings (third-party, retrieved 24 Dec 2026). incredibleindia.gov.in/en/karnataka/hampi/archaeological-museum gives 10 AM–5 PM (no closed day shown).
+- Badami cave temples 9:00 AM–5:30 PM — https://incredibleindia.gov.in/en/karnataka/badami/cave-temples
+- Pattadakal 8:00 AM–6:00 PM — https://www.incredibleindia.gov.in/en/karnataka/badami/pattadakal
+- Aihole 6:00 AM–6:00 PM — https://www.incredibleindia.gov.in/en/karnataka/badami/aihole
+- Badami Archaeological Museum 9 AM–5 PM, "(Friday closed)" — https://www.incredibleindia.gov.in/en/karnataka/badami/archaeological-museum (read from page summary; confirm next season)
+- Not source-checked: Anjanadri 575 steps, Matanga Hill climb time, Hampi village no-alcohol rule (common guide wording).
+- Drive times (OSRM × ROUGH): Bengaluru–Hampi 338 km ≈ 5½–6 h, Hampi–Badami 142 km ≈ 3 h, Badami–Bengaluru 450 km ≈ 8–8½ h.

@@ -1675,6 +1675,46 @@
   ]
  },
  {
+  "id": "kar-hampi",
+  "cat": "pilgrim",
+  "name": "Hampi heritage weekend, Bengaluru round trip",
+  "hi": "हम्पी विरासत यात्रा, बेंगलुरु राउंड ट्रिप",
+  "start": "bengaluru",
+  "end": "bengaluru",
+  "stops": [
+   [
+    "hampi",
+    2
+   ]
+  ],
+  "tags": [
+   "heritage",
+   "family"
+  ]
+ },
+ {
+  "id": "kar-hampi-badami",
+  "cat": "pilgrim",
+  "name": "Hampi – Badami – Aihole – Pattadakal, Bengaluru round trip",
+  "hi": "हम्पी – बादामी – ऐहोले – पट्टदकल, बेंगलुरु राउंड ट्रिप",
+  "start": "bengaluru",
+  "end": "bengaluru",
+  "stops": [
+   [
+    "hampi",
+    2
+   ],
+   [
+    "badami",
+    2
+   ]
+  ],
+  "tags": [
+   "heritage",
+   "family"
+  ]
+ },
+ {
   "id": "tn-pondy-tiruvannamalai",
   "cat": "pilgrim",
   "name": "Mahabalipuram – Pondicherry – Tiruvannamalai (Arunachala), Chennai round trip",
