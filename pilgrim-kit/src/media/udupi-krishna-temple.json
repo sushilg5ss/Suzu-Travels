@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "kerala",
+  "sky": "dawn",
+  "deva": "उडुपी कृष्ण",
+  "kicker": "Sri Krishna Matha · Udupi, Karnataka",
+  "beats": [
+   "A ship is caught off Malpe",
+   "Madhvacharya guides it safely to shore",
+   "Krishna's image lies hidden in clay",
+   "Krishna turns to face Kanakadasa"
+  ]
+ },
+ "story": {
+  "title": "The legend of Udupi Krishna",
+  "beats": [
+   {"arch": "gopuram-sea", "sky": "night", "line": "Tradition says a ship was caught in a storm off Malpe"},
+   {"arch": "gopuram-sea", "sky": "dawn", "line": "Madhvacharya is believed to have guided it safely ashore"},
+   {"arch": "pillar", "sky": "saffron", "line": "Inside a lump of sacred clay lay an image of child Krishna"},
+   {"arch": "kerala", "sky": "dusk", "line": "Kanakadasa sang outside, and Krishna is said to have turned to him"}
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "devi",
+  "sky": "dusk",
+  "deva": "कनक दुर्गा",
+  "kicker": "Indrakeeladri · Vijayawada",
+  "beats": [
+   "Sage Indrakila prays to the Goddess",
+   "Durga overcomes the demon Mahishasura",
+   "She stays, shining like gold",
+   "Arjuna prays to Shiva on this hill"
+  ]
+ },
+ "story": {
+  "title": "The legend of Kanaka Durga",
+  "beats": [
+   {"arch": "hills", "sky": "dawn", "line": "Tradition says Sage Indrakila prayed, and became the hill"},
+   {"arch": "devi", "sky": "saffron", "line": "Durga is said to have overcome the demon Mahishasura"},
+   {"arch": "gopuram", "sky": "dusk", "line": "She stayed on, shining like gold: Kanaka Durga"},
+   {"arch": "pillar", "sky": "night", "line": "Here, it is said, Arjuna prayed to Shiva for victory"}
+  ]
+ }
+}
