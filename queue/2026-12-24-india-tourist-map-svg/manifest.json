@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-24-india-tourist-map-svg",
+ "agent": "Interactive",
+ "summary": "India tourist map, vector file",
+ "files": [
+  {
+   "target": "nz/india-tourist-map.svg",
+   "source": "nz__india-tourist-map.svg",
+   "sha256": "617b000676c5f28c3a513f1ef16a720f475c775bbe94aceee7bbaffc886b140f",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/india-tourist-map.svg",
+   "bytes": 48158
+  }
+ ]
+}
