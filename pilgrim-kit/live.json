@@ -72,5 +72,6 @@
  "murudeshwar": {"id": 32960, "path": "/pilgrimage-tours/murudeshwar/", "kind": "temple", "label": "Murudeshwar, Karnataka", "blurb": "Shiva by the Arabian Sea, and the Atmalinga story", "added": "2026-12-20"},
  "dharmasthala": {"id": 33185, "path": "/pilgrimage-tours/dharmasthala/", "kind": "temple", "label": "Dharmasthala, Karnataka", "blurb": "Manjunatha on the Netravati, free meals for all", "added": "2026-12-21"},
  "brihadeeswarar-temple": {"id": 33478, "path": "/pilgrimage-tours/brihadeeswarar-temple/", "kind": "temple", "label": "Brihadeeswarar Temple, Thanjavur", "blurb": "Rajaraja Chola's granite Big Temple for Shiva", "added": "2026-12-22"},
- "kukke-subramanya": {"id": 34509, "path": "/pilgrimage-tours/kukke-subramanya/", "kind": "temple", "label": "Kukke Subramanya, Karnataka", "blurb": "Subrahmanya and Vasuki by the Kumaradhara river", "added": "2026-12-23"}
+ "kukke-subramanya": {"id": 34509, "path": "/pilgrimage-tours/kukke-subramanya/", "kind": "temple", "label": "Kukke Subramanya, Karnataka", "blurb": "Subrahmanya and Vasuki by the Kumaradhara river", "added": "2026-12-23"},
+ "mookambika": {"id": 36491, "path": "/pilgrimage-tours/mookambika/", "kind": "temple", "label": "Kollur Mookambika, Karnataka", "blurb": "The Mother of speech below Kodachadri hill", "added": "2026-12-24"}
 }
