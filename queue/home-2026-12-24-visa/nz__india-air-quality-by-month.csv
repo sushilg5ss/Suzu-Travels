@@ -1,0 +1,75 @@
+Place,Measure,Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec
+Delhi,"PM2.5 mean, micrograms per cubic metre",121.3,72.6,67.8,57.6,73.8,69.7,54.2,53.3,46.0,66.3,107.7,106.7
+Delhi,"Share of days up to 60, percent",4,36,39,57,39,46,71,72,85,45,6,13
+Delhi,"Share of days above 120, percent",45,7,2,0,11,5,5,1,0,0,33,34
+Agra,"PM2.5 mean, micrograms per cubic metre",116.2,69.7,73.3,66.7,75.9,65.7,35.1,30.8,35.4,59.6,111.4,109.7
+Agra,"Share of days up to 60, percent",4,40,38,50,45,56,92,98,92,54,7,11
+Agra,"Share of days above 120, percent",44,4,6,7,17,11,0,0,0,1,39,38
+Jaipur,"PM2.5 mean, micrograms per cubic metre",61.5,38.6,32.8,31.1,36.1,32.7,31.5,25.7,23.3,29.3,54.7,51.9
+Jaipur,"Share of days up to 60, percent",47,91,99,99,94,98,93,100,100,98,64,66
+Jaipur,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Varanasi,"PM2.5 mean, micrograms per cubic metre",106.9,60.1,50.5,36.4,46.0,40.2,31.8,29.6,32.1,52.1,92.1,101.3
+Varanasi,"Share of days up to 60, percent",3,54,80,100,94,90,95,100,98,66,14,19
+Varanasi,"Share of days above 120, percent",27,0,2,0,0,0,0,0,0,0,14,39
+Amritsar,"PM2.5 mean, micrograms per cubic metre",136.1,73.3,43.0,32.6,43.7,47.5,52.7,49.0,47.5,59.2,100.0,111.1
+Amritsar,"Share of days up to 60, percent",4,42,90,96,85,81,72,77,79,56,13,11
+Amritsar,"Share of days above 120, percent",61,9,0,0,1,0,0,0,0,0,28,45
+Udaipur,"PM2.5 mean, micrograms per cubic metre",35.8,23.5,15.2,13.3,16.5,18.3,16.6,15.8,16.3,22.3,33.7,33.6
+Udaipur,"Share of days up to 60, percent",96,99,100,100,100,100,100,100,100,100,92,94
+Udaipur,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Jodhpur,"PM2.5 mean, micrograms per cubic metre",35.5,24.9,21.1,22.0,29.2,30.6,29.1,22.7,18.3,22.0,31.7,32.2
+Jodhpur,"Share of days up to 60, percent",96,100,100,100,96,98,95,100,100,100,97,93
+Jodhpur,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Lucknow,"PM2.5 mean, micrograms per cubic metre",107.5,62.8,51.3,38.6,47.1,47.1,32.4,32.0,32.4,53.1,96.0,98.9
+Lucknow,"Share of days up to 60, percent",5,51,77,94,86,76,94,99,98,66,8,16
+Lucknow,"Share of days above 120, percent",28,2,1,0,1,0,0,0,0,0,16,27
+Kolkata,"PM2.5 mean, micrograms per cubic metre",124.8,82.4,53.9,40.7,30.2,35.9,18.4,24.8,25.2,55.7,92.3,109.7
+Kolkata,"Share of days up to 60, percent",2,24,66,84,98,92,99,96,93,49,22,10
+Kolkata,"Share of days above 120, percent",47,4,2,0,0,0,0,0,0,0,23,43
+Mumbai,"PM2.5 mean, micrograms per cubic metre",65.8,60.3,47.3,33.0,23.5,19.7,19.1,17.5,18.6,47.2,59.2,65.3
+Mumbai,"Share of days up to 60, percent",48,50,81,97,99,100,100,100,100,73,57,50
+Mumbai,"Share of days above 120, percent",5,2,6,1,0,0,0,0,0,0,0,8
+Goa,"PM2.5 mean, micrograms per cubic metre",34.7,35.4,30.5,25.3,16.4,11.2,11.5,10.3,9.9,27.7,33.3,31.5
+Goa,"Share of days up to 60, percent",99,99,99,100,100,100,100,100,100,100,96,99
+Goa,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Bengaluru,"PM2.5 mean, micrograms per cubic metre",31.3,27.8,29.2,27.1,24.1,10.7,5.9,10.0,10.5,24.4,26.0,27.0
+Bengaluru,"Share of days up to 60, percent",100,100,100,100,100,100,100,100,100,99,99,99
+Bengaluru,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Chennai,"PM2.5 mean, micrograms per cubic metre",33.9,28.0,21.1,16.7,21.5,22.7,15.4,18.7,18.5,20.7,24.9,29.3
+Chennai,"Share of days up to 60, percent",98,100,100,100,99,100,100,100,100,100,98,97
+Chennai,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Kochi,"PM2.5 mean, micrograms per cubic metre",38.9,39.4,32.5,27.9,20.5,14.1,12.2,12.7,13.0,20.9,31.8,35.7
+Kochi,"Share of days up to 60, percent",97,97,100,100,100,100,100,100,100,100,98,97
+Kochi,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Munnar,"PM2.5 mean, micrograms per cubic metre",24.8,22.2,22.0,20.4,12.6,6.3,4.7,6.2,6.4,12.6,19.9,21.0
+Munnar,"Share of days up to 60, percent",100,100,100,100,100,100,100,100,100,100,100,100
+Munnar,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Rishikesh,"PM2.5 mean, micrograms per cubic metre",43.8,29.6,22.8,19.5,28.2,30.8,24.7,24.3,22.2,24.1,33.5,35.4
+Rishikesh,"Share of days up to 60, percent",85,100,97,100,100,94,97,100,100,100,94,91
+Rishikesh,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Shimla,"PM2.5 mean, micrograms per cubic metre",32.5,23.5,17.4,15.4,20.1,24.5,21.4,18.2,19.8,18.9,27.9,24.6
+Shimla,"Share of days up to 60, percent",100,100,100,100,100,99,100,100,100,100,97,100
+Shimla,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Manali,"PM2.5 mean, micrograms per cubic metre",11.6,11.8,9.4,9.8,9.3,10.0,7.0,6.4,7.1,7.2,8.6,10.9
+Manali,"Share of days up to 60, percent",100,100,100,100,100,100,100,100,100,100,100,100
+Manali,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Dharamshala,"PM2.5 mean, micrograms per cubic metre",17.3,15.4,12.4,10.5,12.1,14.2,12.1,10.4,12.5,10.7,13.8,14.4
+Dharamshala,"Share of days up to 60, percent",100,100,100,100,100,100,100,100,100,100,100,100
+Dharamshala,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Leh,"PM2.5 mean, micrograms per cubic metre",5.1,5.5,4.9,5.2,5.3,5.9,4.9,6.0,4.8,5.4,5.1,3.8
+Leh,"Share of days up to 60, percent",100,100,100,100,100,100,100,100,100,100,100,100
+Leh,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Srinagar,"PM2.5 mean, micrograms per cubic metre",70.9,68.3,56.6,27.1,23.0,25.6,23.3,28.8,26.9,27.8,41.8,61.6
+Srinagar,"Share of days up to 60, percent",36,56,64,100,100,100,100,100,100,100,97,53
+Srinagar,"Share of days above 120, percent",8,12,3,0,0,0,0,0,0,0,0,2
+Darjeeling,"PM2.5 mean, micrograms per cubic metre",52.8,56.5,44.3,36.2,26.1,20.0,11.6,12.0,14.3,20.1,29.2,40.9
+Darjeeling,"Share of days up to 60, percent",65,58,79,92,99,98,100,100,100,100,92,80
+Darjeeling,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Hyderabad,"PM2.5 mean, micrograms per cubic metre",43.7,36.5,31.7,32.1,25.8,18.2,8.8,13.7,18.6,31.4,40.6,41.3
+Hyderabad,"Share of days up to 60, percent",89,94,100,99,100,100,100,100,100,99,90,90
+Hyderabad,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,0,0
+Ranthambore,"PM2.5 mean, micrograms per cubic metre",57.0,35.4,23.6,20.7,23.2,24.1,21.7,20.6,20.4,28.2,55.9,50.8
+Ranthambore,"Share of days up to 60, percent",56,93,100,100,100,100,100,100,100,98,64,69
+Ranthambore,"Share of days above 120, percent",0,0,0,0,0,0,0,0,0,0,2,0
+
+"Source: Copernicus Atmosphere Monitoring Service information 2022-2026 via Open-Meteo.com (CC BY 4.0). Period 1 Dec 2022 to 30 Nov 2026. Calculation: suzutravels.com, 24 December 2026. Licence CC BY 4.0"
