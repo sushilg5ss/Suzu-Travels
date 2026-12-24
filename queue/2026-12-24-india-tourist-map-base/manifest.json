@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-24-india-tourist-map-base",
+ "agent": "Interactive",
+ "summary": "India tourist map, base layer",
+ "files": [
+  {
+   "target": "nz/india-tourist-map-base.svg",
+   "source": "nz__india-tourist-map-base.svg",
+   "sha256": "5e479c007e0097549ebe443e3aaf864acdd946aebec00229e466297d4aceddfa",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/india-tourist-map-base.svg",
+   "bytes": 37714
+  }
+ ]
+}
