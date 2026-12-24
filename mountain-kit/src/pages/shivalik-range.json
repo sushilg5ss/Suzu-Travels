@@ -1,0 +1,209 @@
+{
+ "kind": "guide",
+ "path": "/mountains-of-india/shivalik-range/",
+ "title": "Shivalik Range (Siwalik Hills): Where It Is, Height and Fossils",
+ "seo_title": "Shivalik Range (Siwalik Hills): Location, Height & Facts",
+ "seo_desc": "Where the Shivalik Range (Siwalik Hills) runs, how high it is and why sources disagree, why it is the youngest Himalaya, its fossils and Himachal's hills.",
+ "focus": "shivalik range",
+ "commercial": false,
+ "label": "Shivalik Range",
+ "blurb": "The low outer hills of the Himalaya: where, how high, how young",
+ "verified": "14 Dec 2026",
+ "kicker": "Range guide · Outer Himalaya",
+ "tag": "The first hills of the Himalaya.",
+ "sub": "Drive north from the plains and the Shivaliks are the first hills you climb. This guide explains where the range runs, how high it really is (sources disagree, and we show why), why geographers call it the youngest part of the Himalaya, the fossils in its soft rocks and the Himachal districts that lie inside it.",
+ "chips": [
+  [
+   "~2,400 km",
+   "from the Indus to near the Brahmaputra"
+  ],
+  [
+   "10–50 km",
+   "wide"
+  ],
+  [
+   "350–1,500 m",
+   "in Himachal Pradesh"
+  ],
+  [
+   "Churia",
+   "its name in Nepal"
+  ]
+ ],
+ "hero_alt": "A hazy forested valley, a forest below a snow range, a mountain valley and the Dhauladhar skyline (generic stock footage; no place is identified) with four statements: 2,400 km long; youngest Himalaya; 350–1,500 m in Himachal; tresses of Shiva",
+ "ladder_alt": "Animated chart of four summits in the ranges behind the Shivaliks at their true heights: Friendship Peak 5,289 m and Indrasan 6,220 m in the Pir Panjal, Yunam 6,111 m and Kangchenjunga 8,586 m in the Great Himalaya",
+ "q": "Where is the Shivalik Range, and how high is it?",
+ "answer": "The <b>Shivalik Range</b>, also spelled Siwalik, is the outermost and lowest range of the Himalaya. It runs about 2,400 km (1,500 miles) along the edge of the plains, from the Indus to near the Brahmaputra, and is 10–50 km wide. Its hills are mostly about 600–1,500 m (2,000–4,900 ft); in <a href=\"/mountains-of-india/himachal-pradesh/\">Himachal Pradesh</a> they rise from 350 to 1,500 m.",
+ "facts": [
+  [
+   "Also called",
+   "Siwalik or Sivalik Hills, Outer Himalaya, Sub-Himalaya"
+  ],
+  [
+   "Meaning",
+   "“Tresses of Shiva”"
+  ],
+  [
+   "Length",
+   "About 2,400 km / 1,500 miles"
+  ],
+  [
+   "Width",
+   "10–50 km / 6–31 miles"
+  ],
+  [
+   "Typical height",
+   "Mostly about 600–1,500 m (2,000–4,900 ft); sources disagree"
+  ],
+  [
+   "In Himachal",
+   "350–1,500 m (1,150–4,900 ft)"
+  ],
+  [
+   "Rocks",
+   "Young sandstone and conglomerate, about 16–5 million years old"
+  ],
+  [
+   "Southern edge",
+   "The Main Frontal Thrust"
+  ],
+  [
+   "In Nepal",
+   "Churia (Chure) Hills"
+  ]
+ ],
+ "intro": [
+  "The Himalaya rises from the plains in steps. The first step is the Shivalik Range: a long, narrow belt of low, wooded hills, with towns, highways and farms. Behind it rise the Lesser Himalaya, with ranges such as the <a href=\"/mountains-of-india/dhauladhar-range/\">Dhauladhar</a> and the <a href=\"/mountains-of-india/pir-panjal-range/\">Pir Panjal</a>, and behind them the snow peaks of the Great Himalaya.",
+  "Nobody climbs the Shivaliks for a summit, and you need no permit to walk in them. People search for them because they are a staple of geography exams and because millions live in them. In this guide we give the facts with their sources, say plainly where sources disagree, and show where the Shivaliks lie in Himachal. For the whole picture, start with our <a href=\"/mountains-of-india/\">mountains of India</a> guide or the <a href=\"/mountains-of-india/mountain-ranges-of-india/\">mountain ranges of India</a>."
+ ],
+ "extra_sections": [
+  {
+   "id": "where",
+   "label": "Where",
+   "kicker": "Indus to Brahmaputra",
+   "h2": "Where are the Shivalik Hills?",
+   "html": "<p>The Shivaliks run along the southern edge of the whole Himalaya, for about <b>2,400 km (1,500 miles)</b> from the Indus eastward to near the Brahmaputra. The belt is narrow, only <b>10–50 km (6–31 miles)</b> wide.</p><ol class=\"szm-steps\"><li><b>1 · South: Bhabar, Terai and plains</b>Below the hills lies the Bhabar, a belt of coarse gravel washed down from them, then the Terai and the plains.</li><li><b>2 · The Shivalik hills</b>Low ridges of soft sandstone and conglomerate, bounded on the south by the Main Frontal Thrust.</li><li><b>3 · North: the duns</b>Flat valleys lie between the Shivaliks and the Lesser Himalaya. Dehradun is the best-known example.</li><li><b>4 · Behind: the Lesser Himalaya</b>Higher ranges such as the Dhauladhar and the Pir Panjal.</li></ol><p>The range is not continuous. There is a gap of about 90 km (56 miles) between the Teesta and Raidak rivers. In Nepal the same hills are called the <b>Churia</b> or Chure Hills.</p>"
+  },
+  {
+   "id": "height",
+   "label": "Height",
+   "kicker": "Why the answers differ",
+   "h2": "How high is the Shivalik Range?",
+   "html": "<p>Mostly low: these are hills, not snow peaks. But the figures you will read differ, because sources measure different things (a crest, an average, one state) and copy each other.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\"><thead><tr><th>Source</th><th>What it says</th><th>In feet</th></tr></thead><tbody><tr><td><b>Wikipedia</b></td><td>Average elevation 1,500–2,000 m</td><td class=\"n\">4,900–6,600 ft</td></tr><tr><td><b>Mapsofindia (Oct 2026)</b></td><td>Usually 600–1,500 m, up to 2,000 m in the east</td><td class=\"n\">2,000–4,900 ft (6,600 ft)</td></tr><tr><td><b>UGC module, Geography of Himachal Pradesh</b></td><td>350–1,500 m in Himachal</td><td class=\"n\">1,150–4,900 ft</td></tr></tbody></table></div><p>Our reading: in India the Shivaliks are <b>mostly about 600–1,500 m</b>, higher in places. In Himachal the official teaching module gives <b>350–1,500 m</b>.</p><div class=\"szm-call\"><p><b>Is there a highest peak?</b> No single “highest peak of the Shivaliks” is given by a reliable source. Churdhar (3,647 m) in Sirmaur is sometimes named, but it belongs to the Lesser Himalaya, not the Shivaliks.</p></div>"
+  },
+  {
+   "id": "youngest",
+   "label": "Youngest",
+   "kicker": "Young rock, soft hills",
+   "h2": "Why is the Shivalik the youngest Himalayan range?",
+   "html": "<p>The Shivaliks are made of <b>Tertiary sediments</b>, mostly sandstone and conglomerate. They are the solidified debris that rivers washed down from the rising Himalaya, laid down about <b>16 to 5.2 million years ago</b>. These layers were later pushed up along the <b>Main Frontal Thrust</b>, the fault that marks the range’s southern edge. That is why the Shivaliks are called the youngest of the three Himalayan ranges.</p><p>Young rock is also weak rock. The sediments are poorly consolidated and erode easily, so the hills lose soil fast in heavy rain. As early as 1930 a study by Holland and Glover linked forest loss in the outer Himalaya to faster runoff, erosion and floods.</p>"
+  },
+  {
+   "id": "fossils",
+   "label": "Fossils",
+   "kicker": "18 million to 600,000 years",
+   "h2": "Shivalik fossils and the fossil park at Suketi",
+   "html": "<p>The soft rocks of the Shivaliks are famous for their fossils. They hold animals from the Early Miocene to the Middle Pleistocene, about 18 million to 600,000 years ago. Among them:</p><ul class=\"szm-gear\"><li><b>Megalochelys</b>, a giant tortoise</li><li><b>Megantereon</b>, a sabre-toothed cat</li><li><b>Sivatherium</b>, a giant relative of the giraffe</li><li><b>Sivapithecus</b>, an extinct ape</li></ul><p>In Himachal you can see this story at the <b>Shivalik Fossil Park at Suketi</b>, in Sirmaur district, where models of ancient animals stand in the hills that held their fossils.</p>"
+  },
+  {
+   "id": "himachal",
+   "label": "In Himachal",
+   "kicker": "Where Suzu is based",
+   "h2": "The Shivalik hills of Himachal Pradesh",
+   "html": "<p>A large part of lower Himachal lies in the Shivaliks. The UGC teaching module on Himachal’s geography names them: the lower hills of Kangra, Hamirpur, Una and Bilaspur, and the lower parts of Mandi, Solan and Sirmaur.</p><div class=\"szm-cols\"><div class=\"szm-col\"><h3>The land</h3><ul><li>Altitude about 350–1,500 m (1,150–4,900 ft)</li><li>Rainfall about 1,500–1,800 mm (59–71 in) a year</li><li>Soft rock, easily eroded: soil erosion is high</li></ul></div><div class=\"szm-col\"><h3>The step up</h3><ul><li>North of the Shivaliks the land climbs to the <a href=\"/mountains-of-india/dhauladhar-range/\">Dhauladhar</a> above Kangra</li><li>Beyond it, the <a href=\"/mountains-of-india/pir-panjal-range/\">Pir Panjal</a> above Manali</li><li>Then the Great Himalaya of Lahaul and Spiti</li></ul></div></div><p>Our own office is in Bilaspur district, in these hills. From here the climbs of the higher ranges are a day’s drive away: see the <a href=\"/mountains-of-india/himachal-pradesh/\">Himachal Pradesh peaks</a> guide.</p>"
+  }
+ ],
+ "ladder_kicker": "At true height",
+ "ladder_label": "Ranges behind",
+ "ladder_h2": "The higher ranges behind the Shivaliks",
+ "ladder_text": [
+  "The animation draws four summits at their true heights to show how far the land climbs behind the Shivaliks, whose hills mostly stay below 1,500 m. In the Pir Panjal, <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft) and <a href=\"/mountains-of-india/indrasan/\">Indrasan</a> (6,220 m / 20,407 ft) rise above Manali.",
+  "In the Great Himalaya stand <a href=\"/mountains-of-india/yunam-peak/\">Yunam</a> (6,111 m / 20,049 ft) near Baralacha La and, far to the east, <a href=\"/mountains-of-india/kangchenjunga/\">Kangchenjunga</a> (8,586 m / 28,169 ft), India’s highest. Every height comes from our list of the <a href=\"/mountains-of-india/highest-peaks-in-india/\">highest peaks in India</a>."
+ ],
+ "quote_h2": "From the Shivalik hills to your first Himalayan summit",
+ "quote_text": "We are based in the Shivalik hills of Bilaspur and arrange guided climbs in the higher Himachal ranges, from Friendship Peak above Solang to Yunam in Lahaul. Tell us your dates and experience: we pair you with a registered Himachal outfitter and certified guides.",
+ "faq_h2": "Questions people ask about the Shivalik Range",
+ "faqs": [
+  [
+   "Where is the Shivalik Range?",
+   "Along the southern edge of the Himalaya, for about 2,400 km (1,500 miles) from the Indus to near the Brahmaputra. It is the first belt of hills above the plains of north India."
+  ],
+  [
+   "Why is the Shivalik called the youngest range?",
+   "It is made of young Tertiary sediments, about 16 to 5 million years old, eroded from the Himalaya and then pushed up along the Main Frontal Thrust."
+  ],
+  [
+   "What is the height of the Shivalik hills?",
+   "Mostly low: about 600–1,500 m (2,000–4,900 ft) in India, higher in places. Some sources give an average of 1,500–2,000 m. In Himachal Pradesh the range lies at 350–1,500 m."
+  ],
+  [
+   "What are duns?",
+   "Flat valleys between the Shivaliks and the Lesser Himalaya. Dehradun is the best-known example."
+  ],
+  [
+   "What does Shivalik mean?",
+   "“Tresses of Shiva”. The name is also spelled Siwalik or Sivalik."
+  ],
+  [
+   "Which Himachal districts are in the Shivaliks?",
+   "Una, Hamirpur and Bilaspur, and the lower hills of Kangra, Mandi, Solan and Sirmaur."
+  ],
+  [
+   "What is the Shivalik Range called in Nepal?",
+   "The Churia, or Chure, Hills."
+  ],
+  [
+   "Why are the Shivaliks famous for fossils?",
+   "Their soft rocks hold animals from about 18 million to 600,000 years ago, such as the giant tortoise Megalochelys, Sivatherium and the ape Sivapithecus. A fossil park at Suketi, in Himachal’s Sirmaur district, shows them."
+  ]
+ ],
+ "links": [
+  [
+   "/mountains-of-india/",
+   "Mountains of India",
+   "The Indian Himalaya guide"
+  ],
+  [
+   "/mountains-of-india/mountain-ranges-of-india/",
+   "Mountain ranges of India",
+   "Shivalik, Himachal, Himadri and more"
+  ],
+  [
+   "/mountains-of-india/dhauladhar-range/",
+   "Dhauladhar Range",
+   "The next range up, above Kangra"
+  ],
+  [
+   "/mountains-of-india/himachal-pradesh/",
+   "Himachal Pradesh peaks",
+   "The state list and climbing guide"
+  ],
+  [
+   "/adventure/himalayan-peak-expeditions/",
+   "Guided peak climbs",
+   "Friendship Peak to Yunam"
+  ]
+ ],
+ "sources": [
+  [
+   "Wikipedia — Sivalik Hills",
+   "https://en.wikipedia.org/wiki/Sivalik_Hills"
+  ],
+  [
+   "UGC MOOCs (INFLIBNET) — Geography of Himachal Pradesh, physiographic divisions",
+   "https://ugcmoocs.inflibnet.ac.in/assets/uploads/1/147/5129/et/36%20Script200304080803030303.pdf"
+  ],
+  [
+   "Mapsofindia (Oct 2026) — The Shivalik Hills, India’s youngest Himalayan mountain range",
+   "https://www.mapsofindia.com/my-india/india/the-shivalik-hills-indias-youngest-himalayan-mountain-range"
+  ],
+  [
+   "Wikipedia — Shivalik Fossil Park",
+   "https://en.wikipedia.org/wiki/Shivalik_Fossil_Park"
+  ],
+  [
+   "Wikipedia — Suketi",
+   "https://en.wikipedia.org/wiki/Suketi"
+  ]
+ ]
+}

@@ -810,5 +810,14 @@
   "blurb": "Heights, road or trek, open months and tunnels",
   "added": "2026-12-23",
   "commercial": false
+ },
+ "shivalik-range": {
+  "id": 36438,
+  "path": "/mountains-of-india/shivalik-range/",
+  "kind": "guide",
+  "label": "Shivalik Range",
+  "blurb": "The low outer hills of the Himalaya: where, how high, how young",
+  "added": "2026-12-24",
+  "commercial": false
  }
 }
