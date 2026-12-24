@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-24-merged-links",
+ "agent": "Interactive",
+ "summary": "Homepage links go straight to the 14 merged guides",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "fc5a340d4642dbcf9579ad8b7069008384d46c5d6c0ffafb74261109330e07ff",
+   "base_sha256": "98a81bba4fadc9db03454fc41d9f46b6832df6915c3de34f19dfd8b74dd36e9b",
+   "url": "https://suzutravels.com/"
+  },
+  {
+   "target": "index.md",
+   "sha256": "0212be43fb3b44c91e47eeb386178fb32bd1e37d3fa68d1d8876dc7497215627",
+   "base_sha256": "960cbf119075b713614f69ec07541b8acd4812745db22ecc43cc06f1bf8df24c",
+   "url": "https://suzutravels.com/index.md"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T04:09:00Z",
+ "status": "deployed"
+}
