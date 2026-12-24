@@ -40,8 +40,7 @@
    "url": "https://suzutravels.com/nz/sitemap-languages.xml"
   }
  ],
- "attempts": 1,
- "finished_at": "2026-12-24T08:16:14Z",
- "status": "waiting",
- "last_error": "could not fetch live https://suzutravels.com/nz/map-nepal-base.webp (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+ "attempts": 2,
+ "finished_at": "2026-12-24T08:23:39Z",
+ "status": "deployed"
 }
