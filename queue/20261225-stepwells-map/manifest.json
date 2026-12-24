@@ -1,0 +1,16 @@
+{
+ "id": "20261225-stepwells-map",
+ "agent": "Interactive",
+ "summary": "Map image for the stepwells page",
+ "files": [
+  {
+   "target": "nz/stepwells-in-india-map.webp",
+   "source": "nz__stepwells-in-india-map.webp",
+   "sha256": "652fd230c8c6aeda5b5e648f9dbf3a6d149b4fd19712c1b7a05a02268ff7a05c",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/stepwells-in-india-map.webp",
+   "bytes": 76426
+  }
+ ]
+}
