@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-24-india-tourist-map",
+ "agent": "Interactive",
+ "summary": "India tourist map files (webp, jpg, pdf)",
+ "files": [
+  {
+   "target": "nz/india-tourist-map.webp",
+   "source": "nz__india-tourist-map.webp",
+   "sha256": "0a12065377eda3996fa498f08fe42434e3b890d8eb48ca3b45ffe9e5e38484ed",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/india-tourist-map.webp",
+   "bytes": 126406
+  },
+  {
+   "target": "nz/india-tourist-map-large.jpg",
+   "source": "nz__india-tourist-map-large.jpg",
+   "sha256": "b1d9424530b71d16fe17db5188e5bc519cfa3b1142100c7ff2eae7eaae9e2124",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/india-tourist-map-large.jpg",
+   "bytes": 657235
+  },
+  {
+   "target": "nz/india-tourist-map.pdf",
+   "source": "nz__india-tourist-map.pdf",
+   "sha256": "eeb402dffe20f93294d7cf61422712c812fe2e5e7b966dae10c974839578766d",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/india-tourist-map.pdf",
+   "bytes": 794659
+  }
+ ]
+}
