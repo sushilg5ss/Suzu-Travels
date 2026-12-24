@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-24-himalaya-map",
+ "agent": "Interactive",
+ "summary": "Own relief map of the Himalayas (image files)",
+ "files": [
+  {
+   "target": "nz/himalayas-map.webp",
+   "source": "nz__himalayas-map.webp",
+   "sha256": "53b5c5c81cdbcc4d6ac02fb8837dd020a92c052838c32c5e1a83330cd2bee372",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/himalayas-map.webp",
+   "bytes": 493962
+  },
+  {
+   "target": "nz/himalayas-map-large.jpg",
+   "source": "nz__himalayas-map-large.jpg",
+   "sha256": "4fbf5cb22e184d3364a59c5b7faf32dbd54becdf5b3e8dbc27e964c34665264b",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/himalayas-map-large.jpg",
+   "bytes": 1234044
+  }
+ ]
+}
