@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-24-language-sitemap-2",
+ "agent": "Interactive",
+ "summary": "Language sitemap: hreflang for 190 pages in 32 groups",
+ "files": [
+  {
+   "target": "nz/sitemap-languages.xml",
+   "sha256": "a9c421e71c18875bb5a2a715eac2097fd335ec54c39351b58f55194d4199e515",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/sitemap-languages.xml"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T03:46:18Z",
+ "status": "waiting",
+ "last_error": "could not fetch live https://suzutravels.com/nz/sitemap-languages.xml (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+}
