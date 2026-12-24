@@ -58,8 +58,7 @@
    "url": "https://suzutravels.com/nz/map-goa-base.webp"
   }
  ],
- "attempts": 1,
- "finished_at": "2026-12-24T07:22:44Z",
- "status": "waiting",
- "last_error": "could not fetch live https://suzutravels.com/nz/map-kashmir.webp (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+ "attempts": 2,
+ "finished_at": "2026-12-24T07:32:23Z",
+ "status": "deployed"
 }
