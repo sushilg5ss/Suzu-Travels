@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-24-visitors-15-languages",
+ "agent": "Interactive",
+ "summary": "Homepage: 18 visitor guides, 6 new languages, new language guides; text version for AI search",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "cf3ce35e6dcca09bfb80d7b4e66c885d61b6b055c4e62e0183f621543621870d",
+   "base_sha256": "686b8d9200408fd853b45656cdba6c7e1dd9bb6cd5911b7313eef9053072dce7",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 864913
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "0245a507d15dca342bd31a54918ab74166bb0f678e9271b7ab07646b698566a5",
+   "base_sha256": "02fb4ab57912e675cbeae5f52b881fe0b047969a9e8cd4ee89e324cbae2d0f86",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 20639
+  }
+ ]
+}
