@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-24-india-tourist-map",
+ "agent": "Interactive",
+ "summary": "India tourist map files (webp, jpg, pdf)",
+ "files": [
+  {
+   "target": "nz/india-tourist-map.webp",
+   "sha256": "0a12065377eda3996fa498f08fe42434e3b890d8eb48ca3b45ffe9e5e38484ed",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/india-tourist-map.webp"
+  },
+  {
+   "target": "nz/india-tourist-map-large.jpg",
+   "sha256": "b1d9424530b71d16fe17db5188e5bc519cfa3b1142100c7ff2eae7eaae9e2124",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/india-tourist-map-large.jpg"
+  },
+  {
+   "target": "nz/india-tourist-map.pdf",
+   "sha256": "eeb402dffe20f93294d7cf61422712c812fe2e5e7b966dae10c974839578766d",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/india-tourist-map.pdf"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T06:58:18Z",
+ "status": "rolled_back",
+ "error": "live SHA did not match after upload: ['nz/india-tourist-map-large.jpg']"
+}
