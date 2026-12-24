@@ -1,0 +1,22 @@
+{
+ "id": "20261225-emergency-card",
+ "agent": "Interactive",
+ "summary": "Printable India emergency card (PDF and preview)",
+ "files": [
+  {
+   "target": "nz/india-emergency-card.pdf",
+   "sha256": "83559711e00307be9daaab80391972829829876fef2f2968550a9293b6693332",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/india-emergency-card.pdf"
+  },
+  {
+   "target": "nz/india-emergency-card.webp",
+   "sha256": "ad5894840f802033b028fd04e3796f26f6fc4681e9ff96207a8394b6ef034d90",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/india-emergency-card.webp"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T21:50:42Z",
+ "status": "deployed"
+}
