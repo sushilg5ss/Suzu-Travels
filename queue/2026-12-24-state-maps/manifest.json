@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-24-state-maps",
+ "agent": "Interactive",
+ "summary": "Relief maps of Himachal, Rajasthan, Kerala",
+ "files": [
+  {
+   "target": "nz/map-himachal.webp",
+   "source": "nz__map-himachal.webp",
+   "sha256": "46f4a0d86aecff241b2316ce2461171a4f0ca035f488430b2e458e26407cc861",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-himachal.webp",
+   "bytes": 345238
+  },
+  {
+   "target": "nz/map-himachal.pdf",
+   "source": "nz__map-himachal.pdf",
+   "sha256": "3dd18cf23aa367b911235b1a22b52f1868514859684512a43f3c893ed065be3d",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-himachal.pdf",
+   "bytes": 4866421
+  },
+  {
+   "target": "nz/map-himachal-base.webp",
+   "source": "nz__map-himachal-base.webp",
+   "sha256": "a4d97c3a1d9a24231b3e8956f96d6a5b17143c185d14404a29e091018d2516ac",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-himachal-base.webp",
+   "bytes": 367256
+  },
+  {
+   "target": "nz/map-rajasthan.webp",
+   "source": "nz__map-rajasthan.webp",
+   "sha256": "1c7968ba216ec90d0e2f5494c5bbcd0c414df362b7d19c9eafe8f3b300c63835",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-rajasthan.webp",
+   "bytes": 132196
+  },
+  {
+   "target": "nz/map-rajasthan.pdf",
+   "source": "nz__map-rajasthan.pdf",
+   "sha256": "525fe28dd98f188d90184f43ee93da8d2ef6ee0c7967f4cee13fff748dcc01ee",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-rajasthan.pdf",
+   "bytes": 1961565
+  },
+  {
+   "target": "nz/map-rajasthan-base.webp",
+   "source": "nz__map-rajasthan-base.webp",
+   "sha256": "404978acd8f3afb9fe651d44aceffbeadd3b9b490683fe80640737f08c682813",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-rajasthan-base.webp",
+   "bytes": 123424
+  },
+  {
+   "target": "nz/map-kerala.webp",
+   "source": "nz__map-kerala.webp",
+   "sha256": "6e1e152f699476a2f95073e9fd86a69a6ce262b38511b81aabe9b54353aa3936",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-kerala.webp",
+   "bytes": 148070
+  },
+  {
+   "target": "nz/map-kerala.pdf",
+   "source": "nz__map-kerala.pdf",
+   "sha256": "22e64498e0508a37992b7dfb0081741cccd4eead1a796afcb5a7789d393d671e",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-kerala.pdf",
+   "bytes": 2537830
+  },
+  {
+   "target": "nz/map-kerala-base.webp",
+   "source": "nz__map-kerala-base.webp",
+   "sha256": "ab2fdd8b275f0a4f2d78c4f79f87e39fbc4f34a52584a4ac03b0def311614034",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-kerala-base.webp",
+   "bytes": 146268
+  }
+ ]
+}
