@@ -1,0 +1,601 @@
+place,region,latitude,longitude,month,average_day_max_c,average_night_min_c,rain_mm,days_with_5mm_rain
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,1,19,8,31,2
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,2,24,11,20,1
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,3,30,16,24,2
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,4,37,22,7,0
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,5,39,26,36,2
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,6,38,28,69,4
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,7,34,27,236,13
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,8,33,26,168,11
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,9,33,25,127,6
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,10,32,20,20,1
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,11,27,15,6,0
+Delhi,"Delhi, Agra and Rajasthan",28.61,77.21,12,22,10,7,0
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,1,20,8,27,2
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,2,25,12,10,0
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,3,31,17,13,1
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,4,38,23,6,0
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,5,39,26,21,1
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,6,39,28,72,4
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,7,34,27,225,13
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,8,32,26,218,14
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,9,32,25,148,7
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,10,32,20,28,1
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,11,27,15,4,0
+Agra,"Delhi, Agra and Rajasthan",27.18,78.02,12,22,10,7,1
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,1,21,9,17,1
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,2,26,13,3,0
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,3,31,18,11,1
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,4,37,23,6,0
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,5,40,27,20,1
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,6,38,28,65,3
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,7,33,26,231,12
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,8,31,25,189,12
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,9,32,24,89,5
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,10,32,20,22,1
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,11,27,15,5,0
+Jaipur,"Delhi, Agra and Rajasthan",26.92,75.79,12,23,11,8,0
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,1,22,10,11,1
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,2,26,13,2,0
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,3,31,18,5,0
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,4,37,23,3,0
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,5,39,27,14,0
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,6,37,27,65,4
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,7,33,25,178,10
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,8,30,24,196,10
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,9,31,23,67,4
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,10,32,21,19,1
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,11,28,16,5,0
+Pushkar,"Delhi, Agra and Rajasthan",26.49,74.55,12,24,12,4,0
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,1,21,9,26,1
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,2,25,13,3,0
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,3,31,18,10,1
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,4,37,23,3,0
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,5,40,27,16,1
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,6,38,28,89,4
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,7,32,25,294,17
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,8,30,24,293,15
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,9,31,24,142,8
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,10,31,20,25,1
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,11,27,15,12,0
+Ranthambore,"Delhi, Agra and Rajasthan",26.00,76.45,12,22,11,7,0
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,1,24,10,6,0
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,2,28,14,2,0
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,3,33,19,3,0
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,4,38,25,2,0
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,5,40,28,16,0
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,6,38,28,60,3
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,7,35,27,135,7
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,8,32,26,184,8
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,9,34,25,62,3
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,10,34,22,11,1
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,11,29,16,6,0
+Jodhpur,"Delhi, Agra and Rajasthan",26.29,73.02,12,25,12,2,0
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,1,23,10,7,0
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,2,27,13,0,0
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,3,32,18,6,0
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,4,37,23,2,0
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,5,38,26,24,1
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,6,35,25,112,6
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,7,30,24,259,13
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,8,29,23,279,13
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,9,30,23,136,8
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,10,31,20,29,2
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,11,28,16,10,0
+Udaipur,"Delhi, Agra and Rajasthan",24.58,73.71,12,24,12,5,0
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,1,22,9,5,0
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,2,27,14,1,0
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,3,32,19,4,0
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,4,38,25,2,0
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,5,41,27,5,0
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,6,40,28,22,1
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,7,37,28,79,5
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,8,35,26,85,4
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,9,36,26,36,2
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,10,35,23,5,0
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,11,29,17,3,0
+Jaisalmer,"Delhi, Agra and Rajasthan",26.91,70.92,12,24,11,2,0
+Varanasi,Ganges plain and Punjab,25.32,82.99,1,22,10,14,1
+Varanasi,Ganges plain and Punjab,25.32,82.99,2,27,13,11,1
+Varanasi,Ganges plain and Punjab,25.32,82.99,3,32,18,18,1
+Varanasi,Ganges plain and Punjab,25.32,82.99,4,39,24,7,0
+Varanasi,Ganges plain and Punjab,25.32,82.99,5,39,27,29,1
+Varanasi,Ganges plain and Punjab,25.32,82.99,6,38,28,147,9
+Varanasi,Ganges plain and Punjab,25.32,82.99,7,33,27,358,18
+Varanasi,Ganges plain and Punjab,25.32,82.99,8,32,26,329,18
+Varanasi,Ganges plain and Punjab,25.32,82.99,9,32,26,245,15
+Varanasi,Ganges plain and Punjab,25.32,82.99,10,31,22,67,3
+Varanasi,Ganges plain and Punjab,25.32,82.99,11,28,16,2,0
+Varanasi,Ganges plain and Punjab,25.32,82.99,12,23,12,7,0
+Lucknow,Ganges plain and Punjab,26.85,80.95,1,21,9,21,1
+Lucknow,Ganges plain and Punjab,26.85,80.95,2,25,12,14,1
+Lucknow,Ganges plain and Punjab,26.85,80.95,3,32,17,19,1
+Lucknow,Ganges plain and Punjab,26.85,80.95,4,38,23,8,0
+Lucknow,Ganges plain and Punjab,26.85,80.95,5,38,26,27,2
+Lucknow,Ganges plain and Punjab,26.85,80.95,6,38,28,107,6
+Lucknow,Ganges plain and Punjab,26.85,80.95,7,33,27,345,18
+Lucknow,Ganges plain and Punjab,26.85,80.95,8,32,26,286,16
+Lucknow,Ganges plain and Punjab,26.85,80.95,9,32,25,209,10
+Lucknow,Ganges plain and Punjab,26.85,80.95,10,32,21,42,2
+Lucknow,Ganges plain and Punjab,26.85,80.95,11,28,15,2,0
+Lucknow,Ganges plain and Punjab,26.85,80.95,12,23,11,7,0
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,1,22,10,15,1
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,2,27,13,13,1
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,3,33,18,16,1
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,4,38,23,9,0
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,5,39,26,45,2
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,6,37,28,154,9
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,7,33,27,292,16
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,8,32,26,299,18
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,9,32,25,276,16
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,10,31,22,86,5
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,11,28,16,1,0
+Bodh Gaya,Ganges plain and Punjab,24.70,84.99,12,24,11,7,1
+Rishikesh,Ganges plain and Punjab,30.09,78.27,1,19,6,36,2
+Rishikesh,Ganges plain and Punjab,30.09,78.27,2,22,9,34,2
+Rishikesh,Ganges plain and Punjab,30.09,78.27,3,28,13,36,2
+Rishikesh,Ganges plain and Punjab,30.09,78.27,4,34,17,13,0
+Rishikesh,Ganges plain and Punjab,30.09,78.27,5,35,21,49,2
+Rishikesh,Ganges plain and Punjab,30.09,78.27,6,35,24,97,5
+Rishikesh,Ganges plain and Punjab,30.09,78.27,7,31,25,332,17
+Rishikesh,Ganges plain and Punjab,30.09,78.27,8,31,24,324,17
+Rishikesh,Ganges plain and Punjab,30.09,78.27,9,31,23,208,6
+Rishikesh,Ganges plain and Punjab,30.09,78.27,10,29,17,29,1
+Rishikesh,Ganges plain and Punjab,30.09,78.27,11,25,12,3,0
+Rishikesh,Ganges plain and Punjab,30.09,78.27,12,20,7,10,0
+Amritsar,Ganges plain and Punjab,31.63,74.87,1,17,6,55,3
+Amritsar,Ganges plain and Punjab,31.63,74.87,2,21,9,52,3
+Amritsar,Ganges plain and Punjab,31.63,74.87,3,26,13,45,2
+Amritsar,Ganges plain and Punjab,31.63,74.87,4,34,19,25,1
+Amritsar,Ganges plain and Punjab,31.63,74.87,5,38,23,23,2
+Amritsar,Ganges plain and Punjab,31.63,74.87,6,38,26,49,3
+Amritsar,Ganges plain and Punjab,31.63,74.87,7,34,26,191,11
+Amritsar,Ganges plain and Punjab,31.63,74.87,8,33,26,186,10
+Amritsar,Ganges plain and Punjab,31.63,74.87,9,33,24,75,4
+Amritsar,Ganges plain and Punjab,31.63,74.87,10,31,18,25,1
+Amritsar,Ganges plain and Punjab,31.63,74.87,11,25,12,23,2
+Amritsar,Ganges plain and Punjab,31.63,74.87,12,20,7,14,1
+Chandigarh,Ganges plain and Punjab,30.73,76.78,1,18,8,52,2
+Chandigarh,Ganges plain and Punjab,30.73,76.78,2,22,11,39,2
+Chandigarh,Ganges plain and Punjab,30.73,76.78,3,28,15,34,2
+Chandigarh,Ganges plain and Punjab,30.73,76.78,4,34,20,18,1
+Chandigarh,Ganges plain and Punjab,30.73,76.78,5,37,24,26,1
+Chandigarh,Ganges plain and Punjab,30.73,76.78,6,37,26,89,3
+Chandigarh,Ganges plain and Punjab,30.73,76.78,7,33,26,206,9
+Chandigarh,Ganges plain and Punjab,30.73,76.78,8,31,25,180,10
+Chandigarh,Ganges plain and Punjab,30.73,76.78,9,32,24,106,4
+Chandigarh,Ganges plain and Punjab,30.73,76.78,10,30,19,18,1
+Chandigarh,Ganges plain and Punjab,30.73,76.78,11,25,14,8,1
+Chandigarh,Ganges plain and Punjab,30.73,76.78,12,20,9,12,1
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,1,10,-1,85,5
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,2,13,0,86,4
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,3,16,4,86,5
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,4,21,8,67,4
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,5,24,12,70,5
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,6,25,15,119,7
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,7,23,16,295,17
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,8,22,16,284,18
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,9,22,13,149,9
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,10,19,8,30,1
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,11,16,4,22,1
+Shimla,"Himalaya, up to 2,300 m",31.10,77.17,12,13,1,23,2
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,1,9,2,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,2,10,2,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,3,13,5,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,4,17,9,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,5,21,12,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,6,24,16,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,7,24,19,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,8,24,19,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,9,23,17,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,10,19,11,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,11,15,6,,
+Manali,"Himalaya, up to 2,300 m",32.24,77.19,12,11,3,,
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,1,12,6,114,5
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,2,14,7,113,5
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,3,18,11,105,6
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,4,24,15,97,5
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,5,26,18,65,4
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,6,27,21,114,8
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,7,25,21,457,20
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,8,24,20,472,21
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,9,24,19,193,12
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,10,21,15,36,2
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,11,17,11,22,1
+Dharamshala,"Himalaya, up to 2,300 m",32.22,76.32,12,14,8,41,2
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,1,10,1,73,4
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,2,11,2,93,4
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,3,15,6,100,6
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,4,20,10,76,4
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,5,22,13,115,9
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,6,23,15,189,13
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,7,21,16,545,27
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,8,21,16,503,25
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,9,20,14,284,15
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,10,18,11,55,2
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,11,15,6,24,1
+Mussoorie,"Himalaya, up to 2,300 m",30.46,78.07,12,12,4,24,1
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,1,12,2,53,3
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,2,13,3,73,4
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,3,17,7,77,4
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,4,22,11,61,4
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,5,23,14,109,8
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,6,23,16,177,12
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,7,22,16,462,21
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,8,22,16,387,21
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,9,21,15,232,12
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,10,19,11,110,2
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,11,16,6,8,0
+Nainital,"Himalaya, up to 2,300 m",29.38,79.46,12,13,3,20,1
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,1,2,-6,128,7
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,2,5,-4,125,6
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,3,11,0,177,9
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,4,18,5,183,10
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,5,23,9,100,7
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,6,26,14,72,4
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,7,28,18,186,9
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,8,28,17,153,8
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,9,27,14,56,3
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,10,21,7,49,3
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,11,13,1,84,5
+Srinagar,"Himalaya, up to 2,300 m",34.08,74.80,12,6,-4,71,4
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,1,11,2,37,2
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,2,12,3,61,3
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,3,16,6,95,6
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,4,19,9,132,8
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,5,20,12,278,16
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,6,21,15,503,21
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,7,21,15,751,22
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,8,21,15,541,19
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,9,20,15,481,18
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,10,19,11,183,7
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,11,16,7,31,2
+Darjeeling,"Himalaya, up to 2,300 m",27.04,88.26,12,13,4,30,2
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,1,13,4,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,2,15,6,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,3,18,9,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,4,21,11,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,5,22,14,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,6,23,17,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,7,23,18,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,8,23,18,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,9,23,17,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,10,21,13,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,11,18,9,,
+Gangtok,"Himalaya, up to 2,300 m",27.33,88.61,12,15,6,,
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,1,16,6,18,0
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,2,18,7,24,1
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,3,21,11,50,2
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,4,23,15,115,7
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,5,23,16,274,12
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,6,24,18,400,14
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,7,24,19,395,16
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,8,24,19,263,14
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,9,24,18,226,12
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,10,22,15,182,7
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,11,20,10,26,1
+Shillong,"Himalaya, up to 2,300 m",25.57,91.88,12,17,7,21,1
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,1,-1,-8,105,5
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,2,0,-7,95,5
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,3,4,-3,130,8
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,4,10,2,141,8
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,5,15,5,162,13
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,6,18,9,147,10
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,7,20,12,236,14
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,8,20,11,195,11
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,9,18,8,99,6
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,10,13,3,63,4
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,11,6,-2,55,3
+Gulmarg,"High Himalaya, above 2,600 m",34.05,74.38,12,3,-5,29,2
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,1,-5,-13,35,2
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,2,-4,-12,27,1
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,3,0,-7,22,1
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,4,6,-3,31,2
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,5,12,2,42,2
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,6,17,6,52,4
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,7,22,12,36,2
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,8,22,12,28,2
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,9,18,8,25,2
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,10,10,1,11,0
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,11,3,-5,11,0
+Leh,"High Himalaya, above 2,600 m",34.16,77.58,12,-2,-11,12,0
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,1,-8,-15,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,2,-8,-15,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,3,-5,-12,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,4,0,-8,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,5,5,-4,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,6,12,2,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,7,19,8,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,8,19,9,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,9,16,5,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,10,7,-4,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,11,1,-8,,
+Kaza (Spiti),"High Himalaya, above 2,600 m",32.23,78.07,12,-5,-14,,
+Mumbai,West and centre,18.94,72.83,1,29,19,1,0
+Mumbai,West and centre,18.94,72.83,2,30,20,0,0
+Mumbai,West and centre,18.94,72.83,3,32,23,2,0
+Mumbai,West and centre,18.94,72.83,4,32,25,0,0
+Mumbai,West and centre,18.94,72.83,5,32,27,46,1
+Mumbai,West and centre,18.94,72.83,6,30,27,461,19
+Mumbai,West and centre,18.94,72.83,7,28,26,793,28
+Mumbai,West and centre,18.94,72.83,8,28,26,482,20
+Mumbai,West and centre,18.94,72.83,9,28,25,453,18
+Mumbai,West and centre,18.94,72.83,10,31,25,117,6
+Mumbai,West and centre,18.94,72.83,11,32,23,6,0
+Mumbai,West and centre,18.94,72.83,12,30,21,17,0
+Pune,West and centre,18.52,73.86,1,29,16,3,0
+Pune,West and centre,18.52,73.86,2,32,17,1,0
+Pune,West and centre,18.52,73.86,3,35,20,3,0
+Pune,West and centre,18.52,73.86,4,38,23,5,0
+Pune,West and centre,18.52,73.86,5,36,23,40,1
+Pune,West and centre,18.52,73.86,6,30,23,202,12
+Pune,West and centre,18.52,73.86,7,27,23,289,17
+Pune,West and centre,18.52,73.86,8,27,22,216,10
+Pune,West and centre,18.52,73.86,9,28,22,250,12
+Pune,West and centre,18.52,73.86,10,29,21,105,7
+Pune,West and centre,18.52,73.86,11,30,18,13,1
+Pune,West and centre,18.52,73.86,12,29,16,10,0
+Ahmedabad,West and centre,23.02,72.57,1,27,14,1,0
+Ahmedabad,West and centre,23.02,72.57,2,31,17,0,0
+Ahmedabad,West and centre,23.02,72.57,3,36,21,2,0
+Ahmedabad,West and centre,23.02,72.57,4,40,25,2,0
+Ahmedabad,West and centre,23.02,72.57,5,41,28,14,0
+Ahmedabad,West and centre,23.02,72.57,6,38,28,89,5
+Ahmedabad,West and centre,23.02,72.57,7,32,26,423,14
+Ahmedabad,West and centre,23.02,72.57,8,31,25,307,12
+Ahmedabad,West and centre,23.02,72.57,9,32,25,177,9
+Ahmedabad,West and centre,23.02,72.57,10,34,23,41,2
+Ahmedabad,West and centre,23.02,72.57,11,32,19,8,0
+Ahmedabad,West and centre,23.02,72.57,12,28,16,3,0
+Bhuj (Kutch),West and centre,23.24,69.67,1,25,13,1,0
+Bhuj (Kutch),West and centre,23.24,69.67,2,30,16,0,0
+Bhuj (Kutch),West and centre,23.24,69.67,3,34,20,1,0
+Bhuj (Kutch),West and centre,23.24,69.67,4,38,24,0,0
+Bhuj (Kutch),West and centre,23.24,69.67,5,38,26,4,0
+Bhuj (Kutch),West and centre,23.24,69.67,6,36,27,65,3
+Bhuj (Kutch),West and centre,23.24,69.67,7,32,26,211,7
+Bhuj (Kutch),West and centre,23.24,69.67,8,31,25,206,7
+Bhuj (Kutch),West and centre,23.24,69.67,9,32,25,120,6
+Bhuj (Kutch),West and centre,23.24,69.67,10,34,23,23,1
+Bhuj (Kutch),West and centre,23.24,69.67,11,31,18,6,0
+Bhuj (Kutch),West and centre,23.24,69.67,12,26,14,1,0
+Bhopal,West and centre,23.26,77.41,1,24,11,13,1
+Bhopal,West and centre,23.26,77.41,2,28,14,3,0
+Bhopal,West and centre,23.26,77.41,3,33,19,8,0
+Bhopal,West and centre,23.26,77.41,4,38,24,6,0
+Bhopal,West and centre,23.26,77.41,5,39,27,7,0
+Bhopal,West and centre,23.26,77.41,6,36,26,147,8
+Bhopal,West and centre,23.26,77.41,7,29,24,448,20
+Bhopal,West and centre,23.26,77.41,8,28,23,447,18
+Bhopal,West and centre,23.26,77.41,9,29,23,243,14
+Bhopal,West and centre,23.26,77.41,10,31,20,33,2
+Bhopal,West and centre,23.26,77.41,11,28,16,5,0
+Bhopal,West and centre,23.26,77.41,12,25,12,13,1
+Khajuraho,West and centre,24.83,79.92,1,23,10,28,1
+Khajuraho,West and centre,24.83,79.92,2,27,13,9,1
+Khajuraho,West and centre,24.83,79.92,3,33,18,14,1
+Khajuraho,West and centre,24.83,79.92,4,39,23,6,0
+Khajuraho,West and centre,24.83,79.92,5,41,27,13,1
+Khajuraho,West and centre,24.83,79.92,6,38,28,110,6
+Khajuraho,West and centre,24.83,79.92,7,33,26,384,18
+Khajuraho,West and centre,24.83,79.92,8,31,25,358,19
+Khajuraho,West and centre,24.83,79.92,9,32,25,216,12
+Khajuraho,West and centre,24.83,79.92,10,32,21,36,2
+Khajuraho,West and centre,24.83,79.92,11,28,16,1,0
+Khajuraho,West and centre,24.83,79.92,12,24,11,11,1
+Bandhavgarh,West and centre,23.72,81.02,1,23,11,13,1
+Bandhavgarh,West and centre,23.72,81.02,2,28,14,14,1
+Bandhavgarh,West and centre,23.72,81.02,3,32,18,18,1
+Bandhavgarh,West and centre,23.72,81.02,4,38,23,8,0
+Bandhavgarh,West and centre,23.72,81.02,5,39,26,15,1
+Bandhavgarh,West and centre,23.72,81.02,6,36,27,159,9
+Bandhavgarh,West and centre,23.72,81.02,7,31,24,378,20
+Bandhavgarh,West and centre,23.72,81.02,8,30,24,399,20
+Bandhavgarh,West and centre,23.72,81.02,9,30,23,244,15
+Bandhavgarh,West and centre,23.72,81.02,10,30,20,41,3
+Bandhavgarh,West and centre,23.72,81.02,11,27,16,3,0
+Bandhavgarh,West and centre,23.72,81.02,12,24,12,9,1
+Pench,West and centre,21.70,79.30,1,26,14,12,1
+Pench,West and centre,21.70,79.30,2,29,17,11,1
+Pench,West and centre,21.70,79.30,3,33,20,10,1
+Pench,West and centre,21.70,79.30,4,38,24,15,1
+Pench,West and centre,21.70,79.30,5,38,26,15,1
+Pench,West and centre,21.70,79.30,6,34,26,184,10
+Pench,West and centre,21.70,79.30,7,29,24,488,20
+Pench,West and centre,21.70,79.30,8,29,23,342,16
+Pench,West and centre,21.70,79.30,9,29,23,260,16
+Pench,West and centre,21.70,79.30,10,30,21,54,4
+Pench,West and centre,21.70,79.30,11,28,17,7,0
+Pench,West and centre,21.70,79.30,12,26,15,10,1
+Goa (Panjim),South,15.49,73.83,1,31,21,6,0
+Goa (Panjim),South,15.49,73.83,2,32,21,0,0
+Goa (Panjim),South,15.49,73.83,3,32,23,3,0
+Goa (Panjim),South,15.49,73.83,4,33,26,5,0
+Goa (Panjim),South,15.49,73.83,5,32,27,126,5
+Goa (Panjim),South,15.49,73.83,6,29,25,791,25
+Goa (Panjim),South,15.49,73.83,7,27,25,970,29
+Goa (Panjim),South,15.49,73.83,8,27,25,562,24
+Goa (Panjim),South,15.49,73.83,9,28,24,353,18
+Goa (Panjim),South,15.49,73.83,10,30,24,203,10
+Goa (Panjim),South,15.49,73.83,11,32,23,41,2
+Goa (Panjim),South,15.49,73.83,12,32,22,13,1
+Kochi,South,9.97,76.28,1,30,23,49,2
+Kochi,South,9.97,76.28,2,31,24,21,1
+Kochi,South,9.97,76.28,3,31,25,67,4
+Kochi,South,9.97,76.28,4,31,26,148,10
+Kochi,South,9.97,76.28,5,30,25,515,22
+Kochi,South,9.97,76.28,6,28,25,501,26
+Kochi,South,9.97,76.28,7,28,24,454,24
+Kochi,South,9.97,76.28,8,27,24,404,19
+Kochi,South,9.97,76.28,9,28,24,297,18
+Kochi,South,9.97,76.28,10,28,24,317,16
+Kochi,South,9.97,76.28,11,29,24,170,10
+Kochi,South,9.97,76.28,12,29,24,58,3
+Munnar,South,10.09,77.06,1,23,13,63,3
+Munnar,South,10.09,77.06,2,24,13,40,2
+Munnar,South,10.09,77.06,3,25,15,82,5
+Munnar,South,10.09,77.06,4,25,17,177,11
+Munnar,South,10.09,77.06,5,23,17,502,22
+Munnar,South,10.09,77.06,6,21,17,491,22
+Munnar,South,10.09,77.06,7,20,16,606,22
+Munnar,South,10.09,77.06,8,21,16,634,19
+Munnar,South,10.09,77.06,9,21,16,405,18
+Munnar,South,10.09,77.06,10,22,16,488,20
+Munnar,South,10.09,77.06,11,22,15,308,13
+Munnar,South,10.09,77.06,12,22,14,116,6
+Thiruvananthapuram,South,8.52,76.94,1,31,22,49,2
+Thiruvananthapuram,South,8.52,76.94,2,32,23,24,1
+Thiruvananthapuram,South,8.52,76.94,3,33,24,86,6
+Thiruvananthapuram,South,8.52,76.94,4,32,25,179,13
+Thiruvananthapuram,South,8.52,76.94,5,30,25,388,20
+Thiruvananthapuram,South,8.52,76.94,6,29,24,273,19
+Thiruvananthapuram,South,8.52,76.94,7,28,24,219,14
+Thiruvananthapuram,South,8.52,76.94,8,28,24,237,13
+Thiruvananthapuram,South,8.52,76.94,9,28,24,211,13
+Thiruvananthapuram,South,8.52,76.94,10,29,24,335,18
+Thiruvananthapuram,South,8.52,76.94,11,29,23,244,13
+Thiruvananthapuram,South,8.52,76.94,12,30,23,99,4
+Bengaluru,South,12.97,77.59,1,27,16,13,1
+Bengaluru,South,12.97,77.59,2,30,17,4,0
+Bengaluru,South,12.97,77.59,3,33,19,16,1
+Bengaluru,South,12.97,77.59,4,34,21,27,2
+Bengaluru,South,12.97,77.59,5,31,21,119,8
+Bengaluru,South,12.97,77.59,6,28,20,136,9
+Bengaluru,South,12.97,77.59,7,27,20,174,12
+Bengaluru,South,12.97,77.59,8,27,20,150,10
+Bengaluru,South,12.97,77.59,9,27,19,144,10
+Bengaluru,South,12.97,77.59,10,27,19,154,11
+Bengaluru,South,12.97,77.59,11,27,18,75,4
+Bengaluru,South,12.97,77.59,12,26,17,34,2
+Mysuru,South,12.30,76.65,1,29,17,9,0
+Mysuru,South,12.30,76.65,2,32,18,5,0
+Mysuru,South,12.30,76.65,3,34,20,20,1
+Mysuru,South,12.30,76.65,4,35,22,36,2
+Mysuru,South,12.30,76.65,5,32,22,166,10
+Mysuru,South,12.30,76.65,6,29,21,135,9
+Mysuru,South,12.30,76.65,7,27,21,179,11
+Mysuru,South,12.30,76.65,8,28,20,168,10
+Mysuru,South,12.30,76.65,9,28,20,138,9
+Mysuru,South,12.30,76.65,10,28,20,182,11
+Mysuru,South,12.30,76.65,11,28,19,83,5
+Mysuru,South,12.30,76.65,12,28,18,39,2
+Hampi,South,15.34,76.46,1,31,19,2,0
+Hampi,South,15.34,76.46,2,34,20,1,0
+Hampi,South,15.34,76.46,3,37,23,2,0
+Hampi,South,15.34,76.46,4,39,26,10,1
+Hampi,South,15.34,76.46,5,37,26,45,2
+Hampi,South,15.34,76.46,6,32,24,109,7
+Hampi,South,15.34,76.46,7,30,23,142,9
+Hampi,South,15.34,76.46,8,30,23,115,8
+Hampi,South,15.34,76.46,9,30,23,154,10
+Hampi,South,15.34,76.46,10,31,22,107,8
+Hampi,South,15.34,76.46,11,31,20,33,2
+Hampi,South,15.34,76.46,12,30,19,14,1
+Ooty,South,11.41,76.70,1,18,9,51,4
+Ooty,South,11.41,76.70,2,20,9,20,1
+Ooty,South,11.41,76.70,3,21,11,52,3
+Ooty,South,11.41,76.70,4,22,12,72,4
+Ooty,South,11.41,76.70,5,21,14,231,13
+Ooty,South,11.41,76.70,6,19,13,197,12
+Ooty,South,11.41,76.70,7,18,13,253,14
+Ooty,South,11.41,76.70,8,18,12,252,12
+Ooty,South,11.41,76.70,9,19,12,170,10
+Ooty,South,11.41,76.70,10,19,12,272,16
+Ooty,South,11.41,76.70,11,18,11,161,9
+Ooty,South,11.41,76.70,12,18,10,99,6
+Hyderabad,South,17.38,78.48,1,29,17,6,0
+Hyderabad,South,17.38,78.48,2,32,19,3,0
+Hyderabad,South,17.38,78.48,3,35,22,9,0
+Hyderabad,South,17.38,78.48,4,37,24,16,1
+Hyderabad,South,17.38,78.48,5,37,26,35,2
+Hyderabad,South,17.38,78.48,6,33,25,136,9
+Hyderabad,South,17.38,78.48,7,29,23,231,12
+Hyderabad,South,17.38,78.48,8,29,23,179,10
+Hyderabad,South,17.38,78.48,9,29,23,189,12
+Hyderabad,South,17.38,78.48,10,30,21,94,6
+Hyderabad,South,17.38,78.48,11,29,19,16,1
+Hyderabad,South,17.38,78.48,12,28,17,9,0
+Chennai,South,13.08,80.27,1,28,22,29,1
+Chennai,South,13.08,80.27,2,30,22,5,0
+Chennai,South,13.08,80.27,3,32,24,11,0
+Chennai,South,13.08,80.27,4,34,27,10,0
+Chennai,South,13.08,80.27,5,35,28,84,4
+Chennai,South,13.08,80.27,6,35,28,69,4
+Chennai,South,13.08,80.27,7,34,27,117,8
+Chennai,South,13.08,80.27,8,33,26,149,10
+Chennai,South,13.08,80.27,9,32,26,152,10
+Chennai,South,13.08,80.27,10,31,25,218,12
+Chennai,South,13.08,80.27,11,29,24,323,12
+Chennai,South,13.08,80.27,12,28,23,190,6
+Puducherry,South,11.93,79.83,1,28,22,47,2
+Puducherry,South,11.93,79.83,2,29,23,11,0
+Puducherry,South,11.93,79.83,3,31,24,21,1
+Puducherry,South,11.93,79.83,4,33,27,17,1
+Puducherry,South,11.93,79.83,5,34,27,76,4
+Puducherry,South,11.93,79.83,6,35,27,61,4
+Puducherry,South,11.93,79.83,7,34,27,79,5
+Puducherry,South,11.93,79.83,8,33,26,115,8
+Puducherry,South,11.93,79.83,9,32,26,116,8
+Puducherry,South,11.93,79.83,10,30,25,227,12
+Puducherry,South,11.93,79.83,11,28,24,350,14
+Puducherry,South,11.93,79.83,12,28,23,155,6
+Madurai,South,9.92,78.12,1,31,21,37,2
+Madurai,South,9.92,78.12,2,34,21,10,0
+Madurai,South,9.92,78.12,3,36,24,35,2
+Madurai,South,9.92,78.12,4,38,26,54,3
+Madurai,South,9.92,78.12,5,37,26,94,6
+Madurai,South,9.92,78.12,6,37,26,62,3
+Madurai,South,9.92,78.12,7,36,26,55,4
+Madurai,South,9.92,78.12,8,36,25,104,6
+Madurai,South,9.92,78.12,9,36,25,96,6
+Madurai,South,9.92,78.12,10,33,24,238,14
+Madurai,South,9.92,78.12,11,30,23,255,13
+Madurai,South,9.92,78.12,12,30,22,102,5
+Kolkata,East and islands,22.57,88.36,1,25,14,13,1
+Kolkata,East and islands,22.57,88.36,2,29,17,28,2
+Kolkata,East and islands,22.57,88.36,3,33,22,40,3
+Kolkata,East and islands,22.57,88.36,4,36,25,71,4
+Kolkata,East and islands,22.57,88.36,5,34,26,164,9
+Kolkata,East and islands,22.57,88.36,6,33,27,253,15
+Kolkata,East and islands,22.57,88.36,7,32,26,365,22
+Kolkata,East and islands,22.57,88.36,8,31,26,393,22
+Kolkata,East and islands,22.57,88.36,9,31,26,314,19
+Kolkata,East and islands,22.57,88.36,10,31,24,190,10
+Kolkata,East and islands,22.57,88.36,11,29,19,34,1
+Kolkata,East and islands,22.57,88.36,12,26,15,26,1
+Puri,East and islands,19.81,85.83,1,27,17,16,1
+Puri,East and islands,19.81,85.83,2,29,20,16,1
+Puri,East and islands,19.81,85.83,3,31,24,27,1
+Puri,East and islands,19.81,85.83,4,32,27,20,1
+Puri,East and islands,19.81,85.83,5,32,28,81,3
+Puri,East and islands,19.81,85.83,6,32,28,191,11
+Puri,East and islands,19.81,85.83,7,31,27,357,18
+Puri,East and islands,19.81,85.83,8,31,27,402,20
+Puri,East and islands,19.81,85.83,9,30,26,332,18
+Puri,East and islands,19.81,85.83,10,31,25,195,10
+Puri,East and islands,19.81,85.83,11,29,21,61,1
+Puri,East and islands,19.81,85.83,12,27,17,53,2
+Guwahati,East and islands,26.14,91.74,1,23,12,19,1
+Guwahati,East and islands,26.14,91.74,2,25,14,26,2
+Guwahati,East and islands,26.14,91.74,3,29,18,47,3
+Guwahati,East and islands,26.14,91.74,4,31,21,140,8
+Guwahati,East and islands,26.14,91.74,5,31,23,315,16
+Guwahati,East and islands,26.14,91.74,6,31,25,408,19
+Guwahati,East and islands,26.14,91.74,7,31,26,535,25
+Guwahati,East and islands,26.14,91.74,8,32,26,427,21
+Guwahati,East and islands,26.14,91.74,9,31,25,306,16
+Guwahati,East and islands,26.14,91.74,10,30,22,198,9
+Guwahati,East and islands,26.14,91.74,11,28,18,15,1
+Guwahati,East and islands,26.14,91.74,12,25,14,11,0
+Port Blair,East and islands,11.67,92.74,1,29,24,46,2
+Port Blair,East and islands,11.67,92.74,2,30,24,27,1
+Port Blair,East and islands,11.67,92.74,3,31,24,27,1
+Port Blair,East and islands,11.67,92.74,4,32,26,73,4
+Port Blair,East and islands,11.67,92.74,5,31,26,243,13
+Port Blair,East and islands,11.67,92.74,6,29,26,295,18
+Port Blair,East and islands,11.67,92.74,7,29,26,251,16
+Port Blair,East and islands,11.67,92.74,8,29,25,266,16
+Port Blair,East and islands,11.67,92.74,9,29,25,318,18
+Port Blair,East and islands,11.67,92.74,10,29,25,267,18
+Port Blair,East and islands,11.67,92.74,11,29,25,149,9
+Port Blair,East and islands,11.67,92.74,12,29,25,141,6

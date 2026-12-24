@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-24-weather-csv",
+ "agent": "Interactive",
+ "summary": "Weather data table (CSV) for the India weather page",
+ "files": [
+  {
+   "target": "nz/india-weather-by-month.csv",
+   "source": "nz__india-weather-by-month.csv",
+   "sha256": "1e56b18bb8c724135936542349b7d9ee8e778be1a7588164d80e161c4540741a",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/india-weather-by-month.csv",
+   "bytes": 32754
+  }
+ ]
+}
