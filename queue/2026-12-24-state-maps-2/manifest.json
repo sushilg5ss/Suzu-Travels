@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-24-state-maps-2",
+ "agent": "Interactive",
+ "summary": "Relief maps of Kashmir, Ladakh, Goa",
+ "files": [
+  {
+   "target": "nz/map-kashmir.webp",
+   "source": "nz__map-kashmir.webp",
+   "sha256": "27e093b500a9706d2e1002a6fffa375742a828a5b6dae7dca6f214e2f986b708",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-kashmir.webp",
+   "bytes": 332956
+  },
+  {
+   "target": "nz/map-kashmir.pdf",
+   "source": "nz__map-kashmir.pdf",
+   "sha256": "b1f19a68666ad954be9113623bb24bff07629892ffff98555a27145e6f02727d",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-kashmir.pdf",
+   "bytes": 5133763
+  },
+  {
+   "target": "nz/map-kashmir-base.webp",
+   "source": "nz__map-kashmir-base.webp",
+   "sha256": "c083dbb811cdfc44e41b1f986e32d03913ad21e0375cca82346aa07bd9301c5c",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-kashmir-base.webp",
+   "bytes": 349830
+  },
+  {
+   "target": "nz/map-ladakh.webp",
+   "source": "nz__map-ladakh.webp",
+   "sha256": "8282fd3324850cbcf71097a88767a4054c886dfcb713134369e1d5fd88f58811",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-ladakh.webp",
+   "bytes": 364500
+  },
+  {
+   "target": "nz/map-ladakh.pdf",
+   "source": "nz__map-ladakh.pdf",
+   "sha256": "2d57436613c1a4f5aa5cf1973e2743fdc47b0618acd85af634db0f67e651dbce",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-ladakh.pdf",
+   "bytes": 5109801
+  },
+  {
+   "target": "nz/map-ladakh-base.webp",
+   "source": "nz__map-ladakh-base.webp",
+   "sha256": "1879ca535848ca348403f6126fc856ff8fb339bb89d8a2eb0a353437765f82d1",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-ladakh-base.webp",
+   "bytes": 397220
+  },
+  {
+   "target": "nz/map-goa.webp",
+   "source": "nz__map-goa.webp",
+   "sha256": "9dd14b2d25d36239c5046b23ad51b0571744795a8d2a46d88015fe2d94717863",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-goa.webp",
+   "bytes": 163324
+  },
+  {
+   "target": "nz/map-goa.pdf",
+   "source": "nz__map-goa.pdf",
+   "sha256": "8e6143aede8fba14170d5350854a8e421556343e506b45e6c6a5b351fbd75444",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-goa.pdf",
+   "bytes": 3086733
+  },
+  {
+   "target": "nz/map-goa-base.webp",
+   "source": "nz__map-goa-base.webp",
+   "sha256": "d11dcc8e2b04f7412b67be81b36e5ad594c0c0651f27404f26e29fe341fede72",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/map-goa-base.webp",
+   "bytes": 152772
+  }
+ ]
+}
