@@ -1,6 +1,7 @@
 {
- "attempts": 1,
- "errors": [
-  "2026-12-24T07:27:14Z could not fetch live https://suzutravels.com/nz/map-kashmir.webp (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
- ]
+  "attempts": 1,
+  "errors": [
+    "2026-12-24T07:27:14Z could not fetch live https://suzutravels.com/nz/map-kashmir.webp (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+  ]
 }
+
