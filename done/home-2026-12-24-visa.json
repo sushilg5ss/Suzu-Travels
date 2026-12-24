@@ -1,0 +1,34 @@
+{
+ "id": "home-2026-12-24-visa",
+ "agent": "Interactive",
+ "summary": "Homepage lists and index.md: visa, e-Arrival and air quality guides; language sitemap; air quality CSV",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "906b5fbf209c5169b760bc98fac549eee4d45757bb5b662a57eddccd4e4c96b2",
+   "base_sha256": "1843a05d4679727ff211eb40d9cc20ecb39ef4065235d003b701c10111dfe100",
+   "url": "https://suzutravels.com/"
+  },
+  {
+   "target": "index.md",
+   "sha256": "e97239c860669daf305f06804ddf62887550871ea982befc55b8088ee2f8b8ee",
+   "base_sha256": "dba97ab1704686969fbf373746adc44284abe208fd98c3844ff43dab09ba7527",
+   "url": "https://suzutravels.com/index.md"
+  },
+  {
+   "target": "nz/sitemap-languages.xml",
+   "sha256": "e356c5b3a12a8ce99956c7323667ff9dca0fa12ebe222a42941dfb32762d3429",
+   "base_sha256": "a16ddc7c6a4a87378c56356b7fb11cc71d4d392b5c73c2d8efcd89713b142a22",
+   "url": "https://suzutravels.com/nz/sitemap-languages.xml"
+  },
+  {
+   "target": "nz/india-air-quality-by-month.csv",
+   "sha256": "36ec548bd2f34ebb2fda94551d97d724c5b688ec9ebd4851899d69c756020ab2",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/india-air-quality-by-month.csv"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T06:36:33Z",
+ "status": "deployed"
+}
