@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-24-air-suvidha-home",
+ "agent": "Interactive",
+ "summary": "Homepage list, text version and language sitemap with the Air Suvidha guides",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "3ea2b09317f3e46bccbd05e0465f4e76f8d3b9689f71371b6aad13b07a1e326a",
+   "base_sha256": "deba980de2bbf5d4dfff62d897104430185bd65e6e7ca0f2d6993cd8060278a2",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 873005
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "ac8bdf709bf682b3bd22b0627b4c1890164d4120b64a43e4be958b32447f4e34",
+   "base_sha256": "69fb632102b2afa9ba3078156840d93557dd8701e6e0cc42f18270329ba4bc41",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 26564
+  },
+  {
+   "target": "nz/sitemap-languages.xml",
+   "source": "nz__sitemap-languages.xml",
+   "sha256": "ba703c2ebed70fb980717d3eaefbcaeb676e07fbe099f6da7fa67b95bc66028f",
+   "base_sha256": "bc9d59f85b7bbb40b0ec1aca7e593402dfe6b7b4f378d6954d0f18193480bd0e",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/sitemap-languages.xml",
+   "bytes": 225282
+  }
+ ]
+}
