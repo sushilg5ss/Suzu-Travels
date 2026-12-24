@@ -1,6 +1,0 @@
-{
- "attempts": 1,
- "errors": [
-  "2026-12-24T03:36:57Z could not fetch live https://suzutravels.com/nz/sitemap-languages.xml (HTTP 404 b'\\xef\\xbb\\xbf<!DOCTYPE html>\\n<html lang=\"en-IN\" prefix=\"og: https://ogp.me/ns#\">\\n\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width,')"
- ]
-}
