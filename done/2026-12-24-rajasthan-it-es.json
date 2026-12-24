@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-24-rajasthan-it-es",
+ "agent": "Interactive",
+ "summary": "Link the new Italian and Spanish Rajasthan pages in the language block",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "98a81bba4fadc9db03454fc41d9f46b6832df6915c3de34f19dfd8b74dd36e9b",
+   "base_sha256": "f9740e09fa341e82b9c9dff8ef621122d13c57741201aa19eb1ffb6988bee78a",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T02:54:58Z",
+ "status": "deployed"
+}
