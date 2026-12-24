@@ -4,7 +4,7 @@
     python3 tools/cmp_live.py <slug> [--url https://suzutravels.com/...]      (URL defaults to live.json path)
 
 Prints TEXT DIFFS / ATTR DIFFS (expect 0 and 0) and the JSON-LD types found. v0.2.6: marked blocks other lanes add on
-purpose (EXTERNAL, e.g. sz-snowlink) are ignored and listed separately. Fetches with a cache-busting ?v= so WP Rocket's
+purpose (EXTERNAL, e.g. sz-snowlink; EXTERNAL_SECTIONS, e.g. szvf form 24 Dec) are ignored and listed separately. Fetches with a cache-busting ?v= so WP Rocket's
 cached copy is bypassed; run once more without it (--plain) to confirm the cache was purged too.
 """
 import difflib, html, json, pathlib, random, re, sys, time, urllib.error, urllib.request
@@ -55,6 +55,10 @@ def region(h):
 # They are not drift: removed before comparing and counted separately. Add a class here only after a Reviewer decision.
 EXTERNAL = ("sz-snowlink", "sz-whentogo", "sz-xlinks")  # sz-xlinks = cross-links other lanes added (Reviewer, 16 Dec 2026); when-to-go link lane (Reviewer, 15 Dec 2026); snow-tracker lane: '<!--sz-snowlink--><div class="sz-snowlink">…</div>' (no nested divs)
 EXT_SEEN = {}
+# Whole <section> blocks other lanes add (no nested <section>). szvf = "Visitors from abroad: enquiry form + English pop-ups",
+# synced pattern 34988 inserted as <!-- wp:block {"ref":34988} /--> (created 24 Dec 2026 03:45 IST by another lane; posts only to
+# Suzu's own admin-ajax, privacy line present) — accepted by the Reviewer 24 Dec 2026.
+EXTERNAL_SECTIONS = ("szvf",)
 
 # Sushil's must-use plugin suzu-company-whatsapp.php (17 Dec 2026, Sembark cut-over) rewrites every wa.me link at render to the
 # company WhatsApp; stored content and tel: links keep 917087488961. Accepted, not drift: mapped back and counted separately.
@@ -65,6 +69,10 @@ WA_SEEN = [0]
 def strip_external(h):
     for c in EXTERNAL:
         pat = re.compile(r'(?:<!--%s-->\s*(?:</p>\s*)?)?<div class="%s"[^>]*>.*?</div>' % (c, c), re.S)
+        EXT_SEEN[c] = len(pat.findall(h))
+        h = pat.sub("", h)
+    for c in EXTERNAL_SECTIONS:
+        pat = re.compile(r'<section class="%s"[^>]*>.*?</section>' % c, re.S)
         EXT_SEEN[c] = len(pat.findall(h))
         h = pat.sub("", h)
     return h
