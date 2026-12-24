@@ -1,0 +1,22 @@
+{
+ "id": "home-2026-12-24-maps",
+ "agent": "Interactive",
+ "summary": "Homepage: maps, time zone, visa status, permits; index.md facts",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "b137d1a14fb33d7c16b41ebc249621edf24b1cf2ce854171f821b40a8c896a4d",
+   "base_sha256": "e18d7579cf77d418d724a57829c9f011e867e10cbb94bfc5de03c7af2c76c750",
+   "url": "https://suzutravels.com/"
+  },
+  {
+   "target": "index.md",
+   "sha256": "c46485b114745e39f9c2efd7207aa30085125734bd450c096260f7040c92bbfc",
+   "base_sha256": "e97239c860669daf305f06804ddf62887550871ea982befc55b8088ee2f8b8ee",
+   "url": "https://suzutravels.com/index.md"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T07:34:56Z",
+ "status": "deployed"
+}
