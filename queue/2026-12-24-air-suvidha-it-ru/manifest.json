@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-24-air-suvidha-it-ru",
+ "agent": "Interactive",
+ "summary": "Homepage, text version and language sitemap with Italian and Russian Air Suvidha guides",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "3590adcfa47bad686e06dddd8eed8a27fc99dde7511f92135a25adc72dcc5d4d",
+   "base_sha256": "10d04952eab06980acacde33bd212667918aad78f7d06e8dadf96e93f6bc7bbc",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 873317
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "9b580dbb029701b7ed6ce864098f6eb156110d45b51faae66b7752932212c651",
+   "base_sha256": "0887663d03fa47961fe6fc2162ac179b0e28817a3c759d289264c81974d8f99e",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 27038
+  },
+  {
+   "target": "nz/sitemap-languages.xml",
+   "source": "nz__sitemap-languages.xml",
+   "sha256": "7d91395739debd94b8eddae4b6fe903c1e529b6895c737d006de3bab3de4e5cc",
+   "base_sha256": "ba703c2ebed70fb980717d3eaefbcaeb676e07fbe099f6da7fa67b95bc66028f",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/sitemap-languages.xml",
+   "bytes": 228036
+  }
+ ]
+}
