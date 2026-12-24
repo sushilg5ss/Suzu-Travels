@@ -1226,5 +1226,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "tempo-traveller-kashmir": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@49676c79ec8c953c981f39978351c434be5134c1/cab-kit/media/tempo-traveller-kashmir/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@49676c79ec8c953c981f39978351c434be5134c1/cab-kit/media/tempo-traveller-kashmir/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@49676c79ec8c953c981f39978351c434be5134c1/cab-kit/media/tempo-traveller-kashmir/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
