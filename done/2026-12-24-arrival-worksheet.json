@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-24-arrival-worksheet",
+ "agent": "Interactive",
+ "summary": "Printable India arrival worksheet (PDF and preview)",
+ "files": [
+  {
+   "target": "nz/india-arrival-worksheet.pdf",
+   "sha256": "d81302d40466accb9c36277110c85042b623edbb29dc1d7c5e70d40484bdc1a1",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/india-arrival-worksheet.pdf"
+  },
+  {
+   "target": "nz/india-arrival-worksheet.webp",
+   "sha256": "ea7c63eb6f637479dfcfd66a6be7d2fefa1f51a7883c01d01fe2596152eb509b",
+   "base_sha256": "absent",
+   "url": "https://suzutravels.com/nz/india-arrival-worksheet.webp"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T08:41:46Z",
+ "status": "deployed"
+}
