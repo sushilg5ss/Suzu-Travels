@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26-home-photos-fix",
+ "agent": "Interactive",
+ "summary": "Homepage: package card photos matched to trips by name (4 trips added by another release had shifted them)",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "1e6382810b65086c2dd35c6cc0a9d7237d1c31df6cfab8f1e4066e829ec7d03a",
+   "base_sha256": "b4c9f9b0fd895b15cc9d9075869b008fd3893964a0078edccdeb1edd25e3312e",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-25T19:14:50Z",
+ "status": "deployed"
+}
