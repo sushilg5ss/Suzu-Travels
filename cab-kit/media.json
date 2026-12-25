@@ -1235,5 +1235,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "tempo-traveller-manali": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@86958d93e785529f37ba9507e2f34f3d6f9a8a36/cab-kit/media/tempo-traveller-manali/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@86958d93e785529f37ba9507e2f34f3d6f9a8a36/cab-kit/media/tempo-traveller-manali/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@86958d93e785529f37ba9507e2f34f3d6f9a8a36/cab-kit/media/tempo-traveller-manali/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
