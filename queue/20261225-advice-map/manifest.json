@@ -1,0 +1,16 @@
+{
+ "id": "20261225-advice-map",
+ "agent": "Interactive",
+ "summary": "Map image: where governments advise against travel in India",
+ "files": [
+  {
+   "target": "nz/india-travel-advice-map.webp",
+   "source": "nz__india-travel-advice-map.webp",
+   "sha256": "56e0c03c023d7508e7ddb4d5becc6626c878e9fb1f06b71d4ff418f706347651",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/india-travel-advice-map.webp",
+   "bytes": 106998
+  }
+ ]
+}
