@@ -1,0 +1,16 @@
+{
+ "id": "20261225-snow-map",
+ "agent": "Interactive",
+ "summary": "Map image: where it snows in India",
+ "files": [
+  {
+   "target": "nz/snow-in-india-map.webp",
+   "source": "nz__snow-in-india-map.webp",
+   "sha256": "bd52b68b10c57ee562dad4aa53cc88afcd5ec80b9d05bd37e21cd6df86cb22d3",
+   "base_sha256": "absent",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/snow-in-india-map.webp",
+   "bytes": 90212
+  }
+ ]
+}
