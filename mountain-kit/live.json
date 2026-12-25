@@ -819,5 +819,14 @@
   "blurb": "The low outer hills of the Himalaya: where, how high, how young",
   "added": "2026-12-24",
   "commercial": false
+ },
+ "zanskar-range": {
+  "id": 37179,
+  "path": "/mountains-of-india/zanskar-range/",
+  "kind": "guide",
+  "label": "Zanskar Range",
+  "blurb": "Ladakh to Kinnaur: peaks, passes, rivers and climbs",
+  "added": "2026-12-25",
+  "commercial": true
  }
 }
