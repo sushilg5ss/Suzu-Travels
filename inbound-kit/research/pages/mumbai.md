@@ -41,7 +41,7 @@ AI-answer shape: "Mumbai, India's financial capital on the Arabian Sea, deserves
 ## Facts (each with source URL + as-of)
 | # | fact | source | as of |
 | --- | --- | --- | --- |
-| 1 | "Victorian Gothic and Art Deco Ensembles of Mumbai" inscribed on the UNESCO World Heritage List in **2018**, criteria (ii)(iv); Victorian ensemble borders the Oval Maidan; "Indo-Deco" art deco described | https://whc.unesco.org/JA/list/1480 (English description on page) | 25 Dec 2026 |
+| 1 | "Victorian Gothic and Art Deco Ensembles of Mumbai" inscribed on the UNESCO World Heritage List in **2018**, criteria (ii)(iv); Victorian ensemble borders the Oval Maidan; "Indo-Deco" art deco described | https://whc.unesco.org/en/list/1480 (English description on page) | 25 Dec 2026 |
 | 2 | Elephanta Caves: UNESCO World Heritage Site **1987**; rock-cut caves dated 5th–8th century AD (Incredible India) / "450–750 CE" (Lonely Planet) → print "about 1,300–1,500 years old (5th–8th century)"; creators unknown | https://www.incredibleindia.gov.in/en/maharashtra/mumbai/elephanta-caves · Lonely Planet | 25 Dec 2026 |
 | 3 | Elephanta: island about 10–13 km from the Gateway of India, "about a 50-minute boat ride"; caves **closed on Monday**; first ferry from the Gateway 9 am, last ferry TO the caves 2 pm, last return 5 pm (Trawell, non-official) | https://trawell.in/maharashtra/mumbai/elephanta-caves (copy 25 Dec 2026) | 25 Dec 2026 — hours CONFLICT: Trawell caves 7–7 vs Incredible India 9:00–17:30 → print "go early; boats run roughly 9 am to early afternoon outbound — check on the day"; Monday closure keep with "check" |
 | 4 | Elephanta: foreigners pay a separate, higher ASI ticket than Indians (Trawell lists ₹250 vs ₹10) → print no number | Trawell | 25 Dec 2026 |
@@ -81,9 +81,15 @@ AI-answer shape: "Mumbai, India's financial capital on the Arabian Sea, deserves
 8) Is a Dharavi visit OK? (only community-run, no photos of people — or skip)
 
 ## Sources to list on the page
-- UNESCO — Victorian Gothic and Art Deco Ensembles of Mumbai https://whc.unesco.org/JA/list/1480
+- UNESCO — Victorian Gothic and Art Deco Ensembles of Mumbai https://whc.unesco.org/en/list/1480
 - Incredible India (Ministry of Tourism) — Elephanta Caves https://www.incredibleindia.gov.in/en/maharashtra/mumbai/elephanta-caves
 - Ministry of Culture — Chhatrapati Shivaji Terminus https://www.indiaculture.gov.in/node/1175
 - JMA Tokyo Climate Center — Mumbai Santacruz normals https://ds.data.jma.go.jp/gmd/tcc/tcc/products/climate/normal/parts/NrmMonth_e.php?stn=43003
 - All India Radio — Navi Mumbai airport starts commercial flights (25 Dec 2025) https://www.newsonair.gov.in/navi-mumbai-international-airport-starts-commercial-flight-operations
 - UK FCDO / US State Dept India advice (as srinagar.md)
+
+
+## Reviewer update 25 Dec 2026 (21:30 IST)
+- Navi Mumbai (NMI) began scheduled **international** flights on **15 Jul 2026** (Air India Express IX-207 to Abu Dhabi) — Free Press Journal 15 Jul 2026 https://www.freepressjournal.in/mumbai/nmia-starts-international-operations-with-first-air-india-express-flight-to-abu-dhabi-mumbai-becomes-first-indian-city-with-two-operational-international-airports ; GKToday 15 Jul 2026 https://www.gktoday.in/navi-mumbai-international-airport-starts-international-operations/ . IndiGo/Air India group shifting ~12 Gulf international flights to NMI from Dec 2026 (Swarajya news brief) — not printed as a number. Page now: 'international flights, so far mainly to the Gulf, since July 2026; most international still BOM; check your ticket'.
+- US State Dept India: Level 2, date issued 16 Jun 2025 — re-read travel.state.gov 25 Dec 2026, unchanged ✅.
+- UNESCO source link switched from /JA/ to /en/.

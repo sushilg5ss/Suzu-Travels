@@ -194,7 +194,7 @@
    "items": [
     [
      "Which airport?",
-     "Mumbai now has a second airport, Navi Mumbai (domestic flights since December 2025); most international flights still use Chhatrapati Shivaji Maharaj International (BOM) — check your ticket."
+     "Mumbai now has a second airport, Navi Mumbai (NMI): domestic flights since December 2025 and international flights, so far mainly to the Gulf, since July 2026. Most international flights still use Chhatrapati Shivaji Maharaj International (BOM), but airlines are moving some routes — check which airport is on your ticket."
     ],
     [
      "Getting around",
@@ -288,7 +288,7 @@
   ],
   [
    "Which airport will I land at in Mumbai?",
-   "Most international flights still use Chhatrapati Shivaji Maharaj International (BOM). Navi Mumbai, the second airport, has had domestic flights since December 2025 — check your ticket."
+   "Most international flights still use Chhatrapati Shivaji Maharaj International (BOM). Navi Mumbai, the second airport, has had domestic flights since December 2025 and a few Gulf routes since July 2026 — check your ticket."
   ],
   [
    "What is Mumbai famous for?",
@@ -306,7 +306,7 @@
  "sources": [
   [
    "UNESCO — Victorian Gothic and Art Deco Ensembles of Mumbai",
-   "https://whc.unesco.org/JA/list/1480"
+   "https://whc.unesco.org/en/list/1480"
   ],
   [
    "Incredible India (Ministry of Tourism) — Elephanta Caves",
@@ -323,6 +323,10 @@
   [
    "All India Radio — Navi Mumbai airport starts commercial flights (25 Dec 2025)",
    "https://www.newsonair.gov.in/navi-mumbai-international-airport-starts-commercial-flight-operations"
+  ],
+  [
+   "Free Press Journal — Navi Mumbai airport starts international operations (15 Jul 2026)",
+   "https://www.freepressjournal.in/mumbai/nmia-starts-international-operations-with-first-air-india-express-flight-to-abu-dhabi-mumbai-becomes-first-indian-city-with-two-operational-international-airports"
   ],
   [
    "UK FCDO — India travel advice",
