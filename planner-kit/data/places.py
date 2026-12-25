@@ -492,7 +492,7 @@ add("maheshwar", "Maheshwar", "महेश्वर", 22.1760, 75.5870, "mp", "
 add("ahmedabad", "Ahmedabad", "अहमदाबाद", 23.0225, 72.5714, "gujarat", "hub", "metro",
     [("Sabarmati Ashram", 10, "Mahatma Gandhi's ashram on the river; we confirm the visiting hours with you"),
      ("Adalaj Stepwell", 38, "Five-storey carved stepwell north of the city")],
-    tip="Ahmedabad airport is about 10 km from the city; pickup from the railway station too — start early, Dwarka and Somnath are a full day's drive", local_km=40)
+    tip="Ahmedabad airport is about 10 km from the city; pickup from the railway station too — start early on long drive days such as Dwarka or Somnath", local_km=40)
 
 add("rajkot", "Rajkot", "राजकोट", 22.3039, 70.8022, "gujarat", "hub", "metro",
     [("Kaba Gandhi No Delo", 4, "Childhood home of Mahatma Gandhi, now a small museum; we confirm the visiting hours with you")],
@@ -657,6 +657,15 @@ add("badami", "Badami (Aihole & Pattadakal)", "बादामी (ऐहोल�
      ("Archaeological Museum, Badami (closed Fridays)", 3, "Open about 9 AM to 5 PM")],
     tip="Badami is about 3 hours from Hampi; Aihole and Pattadakal are seen in one day from Badami. Bengaluru is about 8 hours away — the return day is long, so start right after breakfast", local_km=40)
 
+# v5.9 (25 Dec 2026): Statue of Unity, Ekta Nagar (Kevadia), Gujarat. Monday closure: incredibleindia.gov.in/en/gujarat/vadodara/statue-of-unity + theunitytourism.com (research/festivals.md); hotels SlickTrip 15 Jan 2027 (rates-sources.md)
+add("ektanagar", "Statue of Unity (Ekta Nagar)", "स्टैच्यू ऑफ़ यूनिटी (एकता नगर)", 21.8380, 73.7191, "gujarat", "stay", "sou",
+    [("Statue of Unity & viewing gallery (closed Mondays)", 4, "The world's tallest statue of Sardar Vallabhbhai Patel, 182 m high; the viewing gallery at about 153 m looks over the Sardar Sarovar Dam; open about 8 AM to 6 PM — book the gallery ticket online in advance, weekend slots sell out"),
+     ("Valley of Flowers (Bharat Van) & Sardar Sarovar Dam view point", 8, "Riverside flower park of about 24 acres below the statue, with the dam view point on the same road"),
+     ("Jungle Safari (Sardar Patel Zoological Park) & Cactus Garden", 10, "Large zoo park with birds and animals from many countries, and a 25-acre cactus garden nearby; entry tickets are paid at the gate or online"),
+     ("Narmada Maha Aarti & evening laser show", 5, "The projection-mapping show on the statue starts after sunset, at about 7:15 PM, and the aarti at Narmada Ghat about 8 PM — timings change by season, so check on the day"),
+     ("Panchmuli Lake boat ride & Dino Trail", 12, "Boat ride on the lake behind the dam; the boat ticket is paid at the counter")],
+    tip="Ekta Nagar (Kevadia) is about 2 hours from Vadodara and 4 hours from Ahmedabad. The statue and most Ekta Nagar parks are closed on Mondays — keep your statue day on Tuesday to Sunday. Private cars stop at the parking area; the site's own buses run to the statue", local_km=45)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -678,7 +687,8 @@ CLOSED_DAYS = {
     "Ellora Caves & Kailasa Temple (closed Tuesdays)": [2],   # research/festivals.md, 18 Dec 2026
     "Ajanta Caves (closed Mondays)": [1],              # incredibleindia.gov.in ajanta-caves: closed on Mondays
     "Archaeological Museum, Kamalapura (closed Fridays)": [5],   # hampi.in/hampi-monument-timings: "10am to 5pm Closed on Friday" (24 Dec 2026)
-    "Archaeological Museum, Badami (closed Fridays)": [5],      # incredibleindia.gov.in/en/karnataka/badami/archaeological-museum: "(Friday closed)" (24 Dec 2026)
+    "Archaeological Museum, Badami (closed Fridays)": [5],
+    "Statue of Unity & viewing gallery (closed Mondays)": [1],   # incredibleindia.gov.in/en/gujarat/vadodara/statue-of-unity: "Closed on Mondays"; theunitytourism.com (25 Dec 2026)      # incredibleindia.gov.in/en/karnataka/badami/archaeological-museum: "(Friday closed)" (24 Dec 2026)
     "Padmanabhapuram Palace (closed Mondays)": [1],    # keralatourism.org / Kerala Archaeology: palace closed on Mondays  # keralatourism.org/destination/napier-museum-thiruvananthapuram/327: Monday holiday; Wed opens 1 PM
 }
 for _p in P:

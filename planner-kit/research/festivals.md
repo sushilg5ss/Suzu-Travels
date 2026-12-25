@@ -172,3 +172,7 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Badami Archaeological Museum 9 AM–5 PM, "(Friday closed)" — https://www.incredibleindia.gov.in/en/karnataka/badami/archaeological-museum (read from page summary; confirm next season)
 - Not source-checked: Anjanadri 575 steps, Matanga Hill climb time, Hampi village no-alcohol rule (common guide wording).
 - Drive times (OSRM × ROUGH): Bengaluru–Hampi 338 km ≈ 5½–6 h, Hampi–Badami 142 km ≈ 3 h, Badami–Bengaluru 450 km ≈ 8–8½ h.
+
+## Statue of Unity, Ekta Nagar (25 Dec 2026)
+- Closed Mondays; open about 8 AM–6 PM; viewing gallery ≈153 m — https://www.incredibleindia.gov.in/en/gujarat/vadodara/statue-of-unity (page summary) and https://theunitytourism.com/blog/is-the-statue-of-unity-closed-on-monday-everything-visitors-need-to-know (private ticket site, 27 May 2026; projection-mapping show 7:15 PM, Narmada Maha Aarti 8 PM).
+- Its header says 7 AM–10 PM Mon–Sun, contradicting its own body — not used.

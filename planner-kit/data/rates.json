@@ -49,7 +49,8 @@
       "bhubaneswar": {"label": "Bhubaneswar city hotel", "deluxe": 6800},
       "puri": {"label": "Puri beach-side hotel", "deluxe": 6500},
       "pondicherry": {"label": "Pondicherry town / beach hotel", "deluxe": 6500},
-      "hampi": {"label": "Hampi / Badami heritage-town hotel", "deluxe": 5400}
+      "hampi": {"label": "Hampi / Badami heritage-town hotel", "deluxe": 5400},
+      "sou": {"label": "Statue of Unity / Ekta Nagar hotel", "deluxe": 6000}
     },
     "tiers": [
       {"id": "standard", "name": "Standard (2★ / homestay)", "hi": "स्टैंडर्ड", "f": 0.7},

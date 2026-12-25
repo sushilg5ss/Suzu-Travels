@@ -198,3 +198,6 @@ SlickTrip (Google Hotels data), 15–16 Jan 2027, 2 adults, room only:
 - Hampi 3★+: ₹1,300 (homestay) · ₹1,857 · ₹3,528 (Rocky GH 4★) · ₹5,292 (Hampi Delmont Resort, most reviewed) · ₹6,313
 - Badami: ₹2,228 (Rajsangam 3★) · ₹2,971 (Clarks Inn 3★, breakfast) · ₹4,270 (Badami Court 3★) · ₹5,292 (Heritage Resort 3★) · ₹5,663 (Krishna Heritage 3★)
 → 3★ with breakfast + dinner ≈ ₹4,000–6,000; class set at 5,400 (higher side).
+
+## Statue of Unity / Ekta Nagar — 25 Dec 2026 (SlickTrip, 15–16 Jan 2027, 2 adults, room only)
+- 3★: Scenic Unity ₹3,156 · Stature Inn ₹3,527 · Fortune SoU ₹6,312 · Ramada Encore ₹7,333; 4★: D Square ₹4,548 · Fern Sardar Sarovar ₹9,468; 5★ Vivanta ₹10,210 → class sou 6,000 (MAP, higher side).

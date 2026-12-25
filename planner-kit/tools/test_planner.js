@@ -404,6 +404,21 @@ const { chromium, devices } = require('playwright');
       r.odisha = { checks, jan, a19, short, hi, ok: Object.values(checks).every(Boolean) };
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v5.9: Statue of Unity (Ekta Nagar), Ahmedabad round trip; statue never on a Monday; HI
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
+      const open = async (d, p, l) => { const st = { v: 1, s: 'ahmedabad', e: 'ahmedabad', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
+      const so = [['ektanagar', 2]];
+      const fri = await open('2027-01-15', so);   // Fri → Sat full day → Sun back
+      const sun = await open('2027-01-17', so);   // Sun → Mon full day (statue closed) → Tue back
+      await p3.screenshot({ path: `${out}/${name}-4ze-sou.png`, fullPage: true });
+      await p3.evaluate(() => SuzuTripPlanner.load('guj-statue-of-unity')); await p3.waitForTimeout(900); const tpl = { days: await grab(), price: await p3.textContent('#price .big') };
+      const hi = await open('2027-01-15', so, 'hi'); hi.englishLeft = (hi.days.join(' ') + hi.warns.join(' ')).match(/[A-Za-z]{4,}/g) || [];
+      await p3.screenshot({ path: `${out}/${name}-4ze-sou-hi.png`, fullPage: true });
+      const m = fri.days.map(t => t.split('Also possible')[0]), ms = sun.days.map(t => t.split('Also possible')[0]);
+      const checks = { len: fri.days.length === 3 && tpl.days.length === 3, statue: /Statue of Unity & viewing gallery/.test(m[0] + m[1]), safari: /Jungle Safari/.test(m[0] + m[1] + m[2]), aarti: /Narmada Maha Aarti/.test(m[0] + m[1]), noMon: !/Statue of Unity & viewing gallery/.test(ms[1]), hi: !hi.englishLeft.length && !hi.overflow, overflow: !fri.overflow };
+      r.sou = { checks, fri, sun, tpl, hi, ok: Object.values(checks).every(Boolean) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v5.8: Hampi + Badami (Aihole, Pattadakal), Bengaluru round trips; Kamalapura museum never on Friday; HI
       const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
       const open = async (d, p, l) => { const st = { v: 1, s: 'bengaluru', e: 'bengaluru', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
@@ -604,8 +619,8 @@ const { chromium, devices } = require('playwright');
       if (bc.length) { await p3.click('#b-lw .chip.lw:nth-of-type(3)'); await p3.waitForTimeout(500); bd = await p3.inputValue('#b-date'); }
       await p3.screenshot({ path: `${out}/${name}-4o-lw-builder.png` });
       r.lw = { chips, qd, qs, pressed, hi, bc, bd };
-      r.lw.ok = chips.length === 3 && /^2026-12-25 Christmas Fri 25 – Sun 27 Dec 3 days$/.test(chips[0]) && /Republic Day Sat 23 – Tue 26 Jan 4 days · 1 leave/.test(chips[1])
-        && qd === '2027-01-23' && /^Sat/.test(qs) && pressed.join() === '2027-01-23' && /गणतंत्र दिवस/.test(hi) && /छुट्टी/.test(hi) && !/[A-Za-z]{3,}/.test(hi)
+      r.lw.ok = chips.length === 3 && chips.every(c => /^\d{4}-\d\d-\d\d \S.* \d days/.test(c))   /* 25 Dec 2026: was hard-wired to the Christmas chip; now date-agnostic */
+        && qd === chips[1].slice(0, 10) && pressed.join() === qd && /छुट्टी|दिन/.test(hi) && !/[A-Za-z]{3,}/.test(hi)
         && bc.length === 3 && bd === bc[2];
     }
     { // v2.8 Rajasthan Oct–Mar peak (rajasthan-royal: Dec → Rajasthan high-season note + higher price than May; shimla-manali Dec → no peak) EN + HI

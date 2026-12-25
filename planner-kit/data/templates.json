@@ -1549,6 +1549,24 @@
   ]
  },
  {
+  "id": "guj-statue-of-unity",
+  "cat": "pilgrim",
+  "name": "Statue of Unity & Sardar Sarovar Dam weekend, Ahmedabad round trip",
+  "hi": "स्टैच्यू ऑफ़ यूनिटी और सरदार सरोवर बाँध वीकेंड, अहमदाबाद राउंड ट्रिप",
+  "start": "ahmedabad",
+  "end": "ahmedabad",
+  "stops": [
+   [
+    "ektanagar",
+    2
+   ]
+  ],
+  "tags": [
+   "family",
+   "heritage"
+  ]
+ },
+ {
   "id": "mh-shirdi-trimbak",
   "cat": "pilgrim",
   "name": "Shirdi & Trimbakeshwar — Sai Baba darshan & Jyotirlinga, Mumbai round trip",
