@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26-home-currency",
+ "agent": "Interactive",
+ "summary": "Homepage: overseas visitors see an approximate price in their own currency under each rupee price",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "02f24a3ee274b51a151b51da9f4e3a75591fe817570896e11abdecae22bfdb5c",
+   "base_sha256": "1e6382810b65086c2dd35c6cc0a9d7237d1c31df6cfab8f1e4066e829ec7d03a",
+   "backup": null,
+   "url": "https://suzutravels.com/",
+   "bytes": 915167
+  }
+ ]
+}
