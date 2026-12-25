@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,51,0) 0%, rgba(11,31,51,0.1) 38%, rgba(11,31,51,0.8) 56%, rgba(11,31,51,0.93) 100%); }
+      .panel { position: absolute; left: 1040px; top: 0; width: 820px; height: 1080px; }
+      .kicker { position: absolute; left: 0; top: 92px; color: #d4a24c; font-weight: 800; font-size: 32px; letter-spacing: 0.16em; white-space: nowrap; }
+      .t1 { position: absolute; left: 0; top: 150px; color: #fff; font-weight: 800; font-size: 124px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t2 { position: absolute; left: 0; top: 280px; color: #d4a24c; font-weight: 800; font-size: 96px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t3 { position: absolute; left: 0; top: 396px; color: #fff; font-weight: 500; font-size: 40px; white-space: nowrap; }
+      svg.route { position: absolute; left: 0; top: 470px; width: 820px; height: 220px; overflow: visible; }
+      .pl { font-family: "PJS", sans-serif; font-weight: 800; font-size: 28px; fill: #fff; }
+      .pk { font-family: "PJS", sans-serif; font-weight: 500; font-size: 24px; fill: rgba(255,255,255,0.85); }
+      .bigs { position: absolute; left: 0; top: 712px; width: 820px; height: 180px; }
+      .bg { position: absolute; left: 0; top: 0; width: 820px; }
+      .bn { color: #fff; font-weight: 800; font-size: 96px; letter-spacing: -0.02em; white-space: nowrap; line-height: 1.05; }
+      .bl { color: rgba(255,255,255,0.92); font-weight: 800; font-size: 38px; white-space: nowrap; margin-top: 6px; }
+      .bar { position: absolute; left: 0; top: 896px; width: 120px; height: 8px; background: #d4a24c; border-radius: 4px; }
+      .facts { position: absolute; left: 0; top: 918px; width: 820px; height: 70px; }
+      .fact { position: absolute; left: 0; top: 0; width: 820px; color: #d4a24c; font-weight: 800; font-size: 48px; white-space: nowrap; }
+      .credit { position: absolute; left: 0; top: 1016px; color: rgba(255,255,255,0.78); font-weight: 500; font-size: 20px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.8" data-track-index="0"><div style="position:absolute;inset:0"><img id="im1" src="assets/barog.jpg" alt="" style="object-position:40% 55%" /></div></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="3" data-duration="3.8" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" src="assets/jail.jpg" alt="" style="object-position:30% 60%" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="6" data-duration="3.8" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/jatoli.jpg" alt="" style="object-position:40% 50%" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="9" data-duration="3" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" src="assets/chail.jpg" alt="" style="object-position:35% 50%" /></div></div>
+      <div id="sc5" class="scene clip" data-layout-allow-overflow data-start="10.8" data-duration="1.2" data-track-index="4"><div id="fd5" style="position:absolute;inset:0"><img id="im5" src="assets/barog.jpg" alt="" style="object-position:40% 55%" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="5" style="position:absolute;inset:0">
+        <div class="shade"></div>
+        <div class="panel">
+          <div class="kicker">PLACE GUIDE · SOLAN DISTRICT</div>
+          <div class="t1">Solan</div>
+          <div class="t2">by distance</div>
+          <div class="t3">halfway on the Chandigarh–Shimla road</div>
+          <svg class="route" viewBox="0 0 820 220">
+            <path id="rt" d="M 14 110 C 160 50 260 170 420 112 S 690 54 806 106" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14" />
+            <path id="rtg" d="M 14 110 C 160 50 260 170 420 112 S 690 54 806 106" fill="none" stroke="#d4a24c" stroke-width="7" stroke-linecap="round" />
+            <g id="stops"></g>
+            <circle id="dot" cx="14" cy="110" r="15" fill="#fff" stroke="#d4a24c" stroke-width="5" />
+          </svg>
+          <div class="bigs">
+            <div class="bg" id="b1"><div class="bn">1,144 m</div><div class="bl">longest tunnel on the toy-train line</div></div>
+            <div class="bg" id="b2"><div class="bn">54 cells</div><div class="bl">an 1849 jail, a museum since 2011</div></div>
+            <div class="bg" id="b3"><div class="bn">~40 years</div><div class="bl">to build the Jatoli Shiv temple</div></div>
+            <div class="bg" id="b4"><div class="bn">~45 km</div><div class="bl">Chail palace &amp; cricket ground</div></div>
+          </div>
+          <div class="bar"></div>
+          <div class="facts">
+            <div class="fact" id="f1">Barog · ~7 km</div>
+            <div class="fact" id="f2">Dagshai · ~11 km</div>
+            <div class="fact" id="f3">Jatoli · Rajgarh road</div>
+            <div class="fact" id="f4">Chail · ~45 km</div>
+          </div>
+          <div class="credit">Photos: A. Gupta, Pankajkukreti03, S. Sakalkale · CC BY-SA 4.0, Wikimedia Commons</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const D = 12;
+      tl.fromTo("#im1", { scale: 1, x: 0 }, { scale: 1.08, x: -30, duration: 3.8, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.08, x: 20 }, { scale: 1, x: -20, duration: 3.8, ease: "none" }, 3);
+      tl.fromTo("#im3", { scale: 1, y: 0 }, { scale: 1.06, y: -20, duration: 3.8, ease: "none" }, 6);
+      tl.fromTo("#im4", { scale: 1.07, x: 10 }, { scale: 1, x: -10, duration: 3, ease: "none" }, 9);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 3);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 6);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 9);
+      tl.fromTo("#fd5", { opacity: 0 }, { opacity: 1, duration: 1.15, ease: "sine.inOut" }, 10.8);
+
+      // schematic route: Solan 0 -> Barog ~7 -> Dagshai ~11 -> Chail ~45 (positions not to scale)
+      const rt = document.getElementById("rt");
+      const rtg = document.getElementById("rtg");
+      const L = rt.getTotalLength();
+      const NS = "http://www.w3.org/2000/svg";
+      const stops = [[0, "Solan", "", -1], [0.3, "Barog", "~7 km", 1], [0.5, "Dagshai", "~11 km", -1], [1, "Chail", "~45 km", 1]];
+      const g = document.getElementById("stops");
+      stops.forEach(([f, name, d, side]) => {
+        const p = rt.getPointAtLength(L * f);
+        const c = document.createElementNS(NS, "circle");
+        c.setAttribute("cx", p.x); c.setAttribute("cy", p.y); c.setAttribute("r", f === 1 ? 13 : 10);
+        c.setAttribute("fill", f === 1 ? "#d4a24c" : "#fff"); g.appendChild(c);
+        const anchor = f === 0 ? "start" : f === 1 ? "end" : "middle";
+        const x = f === 0 ? p.x - 10 : f === 1 ? p.x + 12 : p.x;
+        const t = document.createElementNS(NS, "text"); t.setAttribute("class", "pl"); t.setAttribute("text-anchor", anchor);
+        t.setAttribute("x", x); t.setAttribute("y", side < 0 ? p.y - 30 : p.y + 50); t.textContent = name; g.appendChild(t);
+        if (d) { const s = document.createElementNS(NS, "text"); s.setAttribute("class", "pk"); s.setAttribute("text-anchor", anchor); s.setAttribute("x", x); s.setAttribute("y", side < 0 ? p.y - 62 : p.y + 80); s.textContent = d; g.appendChild(s); }
+      });
+      rtg.setAttribute("stroke-dasharray", L + " " + L);
+      const dot = document.getElementById("dot");
+      const st = { t: 0 };
+      const upd = () => {
+        const t = st.t;
+        // Barog -> Dagshai -> home (Jatoli is near town) -> Chail -> home: last frame == first frame
+        const K = [[0, 0], [0.4, 0], [1.4, 0.3], [3.3, 0.3], [4.1, 0.5], [6.0, 0.5], [6.8, 0], [8.8, 0], [9.8, 1], [11.0, 1], [11.8, 0], [12, 0]];
+        let f = 0;
+        for (let i = 0; i < K.length - 1; i++) {
+          const [t0, a] = K[i], [t1, b] = K[i + 1];
+          if (t >= t0 && t <= t1) { let k = (t - t0) / (t1 - t0); k = k * k * (3 - 2 * k); f = a + (b - a) * k; break; }
+        }
+        rtg.setAttribute("stroke-dashoffset", (L * (1 - f)).toFixed(1));
+        const p = rt.getPointAtLength(L * f);
+        dot.setAttribute("cx", p.x.toFixed(1)); dot.setAttribute("cy", p.y.toFixed(1));
+      };
+      tl.fromTo(st, { t: 0 }, { t: D, duration: D, ease: "none", onUpdate: upd }, 0);
+      tl.set(["#f2", "#f3", "#f4", "#b2", "#b3", "#b4"], { opacity: 0 }, 0);
+      const seq = [[2.6, 1, 2], [5.4, 2, 3], [8.2, 3, 4], [11.0, 4, 1]];
+      seq.forEach(([t, a, b]) => {
+        tl.to(["#f" + a, "#b" + a], { opacity: 0, y: -20, duration: 0.35, ease: "power2.in" }, t);
+        tl.fromTo(["#f" + b, "#b" + b], { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.35);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+      upd();
+    </script>
+  </body>
+</html>

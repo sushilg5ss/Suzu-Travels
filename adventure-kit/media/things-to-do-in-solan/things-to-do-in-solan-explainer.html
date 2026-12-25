@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; color: #fff; background: #0b1f33; }
+      svg.map { position: absolute; left: 0; top: 0; width: 1100px; height: 1080px; overflow: visible; }
+      .rl { font-family: "PJS", sans-serif; font-weight: 500; font-size: 22px; fill: rgba(255,255,255,0.55); }
+      .pn { font-family: "PJS", sans-serif; font-weight: 800; font-size: 28px; fill: #fff; }
+      .pd { font-family: "PJS", sans-serif; font-weight: 800; font-size: 24px; fill: #d4a24c; }
+      .cn { font-family: "PJS", sans-serif; font-weight: 800; font-size: 34px; fill: #0b1f33; }
+      .side { position: absolute; left: 1120px; top: 80px; width: 720px; }
+      .k { color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.16em; }
+      .h { font-weight: 800; font-size: 84px; line-height: 1.02; letter-spacing: -0.02em; margin-top: 12px; }
+      .rows { position: absolute; left: 0; top: 230px; width: 720px; }
+      .row { position: relative; height: 62px; border-bottom: 2px solid rgba(255,255,255,0.12); }
+      .row .n { position: absolute; left: 0; top: 10px; font-weight: 800; font-size: 36px; white-space: nowrap; }
+      .row .v { position: absolute; right: 0; top: 10px; font-weight: 800; font-size: 36px; color: #d4a24c; white-space: nowrap; }
+      .kt { position: absolute; left: 0; top: 700px; width: 720px; height: 200px; padding: 26px 30px; border-radius: 24px; background: rgba(255,255,255,0.07); border: 2px solid rgba(212,162,76,0.6); }
+      .kt .a { font-weight: 800; font-size: 40px; }
+      .kt .b { font-weight: 500; font-size: 26px; color: rgba(255,255,255,0.85); margin-top: 8px; }
+      .track { position: absolute; left: 30px; top: 150px; width: 660px; height: 14px; border-radius: 7px; background: rgba(255,255,255,0.18); }
+      .fillb { position: absolute; left: 0; top: 0; height: 14px; width: 0; border-radius: 7px; background: #d4a24c; }
+      .note { position: absolute; left: 60px; top: 1010px; font-weight: 500; font-size: 22px; color: rgba(255,255,255,0.6); }
+      .end { position: absolute; inset: 0; background: #0b1f33; }
+      .eh { position: absolute; left: 0; width: 1920px; top: 360px; text-align: center; font-weight: 800; font-size: 104px; letter-spacing: -0.02em; }
+      .es { position: absolute; left: 0; width: 1920px; top: 500px; text-align: center; font-weight: 500; font-size: 42px; color: rgba(255,255,255,0.88); }
+      .btn { position: absolute; left: 760px; top: 620px; width: 400px; height: 110px; line-height: 110px; text-align: center; border-radius: 55px; background: #d4a24c; color: #0b1f33; font-weight: 800; font-size: 52px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="ov" class="clip" data-start="0" data-duration="10.25" data-track-index="0" data-layout-allow-overlap style="position:absolute;inset:0">
+        <svg class="map" viewBox="0 0 1100 1080">
+          <g id="rings"></g>
+          <g id="pins"></g>
+          <circle id="cdot" cx="520" cy="540" r="58" fill="#d4a24c" />
+          <text class="cn" x="520" y="552" text-anchor="middle">Solan</text>
+        </svg>
+        <div class="side">
+          <div class="k">PLAN BY DISTANCE</div>
+          <div class="h">Solan, ring by ring</div>
+          <div class="rows" id="rows"></div>
+          <div class="kt" id="kt">
+            <div class="a">Karol Tibba · ~6–7 km climb</div>
+            <div class="b">From Chambaghat to the Pandava cave · carry water</div>
+            <div class="track"><div class="fillb" id="fillb"></div></div>
+          </div>
+        </div>
+        <div class="note">Road distances from Solan town; directions schematic, not to scale</div>
+      </div>
+      <div id="end" class="clip" data-start="9.8" data-duration="2.2" data-track-index="1" style="position:absolute;inset:0">
+        <div class="end" id="endbg">
+          <div class="eh" id="eh">Plan your <span style="color:#d4a24c">Solan day</span></div>
+          <div class="es" id="es">Hotel + cab on one quote · suzutravels.com</div>
+          <div class="btn" id="btn">Get Quote</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const NS = "http://www.w3.org/2000/svg";
+      const CX = 520, CY = 540, S = 7.0;
+      const rings = document.getElementById("rings");
+      [[10, "10 km"], [30, "30 km"], [55, "55 km"]].forEach(([km, lab], i) => {
+        const c = document.createElementNS(NS, "circle");
+        c.setAttribute("cx", CX); c.setAttribute("cy", CY); c.setAttribute("r", 70 + km * S);
+        c.setAttribute("fill", "none"); c.setAttribute("stroke", "rgba(255,255,255,0.28)"); c.setAttribute("stroke-width", 3);
+        c.setAttribute("stroke-dasharray", "4 12"); c.setAttribute("id", "ring" + i); rings.appendChild(c);
+        const t = document.createElementNS(NS, "text"); t.setAttribute("class", "rl"); t.setAttribute("x", CX + 8); t.setAttribute("y", CY - 70 - km * S - 10);
+        t.textContent = lab; t.setAttribute("id", "rl" + i); rings.appendChild(t);
+        tl.fromTo(["#ring" + i, "#rl" + i], { opacity: 0, scale: 0.6, transformOrigin: "520px 540px" }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out" }, 0.15 + i * 0.18);
+      });
+      // [name, km, angle deg (schematic), label side]
+      const P = [["Shoolini", 2, 90, 1], ["Barog", 7, 220, -1], ["Dagshai", 11, 175, 1], ["Harat park", 15, 110, 1], ["Kasauli", 27, 240, -1], ["Chail", 45, 20, 1], ["Arki Fort", 53, 300, -1]];
+      const pins = document.getElementById("pins");
+      const rows = document.getElementById("rows");
+      P.forEach(([name, km, ang, side], i) => {
+        const r = 70 + km * S;
+        const a = ang * Math.PI / 180;
+        const x = CX + r * Math.cos(a), y = CY + r * Math.sin(a);
+        const gg = document.createElementNS(NS, "g"); gg.setAttribute("id", "p" + i);
+        const ln = document.createElementNS(NS, "line"); ln.setAttribute("x1", CX); ln.setAttribute("y1", CY); ln.setAttribute("x2", x); ln.setAttribute("y2", y);
+        ln.setAttribute("stroke", "rgba(212,162,76,0.55)"); ln.setAttribute("stroke-width", 3); gg.appendChild(ln);
+        const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", 12); c.setAttribute("fill", "#fff"); c.setAttribute("stroke", "#d4a24c"); c.setAttribute("stroke-width", 5); gg.appendChild(c);
+        const right = Math.cos(a) >= 0;
+        const tx = x + (right ? 20 : -20), anchor = right ? "start" : "end";
+        const t = document.createElementNS(NS, "text"); t.setAttribute("class", "pn"); t.setAttribute("x", tx); t.setAttribute("y", y - 4); t.setAttribute("text-anchor", anchor); t.textContent = name; gg.appendChild(t);
+        const d = document.createElementNS(NS, "text"); d.setAttribute("class", "pd"); d.setAttribute("x", tx); d.setAttribute("y", y + 26); d.setAttribute("text-anchor", anchor); d.setAttribute("id", "pd" + i); d.textContent = "~" + km + " km"; gg.appendChild(d);
+        pins.appendChild(gg);
+        const row = document.createElement("div"); row.className = "row"; row.id = "r" + i;
+        row.innerHTML = '<span class="n">' + name + '</span><span class="v" id="rv' + i + '">~' + km + ' km</span>';
+        rows.appendChild(row);
+        const t0 = 0.9 + i * 0.62;
+        tl.fromTo("#p" + i, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out" }, t0);
+        tl.fromTo("#r" + i, { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, t0);
+        const ctr = { v: 0 };
+        tl.to(ctr, { v: km, duration: 0.5, ease: "power1.out", onUpdate: () => {
+          const s = "~" + Math.round(ctr.v) + " km";
+          document.getElementById("pd" + i).textContent = s; document.getElementById("rv" + i).textContent = s;
+        } }, t0);
+      });
+      tl.fromTo("#kt", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 5.6);
+      tl.fromTo("#fillb", { width: 0 }, { width: 660, duration: 2.6, ease: "power1.inOut" }, 6.1);
+      tl.fromTo("#cdot", { scale: 0.7, transformOrigin: "520px 540px" }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 0);
+      tl.fromTo("#endbg", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, 9.8);
+      tl.from("#eh", { opacity: 0, y: 40, duration: 0.5, ease: "power3.out" }, 10.0);
+      tl.from("#es", { opacity: 0, y: 20, duration: 0.45, ease: "power2.out" }, 10.3);
+      tl.from("#btn", { opacity: 0, scale: 0.9, duration: 0.45, ease: "back.out(2)" }, 10.5);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
