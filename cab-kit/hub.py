@@ -175,6 +175,7 @@ def build():
              ("tempo-traveller-hire-delhi", "Tempo Traveller hire in Delhi", "12–17 seats for hill trips, Char Dham and weddings."),
              ("tempo-traveller-chandigarh", "Tempo Traveller in Chandigarh", "12-seater, 17-seater & Urbania from the Tricity and IXC to Shimla, Manali, Dharamshala, Amritsar & Rishikesh."),
              ("tempo-traveller-kashmir", "Tempo Traveller in Kashmir", "12-seater, 17-seater & Urbania from Srinagar, SXR, Jammu or Katra for Gulmarg, Pahalgam, Sonamarg and Jammu drops."),   # 24 Dec 2026
+             ("tempo-traveller-manali", "Tempo Traveller for Manali", "12-seater, 17-seater & Urbania from Delhi, Chandigarh or Manali for the Kullu valley, Kasol, Shimla and Dharamshala."),   # 25 Dec 2026
              ("innova-crysta-on-rent", "Innova Crysta on rent", "With driver, from ₹19/km for tours; one-way hill drops."),
              ("ertiga-on-rent", "Maruti Ertiga on rent", "6-seater family car with driver, from ₹14/km; Delhi NCR & Chandigarh pickup."),
              ("fortuner-on-rent", "Toyota Fortuner on rent", "Premium SUV with driver, from ₹32/km; weddings & Leh."),
