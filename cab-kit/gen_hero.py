@@ -171,6 +171,7 @@ VARIANTS = {
   "fortuner-on-rent": dict(routes=[("Delhi","Shimla")], kicker="PREMIUM SUV · WITH DRIVER"),
   "tempo-traveller-17-seater": dict(routes=[("Delhi","Haridwar")], kicker="17 SEATS · WITH DRIVER"),
   "tempo-traveller-26-seater": dict(routes=[("Delhi","Agra")], kicker="20–26 SEATS · WITH DRIVER"),
+  "tempo-traveller-manali": dict(routes=[("Chandigarh","Manali")], kicker="MANALI · KULLU VALLEY · 12–17 SEATS"),
   "tempo-traveller-kashmir": dict(routes=[("Srinagar","Pahalgam")], kicker="SRINAGAR · GULMARG · PAHALGAM · 12–17 SEATS"),
   "chandigarh-to-manali-taxi": dict(routes=[("Chandigarh","Manali")], kicker="ONE-WAY · ROUND TRIP"),
   "chandigarh-to-shimla-taxi": dict(routes=[("Chandigarh","Shimla")], kicker="ONE-WAY · ROUND TRIP"),
