@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26-home-real-photos",
+ "agent": "Interactive",
+ "summary": "Homepage: own trip photos replace generated images on hero, 63 package cards, tiles; packages moved above weather modules; real-trips gallery; overseas visitor strip; photo credits; footer office wording",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "b4c9f9b0fd895b15cc9d9075869b008fd3893964a0078edccdeb1edd25e3312e",
+   "base_sha256": "e83a59cd149c979ac3d24cd51c671efe561cc0ca7f4bbd9b583d418ccc3e9f64",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-25T18:57:00Z",
+ "status": "deployed"
+}
