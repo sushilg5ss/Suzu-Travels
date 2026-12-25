@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-25-gulf-pages",
+ "agent": "Interactive",
+ "summary": "Homepage list +3 Gulf pages (Manali, Lakshadweep, Goa from Dubai); index.md facts lines",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "502a27ce49354173dc8ba3753532adc1677160e2e940457e284d8adc1775fd93",
+   "base_sha256": "112a39d11c7578095040b17c60f8e0c38a993d1d015209dfd96717be57f095cc",
+   "url": "https://suzutravels.com/"
+  },
+  {
+   "target": "index.md",
+   "sha256": "eb805819359ab00577918e533739456c11243db05d98691a976712e20933ed48",
+   "base_sha256": "a5350495ae1a8ab42eca0f78013cb0cfac2cceae3d24d2f98406471a41affd66",
+   "url": "https://suzutravels.com/index.md"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-25T17:09:27Z",
+ "status": "deployed"
+}
