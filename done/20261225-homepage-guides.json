@@ -1,0 +1,22 @@
+{
+ "id": "20261225-homepage-guides",
+ "agent": "Interactive",
+ "summary": "Eight new visitor guides in the homepage list, index.md facts",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "da981bcb81a6f7a77bb76f2e8ac28cd7c3403ab7bdc0c67795ff71e6f48194b8",
+   "base_sha256": "87be1ee9a0e823938e97459e161c9311f5514e697c90902cfc440ad4eb676d75",
+   "url": "https://suzutravels.com/"
+  },
+  {
+   "target": "index.md",
+   "sha256": "bfac2676669a0737b139521f39b41c1f776e0436b7f0f09f353076e1a8803f56",
+   "base_sha256": "9b580dbb029701b7ed6ce864098f6eb156110d45b51faae66b7752932212c651",
+   "url": "https://suzutravels.com/index.md"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-24T23:59:48Z",
+ "status": "deployed"
+}
