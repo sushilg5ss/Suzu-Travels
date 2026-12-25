@@ -1,0 +1,16 @@
+{
+ "id": "20261225-advice-map2",
+ "agent": "Interactive",
+ "summary": "Label fix on the travel advice map",
+ "files": [
+  {
+   "target": "nz/india-travel-advice-map.webp",
+   "source": "nz__india-travel-advice-map.webp",
+   "sha256": "20c23a01a92e014bb191f340e430007a1444c1f28df69335c91f35765d606dc8",
+   "base_sha256": "56e0c03c023d7508e7ddb4d5becc6626c878e9fb1f06b71d4ff418f706347651",
+   "backup": null,
+   "url": "https://suzutravels.com/nz/india-travel-advice-map.webp",
+   "bytes": 107028
+  }
+ ]
+}
