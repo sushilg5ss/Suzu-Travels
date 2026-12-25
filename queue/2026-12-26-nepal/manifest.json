@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-26-nepal",
+ "agent": "Interactive",
+ "summary": "Homepage: India-from-Nepal page in the guides list, Nepal visitor links and NPR prices, LinkedIn in sameAs; index.md line for Nepal",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "16390a05ea6ca50a49fccbfcfabe2218d234591980b049d162239a2a6aedab3e",
+   "base_sha256": "02f24a3ee274b51a151b51da9f4e3a75591fe817570896e11abdecae22bfdb5c",
+   "backup": null,
+   "url": "https://suzutravels.com/",
+   "bytes": 915464
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "42cc85941edd11622ac341d57b32e670f96d367259d489b5b1a4008813978b49",
+   "base_sha256": "325b1ebbd906bd8115878f5c85ddae73aef5fb277c0b5a661761246120e62af3",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 32125
+  }
+ ]
+}
