@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26-credit-fix",
+ "agent": "Interactive",
+ "summary": "Homepage: one card photo replaced so that no other travel company is named in the photo credits",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "589645ae7249cdd9ad69ab9a8093ce498f1ec3f497d57ba30ab188a38603702a",
+   "base_sha256": "4f43b18ed1fb1e6be58aa9a06278992f106c5cb7bbedf89ed89a83cd38f02959",
+   "backup": null,
+   "url": "https://suzutravels.com/",
+   "bytes": 916053
+  }
+ ]
+}
