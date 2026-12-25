@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26-chardham-photos",
+ "agent": "Interactive",
+ "summary": "Homepage: Char Dham tiles use credited photos (three had no known source); credits block updated",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "4f43b18ed1fb1e6be58aa9a06278992f106c5cb7bbedf89ed89a83cd38f02959",
+   "base_sha256": "16390a05ea6ca50a49fccbfcfabe2218d234591980b049d162239a2a6aedab3e",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-25T19:45:11Z",
+ "status": "deployed"
+}
