@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26-home-faq-facts",
+ "agent": "Interactive",
+ "summary": "Homepage: FAQ answers, meta description, social tags and organisation data corrected (approved prices, HP Tourism registration, no unverified claims)",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "076feaaba521ebc11053333dd79cdb80c3775186c252cd93b2880eb43457dbc3",
+   "base_sha256": "589645ae7249cdd9ad69ab9a8093ce498f1ec3f497d57ba30ab188a38603702a",
+   "backup": null,
+   "url": "https://suzutravels.com/",
+   "bytes": 914482
+  }
+ ]
+}
