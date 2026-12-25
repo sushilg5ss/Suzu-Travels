@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26-home-support-copy",
+ "agent": "Interactive",
+ "summary": "Homepage: two support cards reworded to the real call hours and one-planner promise",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "0f1f2c94a8037256a6e32d90bb891973f863d7e28cbe32c89d42453210fbcb26",
+   "base_sha256": "69524a70f5d5559a63b16616925abf2d60083b4be04c1d63a81d166c1e02260b",
+   "backup": null,
+   "url": "https://suzutravels.com/",
+   "bytes": 914479
+  }
+ ]
+}
