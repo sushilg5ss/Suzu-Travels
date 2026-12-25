@@ -18,7 +18,7 @@ Y = {x["slug"]: x for x in json.loads((KIT / "data" / "yatras.json").read_text(e
 MEDIA = json.loads((KIT / "media.json").read_text()) if (KIT / "media.json").exists() else {}
 LIVE = json.loads((KIT / "live.json").read_text()) if (KIT / "live.json").exists() else {}
 VERIFIED = "8 Oct 2026"
-HUB_VERIFIED = "16 Dec 2026"  # hub calendar re-checked by SEO & QA
+HUB_VERIFIED = "25 Dec 2026"  # hub calendar re-checked by SEO & QA
 REPO = "sushilg5ss/suzu-travels"
 HUB = "/pilgrimage-tours/"
 WA = "https://wa.me/917087488961?text="
@@ -276,7 +276,7 @@ CAL = [  # (month, [(text, kind)]) — kind "x" = closing / ends ; verified in d
     ("Sep", [("Post-monsoon Char Dham window opens", ""), ("Manimahesh ends on Radha Ashtami", "x")]),
     ("Oct", [("Sharad Navratri (2026: 11–19 Oct)", ""), ("Dussehra: Badrinath closing date announced (2026: 20 Oct)", "x"), ("Nashik–Trimbakeshwar Simhastha Kumbh began: flag hoisted 31 Oct 2026", "")]),
     ("Nov", [("Gangotri closed 10 Nov; Kedarnath &amp; Yamunotri closed 11 Nov (Bhai Dooj)", "x"), ("Badrinath closed 16 Nov 2026 — all four dhams shut for winter", "x")]),
-    ("Dec", [("Vaikunta Ekadasi 20 Dec 2026 — Srirangam &amp; Tirumala", ""), ("Arudra Darshan 24 Dec 2026 — Chidambaram", ""), ("Winter Char Dham: Ukhimath, Joshimath seats", ""), ("12 Jyotirlinga circuits run all winter", "")]),
+    ("Dec", [("Vaikunta Ekadasi (2026: 20 Dec) — Srirangam &amp; Tirumala", ""), ("Arudra Darshan (2026: 24 Dec) — Chidambaram", ""), ("Winter Char Dham: Ukhimath, Joshimath seats", ""), ("12 Jyotirlinga circuits run all winter", "")]),
 ]
 
 
