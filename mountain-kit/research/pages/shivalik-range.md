@@ -50,6 +50,7 @@ None needed — open hill country with towns and highways; no climbing permits. 
 - Photos: **needs new generic photos** of low forested foothills / a dun valley; no named-place captions unless verified.
 
 ## Do not say
+- (added 25 Dec, Page Builder note 24 Dec) Columbia Encyclopedia via encyclopedia.com gives the Siwalik length as 1,690 km and highest point 1,067 m — contradicts the 2,400 km used on the page; not used. Fossil-park details (21 km from Nahan, GSI, 1974 monument) are not verified in this pack — keep off the page.
 - A single "highest peak of the Shivaliks" (none sourced; Churdhar 3,647 m is NOT in the Shivaliks — Lesser Himalaya).
 - "Average height 1,500–2,000 m" as fact (contradicted); "Ramapithecus" (not in sources); Bhutan/Pakistan extent claims (secondary source only).
 - Fossil park "1974" without a primary source; "Saketi" spelling.
