@@ -1,0 +1,25 @@
+{
+ "id": "20261225-homepage-kashmir2",
+ "agent": "Interactive",
+ "summary": "Homepage list and index.md: India tours from Bangladesh",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "e2a5ee07acb24ad9196a783ddb3eb0848e0cd184d926b1b33d6276ed581d2aac",
+   "base_sha256": "05949495656a77727b0fbf5f73bbac661ac64a0cd026bf67d5c04af4d047e67a",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 874383
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "45aab2c3d88147a8a350ab42e32f9a8a83d0224d025c24b8adb1a8ac8b66d5de",
+   "base_sha256": "e30a249a42f5789a8da5ff7de9ea4688815f27396c19524e892724a26c391e10",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 28634
+  }
+ ]
+}
