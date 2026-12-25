@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-25n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "4 priced trips from the 23 Dec price list (Manali from Chandigarh Rs 9,999, 2 honeymoons, Kashmir+Vaishno Devi houseboat) + January-February 2027 planning card + Himachal from-price fix",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "e83a59cd149c979ac3d24cd51c671efe561cc0ca7f4bbd9b583d418ccc3e9f64",
+   "base_sha256": "27df7f7f37c0e89c8f7840052765edd0ea1b74afc6cef11f2786677cb23bdaeb",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 897482
+  },
+  {
+   "target": "suzu-nz-trips.json",
+   "source": "suzu-nz-trips.json",
+   "sha256": "9f52323f2096ed7aa564744f156a42f42ae7050f192764b825cef29f66d52da6",
+   "base_sha256": "d3f55d233bc54ea84cabfb8c4e75ba51618ce9d62fc761d33d3bc09a77a30cb9",
+   "backup": null,
+   "url": "https://suzutravels.com/suzu-nz-trips.json",
+   "bytes": 176584
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "325b1ebbd906bd8115878f5c85ddae73aef5fb277c0b5a661761246120e62af3",
+   "base_sha256": "f85d4fa0857caf986dfac9465ba8b83949349e164c83245084db8cd9e81173c4",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 31583
+  }
+ ]
+}
