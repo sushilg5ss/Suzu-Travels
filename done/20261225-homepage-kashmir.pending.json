@@ -1,0 +1,23 @@
+{
+ "id": "20261225-homepage-kashmir",
+ "agent": "Interactive",
+ "summary": "Homepage list and index.md: Kashmir from Bangladesh and Dubai, snow facts",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "05949495656a77727b0fbf5f73bbac661ac64a0cd026bf67d5c04af4d047e67a",
+   "base_sha256": "da981bcb81a6f7a77bb76f2e8ac28cd7c3403ab7bdc0c67795ff71e6f48194b8",
+   "url": "https://suzutravels.com/"
+  },
+  {
+   "target": "index.md",
+   "sha256": "e30a249a42f5789a8da5ff7de9ea4688815f27396c19524e892724a26c391e10",
+   "base_sha256": "bfac2676669a0737b139521f39b41c1f776e0436b7f0f09f353076e1a8803f56",
+   "url": "https://suzutravels.com/index.md"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-25T00:38:45Z",
+ "status": "waiting",
+ "last_error": "could not fetch live https://suzutravels.com/ (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
+}
