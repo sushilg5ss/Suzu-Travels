@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-25-ladakh-bike",
+ "agent": "Interactive",
+ "summary": "Homepage list +1 (Ladakh bike trip for foreign riders); index.md facts line",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "27df7f7f37c0e89c8f7840052765edd0ea1b74afc6cef11f2786677cb23bdaeb",
+   "base_sha256": "32ed3b4cd8b135697d573dc09d129ec7a845fd02a1fef4e76a287e2f52483884",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 875509
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "f85d4fa0857caf986dfac9465ba8b83949349e164c83245084db8cd9e81173c4",
+   "base_sha256": "0629de778f90e4bb35ad5197aeef4d9dccc2310afbaf33ac1bbb0e8f7f281895",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 30950
+  }
+ ]
+}
