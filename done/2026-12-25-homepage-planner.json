@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-25-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v5.9 Statue of Unity (Ekta Nagar) + Ahmedabad weekend template, lead +intl phone kept, homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "03ffe254c0171e47652ca3bf79b313d4e27f1803aa5d93993e32674ae50ffb55",
+   "base_sha256": "4266a15f9dcc0cd015f60dce41af084161dcc0702b9531282998d67e4000be26",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "60d16873cef575ce30a09cf5abb4719439e8544412273fcee6af352d22bb72e5",
+   "base_sha256": "be3da5ec757c7f17d1b00fb6216d1d0ceaf2379f949ab5f5e65b3f6379416334",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "3a396bd88be100b142b2225077d6b44010d5086c956e43a7bf92e149cc52c594",
+   "base_sha256": "fe73a65f87e3156495ee0ce2cdce323198cf6395b67c08b9bd5c18de8ee27f07",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-25T07:11:48Z",
+ "status": "deployed"
+}
