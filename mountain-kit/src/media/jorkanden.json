@@ -1,0 +1,135 @@
+{
+ "hero": {
+  "kicker": "JORKANDEN · HIMACHAL",
+  "scenes": [
+   {
+    "img": "px-32109154.jpg",
+    "kind": "tilt",
+    "h": 2560,
+    "t": [
+     0,
+     4.0
+    ],
+    "from": {
+     "y": 0
+    },
+    "to": {
+     "y": 520
+    }
+   },
+   {
+    "img": "px-10254837.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     3.4,
+     7.6
+    ],
+    "from": {
+     "scale": 1.02,
+     "x": 40
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -20
+    }
+   },
+   {
+    "img": "px-38468349.jpg",
+    "kind": "land",
+    "h": 1406,
+    "t": [
+     7.0,
+     10.8
+    ],
+    "from": {
+     "scale": 1.02
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -40
+    },
+    "mirror": true
+   },
+   {
+    "img": "px-9683997.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     10.2,
+     14.0
+    ],
+    "from": {
+     "scale": 1.02,
+     "x": 60,
+     "y": 30
+    },
+    "to": {
+     "scale": 1.12,
+     "x": -20,
+     "y": 70
+    }
+   }
+  ],
+  "steps": [
+   [
+    3200,
+    "TANGLING NALA"
+   ],
+   [
+    4115,
+    "BASE CAMP"
+   ],
+   [
+    4725,
+    "CAMP I · MORAINE"
+   ],
+   [
+    5790,
+    "CAMP II · ICE FALL"
+   ],
+   [
+    6473,
+    "SUMMIT"
+   ]
+  ]
+ },
+ "profile": {
+  "title": "Jorkanden, camp by camp (1973)",
+  "sub": "Army attempt via the Tangling nala · Himalayan Journal 32",
+  "camps": [
+   {
+    "name": "Mid-way camp",
+    "m": 3200,
+    "day": "Jun 1973"
+   },
+   {
+    "name": "Base camp",
+    "m": 4115,
+    "day": "11 Jun 1973",
+    "dx": 24
+   },
+   {
+    "name": "Camp I",
+    "m": 4725,
+    "day": "1973",
+    "dx": -40
+   },
+   {
+    "name": "Camp II",
+    "m": 5790,
+    "day": "1973"
+   },
+   {
+    "name": "High point",
+    "m": 6100,
+    "day": "1973, turned back"
+   },
+   {
+    "name": "Summit",
+    "m": 6473,
+    "day": "ITBP, 26 May 1974"
+   }
+  ]
+ }
+}
