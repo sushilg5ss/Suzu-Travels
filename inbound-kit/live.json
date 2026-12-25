@@ -709,5 +709,14 @@
   "blurb": "Hot plains, hill towns at their best, Ladakh's roads opening and the May 2027 dates",
   "added": "2026-12-23",
   "focus": "india in may"
+ },
+ "mumbai": {
+  "id": 37144,
+  "path": "/india-tours/mumbai/",
+  "kind": "guide",
+  "label": "Mumbai in 2–3 days",
+  "blurb": "Gateway of India, Elephanta and the Art Deco seafront",
+  "added": "2026-12-25",
+  "focus": "mumbai"
  }
 }
