@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-25-assistant",
+ "agent": "Suzu Assistant",
+ "summary": "Suzu v1.18: 6 new cab pages + reverse routes, kids->family, hello chips",
+ "files": [
+  {
+   "target": "suzu-assistant.js",
+   "source": "suzu-assistant.js",
+   "sha256": "4609920bdbbc885be5e2e5bd9c6110a95cb0deac45fd5d441b99833c12598854",
+   "base_sha256": "b39b6fa523aefb413f423e0c811651a8506a18f57a7d23c2314e750d55566798",
+   "backup": "suzu-assistant-previous.js",
+   "url": "https://suzutravels.com/suzu-assistant.js",
+   "bytes": 160145
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "3e57b857a4987f648339cd16df4e142869a40f1f1727d682e47cb9e00d0a8c16",
+   "base_sha256": "3a396bd88be100b142b2225077d6b44010d5086c956e43a7bf92e149cc52c594",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 874754
+  }
+ ]
+}
