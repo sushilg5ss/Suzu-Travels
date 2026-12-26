@@ -183,6 +183,8 @@ PLACES = {
     # 16 Dec 2026 · Srinagar–Leh highway (NH1) waypoints, approx. village / pass centres
     "Ganderbal": (34.23, 74.78), "Kangan": (34.26, 74.90), "Zojila": (34.28, 75.47), "Drass": (34.43, 75.76),
     "Mulbekh": (34.38, 76.37), "Fotu La": (34.29, 76.69), "Khaltse": (34.32, 76.88), "Nimmu": (34.19, 77.33),
+    # 26 Dec 2026 · NH44 Udhampur–Ramban waypoint at the Chenani–Nashri tunnel's south portal (approx. OSM town centre)
+    "Chenani": (33.03, 75.28),
 }
 
 # Pickup-point presets for the hub planner (ENHANCEMENTS #6, 27 Oct 2026). Name = "<ROUTES city>, <point>" so the planner's
@@ -256,6 +258,7 @@ ROUTES = [
     dict(slug="shimla-to-chandigarh-taxi", a="Shimla", b="Chandigarh", km=115, t="3–3.5 hrs", f=1.1),   # 15 Dec 2026: page live; reverse of chandigarh-to-shimla (same km/f so fares agree); NH5 via Shoghi–Kandaghat–Solan–Dharampur–Parwanoo–Kalka–Pinjore–Panchkula (Triveni upd. 26 Nov 2026 115 km 3–4 h, Sardar 108–112 km ~3 h, Ceera 113–116 km 3.5–4 h, Mahajan 110–120 km)
     dict(slug="srinagar-to-leh-taxi", a="Srinagar", b="Leh", km=420, t="2 days (Apr–Nov)", f=1.7),   # 16 Dec 2026: page live; NH1 via Ganderbal–Sonamarg–Zojila–Drass–Kargil–Mulbekh–Lamayuru–Khaltse (Triveni upd. 26 Nov 2026 420 km 2 days, CabBazar 418, EMT 416–419, Goibibo 420, others 434); same km/f as the leh-taxi-service Srinagar row
     dict(slug="haldwani-to-delhi-taxi", a="Haldwani", b="Delhi", km=285, t="6–7 hrs", f=0.85),   # 23 Dec 2026: page live; reverse of delhi-to-haldwani (same km/f so fares agree); NH-109 Lalkuan–Pantnagar–Rudrapur, then NH-9 via Rampur–Moradabad bypass–Gajraula–Garhmukteshwar–Hapur–Ghaziabad (MMT 284 km 5 h 18 m, Sushant ~293 km, oneway.cab ~296 km 5 h 41 m, EMT 298 km, CabBazar 300 km NH9)
+    dict(slug="katra-to-srinagar-taxi", a="Katra", b="Srinagar", km=230, t="6–8 hrs", f=1.7),   # 26 Dec 2026: page live; Katra–Domel–Udhampur, then NH44 via Chenani–Nashri tunnel–Ramban–Banihal–Navyug tunnel–Qazigund–Anantnag–Pampore (viakashmir 'last checked 22 Dec 2026' ~220 km 6–8 h, kashmirtourpackagestaxi 19 Nov 2026 210–220 km, hurryupcabs 219 km, cabbazar 222–225 km, kashmirrentalcar 245 km, cabbazar blog 14 Nov 2026 250–270 km); same km/f as the live katra-taxi-service Srinagar row
 ]
 ROUTE_BY_SLUG = {r["slug"]: r for r in ROUTES if r["slug"]}
 
