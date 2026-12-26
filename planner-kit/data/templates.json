@@ -1567,6 +1567,46 @@
   ]
  },
  {
+  "id": "guj-vadodara-sou-pavagadh",
+  "cat": "pilgrim",
+  "name": "Statue of Unity & Pavagadh Mahakali Mata, Vadodara round trip",
+  "hi": "स्टैच्यू ऑफ़ यूनिटी और पावागढ़ महाकाली माता, वडोदरा राउंड ट्रिप",
+  "start": "vadodara",
+  "end": "vadodara",
+  "stops": [
+   [
+    "ektanagar",
+    2
+   ],
+   [
+    "pavagadh",
+    0
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
+  "id": "guj-pavagadh-mahakali",
+  "cat": "mata",
+  "name": "Pavagadh Mahakali Mata darshan & Champaner, Vadodara round trip",
+  "hi": "पावागढ़ महाकाली माता दर्शन और चांपानेर, वडोदरा राउंड ट्रिप",
+  "start": "vadodara",
+  "end": "vadodara",
+  "stops": [
+   [
+    "pavagadh",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
   "id": "mh-shirdi-trimbak",
   "cat": "pilgrim",
   "name": "Shirdi & Trimbakeshwar — Sai Baba darshan & Jyotirlinga, Mumbai round trip",

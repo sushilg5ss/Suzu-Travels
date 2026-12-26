@@ -666,6 +666,18 @@ add("ektanagar", "Statue of Unity (Ekta Nagar)", "स्टैच्यू ऑ�
      ("Panchmuli Lake boat ride & Dino Trail", 12, "Boat ride on the lake behind the dam; the boat ticket is paid at the counter")],
     tip="Ekta Nagar (Kevadia) is about 2 hours from Vadodara and 4 hours from Ahmedabad. The statue and most Ekta Nagar parks are closed on Mondays — keep your statue day on Tuesday to Sunday. Private cars stop at the parking area; the site's own buses run to the statue", local_km=45)
 
+# v6.0 (26 Dec 2026): Vadodara hub + Pavagadh (Mahakali Mata Shaktipeeth, Champaner UNESCO). Sources research/festivals.md (incredibleindia.gov.in Mahakali Temple / Champaner-Pavagarh / Laxmi Vilas Palace pages, Pavagadh ropeway)
+add("vadodara", "Vadodara (Baroda)", "वडोदरा (बड़ौदा)", 22.3072, 73.1812, "gujarat", "hub", "metro",
+    [("Laxmi Vilas Palace (closed Mondays)", 6, "Grand palace of the Gaekwad royal family, still their home; open about 10 AM to 5 PM, ticket paid at the gate"),
+     ("Sayaji Baug & Baroda Museum", 6, "Large old city garden with the Baroda Museum & Picture Gallery inside"),
+     ("Sursagar Lake & Shiva statue", 4, "Lake in the old city with a tall golden Shiva statue, lit up in the evening")],
+    tip="Vadodara airport and railway station pickup; the Statue of Unity is about 2 hours away and Pavagadh about 1¼ hours", local_km=30)
+
+add("pavagadh", "Pavagadh (Mahakali Mata)", "पावागढ़ (महाकाली माता)", 22.4840, 73.5180, "gujarat", "stay", "pilgrim",
+    [("Mahakali (Kalika) Mata Temple by ropeway", 8, "Shaktipeeth on top of Pavagadh hill, about 800 m high; we drive to Machi, then the ropeway takes about 6 minutes (about 6 AM to 6:45 PM, ticket paid at the counter) and about 250 steps more lead to the temple; darshan about 5 AM to 7 PM — the walking path from Machi has about 2,000 steps"),
+     ("Champaner-Pavagadh Archaeological Park — Jama Masjid", 8, "World Heritage site at the foot of the hill: the carved 15th-century Jama Masjid, Sahar ki Masjid and Kevada Masjid; open sunrise to sunset")],
+    tip="Pavagadh is about 1¼ hours (50 km) from Vadodara; keep 3 to 4 hours for the Mahakali Mata darshan with the ropeway. Navratri, Sundays and full-moon days bring very long queues — go early in the morning", local_km=20)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
@@ -688,7 +700,8 @@ CLOSED_DAYS = {
     "Ajanta Caves (closed Mondays)": [1],              # incredibleindia.gov.in ajanta-caves: closed on Mondays
     "Archaeological Museum, Kamalapura (closed Fridays)": [5],   # hampi.in/hampi-monument-timings: "10am to 5pm Closed on Friday" (24 Dec 2026)
     "Archaeological Museum, Badami (closed Fridays)": [5],
-    "Statue of Unity & viewing gallery (closed Mondays)": [1],   # incredibleindia.gov.in/en/gujarat/vadodara/statue-of-unity: "Closed on Mondays"; theunitytourism.com (25 Dec 2026)      # incredibleindia.gov.in/en/karnataka/badami/archaeological-museum: "(Friday closed)" (24 Dec 2026)
+    "Statue of Unity & viewing gallery (closed Mondays)": [1],   # incredibleindia.gov.in/en/gujarat/vadodara/statue-of-unity: "Closed on Mondays"; theunitytourism.com (25 Dec 2026)
+    "Laxmi Vilas Palace (closed Mondays)": [1],        # incredibleindia.gov.in/en/gujarat/vadodara/laxmi-vilas-palace: "10:00 AM - 05:00 PM (Mondays closed)" (26 Dec 2026)
     "Padmanabhapuram Palace (closed Mondays)": [1],    # keralatourism.org / Kerala Archaeology: palace closed on Mondays  # keralatourism.org/destination/napier-museum-thiruvananthapuram/327: Monday holiday; Wed opens 1 PM
 }
 for _p in P:

@@ -176,3 +176,10 @@ Taj Mahal Friday keeps its own warning (unchanged).
 ## Statue of Unity, Ekta Nagar (25 Dec 2026)
 - Closed Mondays; open about 8 AM–6 PM; viewing gallery ≈153 m — https://www.incredibleindia.gov.in/en/gujarat/vadodara/statue-of-unity (page summary) and https://theunitytourism.com/blog/is-the-statue-of-unity-closed-on-monday-everything-visitors-need-to-know (private ticket site, 27 May 2026; projection-mapping show 7:15 PM, Narmada Maha Aarti 8 PM).
 - Its header says 7 AM–10 PM Mon–Sun, contradicting its own body — not used.
+
+## Vadodara & Pavagadh (v6.0, 26 Dec 2026)
+- Laxmi Vilas Palace, Vadodara: "10:00 AM - 05:00 PM (Mondays closed)" — https://www.incredibleindia.gov.in/en/gujarat/vadodara/laxmi-vilas-palace → CLOSED_DAYS [1].
+- Mahakali (Kalika) Mata Temple, Pavagadh: opening 05:00 AM, closing 07:00 PM (page also says "dawn till late at night") — https://www.incredibleindia.gov.in/en/gujarat/vadodara/mahakali-temple ; darshan 5 AM–7 PM, aarti 5 AM / 6:30 PM, ~2,000 steps on foot, ~250 steps after the ropeway, Vadodara 54 km — https://blog.yatradham.org/pavagadh-temple-timings/ (third-party).
+- Pavagadh ropeway: Manchi (Machi) Haveli ground station, 774 m, 6 minutes, 6:00 am–6:45 pm, ₹150 (2025) — https://en.wikipedia.org/wiki/Pavagadh_ropeway (yatradham says 6 AM–6 PM, last return 7:30 PM: sources disagree, note says "about").
+- Champaner-Pavagadh Archaeological Park: sunrise to sunset; Jama Masjid, Sahar ki Masjid, Kevada Masjid — https://www.incredibleindia.gov.in/en/gujarat/champaner/champaner-pavagarh-archaeological-park
+- Navratri crowd note now covers Pavagadh (MATA list). Hotel classes: Vadodara = metro (₹3,500), Pavagadh = pilgrim (₹3,480) — not benchmarked this run.
