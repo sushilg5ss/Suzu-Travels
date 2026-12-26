@@ -1,0 +1,191 @@
+{
+ "path": "/india-tours/srinagar/",
+ "parent": 11411,
+ "kind": "guide",
+ "title": "Srinagar, Kashmir: An Honest Guide for International Travellers",
+ "seo_title": "Srinagar, Kashmir: Dal Lake, Gardens & Travel Advice",
+ "seo_desc": "Srinagar for international visitors: Dal Lake, shikaras, the Mughal gardens, 2–3 days, best months and the UK and US travel advice to read before booking.",
+ "focus": "srinagar",
+ "label": "Srinagar guide",
+ "blurb": "Dal Lake, the Mughal gardens and the advice to read first",
+ "kicker": "Jammu & Kashmir · Dal Lake",
+ "tag": "Srinagar — read the advice, then decide.",
+ "sub": "An honest guide to Srinagar for travellers from the US, UK, Europe, Australia and Canada: what the UK and US governments currently advise, what to see on and around Dal Lake, the Mughal gardens by season, how many days to give it and how a trip is arranged. Written by a travel company based in the Himalaya.",
+ "hero_alt": "A shikara with a yellow canopy on Dal Lake in Srinagar under mountains, the Nishat Bagh garden with chinar trees, a shikara silhouetted at sunset and shikaras moored on Dal Lake at night",
+ "cta1": "Read the advice first",
+ "chips": [
+  ["Advice", "checked 25 Dec 2026"],
+  ["2–3 days", "for the lake, gardens and old city"],
+  ["1619", "Shalimar Bagh laid out by Jahangir"],
+  ["15 km", "9 mi — airport to the city"]
+ ],
+ "q": "What should I know before visiting Srinagar?",
+ "answer": "<b>Srinagar</b> is the lake city of the Kashmir Valley, known for Dal Lake, shikara boats, houseboats and the 17th-century Mughal gardens. Give it two to three days; spring and autumn are the favourite seasons. <b>Read first:</b> the UK FCDO advises against all travel to Jammu & Kashmir, including Srinagar, and the US rates it Level 4. Check your insurance. Trips are priced on request.",
+ "facts": [
+  ["1619", "Shalimar Bagh, built by Emperor Jahangir"],
+  ["12 terraces", "at Nishat Bagh (1633)"],
+  ["24.2 °C", "75.6 °F — July, the warmest month"],
+  ["21 Dec–31 Jan", "Chillai Kalan, the hardest winter weeks"]
+ ],
+ "talk": true,
+ "sections": [
+  {
+   "id": "advice",
+   "nav": "Travel advice",
+   "h2": "Before anything else: what governments advise about Srinagar",
+   "kind": "callout",
+   "text": "The UK Foreign, Commonwealth & Development Office (FCDO) advises against all travel to Jammu & Kashmir, including the city of Srinagar (checked 25 December 2026). The US State Department rates Jammu & Kashmir Level 4: Do not travel. Read your own government's advice before you book. <b>Travelling against your government's advice can invalidate your travel insurance.</b> The FCDO also notes a heavy security presence in the Kashmir Valley and that consular help there is severely limited; the US advisory says violence also occurs in tourist spots in the valley, naming Srinagar. In August 2026 the US ambassador said the US would look at whether the Kashmir warning should be downgraded — as of 25 December 2026 it has not changed.",
+   "note": "If your government advises against travel, we will tell you so and suggest Himachal or Ladakh instead — we run both. We don't tell you the advice is wrong or out of date, and we don't promise any destination is safe."
+  },
+  {
+   "id": "what",
+   "nav": "Srinagar in brief",
+   "h2": "Srinagar in brief",
+   "kind": "prose",
+   "paras": [
+    "Srinagar is the largest city of the Kashmir Valley, spread around <b>Dal Lake</b> under the Zabarwan hills. Its picture-postcard image is the shikara — a small canopied boat paddled across the lake — and the carved wooden houseboats moored along the shore.",
+    "Behind the lake rise the <b>Mughal gardens</b>, terraced pleasure gardens built in the 17th century by the Mughal court and its nobles: Shalimar Bagh (1619), Chashme Shahi (1632) and Nishat Bagh (1633), with Pari Mahal, a seven-terraced garden, higher on the hillside. The old city adds wooden mosques and shrines, and in spring the tulip garden above the lake draws visitors from across India.",
+    "It is also a place where the security situation shapes every trip. You will see a strong military and police presence, checkpoints and areas where photography is not allowed. We put that first on this page because it is what your government, and your insurer, will look at first."
+   ]
+  },
+  {
+   "id": "see",
+   "nav": "What to see",
+   "h2": "What to see in Srinagar",
+   "kind": "cards",
+   "style": "alt",
+   "items": [
+    ["Dal Lake by shikara", "An hour or two on the water at sunrise or late afternoon: the floating vegetable gardens, houseboat lanes and views of the hills. Agree the route and duration with the boatman before you set off."],
+    ["Shalimar Bagh", "Laid out in 1619 by Emperor Jahangir for Nur Jahan and extended in 1630 under Shah Jahan — long water channels and terraces under chinar trees. Open in the daytime, longer in summer; check locally."],
+    ["Nishat Bagh", "The largest of the lakeside gardens: twelve terraces stepping down to Dal Lake, commissioned in 1633 by Asif Khan, Nur Jahan's elder brother. Listed by India's Ministry of Tourism as open 09:00–19:00."],
+    ["Chashme Shahi and Pari Mahal", "Chashme Shahi, a small spring-fed garden built in 1632 under Shah Jahan, is open to visitors March to November. Pari Mahal, a seven-terraced garden above it, has wide views over the lake."],
+    ["The old city", "Jama Masjid, built by Sultan Sikandar in 1394 with 378 wooden pillars of deodar, free to enter; the wooden Khanqah of Shah Hamadan on the river; and Hazratbal, the white domed shrine on the Dal's north shore."],
+    ["Spring tulips", "The Indira Gandhi Memorial Tulip Garden on the Zabarwan foothills, overlooking the lake, holds around 1.5 million bulbs and opens for a few weeks each spring — in 2026 it opened in March. The 2027 date is not announced yet."]
+   ]
+  },
+  {
+   "id": "days",
+   "nav": "2–3 day plan",
+   "h2": "How many days in Srinagar: a calm 2–3 day plan",
+   "kind": "table",
+   "lead": "Two to three days covers the lake, the gardens and the old city. Many guests add Gulmarg or Pahalgam for a five- to seven-day Kashmir trip.",
+   "head": ["Day", "Focus", "What you do"],
+   "rows": [
+    ["Day 1", "Dal Lake", "Arrive at Srinagar airport, about 15 km (9 mi) from the centre; settle in; a late-afternoon shikara ride and a quiet evening on the water"],
+    ["Day 2", "The Mughal gardens", "Shalimar Bagh and Nishat Bagh in the morning; Chashme Shahi and Pari Mahal after lunch (Chashme Shahi March–November); tulip garden if it is spring"],
+    ["Day 3", "Old city and Hazratbal", "Jama Masjid, the Khanqah of Shah Hamadan from outside or the visitor area, Hazratbal on the north shore; early sunrise shikara if you missed it"],
+    ["Day 4+ (optional)", "Beyond the city", "Gulmarg, 52–56 km (32–35 mi) away; Pahalgam, about 95 km (59 mi, 2½ hours); Sonamarg, 90–110 km (56–68 mi, about 3 hours), with hotels in summer only"]
+   ],
+   "note": "Opening hours change by season — confirm on the day. For a full week see our <a href=\"/india-tours/kashmir-7-day-itinerary/\">Kashmir 7-day itinerary</a>; for skiing, <a href=\"/india-tours/gulmarg-ski-holiday/\">Gulmarg ski holiday</a>."
+  },
+  {
+   "id": "when",
+   "nav": "When to go",
+   "h2": "Best time to visit Srinagar",
+   "kind": "table",
+   "lead": "Srinagar has four distinct seasons. Monthly mean temperatures (WMO normals, Srinagar station):",
+   "head": ["Months", "Mean temperature", "What it is like"],
+   "rows": [
+    ["March–April", "10.0–14.3 °C (50–58 °F)", "Spring: blossom, the tulip garden and fresh green gardens. March is the wettest month (105 mm / 4.1 in)."],
+    ["May–June", "18.0–21.6 °C (64–71 °F)", "Mild, pleasant days — a popular time to visit, so book early."],
+    ["July–August", "23.7–24.2 °C (75–76 °F)", "The warmest months. The Amarnath Yatra pilgrimage (3 Jul–28 Aug in 2026) brings crowds and road restrictions."],
+    ["September–October", "14.4–20.2 °C (58–68 °F)", "Autumn: October is the driest month (23 mm / 0.9 in) and the chinar trees turn red and gold."],
+    ["November–February", "2.5–8.3 °C (37–47 °F)", "Cold, with snow in mid-winter. Chillai Kalan, the hardest 40 days, runs 21 Dec–31 Jan; January averages 2.5 °C (36.5 °F)."]
+   ],
+   "note": "More detail, month by month, in our <a href=\"/india-tours/best-time-to-visit-kashmir/\">best time to visit Kashmir</a> guide."
+  },
+  {
+   "id": "houseboat",
+   "nav": "Houseboats",
+   "h2": "Staying on a houseboat",
+   "kind": "cards",
+   "items": [
+    ["Is it worth it?", "One or two nights on a Dal Lake houseboat is the classic Srinagar experience: carved cedar interiors, a veranda over the water and a shikara to take you ashore. Many guests then move to a hotel for the rest of the trip."],
+    ["Winter comfort", "Heating and hot water vary a lot from boat to boat. Ask us before you book a winter stay and we will tell you honestly what to expect for your dates."],
+    ["Choosing a boat", "Houseboats come in several categories. We choose one for your budget and send you the details in your quote — we don't publish names on this page."],
+    ["Shikara etiquette", "Agree the time and route before you start, and say no politely to floating sellers if you are not interested; they will move on."]
+   ]
+  },
+  {
+   "id": "practical",
+   "nav": "Practical",
+   "h2": "Getting there, checkpoints and respectful visits",
+   "kind": "cards",
+   "style": "alt",
+   "items": [
+    ["Getting to Srinagar", "Many visitors take a short flight from Delhi to Srinagar airport, about 15 km (9 mi) from the city. The road route from Jammu is the Jammu–Srinagar national highway, which the FCDO names in its advice."],
+    ["Checkpoints", "Carry your passport; expect security checks and areas where photography is not allowed. Visitors report that phones and cameras have to stay in the vehicle at the Shankaracharya hill temple — check at the gate."],
+    ["Religious sites", "Dress modestly; cover arms and legs, women carry a scarf; some shrines do not admit non-Muslims or women to the main hall — follow the signs."],
+    ["SIM cards", "Prepaid SIM cards from other Indian states do not work in Jammu & Kashmir — see <a href=\"/india-tours/sim-card-india-tourist/\">our SIM card guide</a> for what to do."],
+    ["Visa", "Apply yourself at the official site <b>indianvisaonline.gov.in</b> — beware look-alike sites that charge extra. We are not a visa agency. See our <a href=\"/india-tours/india-e-visa-guide/\">e-Visa guide</a>."],
+    ["Insurance and health", "Check that your policy covers Jammu & Kashmir — read <a href=\"/india-tours/india-travel-insurance/\">India travel insurance</a>. For vaccines and health, consult your doctor or an official travel-health site (CDC, NHS Fit for Travel)."]
+   ]
+  },
+  {
+   "id": "instead",
+   "nav": "Himachal or Ladakh",
+   "h2": "If the advice rules Srinagar out: lakes and mountains elsewhere",
+   "kind": "cards",
+   "lead": "Himachal Pradesh is our home region and is not covered by the Kashmir advisories quoted above. Ladakh is treated separately by both governments — its own page carries the current advice.",
+   "items": [
+    ["Himachal in 10 days", "Shimla, Manali and Dharamshala by private car — see our <a href=\"/india-tours/himachal-10-day-itinerary/\">Himachal 10-day itinerary</a>."],
+    ["Ladakh", "High desert, monasteries and Pangong Lake, June to September — read our <a href=\"/india-tours/ladakh-trip-guide/\">Ladakh trip guide</a>."],
+    ["Compare honestly", "Our <a href=\"/india-tours/manali-vs-kashmir-for-foreign-visitors/\">Manali vs Kashmir</a> page sets the two side by side, advice included."]
+   ]
+  },
+  {
+   "id": "how",
+   "nav": "How we arrange it",
+   "h2": "How we arrange a Srinagar trip",
+   "kind": "steps",
+   "lead": "We plan Kashmir trips from our office in Himachal and stay your single point of contact from the first message to the airport drop.",
+   "items": [
+    ["Tell us your dates and your government's advice", "We start with the current UK, US or your own country's advice for your dates, and your insurer's position."],
+    ["Get a day-by-day plan", "Lake, gardens and old city at your pace, with a houseboat night if you want one, and a US-dollar quote."],
+    ["Lock it with a 20% deposit", "Full refund if you cancel within 48 hours of paying; the balance is due before the trip."],
+    ["Before the trip", "Your driver's name, photo and car number are shared with you before the trip, along with our office number in Himachal."],
+    ["In Srinagar", "Airport pick-up, the same car and driver throughout, and daylight drives only in winter snow."]
+   ]
+  }
+ ],
+ "prices": {
+  "h2": "Prices",
+  "lead": "Srinagar trips are quoted on request — the month, the hotel or houseboat and how many of you travel change the total. You get a day-by-day plan with a US-dollar total before you pay anything, and our honest view of the travel advice for your dates.",
+  "rows": [
+   ["Srinagar, 2–3 days — private car and driver", "on request", "Srinagar airport pick-up and drop, sightseeing by car, hotel or houseboat nights with breakfast, a shikara ride; garden entry tickets extra"],
+   ["Golden Triangle + Kashmir — 10 days / 9 nights", "from US$899", "Per person, two sharing: comfortable 3-star hotels with breakfast, private car and driver. International flights and the Delhi–Srinagar flight not included. Read the travel advice above first."]
+  ]
+ },
+ "faqs": [
+  ["Is Srinagar safe for tourists?", "The UK FCDO advises against all travel to Jammu & Kashmir, including the city of Srinagar, and the US State Department rates Jammu & Kashmir Level 4: Do not travel (both checked 25 December 2026). There is a heavy security presence in the valley. Travelling against your government's advice can invalidate your travel insurance. Read your own government's advice before you book; if it advises against travel, we will tell you so."],
+  ["How many days do I need in Srinagar?", "Two to three days covers Dal Lake, the Mughal gardens and the old city. Add Gulmarg or Pahalgam for a five- to seven-day Kashmir trip."],
+  ["What is the best time to visit Srinagar?", "Spring (March–April) for blossom and the tulip garden, May–June for mild days, and September–October for dry, clear weather and autumn colour. December to February is freezing, with snow; Chillai Kalan, the hardest 40 days, runs 21 December to 31 January."],
+  ["Is it worth staying on a Dal Lake houseboat?", "One or two nights is the classic Srinagar experience. Comfort, heating and hot water vary between boats, so ask us about your dates — we choose a boat for your budget and send the details in your quote."],
+  ["What are the Mughal gardens of Srinagar?", "Terraced gardens built in the 17th century: Shalimar Bagh (1619, Emperor Jahangir), Chashme Shahi (1632, under Shah Jahan, open March–November), Nishat Bagh (1633, Asif Khan, twelve terraces) and Pari Mahal, a seven-terraced garden on the Zabarwan hills."],
+  ["When is the Srinagar tulip garden open?", "The Indira Gandhi Memorial Tulip Garden opens for a few weeks each spring; in 2026 it opened in March. The 2027 opening date has not been announced, so check before you book flights."],
+  ["How do I get to Srinagar?", "Many visitors take a short flight from Delhi to Srinagar airport, about 15 km (9 mi) from the city. The road from Jammu is the Jammu–Srinagar national highway, which the UK FCDO names in its advice against travel."],
+  ["Does my Indian SIM card work in Kashmir?", "Prepaid SIM cards from other Indian states do not work in Jammu & Kashmir. Ask us before you arrive and we will explain the options for your trip."]
+ ],
+ "sources": [
+  ["UK FCDO — India travel advice: regional risks", "https://www.gov.uk/foreign-travel-advice/india/regional-risks"],
+  ["US State Department — India travel advisory", "https://travel.state.gov/en/international-travel/travel-advisories/destination.ind.html"],
+  ["Business Today — US envoy on reviewing the Kashmir advisory (20 Aug 2026)", "https://www.businesstoday.in/india/story/us-to-consider-easing-level-4-travel-advisory-for-kashmir-says-envoy-sergio-gor-550363-2026-08-20"],
+  ["Incredible India (Ministry of Tourism) — Nishat Bagh", "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/srinagar/nishat-bagh"],
+  ["JMA Tokyo Climate Center — Srinagar climate normals", "https://ds.data.jma.go.jp/gmd/tcc/tcc/products/climate/normal/parts/NrmMonth_e.php?stn=42027"],
+  ["Outlook Traveller — 10 things to see in Srinagar", "https://www.outlookindia.com/traveller/destinations/kashmir_ten_things_to_see_in_srinagar/"],
+  ["Trawell — Shalimar Garden, Srinagar", "https://www.trawell.in/jammu-kashmir/srinagar/shalimar-garden"],
+  ["Indian e-Visa — official site", "https://indianvisaonline.gov.in/"]
+ ],
+ "verified": "26 Dec 2026",
+ "cta": {
+  "h2": "Plan Srinagar — honestly",
+  "text": "Tell us your dates, how many of you and which country you are travelling from. We reply with the current advice for you, a day-by-day plan and a US-dollar quote, usually within two hours (9 am–9 pm IST).",
+  "wa": "Hello Suzu Travels, I'm planning a trip to Srinagar. Dates: ___ , travellers: ___ , country: ___"
+ },
+ "links": [
+  "kashmir-7-day-itinerary",
+  "best-time-to-visit-kashmir",
+  "gulmarg-ski-holiday",
+  "himachal-10-day-itinerary"
+ ]
+}

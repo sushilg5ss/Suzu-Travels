@@ -718,5 +718,14 @@
   "blurb": "Gateway of India, Elephanta and the Art Deco seafront",
   "added": "2026-12-25",
   "focus": "mumbai"
+ },
+ "srinagar": {
+  "id": 38408,
+  "path": "/india-tours/srinagar/",
+  "kind": "guide",
+  "label": "Srinagar guide",
+  "blurb": "Dal Lake, the Mughal gardens and the advice to read first",
+  "added": "2026-12-26",
+  "focus": "srinagar"
  }
 }
