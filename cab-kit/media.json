@@ -1244,5 +1244,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "katra-to-srinagar-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@b324aa8ae80c4be9b1f3c137d26f10c2a058e493/cab-kit/media/katra-to-srinagar-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@b324aa8ae80c4be9b1f3c137d26f10c2a058e493/cab-kit/media/katra-to-srinagar-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@b324aa8ae80c4be9b1f3c137d26f10c2a058e493/cab-kit/media/katra-to-srinagar-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
