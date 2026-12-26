@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-26-home-package-prices",
+ "agent": "Interactive",
+ "summary": "Starting prices for 34 packages on the homepage and its text version (owner approved 26 Dec)",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "ffcba0e1f24b24eac35b6e63ad6d6f9c4ed48ac4fd7831324a00e04d01ced75f",
+   "base_sha256": "0f1f2c94a8037256a6e32d90bb891973f863d7e28cbe32c89d42453210fbcb26",
+   "backup": null,
+   "url": "https://suzutravels.com/",
+   "bytes": 914332
+  },
+  {
+   "target": "index.md",
+   "source": "index.md",
+   "sha256": "75a72c60a7a3f9b71c5c619d559267df0732e5c2e237c0f9737ee2149ef73a38",
+   "base_sha256": "9b14775c755e4d2253cd7ab308c274fb279abc7ec85de90fb68fb3bf5e44b011",
+   "backup": null,
+   "url": "https://suzutravels.com/index.md",
+   "bytes": 31924
+  }
+ ]
+}
