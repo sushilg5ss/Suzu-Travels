@@ -1,0 +1,310 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/jorkanden/",
+ "peak_id": "jorkanden",
+ "title": "Jorkanden (6,473 m): Highest Peak of the Kinnaur Kailash Range",
+ "seo_title": "Jorkanden Peak (6,473 m) | Kinnaur Kailash Range, Himachal",
+ "seo_desc": "Jorkanden, 6,473 m, is the highest summit of the Kinnaur Kailash range. How it differs from Kinnaur Kailash, the 1973–78 climbs, the approach and access.",
+ "focus": "jorkanden",
+ "commercial": false,
+ "label": "Jorkanden",
+ "blurb": "6,473 m · highest summit of the Kinnaur Kailash range, first climbed in 1974",
+ "verified": "26 Dec 2026",
+ "kicker": "Kinnaur · Himachal Pradesh · 6,473 m",
+ "tag": "The true top of the Kinnaur Kailash range, hiding behind a more famous name.",
+ "sub": "Jorkanden is the highest summit of the Kinnaur Kailash range, across the Sutlej from Kalpa in Himachal Pradesh. This guide explains how it differs from the sacred Kinnaur Kailash peak, follows the 1973 Army attempt camp by camp, sets out the few recorded ascents and says what the access rules mean for a climb today.",
+ "chips": [
+  [
+   "6,473 m",
+   "21,237 ft"
+  ],
+  [
+   "26 May 1974",
+   "first ascent, ITBP"
+  ],
+  [
+   "Tangling nala",
+   "historic approach"
+  ],
+  [
+   "Not on the open list",
+   "check with the IMF"
+  ],
+  [
+   "Kalpa",
+   "viewpoint"
+  ]
+ ],
+ "hero_alt": "Snow ridges, moraine and an ice fall (generic stock footage, not Jorkanden itself) with an altitude read-out rising from the Tangling nala at 3,200 m through base camp at 4,115 m, Camp I at 4,725 m and Camp II at 5,790 m to the 6,473 m summit of Jorkanden",
+ "profile_alt": "Animated altitude profile of the 1973 Army attempt on Jorkanden via the Tangling nala: mid-way camp 3,200 m, base camp 4,115 m on 11 June, Camp I 4,725 m, Camp II about 5,790 m, high point about 6,100 m, and the 6,473 m summit first reached by the ITBP on 26 May 1974",
+ "q": "How high is Jorkanden, and where is it?",
+ "answer": "<b>Jorkanden</b> is 6,473 m (21,237 ft) high, the highest summit of the Kinnaur Kailash range in Kinnaur district, Himachal Pradesh, opposite Kalpa across the Sutlej. An Indo-Tibetan Border Police team led by D.S. Malik first climbed it on 26 May 1974. It is often confused with Kinnaur Kailash (6,050 m). See it beside its neighbours on our <a href=\"/mountains-of-india/6000m-peaks/\">list of India's 6,000 m peaks</a>.",
+ "facts": [
+  [
+   "Height",
+   "6,473 m / 21,237 ft"
+  ],
+  [
+   "Location",
+   "Kinnaur, Himachal Pradesh; opposite Kalpa across the Sutlej"
+  ],
+  [
+   "Range",
+   "Kinnaur Kailash range: its highest summit"
+  ],
+  [
+   "Prominence",
+   "About 1,244 m (4,081 ft), PeakVisor"
+  ],
+  [
+   "First ascent",
+   "26 May 1974, ITBP team led by D.S. Malik"
+  ],
+  [
+   "Later ascents",
+   "Indian Army, 1974 and 13 June 1978"
+  ],
+  [
+   "Character",
+   "Technical: ice falls, crevasses, fixed rope"
+  ],
+  [
+   "Status 2026",
+   "Not on the 2021 open-peak list; ask the IMF"
+  ]
+ ],
+ "intro": [
+  "<b>Status, checked December 2026: information only, not a peak you can book.</b> Jorkanden does not appear on the Ministry of Tourism list of Himalayan peaks open for mountaineering and trekking (Rajya Sabha answer, 16 March 2021), and we found no published ascent after 1978. Suzu does not sell this climb. For Himachal summits you can plan with a guide, see the <a href=\"#difficulty\">alternatives below</a>.",
+  "<b>Jorkanden or Kinnaur Kailash?</b> Most visitors to Kalpa know the range by the name of its sacred peak, Kinnaur Kailash (6,050 m / 19,849 ft), crowned by a rock pillar worshipped as a Shivling. Jorkanden is a separate and higher summit, about 4 km south of it according to the Alpine Journal. Even climbers mixed them up: the 1973 Army team wrote of 'Kinnaur Kailas' when they meant the highest point, Jorkanden.",
+  "<b>Where it fits.</b> Jorkanden is one of the big peaks of Kinnaur, with <a href=\"/mountains-of-india/reo-purgyil/\">Reo Purgyil</a> (6,816 m) and <a href=\"/mountains-of-india/manirang/\">Manirang</a> (6,593 m). Our page on the <a href=\"/mountains-of-india/himachal-pradesh/\">peaks of Himachal Pradesh</a> lists them all, and the <a href=\"/mountains-of-india/\">Indian Himalaya guide</a> gives the wider picture."
+ ],
+ "route_h2": "The historic approach: Shongtong and the Tangling nala",
+ "route_text": [
+  "<b>From the Sutlej.</b> The ITBP team of 1972 and the Army team of 1973 both started at the Shongtong bridge on the Sutlej, below Peo and Kalpa, and walked up the Tangling nala on the west side of the mountain. The 1973 report puts the peak about 6 km from that road-head.",
+  "<b>Camp by camp.</b> The heights below come from the 1973 Himalayan Journal report, in feet, converted to metres. They record a failed attempt, not a route you can book, and the ITBP's 1974 summit camps were never published."
+ ],
+ "route": [
+  {
+   "name": "Mid-way camp",
+   "m": 3200,
+   "note": "10,500 ft, at the mouth of the Tangling side valley"
+  },
+  {
+   "name": "Base camp",
+   "m": 4115,
+   "note": "13,500 ft; set up on 11 June 1973"
+  },
+  {
+   "name": "Camp I",
+   "m": 4725,
+   "note": "15,500 ft; the 1972 ITBP site at the foot of the moraine"
+  },
+  {
+   "name": "Camp II (dump)",
+   "m": 5790,
+   "note": "About 19,000 ft, below the left ice fall"
+  },
+  {
+   "name": "1973 high point",
+   "m": 6100,
+   "note": "A little above 20,000 ft; the team turned back"
+  },
+  {
+   "name": "Jorkanden summit",
+   "m": 6473,
+   "note": "First reached by the ITBP on 26 May 1974"
+  }
+ ],
+ "itinerary_h2": "How the 1973 attempt unfolded",
+ "itinerary": [
+  [
+   "10 Jun 1973",
+   "To the road-head",
+   "Maj. D.K. Khullar's Army team leaves for the Shongtong bridge and heads up the Tangling nala."
+  ],
+  [
+   "11 Jun",
+   "Base camp",
+   "Base camp goes in at about 4,115 m (13,500 ft). Without porters, the team ferries its own loads."
+  ],
+  [
+   "14 Jun",
+   "Camp I",
+   "The climbers move up to the old ITBP camp at about 4,725 m (15,500 ft)."
+  ],
+  [
+   "16–18 Jun",
+   "The ice falls",
+   "Loads are dumped at about 5,790 m (19,000 ft). A crevasse about 10 ft wide and 100 ft deep has to be crossed."
+  ],
+  [
+   "19 Jun",
+   "Turned back",
+   "Stopped by crevasses, ice falls and a rock pinnacle a little above 6,100 m, the team gathers at Camp I to go down."
+  ]
+ ],
+ "difficulty_h2": "How hard is Jorkanden, and what can you climb instead?",
+ "difficulty": [
+  "Jorkanden is a technical expedition peak. The 1973 team met ice falls, a crevasse about 100 ft deep, an avalanche-prone gully and a hanging glacier, and estimated that 1,000–1,500 ft of fixed rope would be needed to finish the climb. Few ascents have been recorded since.",
+  "Want a Himachal summit you can actually plan? <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft) above Manali is a good first climb, and <a href=\"/mountains-of-india/yunam-peak/\">Yunam Peak</a> near Baralacha La is another accessible start. In Kinnaur itself, <a href=\"/mountains-of-india/manirang/\">Manirang</a> (6,593 m / 21,631 ft) is the big expedition goal."
+ ],
+ "skills": [
+  [
+   "Experience",
+   "Earlier technical climbs above 6,000 m."
+  ],
+  [
+   "Glacier travel",
+   "Crevasse crossing and rescue on a broken glacier."
+  ],
+  [
+   "Rope work",
+   "Fixed rope through ice falls, belays and abseils."
+  ],
+  [
+   "Access",
+   "Permission for a peak that is not on the open list, which you must confirm first."
+  ]
+ ],
+ "months": {
+  "Jan": "no",
+  "Feb": "no",
+  "Mar": "no",
+  "Apr": "no",
+  "May": "good",
+  "Jun": "good",
+  "Jul": "no",
+  "Aug": "no",
+  "Sep": "no",
+  "Oct": "no",
+  "Nov": "no",
+  "Dec": "no"
+ },
+ "season_h2": "When has Jorkanden been climbed?",
+ "season_text": [
+  "Every recorded climb fell in the pre-monsoon window of <b>late May to mid June</b>: the first ascent on 26 May 1974, the 1973 attempt from 10 to 19 June, and the Army ascent of 13 June 1978. That is history, not a promise about conditions in a given year.",
+  "For peaks you can book, our <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a> guide compares the seasons region by region."
+ ],
+ "permits_h2": "Can you climb Jorkanden today? Permits and access",
+ "permits": [
+  "<b>The peak.</b> Jorkanden is not among the 91 Himachal peaks in the Ministry of Tourism annexure of peaks open for mountaineering and trekking (Rajya Sabha unstarred question 2386, 16 March 2021). Do not assume a foreign team can book it: check with the Indian Mountaineering Foundation (IMF) first.",
+  "<b>Protected areas.</b> The 2025 Immigration and Foreigners Order lists 14 protected Kinnaur villages, among them Kunnu, Charang, Nako and Khab. The Shongtong and Tangling villages on the Kalpa side are not on that list, but approaches from the Charang or Kunnu side are. Confirm the rules for an expedition with the SDM Kalpa or the IMF.",
+  "<b>Fees, if permission were given.</b> The IMF base fee for a foreign team of two is US$500 for peaks up to 6,500 m, plus US$500 for liaison-officer equipment, and per-member charges apply (IMF, checked 1 October 2026). Indian teams also need IMF permission above 6,000 m. Read our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a> and <a href=\"/mountains-of-india/mountaineering-in-india/\">how to climb in India as a foreigner</a>."
+ ],
+ "gear_h2": "What a peak like this demands",
+ "gear": [
+  "High-altitude double boots with crampons",
+  "Two technical ice axes",
+  "Helmet, harness, ascender, descender and slings",
+  "Fixed rope, snow stakes and ice screws for the team",
+  "Crevasse-rescue kit: pulleys, prusiks and locking carabiners",
+  "Expedition tents for camps on moraine and snow",
+  "Expedition down jacket and insulated trousers",
+  "Glacier sunglasses and goggles (UV400), sunscreen and lip balm"
+ ],
+ "history_h2": "Climbing history of Jorkanden",
+ "history": [
+  "<b>1931 to 1973.</b> P.R. Oliver made a reconnaissance in 1931. An ITBP expedition used the Tangling nala in 1972 and set up the base camp and Camp I that the Army reused a year later. Maj. D.K. Khullar's Army team reached a little above 20,000 ft in June 1973 and wrote that the peak 'remains unconquered'.",
+  "<b>26 May 1974, the first ascent.</b> An Indo-Tibetan Border Police team led by D.S. Malik reached the summit. The Himalayan Journal's ITBP table names six summiters: H. Lal, Wanchoo, Thondup Tsering, Da Tensing, A. Singh and Dawa Rinzing.",
+  "<b>1974 and 1978, the Army.</b> An Indian Army team followed about a month after the ITBP. Another Army team, led by Maj. Kiran Kumar, reached the top on 13 June 1978, and told the story in the book <i>Expedition Kinner Kailash</i> (1979). In all the Army made four attempts.",
+  "<b>Since then.</b> We found no published ascent after 1978 in the Himalayan, Alpine or American Alpine journals. More milestones are on our <a href=\"/mountains-of-india/records/\">Indian mountaineering records</a> page."
+ ],
+ "extra_sections": [
+  {
+   "id": "vs-kinnaur-kailash",
+   "label": "vs Kinnaur Kailash",
+   "kicker": "Two peaks, one name",
+   "h2": "Jorkanden vs Kinnaur Kailash: which is which?",
+   "html": "<p>The range takes its name from Kinnaur Kailash, the sacred peak seen from Kalpa, but its highest point is Jorkanden. The two are often confused, even in climbing reports.</p><div class=\"szm-scroll\"><table class=\"szm-tbl\" style=\"min-width:520px\"><thead><tr><th></th><th>Jorkanden</th><th>Kinnaur Kailash</th></tr></thead><tbody><tr><td><b>Height</b></td><td>6,473 m / 21,237 ft</td><td>6,050 m / 19,849 ft</td></tr><tr><td><b>Role</b></td><td>Highest summit of the range</td><td>The sacred peak that names the range</td></tr><tr><td><b>Landmark</b></td><td>Snow and ice summit</td><td>Rock pillar worshipped as a Shivling, about 79 ft (24 m) tall</td></tr><tr><td><b>Position</b></td><td>About 4 km south of Kinnaur Kailash</td><td>North of Jorkanden</td></tr><tr><td><b>Climbing</b></td><td>First ascent 26 May 1974 (ITBP)</td><td>A pilgrimage goal, not covered on this page</td></tr></tbody></table></div><div class=\"szm-call\"><p><b>Watch the numbers:</b> the Shivling rock is about 79 <i>feet</i> tall. It is not the 6,050 m summit, and Kinnaur Kailash is not 6,473 m: that height belongs to Jorkanden.</p></div>"
+  },
+  {
+   "id": "see-it",
+   "label": "See it",
+   "kicker": "The view without the climb",
+   "h2": "Where to see Jorkanden",
+   "html": "<div class=\"szm-cols\"><div><h3>From Kalpa</h3><p>Jorkanden is visible from Kalpa, the old district headquarters above Reckong Peo, looking across the Sutlej at the Kinnaur Kailash range.</p></div><div><h3>From the east</h3><p>From Racho khad on the east side it appears beside Phawararang (6,349 m / 20,830 ft), as a Himalayan Journal article describes.</p></div><div><h3>Its neighbours</h3><p>Compare it with the other high peaks of the state on our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India's highest peaks</a>, which you can filter by state and height.</p></div></div>"
+  }
+ ],
+ "quote_h2": "Drawn to the Kinnaur peaks? Climb a Himachal summit you can book",
+ "quote_text": "Jorkanden is not on the open-peak list and has few recorded ascents, so we do not sell it. If a Himalayan summit is your goal, start with Friendship Peak or Yunam Peak, then step up to an expedition peak like Manirang. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Jorkanden: questions people ask",
+ "faqs": [
+  [
+   "How high is Jorkanden?",
+   "6,473 m (21,237 ft). One old journal note prints 21,567 ft, but that is a conversion error."
+  ],
+  [
+   "Is Jorkanden the same as Kinnaur Kailash?",
+   "No. Jorkanden (6,473 m) is the highest summit of the range. Kinnaur Kailash (6,050 m) is the sacred peak with the Shivling rock pillar, seen from Kalpa, about 4 km to the north."
+  ],
+  [
+   "What is the height of Kinnaur Kailash?",
+   "Kinnaur Kailash is 6,050 m (19,849 ft). The Shivling rock on it is about 79 ft tall. The range's highest point, Jorkanden, is 6,473 m."
+  ],
+  [
+   "Where is Jorkanden?",
+   "In the Kinnaur Kailash range, Kinnaur district, Himachal Pradesh, opposite Kalpa across the Sutlej, at about 31.49° N, 78.37° E."
+  ],
+  [
+   "Who first climbed Jorkanden?",
+   "An Indo-Tibetan Border Police team led by D.S. Malik, on 26 May 1974. Indian Army teams followed in 1974 and on 13 June 1978."
+  ],
+  [
+   "Can you see Jorkanden from Kalpa?",
+   "Yes. It is visible from Kalpa, across the Sutlej valley."
+  ],
+  [
+   "How was Jorkanden approached?",
+   "The 1972 and 1973 expeditions walked from the Shongtong bridge on the Sutlej up the Tangling nala to a base camp at about 4,115 m (13,500 ft)."
+  ],
+  [
+   "Can foreigners climb Jorkanden?",
+   "It is not on the Ministry of Tourism list of peaks open for mountaineering, and some Kinnaur villages need a Protected Area Permit. Check with the IMF before making any plans."
+  ]
+ ],
+ "sources": [
+  [
+   "Himalayan Journal 32 — D.K. Khullar, Kinnaur Kailas, 1973",
+   "https://himalayanclub.org/hj/32/20/kinnaur-kailas-1973/"
+  ],
+  [
+   "Himalayan Journal 45 — Climbs of Indo-Tibet Border Police",
+   "https://www.himalayanclub.org/hj/45/21/climbs-of-indo-tibet-border-police/"
+  ],
+  [
+   "Himalayan Journal 33 — Expeditions and Notes",
+   "https://www.himalayanclub.org/hj/33/33/expeditions-and-notes-33/"
+  ],
+  [
+   "Himalayan Journal 43 — A Note on Kinnaur",
+   "https://www.himalayanclub.org/hj/43/14/a-note-on-kinnaur/"
+  ],
+  [
+   "Ministry of Tourism, Rajya Sabha USQ 2386 (16 Mar 2021) — annexure of open peaks",
+   "https://sansad.in/getFile/annex/253/AU2386.pdf?source=pqars"
+  ],
+  [
+   "District Kinnaur (Government of Himachal Pradesh) — Tourism guide",
+   "https://hpkinnaur.nic.in/tourism-guide/"
+  ],
+  [
+   "The Tribune — Kinner Kailash: gateway to liberation",
+   "https://www.tribuneindia.com/news/archive/himachal-tribune/kinner-kailash-gateway-to-liberation-594925"
+  ],
+  [
+   "Indian Mountaineering Foundation — Peak fees",
+   "https://www.indmount.org/IMF/peakfee"
+  ],
+  [
+   "PeakVisor — Jorkanden",
+   "https://peakvisor.com/peak/jorkanden.html"
+  ],
+  [
+   "Wikipedia — Jorkanden",
+   "https://en.wikipedia.org/wiki/Jorkanden"
+  ]
+ ],
+ "sameAs": [
+  "https://en.wikipedia.org/wiki/Jorkanden"
+ ]
+}

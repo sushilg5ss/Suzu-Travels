@@ -828,5 +828,15 @@
   "blurb": "Ladakh to Kinnaur: peaks, passes, rivers and climbs",
   "added": "2026-12-25",
   "commercial": true
+ },
+ "jorkanden": {
+  "id": 38449,
+  "path": "/mountains-of-india/jorkanden/",
+  "kind": "peak",
+  "label": "Jorkanden",
+  "blurb": "6,473 m · highest summit of the Kinnaur Kailash range, first climbed in 1974",
+  "added": "2026-12-26",
+  "peak_id": "jorkanden",
+  "commercial": false
  }
 }
