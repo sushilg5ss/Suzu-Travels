@@ -74,5 +74,6 @@
  "brihadeeswarar-temple": {"id": 33478, "path": "/pilgrimage-tours/brihadeeswarar-temple/", "kind": "temple", "label": "Brihadeeswarar Temple, Thanjavur", "blurb": "Rajaraja Chola's granite Big Temple for Shiva", "added": "2026-12-22"},
  "kukke-subramanya": {"id": 34509, "path": "/pilgrimage-tours/kukke-subramanya/", "kind": "temple", "label": "Kukke Subramanya, Karnataka", "blurb": "Subrahmanya and Vasuki by the Kumaradhara river", "added": "2026-12-23"},
  "mookambika": {"id": 36491, "path": "/pilgrimage-tours/mookambika/", "kind": "temple", "label": "Kollur Mookambika, Karnataka", "blurb": "The Mother of speech below Kodachadri hill", "added": "2026-12-24"},
- "arunachaleswarar-temple": {"id": 37235, "path": "/pilgrimage-tours/arunachaleswarar-temple/", "kind": "temple", "label": "Arunachaleswarar, Tiruvannamalai", "blurb": "Shiva as fire, below Arunachala hill", "added": "2026-12-25"}
+ "arunachaleswarar-temple": {"id": 37235, "path": "/pilgrimage-tours/arunachaleswarar-temple/", "kind": "temple", "label": "Arunachaleswarar, Tiruvannamalai", "blurb": "Shiva as fire, below Arunachala hill", "added": "2026-12-25"},
+ "chilkur-balaji": {"id": 38514, "path": "/pilgrimage-tours/chilkur-balaji/", "kind": "temple", "label": "Chilkur Balaji, Hyderabad", "blurb": "The 'Visa Balaji' by Osman Sagar lake", "added": "2026-12-26"}
 }
