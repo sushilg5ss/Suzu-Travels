@@ -1,0 +1,13 @@
+{
+ "_note": "Media for /india-tours/srinagar/ (guide, advisory-first). Made by the Page Builder (day) 26 Dec 2026 per page-builder.md Step 1.3 (row researched, no media). Hero: 1 NEW Pexels photo px-30158933 (Dal Lake by day with a shikara = poster) + library px-33801567 (Nishat Bagh), px-25786714 (Dal sunset), px-15961864 (Dal at night). No tulip photo licensed -> step 'SPRING TULIPS' replaced by 'SHIKARA AT DUSK'. No route/cost (guide, price on request).",
+ "hero": {
+  "kicker": "SRINAGAR · KASHMIR",
+  "scenes": [
+   {"img": "px-30158933.jpg", "kind": "land", "from": {"scale": 1.04, "x": 30, "y": 0}, "to": {"scale": 1.12, "x": -30, "y": 10}},
+   {"img": "px-33801567.jpg", "kind": "tilt", "from": {"y": 1500}, "to": {"y": 1000}},
+   {"img": "px-25786714.jpg", "kind": "land", "from": {"scale": 1.1, "x": -30, "y": 10}, "to": {"scale": 1.03, "x": 30, "y": 0}},
+   {"img": "px-15961864.jpg", "kind": "land", "from": {"scale": 1.03, "x": 30, "y": 0}, "to": {"scale": 1.11, "x": -40, "y": 10}}
+  ],
+  "steps": ["DAL LAKE", "MUGHAL GARDENS", "SHIKARA AT DUSK", "READ ADVICE FIRST"]
+ }
+}
