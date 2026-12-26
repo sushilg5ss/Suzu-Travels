@@ -1805,7 +1805,7 @@ dict(slug="pathankot-to-dharamshala-taxi", kind="route", route="pathankot-to-dha
 
 # ------------------------------------------------------------------ JAMMU -> SRINAGAR
 dict(slug="jammu-to-srinagar-taxi", kind="route", route="jammu-to-srinagar-taxi",
- title="Jammu to Srinagar Taxi", seo_title="Jammu to Srinagar Taxi from ₹6,399 | Fare 2026",
+ title="Jammu to Srinagar Taxi", seo_title="Jammu to Srinagar Taxi from ₹6,399 | Fare 2027",
  seo_desc="Jammu to Srinagar taxi fare 2026: sedan from " + _S(250, 1.7) + ", Innova Crysta from " + _O("crysta", 250, 1.7) + ". 250 km via Banihal tunnels, 6–8 hrs. Jammu Tawi & Katra pickup.",
  focus="jammu to srinagar taxi",
  kicker="Jammu → Srinagar · Through the tunnels",
@@ -1833,7 +1833,7 @@ dict(slug="jammu-to-srinagar-taxi", kind="route", route="jammu-to-srinagar-taxi"
 
 # ------------------------------------------------------------------ MANALI TAXI SERVICE
 dict(slug="manali-taxi-service", kind="city", route=None,
- title="Manali Taxi Service", seo_title="Manali Taxi Service 2026 | Solang, Rohtang & Atal Tunnel",
+ title="Manali Taxi Service", seo_title="Manali Taxi Service 2027 | Solang, Rohtang & Atal Tunnel",
  seo_desc="Manali taxi service: local sightseeing, Solang, Atal Tunnel–Sissu & Rohtang at 2026 union rates, plus Manali to Chandigarh, Delhi, Kasol, Leh & Spiti cabs.",
  focus="manali taxi service",
  kicker="Manali · Local sightseeing & outstation",
@@ -1958,7 +1958,7 @@ dict(slug="manali-taxi-package", kind="city", route=None, town="Manali", in_town
 
 # ------------------------------------------------------------------ SHIMLA TAXI SERVICE
 dict(slug="shimla-taxi-service", kind="city", route=None,
- title="Shimla Taxi Service", seo_title="Shimla Taxi Service 2026 | Kufri, Chail & Narkanda Trips",
+ title="Shimla Taxi Service", seo_title="Shimla Taxi Service 2027 | Kufri, Chail & Narkanda Trips",
  seo_desc="Shimla taxi service for Kufri, Chail, Naldehra & Narkanda sightseeing, Kalka & Chandigarh airport transfers, and drops to Manali or Delhi.",
  focus="shimla taxi service",
  kicker="Shimla · Sightseeing & transfers",
