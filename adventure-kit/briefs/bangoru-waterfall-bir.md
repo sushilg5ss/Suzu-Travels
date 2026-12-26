@@ -19,8 +19,8 @@
 - **Long questions for FAQ:** How far is Bangoru waterfall from Bir? Is the walk difficult? Do I need a guide? Can I swim/bathe? Best time? Is it open in winter? Gunehar vs Bangoru?
 
 ## SEO
-- **Title (51 chars):** `Bangoru Waterfall, Bir: Gunehar Falls Walk & Tips`
-- **Meta (150 chars):** `Bangoru & Gunehar waterfalls near Bir: how far, the barefoot stream walk, guide, safe months and monsoon rules. Add to your Bir trip — Get Quote.`
+- **Title (49 chars):** `Bangoru Waterfall, Bir: Gunehar Falls Walk & Tips`
+- **Meta (145 chars):** `Bangoru & Gunehar waterfalls near Bir: how far, the barefoot stream walk, guide, safe months and monsoon rules. Add to your Bir trip — Get Quote.`
 
 ## Hero
 - **Kicker:** Waterfall walk · Bir, Kangra
