@@ -1,6 +1,0 @@
-{
- "attempts": 1,
- "errors": [
-  "2026-12-26T06:10:24Z could not fetch live https://suzutravels.com/ (HTTP 0 b'<urlopen error [Errno 101] Network is unreachable>')"
- ]
-}
