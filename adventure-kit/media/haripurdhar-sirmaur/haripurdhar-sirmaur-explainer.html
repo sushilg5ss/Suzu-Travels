@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1600px; height: 900px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; color: #fff; background: #0b1f33; }
+      .k { position: absolute; left: 70px; top: 48px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .h { position: absolute; left: 70px; top: 88px; font-weight: 800; font-size: 60px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.map { position: absolute; left: 40px; top: 170px; width: 1000px; height: 440px; overflow: visible; }
+      .nl { font-family: "PJS", sans-serif; font-weight: 800; font-size: 30px; fill: #fff; }
+      .dl { font-family: "PJS", sans-serif; font-weight: 800; font-size: 26px; fill: #d4a24c; }
+      .sl { font-family: "PJS", sans-serif; font-weight: 500; font-size: 22px; fill: rgba(255,255,255,0.86); }
+      .alt { position: absolute; left: 1100px; top: 190px; width: 430px; height: 420px; border-radius: 24px; background: rgba(255,255,255,0.06); }
+      .al { position: absolute; left: 34px; top: 28px; font-weight: 800; font-size: 26px; color: rgba(255,255,255,0.88); letter-spacing: 0.08em; }
+      .av { position: absolute; left: 34px; top: 68px; font-weight: 800; font-size: 80px; letter-spacing: -0.02em; color: #fff; white-space: nowrap; }
+      .tube { position: absolute; left: 34px; top: 190px; width: 362px; height: 26px; border-radius: 13px; background: rgba(255,255,255,0.14); overflow: hidden; }
+      .fill { width: 0; height: 26px; border-radius: 13px; background: #d4a24c; }
+      .an { position: absolute; left: 34px; top: 240px; width: 362px; font-weight: 500; font-size: 26px; line-height: 1.35; color: rgba(255,255,255,0.9); }
+      .cal { position: absolute; left: 70px; top: 650px; width: 1460px; height: 190px; }
+      .ct { position: absolute; left: 0; top: 0; font-weight: 800; font-size: 26px; color: rgba(255,255,255,0.88); letter-spacing: 0.08em; white-space: nowrap; }
+      .months { position: absolute; left: 0; top: 44px; width: 1460px; height: 40px; display: flex; }
+      .m { flex: 1; text-align: center; font-weight: 800; font-size: 24px; color: rgba(255,255,255,0.75); }
+      .track { position: absolute; left: 0; top: 88px; width: 1460px; height: 34px; border-radius: 17px; background: rgba(255,255,255,0.1); }
+      .snowb { position: absolute; top: 88px; height: 34px; border-radius: 17px; background: #fff; color: #0b1f33; font-weight: 800; font-size: 22px; line-height: 34px; text-align: center; white-space: nowrap; overflow: hidden; }
+      .redb { position: absolute; top: 134px; height: 34px; border-radius: 17px; background: #c0392b; color: #fff; font-weight: 800; font-size: 22px; line-height: 34px; text-align: center; white-space: nowrap; overflow: hidden; }
+      .end { position: absolute; inset: 0; background: #0b1f33; }
+      .eh { position: absolute; left: 70px; top: 250px; width: 1460px; font-weight: 800; font-size: 76px; line-height: 1.08; letter-spacing: -0.02em; }
+      .btn { position: absolute; left: 70px; top: 520px; height: 96px; line-height: 96px; padding: 0 54px; border-radius: 48px; background: #d4a24c; color: #0b1f33; font-weight: 800; font-size: 46px; }
+      .es { position: absolute; left: 70px; top: 668px; width: 1460px; font-weight: 500; font-size: 30px; color: rgba(255,255,255,0.88); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="9.8" data-track-index="0" data-layout-allow-overflow style="position:absolute;inset:0">
+        <div class="k">HARIPURDHAR · HOW TO REACH, WHEN TO GO</div>
+        <div class="h">Two roads up, one snow window</div>
+        <svg class="map" viewBox="0 0 1000 440">
+          <path id="r1" d="M 60 400 C 180 380 240 330 330 300 C 470 250 560 170 900 70" fill="none" stroke="#d4a24c" stroke-width="8" stroke-linecap="round" />
+          <path id="r2" d="M 80 70 C 200 120 300 160 420 150 C 560 140 700 110 900 70" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 14" />
+          <g id="n1"><circle cx="60" cy="400" r="12" fill="#fff" /><text class="nl" x="84" y="410">Chandigarh</text></g>
+          <g id="n2"><circle cx="330" cy="300" r="12" fill="#fff" /><text class="nl" x="352" y="346">Nahan</text><text class="dl" x="150" y="330">85 km</text></g>
+          <g id="n3"><circle cx="900" cy="70" r="18" fill="#d4a24c" /><text class="nl" x="884" y="30" text-anchor="end">Haripurdhar</text><text class="dl" x="640" y="270">86 km from Nahan</text></g>
+          <g id="n4"><circle cx="80" cy="70" r="12" fill="#fff" /><text class="nl" x="104" y="50">Shimla</text><text class="sl" x="110" y="196">via Solan and Rajgarh · ~140 km</text></g>
+          <g id="n5"><text class="sl" x="84" y="440">Chandigarh to Haripurdhar: about 170 km via Nahan</text></g>
+        </svg>
+        <div class="alt">
+          <div class="al">HEIGHT</div>
+          <div class="av" id="av">~0 m</div>
+          <div class="tube"><div class="fill" id="fill"></div></div>
+          <div class="an">A ridge above the Giri valley. Nights drop below 0 °C in winter.</div>
+        </div>
+        <div class="cal">
+          <div class="ct">WHEN TO GO</div>
+          <div class="months"><div class="m">Jul</div><div class="m">Aug</div><div class="m">Sep</div><div class="m">Oct</div><div class="m">Nov</div><div class="m">Dec</div><div class="m">Jan</div><div class="m">Feb</div><div class="m">Mar</div><div class="m">Apr</div><div class="m">May</div><div class="m">Jun</div></div>
+          <div class="track"></div>
+          <div class="snowb" id="snowb" style="left:669px;width:0">Snow · late Dec–Feb</div>
+          <div class="redb" id="redb" style="left:608px;width:0">Churdhar yatra closed · 1 Dec to ~Apr</div>
+        </div>
+      </div>
+      <div id="end" class="clip" data-start="9.6" data-duration="2.4" data-track-index="1" style="position:absolute;inset:0">
+        <div class="end" id="endbg">
+          <div class="eh" id="eh">Snow, roads and stay checked <span style="color:#d4a24c">for your date</span></div>
+          <div class="btn" id="btn">Get Quote</div>
+          <div class="es" id="es">Hotel + cab with a hill driver · roads can shut 2–3 days after heavy snow</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const r1 = document.getElementById("r1"), r2 = document.getElementById("r2");
+      const L1 = r1.getTotalLength(), L2 = r2.getTotalLength();
+      r1.setAttribute("stroke-dasharray", L1 + " " + L1);
+      tl.fromTo(r1, { attr: { "stroke-dashoffset": L1 } }, { attr: { "stroke-dashoffset": 0 }, duration: 2.6, ease: "power1.inOut" }, 0.5);
+      tl.fromTo(r2, { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 3.4);
+      tl.from("#n1", { opacity: 0, duration: 0.4 }, 0.3);
+      tl.from("#n2", { opacity: 0, duration: 0.4 }, 1.5);
+      tl.from("#n3", { opacity: 0, scale: 0.8, transformOrigin: "900px 70px", duration: 0.5, ease: "back.out(2)" }, 2.9);
+      tl.from("#n4", { opacity: 0, duration: 0.5 }, 3.5);
+      tl.from("#n5", { opacity: 0, duration: 0.5 }, 4.2);
+      const alt = { v: 0 };
+      const av = document.getElementById("av");
+      tl.fromTo(alt, { v: 0 }, { v: 2500, duration: 3.2, ease: "power2.out", onUpdate: () => { av.textContent = "~" + (Math.round(alt.v / 10) * 10).toLocaleString("en-IN") + " m"; } }, 0.6);
+      tl.fromTo("#fill", { width: 0 }, { width: 362, duration: 3.2, ease: "power2.out" }, 0.6);
+      tl.fromTo("#snowb", { width: 0 }, { width: 304, duration: 1.0, ease: "power2.out" }, 5.4);
+      tl.fromTo("#redb", { width: 0 }, { width: 487, duration: 1.0, ease: "power2.out" }, 6.6);
+      tl.fromTo("#endbg", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, 9.6);
+      tl.from("#eh", { opacity: 0, y: 30, duration: 0.5, ease: "power3.out" }, 9.8);
+      tl.from("#btn", { opacity: 0, scale: 0.9, duration: 0.45, ease: "back.out(2)" }, 10.2);
+      tl.from("#es", { opacity: 0, y: 16, duration: 0.45, ease: "power2.out" }, 10.4);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
