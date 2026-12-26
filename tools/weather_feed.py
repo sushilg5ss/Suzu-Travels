@@ -179,6 +179,7 @@ def build_place(p, raw):
         "pr": nxt.get("details", {}).get("precipitation_amount", 0),
     }
     days = {}
+    covered = None  # end of the last precipitation block counted (25 Dec 2026)
     for t in ts:
         when = dt.datetime.fromisoformat(t["time"].replace("Z", "+00:00")).astimezone(IST)
         d = when.date().isoformat()
@@ -193,11 +194,12 @@ def build_place(p, raw):
         if blk:
             sym = blk.get("summary", {}).get("symbol_code", "")
             amt = blk.get("details", {}).get("precipitation_amount", 0) or 0
-            # avoid double counting: hourly blocks when present, else 6-hourly
-            if n1:
+            # avoid double counting: hourly blocks when present, else 6-hourly. The 6-hourly
+            # steps start at 05:30/11:30/17:30/23:30 IST, so the clock hour must not be tested
+            # (that left days 4-5 at 0 mm); count a block only when the previous one has ended.
+            if covered is None or when >= covered:
                 x["pr"] += amt
-            elif n6 and when.hour in (0, 6, 12, 18):
-                x["pr"] += amt
+                covered = when + dt.timedelta(hours=1 if n1 else 6)
             if "snow" in sym or ("sleet" in sym):
                 x["snow"] = True
             elif amt > 0.2 and temp is not None and temp <= 0.5:
