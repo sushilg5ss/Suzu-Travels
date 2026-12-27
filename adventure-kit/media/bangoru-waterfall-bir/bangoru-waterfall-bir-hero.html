@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,51,0) 0%, rgba(11,31,51,0.1) 38%, rgba(11,31,51,0.8) 56%, rgba(11,31,51,0.93) 100%); }
+      #drops { position: absolute; inset: 0; overflow: hidden; }
+      .dr { position: absolute; left: 0; top: 0; border-radius: 50%; background: rgba(255,255,255,0.9); }
+      .panel { position: absolute; left: 1040px; top: 0; width: 820px; height: 1080px; }
+      .kicker { position: absolute; left: 0; top: 92px; color: #d4a24c; font-weight: 800; font-size: 32px; letter-spacing: 0.16em; white-space: nowrap; }
+      .t1 { position: absolute; left: 0; top: 150px; color: #fff; font-weight: 800; font-size: 120px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t2 { position: absolute; left: 0; top: 280px; color: #d4a24c; font-weight: 800; font-size: 96px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t3 { position: absolute; left: 0; top: 396px; color: #fff; font-weight: 500; font-size: 40px; white-space: nowrap; }
+      svg.route { position: absolute; left: 0; top: 482px; width: 820px; height: 230px; overflow: visible; }
+      .pl { font-family: "PJS", sans-serif; font-weight: 800; font-size: 28px; fill: #fff; }
+      .pk { font-family: "PJS", sans-serif; font-weight: 500; font-size: 24px; fill: rgba(255,255,255,0.88); }
+      .bigs { position: absolute; left: 0; top: 712px; width: 820px; height: 180px; }
+      .bg { position: absolute; left: 0; top: 0; width: 820px; }
+      .bn { color: #fff; font-weight: 800; font-size: 96px; letter-spacing: -0.02em; white-space: nowrap; line-height: 1.05; }
+      .bl { color: rgba(255,255,255,0.92); font-weight: 800; font-size: 38px; white-space: nowrap; margin-top: 6px; }
+      .bar { position: absolute; left: 0; top: 896px; width: 120px; height: 8px; background: #d4a24c; border-radius: 4px; }
+      .facts { position: absolute; left: 0; top: 918px; width: 820px; height: 70px; }
+      .fact { position: absolute; left: 0; top: 0; width: 820px; color: #d4a24c; font-weight: 800; font-size: 48px; white-space: nowrap; }
+      .credit { position: absolute; left: 0; top: 1016px; color: rgba(255,255,255,0.78); font-weight: 500; font-size: 20px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.8" data-track-index="0"><div style="position:absolute;inset:0"><img id="im1" src="assets/stream.jpg" alt="" style="object-position:40% 55%" /></div></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="3" data-duration="3.8" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" src="assets/falls.jpg" alt="" style="object-position:30% 45%" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="6" data-duration="3.8" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/feet.jpg" alt="" style="object-position:40% 62%" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="9" data-duration="3" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" src="assets/glider.jpg" alt="" style="object-position:40% 50%" /></div></div>
+      <div id="sc5" class="scene clip" data-layout-allow-overflow data-start="10.8" data-duration="1.2" data-track-index="4"><div id="fd5" style="position:absolute;inset:0"><img id="im5" src="assets/stream.jpg" alt="" style="object-position:40% 55%" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="5" data-layout-allow-overflow style="position:absolute;inset:0">
+        <div class="shade"></div>
+        <div id="drops"></div>
+        <div class="panel">
+          <div class="kicker">WATERFALL WALK · BIR · KANGRA</div>
+          <div class="t1">Bangoru</div>
+          <div class="t2">waterfall walk</div>
+          <div class="t3">two hidden falls below Bir's flying hills</div>
+          <svg class="route" viewBox="0 0 820 230">
+            <path id="rt" d="M 20 60 C 120 40 170 120 250 116 C 330 112 360 60 450 74 C 540 88 560 170 650 172 C 720 174 760 140 790 150" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14" />
+            <path id="rtg" d="M 20 60 C 120 40 170 120 250 116 C 330 112 360 60 450 74 C 540 88 560 170 650 172 C 720 174 760 140 790 150" fill="none" stroke="#d4a24c" stroke-width="7" stroke-linecap="round" />
+            <path id="flow" d="M 20 60 C 120 40 170 120 250 116 C 330 112 360 60 450 74 C 540 88 560 170 650 172 C 720 174 760 140 790 150" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 30" />
+            <circle cx="20" cy="60" r="10" fill="#fff" />
+            <circle cx="250" cy="116" r="10" fill="#fff" />
+            <circle cx="790" cy="150" r="13" fill="#d4a24c" />
+            <text class="pl" x="20" y="30">Bir colony</text>
+            <text class="pl" x="250" y="166" text-anchor="middle">Gunehar falls</text>
+            <text class="pk" x="470" y="50" text-anchor="middle">~4.5 km by road</text>
+            <text class="pk" x="640" y="218" text-anchor="middle">~1.5 km walk + stream</text>
+            <text class="pl" x="806" y="116" text-anchor="end">Bangoru falls</text>
+            <circle id="dot" cx="20" cy="60" r="15" fill="#fff" stroke="#d4a24c" stroke-width="5" />
+          </svg>
+          <div class="bigs">
+            <div class="bg" id="b1"><div class="bn">~4.5 km</div><div class="bl">from the Bir Tibetan Colony</div></div>
+            <div class="bg" id="b2"><div class="bn">~1.5 km walk</div><div class="bl">fields and pine, then the stream</div></div>
+            <div class="bg" id="b3"><div class="bn">2–3 hours</div><div class="bl">for the whole visit, both falls</div></div>
+            <div class="bg" id="b4"><div class="bn">Oct–Jun</div><div class="bl">dry trail · skip it in the monsoon</div></div>
+          </div>
+          <div class="bar"></div>
+          <div class="facts">
+            <div class="fact" id="f1">Last stretch barefoot</div>
+            <div class="fact" id="f2">Local guide on request</div>
+            <div class="fact" id="f3">Don't bathe or swim</div>
+            <div class="fact" id="f4">Stay + cab · Get Quote</div>
+          </div>
+          <div class="credit">Representative photos (Pexels, Suzu library), not taken at Bangoru or Gunehar</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const D = 12;
+      tl.fromTo("#im1", { scale: 1, y: 0 }, { scale: 1.08, y: -30, duration: 3.8, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.08, x: 20 }, { scale: 1, x: -20, duration: 3.8, ease: "none" }, 3);
+      tl.fromTo("#im3", { scale: 1, y: 0 }, { scale: 1.06, y: -20, duration: 3.8, ease: "none" }, 6);
+      tl.fromTo("#im4", { scale: 1.07, x: 10 }, { scale: 1, x: -10, duration: 3, ease: "none" }, 9);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 3);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 6);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 9);
+      tl.fromTo("#fd5", { opacity: 0 }, { opacity: 1, duration: 1.15, ease: "sine.inOut" }, 10.8);
+
+      // deterministic rising mist droplets, periodic over D (seamless loop)
+      let seed = 20261227;
+      const rnd = () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
+      const box = document.getElementById("drops");
+      const ds = [];
+      for (let i = 0; i < 46; i++) {
+        const el = document.createElement("div");
+        el.className = "dr";
+        const s = 3 + Math.floor(rnd() * 5);
+        el.style.width = s + "px"; el.style.height = s + "px";
+        el.style.opacity = (0.25 + rnd() * 0.4).toFixed(2);
+        box.appendChild(el);
+        ds.push({ el, x: rnd() * 1000, y: rnd() * 1140, k: 1, sw: 8 + rnd() * 20, ph: rnd() * 6.283, w: 1 + Math.floor(rnd() * 2) });
+      }
+      const rt = document.getElementById("rt");
+      const rtg = document.getElementById("rtg");
+      const flow = document.getElementById("flow");
+      const L = rt.getTotalLength();
+      rtg.setAttribute("stroke-dasharray", L + " " + L);
+      const dot = document.getElementById("dot");
+      const st = { t: 0 };
+      const upd = () => {
+        const t = st.t;
+        ds.forEach((f) => {
+          const y = 1110 - ((f.y + (f.k * 1140 * t) / D) % 1140);
+          const x = f.x + f.sw * Math.sin(f.ph + (6.283 * f.w * t) / D);
+          f.el.style.transform = "translate(" + x.toFixed(1) + "px," + y.toFixed(1) + "px)";
+        });
+        flow.setAttribute("stroke-dashoffset", (-(40 * 6) * t / D).toFixed(1));
+        const K = [[0, 0], [0.4, 0], [3.4, 1], [10.6, 1], [11.8, 0], [12, 0]];
+        let p = 0;
+        for (let i = 0; i < K.length - 1; i++) {
+          const [t0, a] = K[i], [t1, b] = K[i + 1];
+          if (t >= t0 && t <= t1) { let k = (t - t0) / (t1 - t0); k = k * k * (3 - 2 * k); p = a + (b - a) * k; break; }
+        }
+        rtg.setAttribute("stroke-dashoffset", (L * (1 - p)).toFixed(1));
+        const pt = rt.getPointAtLength(L * p);
+        dot.setAttribute("cx", pt.x.toFixed(1)); dot.setAttribute("cy", pt.y.toFixed(1));
+      };
+      tl.fromTo(st, { t: 0 }, { t: D, duration: D, ease: "none", onUpdate: upd }, 0);
+      tl.set(["#f2", "#f3", "#f4", "#b2", "#b3", "#b4"], { opacity: 0 }, 0);
+      const seq = [[2.6, 1, 2], [5.4, 2, 3], [8.2, 3, 4], [11.0, 4, 1]];
+      seq.forEach(([t, a, b]) => {
+        tl.to(["#f" + a, "#b" + a], { opacity: 0, y: -20, duration: 0.35, ease: "power2.in" }, t);
+        tl.fromTo(["#f" + b, "#b" + b], { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.35);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+      upd();
+    </script>
+  </body>
+</html>
