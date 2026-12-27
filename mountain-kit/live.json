@@ -838,5 +838,15 @@
   "added": "2026-12-26",
   "peak_id": "jorkanden",
   "commercial": false
+ },
+ "hathi-parbat": {
+  "id": 39452,
+  "path": "/mountains-of-india/hathi-parbat/",
+  "kind": "peak",
+  "label": "Hathi Parvat",
+  "blurb": "6,727 m · Garhwal's Elephant Peak above Joshimath, first climbed in June 1963",
+  "added": "2026-12-27",
+  "peak_id": "hathi-parbat",
+  "commercial": false
  }
 }
