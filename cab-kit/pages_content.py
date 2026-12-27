@@ -1944,7 +1944,7 @@ dict(slug="kashmir-taxi-package", kind="city", route=None, town="Srinagar", in_t
  wa="Hi Suzu Travels, I need a Kashmir taxi package. Start (Srinagar/Jammu): ___ , dates: ___ , days: ___ , people: ___"),
 # ------------------------------------------------------------------ MANALI TAXI PACKAGE (19 Nov 2026)
 dict(slug="manali-taxi-package", kind="city", route=None, town="Manali", in_town="for a Manali trip",
- title="Manali Taxi Package", seo_title=f"Manali Taxi Package 2026 | 5 Days from Delhi {_TOUR('sedan',1200,5)}",
+ title="Manali Taxi Package", seo_title=f"Manali Taxi Package 2027 | 5 Days from Delhi {_TOUR('sedan',1200,5)}",
  seo_desc=f"Manali taxi package: one car and driver for 4–6 days from Delhi or Chandigarh. 5 days from Delhi, sedan from {_TOUR('sedan',1200,5)}, Innova {_TOUR('crysta',1200,5)}. WhatsApp quote.",
  focus="manali taxi package",
  area=["Manali", "Kullu", "Shimla", "Delhi", "Chandigarh", "Himachal Pradesh"],
