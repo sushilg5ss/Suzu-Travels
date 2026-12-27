@@ -1607,6 +1607,54 @@
   ]
  },
  {
+  "id": "guj-ambaji-modhera",
+  "cat": "mata",
+  "name": "Ambaji Mata darshan with Modhera Sun Temple & Rani ki Vav, Ahmedabad round trip",
+  "hi": "अंबाजी माता दर्शन, मोढेरा सूर्य मंदिर और रानी की वाव, अहमदाबाद राउंड ट्रिप",
+  "start": "ahmedabad",
+  "end": "ahmedabad",
+  "stops": [
+   [
+    "modhera",
+    0
+   ],
+   [
+    "ambaji",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
+  "id": "guj-ambaji-mountabu",
+  "cat": "pilgrim",
+  "name": "Mount Abu – Ambaji Mata – Modhera Sun Temple, Ahmedabad round trip",
+  "hi": "माउंट आबू – अंबाजी माता – मोढेरा सूर्य मंदिर, अहमदाबाद राउंड ट्रिप",
+  "start": "ahmedabad",
+  "end": "ahmedabad",
+  "stops": [
+   [
+    "mountabu",
+    2
+   ],
+   [
+    "ambaji",
+    1
+   ],
+   [
+    "modhera",
+    0
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
   "id": "mh-shirdi-trimbak",
   "cat": "pilgrim",
   "name": "Shirdi & Trimbakeshwar — Sai Baba darshan & Jyotirlinga, Mumbai round trip",

@@ -183,3 +183,10 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Pavagadh ropeway: Manchi (Machi) Haveli ground station, 774 m, 6 minutes, 6:00 am–6:45 pm, ₹150 (2025) — https://en.wikipedia.org/wiki/Pavagadh_ropeway (yatradham says 6 AM–6 PM, last return 7:30 PM: sources disagree, note says "about").
 - Champaner-Pavagadh Archaeological Park: sunrise to sunset; Jama Masjid, Sahar ki Masjid, Kevada Masjid — https://www.incredibleindia.gov.in/en/gujarat/champaner/champaner-pavagarh-archaeological-park
 - Navratri crowd note now covers Pavagadh (MATA list). Hotel classes: Vadodara = metro (₹3,500), Pavagadh = pilgrim (₹3,480) — not benchmarked this run.
+
+## Ambaji & Modhera (27 Dec 2026, v6.1)
+- Ambaji darshan timings (from 16 Jul 2026): aarti 7–8 AM, darshan 8–11:30 AM, 12:30–4:30 PM, evening aarti 7–7:30 PM, darshan 7:30–9 PM — https://deshgujarat.com/2026/07/14/ambaji-temple-revises-aarti-darshan-timings-from-july-16/ (ambajitemple.in homepage shows 4:15 PM — "about" used).
+- Gabbar ropeway temporarily suspended from 1 Jan 2027 for the Shakti Corridor project; new ~1 km, 8-seat system, no date — https://deshgujarat.com/2026/12/02/365109/ ; https://en.wikipedia.org/wiki/Ambaji_ropeway
+- Gabbar "999+ steps" — https://ambajitemple.in/ (light & sound show on hold).
+- Modhera Sun Temple + Surya Kund 7 AM–6 PM daily; Rani ki Vav 8 AM–6 PM daily, no weekly closure stated — https://india-guide.in/destinations/modhera/timings , https://india-guide.in/destinations/patan/timings (third-party; incredibleindia pages give no hours). Rani ki Vav ~64 m long, UNESCO 2014 — Gujarat Tourism one-day Patan–Modhera PDF.
+- Bhadarvi Poonam fair date not published on ambajitemple.in (registration page only) → tip only, no dated note.

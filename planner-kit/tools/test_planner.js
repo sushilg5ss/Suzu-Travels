@@ -436,6 +436,22 @@ const { chromium, devices } = require('playwright');
       r.pavagadh = { checks, fri, nav: nav.warns, mon: mon.days, tpl, tpl2, hi, ok: Object.values(checks).every(Boolean) };
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v6.1: Ambaji Mata + Modhera Sun Temple (visit on the way), Ahmedabad round trips, Navratri note, ropeway note; HI
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1400)));
+      const open = async (d, p, l) => { const st = { v: 1, s: 'ahmedabad', e: 'ahmedabad', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
+      const so = [['mountabu', 2], ['ambaji', 1], ['modhera', 0]];
+      const jan = await open('2027-01-15', so);
+      await p3.screenshot({ path: `${out}/${name}-4zg-ambaji.png`, fullPage: true });
+      const nav = await open('2027-04-08', [['ambaji', 1]]);
+      await p3.evaluate(() => SuzuTripPlanner.load('guj-ambaji-modhera')); await p3.waitForTimeout(900); const tpl = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.evaluate(() => SuzuTripPlanner.load('guj-ambaji-mountabu')); await p3.waitForTimeout(900); const tpl2 = { days: await grab(), price: await p3.textContent('#price .big') };
+      const hi = await open('2027-01-15', so, 'hi'); hi.englishLeft = (hi.days.join(' ') + hi.warns.join(' ')).match(/[A-Za-z]{4,}/g) || [];
+      await p3.screenshot({ path: `${out}/${name}-4zg-ambaji-hi.png`, fullPage: true });
+      const m = jan.days.map(t => t.split('Also possible')[0]), all = jan.days.join(' ');
+      const checks = { len: jan.days.length === 4 && tpl.days.length === 3 && tpl2.days.length === 4, modhera: /Modhera Sun Temple/.test(m[3]), ambaji: /Arasuri Ambaji Mata Temple/.test(m[2] + m[3]), tplAmbaji: /Arasuri Ambaji Mata Temple/.test(tpl2.days.join(' ')), gabbar: /Gabbar Hill/.test(tpl.days[1].split('Also possible')[0]) && /ropeway is shut/.test(tpl.days.join(' ')), ambaji2: /Arasuri Ambaji Mata Temple/.test(tpl.days.slice(0, 2).map(t => t.split('Also possible')[0]).join(' ')), navratri: nav.warns.some(w => /Navratri/.test(w) && /Ambaji/.test(w)), hi: !hi.englishLeft.length && !hi.overflow, overflow: !jan.overflow };
+      r.ambaji = { checks, jan, nav: nav.warns, tpl, tpl2, hi, ok: Object.values(checks).every(Boolean) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v5.8: Hampi + Badami (Aihole, Pattadakal), Bengaluru round trips; Kamalapura museum never on Friday; HI
       const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
       const open = async (d, p, l) => { const st = { v: 1, s: 'bengaluru', e: 'bengaluru', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };

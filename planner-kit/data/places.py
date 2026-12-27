@@ -678,6 +678,19 @@ add("pavagadh", "Pavagadh (Mahakali Mata)", "पावागढ़ (महाक
      ("Champaner-Pavagadh Archaeological Park — Jama Masjid", 8, "World Heritage site at the foot of the hill: the carved 15th-century Jama Masjid, Sahar ki Masjid and Kevada Masjid; open sunrise to sunset")],
     tip="Pavagadh is about 1¼ hours (50 km) from Vadodara; keep 3 to 4 hours for the Mahakali Mata darshan with the ropeway. Navratri, Sundays and full-moon days bring very long queues — go early in the morning", local_km=20)
 
+# v6.1 (27 Dec 2026): Ambaji (Arasuri Ambaji Shaktipeeth, Gabbar) + Modhera Sun Temple & Patan Rani ki Vav (visit on the way). Sources research/festivals.md (deshgujarat.com 14 Jul 2026 darshan timings + 2 Dec 2026 ropeway suspension, ambajitemple.in, india-guide.in timings)
+add("modhera", "Modhera Sun Temple & Patan", "मोढेरा सूर्य मंदिर और पाटन", 23.5835, 72.1330, "gujarat", "stay", "pilgrim",
+    [("Modhera Sun Temple & Surya Kund", 3, "Carved Solanki-era Sun temple of 1026 with the great stepped tank Surya Kund in front; open about 7 AM to 6 PM, entry ticket paid at the gate"),
+     ("Rani ki Vav stepwell, Patan (UNESCO)", 70, "World Heritage stepwell about 64 m long and seven storeys deep, about 35 km from Modhera; open about 8 AM to 6 PM — Patola silk weavers' houses are close by")],
+    tip="Modhera is about 2 hours (100 km) from Ahmedabad and is seen on the way to Ambaji; with Rani ki Vav at Patan the day is long, so start early", local_km=15)
+
+add("ambaji", "Ambaji (Arasuri Ambaji Mata)", "अंबाजी (आरासुरी अंबाजी माता)", 24.3355, 72.8500, "gujarat", "stay", "pilgrim",
+    [("Arasuri Ambaji Mata Temple darshan", 3, "Shaktipeeth where the Visa Yantra is worshipped, not an idol; morning aarti about 7 AM, darshan about 8 to 11:30 AM and 12:30 to 4:30 PM, evening aarti about 7 PM and darshan till 9 PM — timings change on festival days"),
+     ("Gabbar Hill (original seat of Mata)", 8, "About 999 steps up to the hilltop jyot about 4 km from the temple; the old Gabbar ropeway is shut from 1 January 2027 for the new Shakti Corridor ropeway works, so plan for the steps and check on the day"),
+     ("Kumbhariya Jain temples", 5, "Five carved white-marble Jain temples of the 11th century, about 2 km from Ambaji"),
+     ("Koteshwar Mahadev & source of the Saraswati river", 16, "Old Shiva temple in the forest about 8 km away, where the Saraswati river is said to begin")],
+    tip="Ambaji is about 3½ to 4 hours (180 km) from Ahmedabad and about 1 hour from Mount Abu. Navratri, the Bhadarvi Poonam fair (September full moon) and Sundays bring very large crowds — go early in the morning", local_km=25)
+
 # Weekly closed days (JS getDay: 0 = Sunday, 1 = Monday ...) — official sources in research/festivals.md (26 Oct 2026).
 # The day planner never schedules these on their closed day; if every day at that place is a closed day it warns.
 CLOSED_DAYS = {
