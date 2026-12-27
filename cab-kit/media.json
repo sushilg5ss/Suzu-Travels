@@ -1253,5 +1253,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "rishikesh-to-mussoorie-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@2b536ddc614faf33f503acbd0398295e3f733daa/cab-kit/media/rishikesh-to-mussoorie-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@2b536ddc614faf33f503acbd0398295e3f733daa/cab-kit/media/rishikesh-to-mussoorie-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@2b536ddc614faf33f503acbd0398295e3f733daa/cab-kit/media/rishikesh-to-mussoorie-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
