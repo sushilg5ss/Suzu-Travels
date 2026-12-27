@@ -325,12 +325,14 @@
  },
  "india-festivals-calendar": {
   "id": 19963,
-  "path": "/india-tours/india-festivals-calendar/",
+  "path": "/india-festival-calendar-2027/",
   "kind": "guide",
   "label": "India festivals calendar 2027",
   "blurb": "2027 festival dates from the official list, month by month, and the trip that fits each",
   "added": "2026-11-09",
-  "focus": "india festivals calendar"
+  "focus": "india festivals calendar",
+  "hand_built": true,
+  "redirected": "2026-12-26: another lane 301s /india-tours/india-festivals-calendar/ to post /india-festival-calendar-2027/, page 19963 noindex; kept here so links resolve to the final URL"
  },
  "tours-to-india-from-uk": {
   "id": 20054,
