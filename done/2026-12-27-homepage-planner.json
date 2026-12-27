@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-27-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v6.1 Ambaji Mata + Modhera Sun Temple & Rani ki Vav, 2 Ahmedabad templates + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "64cfc36007d3224eb87271d8b759300d4ea5007949f7e68c35d8b10ecc4668bc",
+   "base_sha256": "9dea7fc7219780f91d040e871e85f72d442b5461b07a70ea0e863f185e6c5276",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "2c2b40225021b570e7d19a3b7ed9c9e42467f014fdedfb6429defb5fb480b76c",
+   "base_sha256": "c285c5ff2274dfd53fcbd4d4f2d7b814948254b2c2f3966e8dc6bcb08610d1ab",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "1867e693e52abdfcac9a97d34e110d0c869b8fdb68adedd6870f11e6d5989645",
+   "base_sha256": "5237b15b9aaadfec1008c88e51746dbcc52709b28f83ad318791a8d7a6ec4a4a",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-27T06:55:49Z",
+ "status": "deployed"
+}
