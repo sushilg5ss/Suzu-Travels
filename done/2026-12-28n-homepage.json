@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-28n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "Long-weekend tabs: rates from live trip data (15 stale 'Price on request' rows fixed) + Manali from Chandigarh Rs 9,999 in Lohri and Republic Day",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "e0678c6d3f8f66e8f80b6827b085056965fd2564adc855bb1747d6ab5a16af12",
+   "base_sha256": "483807ee21c05d48b5848465ce765984aef561ac60b4430696a1d69faf9ed8c2",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-28T17:52:30Z",
+ "status": "deployed"
+}
