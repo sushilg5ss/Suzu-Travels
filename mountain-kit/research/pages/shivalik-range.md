@@ -59,4 +59,4 @@ None needed — open hill country with towns and highways; no climbing permits. 
 ## Sources
 1. https://en.wikipedia.org/wiki/Sivalik_Hills
 2. https://www.mapsofindia.com/my-india/india/the-shivalik-hills-indias-youngest-himalayan-mountain-range (secondary, Oct 2026)
-3. https://ugcmoocs.inflibnet.ac.in/assets/uploads/1/147/5129/et/36%20Script200304080803030303.pdf (UGC MOOC module "Geography of Himachal Pradesh")
+3. https://ugcmoocs.inflibnet.ac.in/assets/uploads/1/147/5129/et/36%20Script200304080803030303.pdf (UGC MOOC module "Geography of Himachal Pradesh") — **re-read by WebFetch 28 Dec 2026: HTTP 200**, 'The altitude of this zone varies from 350 meters to 1500 meters above the mean sea level', 'annual rainfall varies from 1500 mm to 1800 mm', districts 'Kangra, Hamirpur, Una, Bilaspur and the lower parts of Mandi, Solan and Sirmaur'. The 401 seen by QA is container-only → keep the URL. No official HP-government copy of the 350–1,500 m figure found (HP Environment Master Plan map volume gives state range ~350 m upward and Hamirpur 400–1,100 m, no zone figure; Shiwalik BSAP 2004 says 300–1,000 m for the whole ecoregion).
