@@ -1,0 +1,346 @@
+{
+ "path": "/india-tours/tours-to-india-from-usa/",
+ "parent": 11411,
+ "kind": "product",
+ "title": "Tours to India from the USA: Private Trips with a Local Indian Team",
+ "seo_title": "Tours to India from the USA: Private, Local, from US$299",
+ "seo_desc": "Private tours to India from the USA with a local Himalayan team: non-stop New York flights, e-Visa fees, State Dept advice, paying by US card.",
+ "focus": "tours to india from usa",
+ "label": "Tours to India from the USA",
+ "blurb": "For American travellers: flights, entry rules, State Department advice in plain words, the time difference and paying by US card — booked direct with a local team",
+ "kicker": "India from the USA · Private car and driver",
+ "tag": "Fly in from the USA. We take it from there.",
+ "sub": "Many US tour sellers offer India as a group tour on fixed dates, often with flights bundled in. We are the other option: a small, local company in Himachal Pradesh that plans a private trip with your own car and driver, while you book your own flight. Here is what that means for an American traveller — visas, flights, safety advice, paying and the time difference.",
+ "hero_alt": "A plane wing over the snowy Himalaya, the Taj Mahal at dawn, a private SUV on a mountain road in Spiti and Shimla in winter snow",
+ "cta1": "See the routes",
+ "talk": true,
+ "chips": [
+  [
+   "Private trips",
+   "your own car and driver — not a bus"
+  ],
+  [
+   "from US$299",
+   "per person, land only"
+  ],
+  [
+   "JFK / Newark",
+   "non-stop Air India flights to Delhi and Mumbai"
+  ],
+  [
+   "20% deposit",
+   "full refund within 48 h"
+  ]
+ ],
+ "q": "How do I book a tour to India from the USA?",
+ "answer": "Book your flight (Air India flies non-stop from New York JFK and Newark to Delhi), apply for your own e-Visa at <b>indianvisaonline.gov.in</b>, and book the India part direct with a local company. Suzu Travels, based in Himachal, runs <b>private car-and-driver tours</b> from <b>US$299</b> to <b>US$1,099</b> per person (land only). A 20% deposit by US card or PayPal locks your dates.",
+ "facts": [
+  [
+   "10 h 30 min",
+   "India is ahead of US Eastern time in winter (EST); 9 h 30 min in summer (EDT)"
+  ],
+  [
+   "about 17 h",
+   "non-stop New York–Delhi on Air India, restored Nov 2026"
+  ],
+  [
+   "6 months",
+   "passport validity past your visa application, with 2 blank pages (State Dept)"
+  ],
+  [
+   "US$299–1,099",
+   "our published routes per person, land only"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "us-vs-local",
+   "nav": "US tour or local?",
+   "h2": "A US group tour or a private trip with a local company?",
+   "kind": "cards",
+   "lead": "Both are reasonable choices. They are simply different products, and it helps to know which one you are comparing.",
+   "items": [
+    [
+     "US escorted group tour",
+     "Usually a group on fixed departure dates, often with flights bundled in and a tour leader. Sold by a company in North America."
+    ],
+    [
+     "Private trip with us",
+     "Your own car and driver, your own dates and pace, no strangers on the bus. We arrange the India part — car and driver, stays and guides — and you book the flight yourself."
+    ],
+    [
+     "Small group tours?",
+     "We do not run group tours. If you were searching for small group tours of India, a private trip for two is the smallest group there is — and you choose the start date."
+    ],
+    [
+     "Who plans it",
+     "Our own team in Himachal Pradesh, in the Himalaya north of Delhi. We are an Indian company, not a US seller of travel: you talk directly to the people who plan the trip, before and during it."
+    ]
+   ]
+  },
+  {
+   "id": "routes",
+   "nav": "Routes & prices",
+   "h2": "Our routes for travellers from the USA",
+   "kind": "table",
+   "style": "alt",
+   "lead": "These are the same published routes as on our <a href=\"/india-tours/\">India tours page</a>, priced in US dollars — your own currency. For the full side-by-side comparison of places and seasons, see <a href=\"/india-tours/north-india-tour/\">North India tour packages</a>.",
+   "head": [
+    "Route",
+    "Days",
+    "From (per person, land only)"
+   ],
+   "rows": [
+    [
+     "<b>Golden Triangle</b> — Delhi · Agra · Jaipur",
+     "4 days",
+     "US$299"
+    ],
+    [
+     "<b>Classic Golden Triangle</b>",
+     "6 days",
+     "US$449"
+    ],
+    [
+     "<b>Golden Triangle + Rishikesh</b>",
+     "8 days",
+     "US$649"
+    ],
+    [
+     "<b>Golden Triangle + Kashmir</b> — read the State Department advice below first",
+     "10 days",
+     "US$899"
+    ],
+    [
+     "<b>Golden Temple & Himalayas</b>",
+     "10 days",
+     "US$949"
+    ],
+    [
+     "<b>Golden Triangle + Himalayas</b>",
+     "12 days",
+     "US$1,099"
+    ],
+    [
+     "<b>Char Dham Yatra</b> — see <a href=\"/char-dham-yatra-for-nri/\">Char Dham for NRIs</a>",
+     "varies",
+     "US$799"
+    ]
+   ],
+   "note": "Every “from” price is per person and land only: it excludes international flights, the visa fee, travel insurance and entry tickets unless your quote says otherwise. Prices are in US dollars, so there is no currency conversion for a US card."
+  },
+  {
+   "id": "safety",
+   "nav": "State Dept advice",
+   "h2": "US State Department advice, in plain words",
+   "kind": "callout",
+   "text": "The US State Department rates India Level 2 – Exercise increased caution (issued 16 Jun 2025) and Jammu & Kashmir Level 4 – Do not travel, except eastern Ladakh and Leh. Check travel.state.gov before you go and consider enrolling in STEP.",
+   "after": [
+    "Level 2 is about crime and terrorism risk; the advisory also lists other Level 4 and Level 3 areas, so read the full page at <a href=\"https://travel.state.gov/en/international-travel/travel-advisories/destination.ind.html\" rel=\"noopener\">travel.state.gov</a> (checked 28 Dec 2026). Want snow and mountain valleys without Kashmir? The Golden Temple & Himalayas and Golden Triangle + Himalayas routes stay in Himachal Pradesh, our home state. Solo traveller? Read our guide on <a href=\"/india-tours/is-india-safe-for-solo-female-travellers/\">whether India is safe for solo female travellers</a>."
+   ]
+  },
+  {
+   "id": "entry",
+   "nav": "Visa & passport",
+   "h2": "Visa, passport and arrival card for US citizens",
+   "kind": "steps",
+   "lead": "Entry rules as summarised by the US State Department (read 28 Dec 2026); confirm before you travel.",
+   "items": [
+    [
+     "You need a visa",
+     "The State Department says travelers must enter with a visa in their passport (valid for 10 years for U.S. citizens) or an e-Tourist visa. There is no visa on arrival — get it before you fly."
+    ],
+    [
+     "Apply yourself, on the official site",
+     "We are not a visa agency. Apply yourself, only at the official site <b>indianvisaonline.gov.in</b> — beware look-alike sites that charge extra (the US State Department warns of fake visa webpages). e-Visas are only valid at designated airports, seaports and selected land border crossings. Our <a href=\"/india-tours/india-e-visa-guide/\">e-Visa guide</a> walks through the form, and this <a href=\"/india-visa-for-us-citizens/\">India visa guide for US citizens</a> covers the US details."
+    ],
+    [
+     "The fee",
+     "Fees are set per nationality in the <a href=\"https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf\" rel=\"noopener\">official fee table</a> (dated 8 Sep 2026): for US passports the fee depends on the visa length (30 days, 1 year or 5 years) and, for 30 days, the season, plus a 3% bank charge. Check the table before paying."
+    ],
+    [
+     "Check your passport",
+     "It must be valid for 6 months past the date of your visa application and have 2 blank pages (State Department)."
+    ],
+    [
+     "Fill in the e-Arrival card",
+     "Foreign nationals submit an electronic arrival card online within 72 hours before arrival. It is not a visa."
+    ],
+    [
+     "Health",
+     "Consult your doctor; see the CDC's Travelers' Health page for India."
+    ]
+   ]
+  },
+  {
+   "id": "flights",
+   "nav": "Flights",
+   "h2": "Flights from the USA",
+   "kind": "prose",
+   "paras": [
+    "Air India flies non-stop from <b>New York (JFK)</b> and <b>Newark</b> to <b>Delhi</b> and <b>Mumbai</b> — about 17 hours, restored in November 2026 after airspace reopened (before that, the trip took about 22 hours with a refuelling stop). From other US cities, travellers usually connect via Europe or the Gulf. Schedules change each season, so check your airline for this season's timetable.",
+    "All our routes begin in <b>Delhi</b>, so Delhi is the natural arrival airport; for the Golden Temple & Himalayas route, Amritsar works too. Tell us your flight times and your driver meets you at arrivals.",
+    "We do not sell flights. Book them with the airline or your usual agent, then send us the times — we build the days around them, including a rest day after the long flight if you want one."
+   ]
+  },
+  {
+   "id": "how-to-book",
+   "nav": "How booking works",
+   "h2": "How booking from the USA works",
+   "kind": "steps",
+   "lead": "You deal with the same small team from the first message to the last day.",
+   "items": [
+    [
+     "Message us with your dates",
+     "On WhatsApp or by email: when you land, how many of you, and the route (or “not sure”). Our office works on India time — see the clock above; a message sent in your evening usually reaches us in our morning."
+    ],
+    [
+     "Get a day-by-day plan and a US-dollar quote",
+     "What is included and excluded is written down. Change anything — nothing is paid yet."
+    ],
+    [
+     "Pay the 20% deposit by card or PayPal",
+     "Pay with your US card through Razorpay (international cards accepted) or PayPal, in US dollars."
+    ],
+    [
+     "Before the trip",
+     "Your driver's name, photo and car number are shared with you before the trip, with our office number in Himachal."
+    ],
+    [
+     "On arrival",
+     "Your driver meets you at arrivals and the trip begins. Our office is a phone call away the whole time."
+    ]
+   ]
+  },
+  {
+   "id": "why-us",
+   "nav": "Who we are",
+   "h2": "Who you are booking with",
+   "kind": "callout",
+   "style": "dark",
+   "text": "We are a small travel company based in Himachal Pradesh, in the Himalaya north of Delhi, founded in 2019 — not a US tour brand, and we do not sell flights. We plan every trip ourselves and answer the phone ourselves. <b>Your driver's name, photo and car number are shared with you before the trip.</b>",
+   "after": [
+    "HP Tourism registered travel agent · Reg. No. DTO-MND-11-243/2022 — see <a href=\"/certificates/\">our certificates</a>.",
+    "Comparing companies? Our guide on <a href=\"/india-tours/how-to-choose-a-travel-agency-in-india/\">how to choose a travel agency in India</a> lists the checks to make — with us or anyone else. Flying from Britain instead? See <a href=\"/india-tour-packages-from-uk/\">tours to India from the UK</a>."
+   ]
+  }
+ ],
+ "prices": {
+  "h2": "Prices",
+  "lead": "Our published routes, in US dollars. Every price is per person, indicative, and confirmed on your quote.",
+  "rows": [
+   [
+    "Golden Triangle — 4 days",
+    "from US$299",
+    "Per person, land only: private car and driver. Excludes international flights, visa fee, insurance and entry tickets unless stated."
+   ],
+   [
+    "Classic Golden Triangle — 6 days",
+    "from US$449",
+    "Per person, land only. Excludes international flights, visa fee, insurance and entry tickets unless stated."
+   ],
+   [
+    "Golden Triangle + Rishikesh — 8 days",
+    "from US$649",
+    "Per person, land only. Excludes international flights, visa fee, insurance and entry tickets unless stated."
+   ],
+   [
+    "Golden Triangle + Kashmir — 10 days",
+    "from US$899",
+    "Per person, land only. Read the State Department advice above first (Jammu & Kashmir Level 4). Excludes international and domestic flights, visa fee, insurance and entry tickets unless stated."
+   ],
+   [
+    "Golden Temple & Himalayas — 10 days",
+    "from US$949",
+    "Per person, land only. Excludes international flights, visa fee, insurance and entry tickets unless stated."
+   ],
+   [
+    "Golden Triangle + Himalayas — 12 days",
+    "from US$1,099",
+    "Per person, land only. Excludes international flights, visa fee, insurance and entry tickets unless stated."
+   ],
+   [
+    "Longer trips, other regions, upgraded stays",
+    "on request",
+    "Quoted in US dollars with a day-by-day plan"
+   ]
+  ]
+ },
+ "faqs": [
+  [
+   "Do US citizens need a visa for India?",
+   "Yes. The US State Department says you must enter with a visa in your passport or an e-Tourist visa; there is no visa on arrival. Apply yourself, only at the official site indianvisaonline.gov.in — beware look-alike sites that charge extra. We are not a visa agency."
+  ],
+  [
+   "How much is the India e-Visa for Americans?",
+   "Fees are set per nationality in the official e-Tourist fee table on indianvisaonline.gov.in (dated 8 Sep 2026). For US passports the fee depends on the visa length — 30 days, 1 year or 5 years — and, for 30 days, the season, plus a 3% bank charge. Check the table before paying."
+  ],
+  [
+   "Are there direct flights from the US to India?",
+   "Yes. Air India flies non-stop from New York (JFK) and Newark to Delhi and Mumbai, about 17 hours, restored in November 2026. From other US cities most travellers connect via Europe or the Gulf — check your airline for this season's schedule."
+  ],
+  [
+   "What is the time difference between India and the US?",
+   "India Standard Time is UTC+5:30 with no daylight saving. India is 10 hours 30 minutes ahead of US Eastern time in winter (9 hours 30 minutes in summer) and 13 hours 30 minutes ahead of Pacific time in winter (12 hours 30 minutes in summer)."
+  ],
+  [
+   "Is India safe for American travellers right now?",
+   "The US State Department rates India Level 2 – Exercise increased caution (issued 16 Jun 2025) and Jammu & Kashmir Level 4 – Do not travel, except eastern Ladakh and Leh. Check travel.state.gov before you go and consider enrolling in STEP."
+  ],
+  [
+   "Can I pay from the US?",
+   "Yes. Prices are in US dollars and you pay by card through Razorpay (international cards accepted) or PayPal. A 20% deposit locks your dates and price, with a full refund if you cancel within 48 hours of paying; the balance is paid before the trip."
+  ],
+  [
+   "Why book a private tour with a local company instead of a US group tour?",
+   "It is a different product: a private trip with your own car and driver, your own dates and pace, planned by the team that runs it — your driver's name, photo and car number are shared with you before the trip. A US group tour gives you fixed dates and a group. Our guide on how to choose a travel agency in India lists the checks to make with anyone."
+  ],
+  [
+   "When should Americans visit India?",
+   "October to March is the main season for North India — Delhi, Agra and Rajasthan. Our best time to visit India guide goes month by month, region by region."
+  ]
+ ],
+ "sources": [
+  [
+   "US State Department — India country information (entry, exit and visa requirements)",
+   "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/India.html"
+  ],
+  [
+   "US State Department — India travel advisory (Level 2, issued 16 Jun 2025)",
+   "https://travel.state.gov/en/international-travel/travel-advisories/destination.ind.html"
+  ],
+  [
+   "Official Indian e-Visa portal",
+   "https://indianvisaonline.gov.in/evisa/"
+  ],
+  [
+   "Official e-Tourist visa fee table (8 Sep 2026)",
+   "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf"
+  ],
+  [
+   "Air India — non-stop Delhi/Mumbai–New York flights restored (15 Nov 2026)",
+   "https://www.airindia.com/in/en/newsroom/articles/air-india-restores-non-stop-delhi-mumbai-new-york-flights.html"
+  ],
+  [
+   "CDC Travelers' Health — India",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/india"
+  ]
+ ],
+ "verified": "28 Dec 2026",
+ "cta": {
+  "h2": "Flying from the USA? Tell us your dates",
+  "text": "When you land, how many of you, and what you most want to see. You get a day-by-day plan and a US-dollar quote from our office in Himachal, then decide.",
+  "wa": "Hello Suzu Travels, I'm planning a trip to India from the USA. Dates: ___ , travellers: ___ , country: ___"
+ },
+ "service": {
+  "name": "Private tours to India for US travellers — car and driver, land only",
+  "type": "Private tour package by car with driver",
+  "area": "North India: Delhi, Agra, Jaipur, Rishikesh, Amritsar, Himachal Pradesh"
+ },
+ "links": [
+  "north-india-tour",
+  "india-e-visa-guide",
+  "best-time-to-visit-india",
+  "private-driver-india"
+ ]
+}
