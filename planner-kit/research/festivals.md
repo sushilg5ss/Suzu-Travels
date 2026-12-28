@@ -190,3 +190,8 @@ Taj Mahal Friday keeps its own warning (unchanged).
 - Gabbar "999+ steps" — https://ambajitemple.in/ (light & sound show on hold).
 - Modhera Sun Temple + Surya Kund 7 AM–6 PM daily; Rani ki Vav 8 AM–6 PM daily, no weekly closure stated — https://india-guide.in/destinations/modhera/timings , https://india-guide.in/destinations/patan/timings (third-party; incredibleindia pages give no hours). Rani ki Vav ~64 m long, UNESCO 2014 — Gujarat Tourism one-day Patan–Modhera PDF.
 - Bhadarvi Poonam fair date not published on ambajitemple.in (registration page only) → tip only, no dated note.
+
+## Pune + Bhimashankar Jyotirlinga (28 Dec 2026, v6.2)
+- Temple closed for public darshan from 9 Jan 2026 (Kumbh 2027 infrastructure works); reopened for devotees from **15 June 2026** (acting District Collector Gajanan Patil; FPJ updated 31 May 2026 — URL slug says "june-10", headline/body say June 15) — https://www.freepressjournal.in/pune/pune-darshan-to-resume-at-bhimashankar-temple-from-june-10-after-nearly-five-month-closure . Hall works "continue in phases without affecting temple visits".
+- Online registration mandatory, from 5 Jun 2026, cap ~1,000 devotees/day; timing 7 AM–11 PM — only in https://curlytales.com/india/trending/closed-for-over-months-when-will-bhimashankar-temple-reopen-how-to-register-for-darshan/ (rewrite, not in FPJ) → planner note says "registration with a daily limit was announced, register before the trip"; timings NOT shown. **Re-check status monthly** (no later closure found 28 Dec 2026).
+- Drive: Pune–Bhimashankar 110 km (OSRM 101 min) → ROUGH 1.8 ≈ 3 h; Bhimashankar–Nashik 208 km ≈ 5 h, so a 1-night Nashik stop after it pushed Trimbakeshwar to "Also possible" → trail template keeps Nashik 2 nights.

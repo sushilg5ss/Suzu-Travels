@@ -201,3 +201,7 @@ SlickTrip (Google Hotels data), 15–16 Jan 2027, 2 adults, room only:
 
 ## Statue of Unity / Ekta Nagar — 25 Dec 2026 (SlickTrip, 15–16 Jan 2027, 2 adults, room only)
 - 3★: Scenic Unity ₹3,156 · Stature Inn ₹3,527 · Fortune SoU ₹6,312 · Ramada Encore ₹7,333; 4★: D Square ₹4,548 · Fern Sardar Sarovar ₹9,468; 5★ Vivanta ₹10,210 → class sou 6,000 (MAP, higher side).
+
+## Pune + Bhimashankar (28 Dec 2026, v6.2) — SlickTrip public listings, 15–16 Jan 2027, 2 adults, room only
+- Pune 3★+: St Laurn Koregaon Park 4★ ₹2,888 · Sorina Hillside 3★ ₹3,168 · Lemon Tree Viman Nagar 4★ ₹6,242 · Lemon Tree Premier 5★ ₹6,615 · Corinthians 5★ ₹7,733 → new class **pune 6,000** (higher side; MAP included in our rate).
+- Bhimashankar: Yug Lodging ₹3,168 · NS Dosti Farm ₹3,447 · Blue Mormon Jungle Resort ₹5,031 · Nirvana Jungle Resort ₹5,404 · Mountain Majesty ₹5,963 · Eshi ₹9,223 → new class **bhimashankar 5,000** (pilgrim 3,480 would be below market).

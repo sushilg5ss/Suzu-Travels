@@ -1703,6 +1703,54 @@
   ]
  },
  {
+  "id": "mh-bhimashankar",
+  "cat": "pilgrim",
+  "name": "Bhimashankar Jyotirlinga darshan, Pune round trip",
+  "hi": "भीमाशंकर ज्योतिर्लिंग दर्शन, पुणे राउंड ट्रिप",
+  "start": "pune",
+  "end": "pune",
+  "stops": [
+   [
+    "bhimashankar",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
+  "id": "mh-jyotirlinga-trail",
+  "cat": "pilgrim",
+  "name": "Maharashtra Jyotirlinga trail — Bhimashankar, Trimbakeshwar, Shirdi, Grishneshwar & Ellora, Pune round trip",
+  "hi": "महाराष्ट्र ज्योतिर्लिंग यात्रा — भीमाशंकर, त्र्यंबकेश्वर, शिरडी, घृष्णेश्वर और एलोरा, पुणे राउंड ट्रिप",
+  "start": "pune",
+  "end": "pune",
+  "stops": [
+   [
+    "bhimashankar",
+    1
+   ],
+   [
+    "nashik",
+    2
+   ],
+   [
+    "shirdi",
+    1
+   ],
+   [
+    "aurangabad",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
   "id": "ap-tirupati",
   "cat": "pilgrim",
   "name": "Tirupati Balaji & Srikalahasti, Chennai round trip",

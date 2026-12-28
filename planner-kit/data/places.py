@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad, chennai, tirupati, mahabalipuram, bhubaneswar, puri, pondicherry
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad, pune, bhimashankar, chennai, tirupati, mahabalipuram, bhubaneswar, puri, pondicherry
 """
 
 P = []
@@ -545,6 +545,18 @@ add("aurangabad", "Aurangabad (Chhatrapati Sambhajinagar)", "औरंगाब�
      ("Daulatabad Fort", 8, "Hill fort on the Ellora road; a steep climb to the top"),
      ("Ajanta Caves (closed Mondays)", 205, "World Heritage painted caves; a full day from the city")],
     tip="Ellora is closed on Tuesdays and Ajanta on Mondays — choose your dates around them", local_km=30)
+
+# v6.2 (28 Dec 2026): Pune hub + Bhimashankar Jyotirlinga (reopened 15 Jun 2026 after the Kumbh renovation closure). Sources research/festivals.md (freepressjournal 31 May 2026, curlytales 1 Jun 2026) + rates-sources.md
+add("pune", "Pune", "पुणे", 18.5204, 73.8567, "maharashtra", "hub", "pune",
+    [("Shaniwar Wada & Dagdusheth Halwai Ganpati", 12, "Old Peshwa fort walls and Pune's most loved Ganesh temple, a short walk apart in the old city"),
+     ("Aga Khan Palace & Kasturba samadhi", 16, "Palace where Mahatma Gandhi and Kasturba were held in 1942–44; her samadhi is in the garden")],
+    tip="Pickup from Pune airport, railway station or hotel; Bhimashankar is about 3 hours (110 km) away on a hill road", local_km=40)
+
+add("bhimashankar", "Bhimashankar Jyotirlinga", "भीमाशंकर ज्योतिर्लिंग", 19.0730, 73.5360, "maharashtra", "temple", "bhimashankar",
+    [("Bhimashankar Jyotirlinga darshan", 2, "One of the 12 Jyotirlingas, deep in the Sahyadri forest; the temple reopened on 15 June 2026 after renovation works, online darshan registration with a daily limit was announced, so register before the trip and carry photo ID — works continue in phases"),
+     ("Gupt Bhimashankar forest walk", 4, "Short forest trail to the hidden source of the Bhima river inside the wildlife sanctuary, home of the giant Malabar squirrel; slippery in the rains"),
+     ("Nagphani viewpoint", 6, "Cliff-edge point looking down on the Konkan plains; often lost in mist from June to September")],
+    tip="Bhimashankar is about 3 hours (110 km) from Pune on a narrow ghat road and has only simple lodges and jungle resorts. Mondays, Shravan and Maha Shivratri are very crowded; in the monsoon thick fog closes in after dark, so finish the drive by sunset", local_km=15)
 
 # v5.3 (19 Dec 2026): Tirupati Balaji — Chennai hub, Mahabalipuram, Kanchipuram, Tirupati, Srikalahasti. Sources research/festivals.md + rates-sources.md
 add("chennai", "Chennai", "चेन्नई", 13.0827, 80.2707, "tamilnadu", "hub", "chennai",

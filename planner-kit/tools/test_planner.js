@@ -436,6 +436,22 @@ const { chromium, devices } = require('playwright');
       r.pavagadh = { checks, fri, nav: nav.warns, mon: mon.days, tpl, tpl2, hi, ok: Object.values(checks).every(Boolean) };
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v6.2: Pune hub + Bhimashankar Jyotirlinga, Pune round trips, Trimbakeshwar dated closure still honoured; HI
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1400)));
+      const open = async (d, p, l) => { const st = { v: 1, s: 'pune', e: 'pune', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
+      const so = [['bhimashankar', 1], ['nashik', 2], ['shirdi', 1], ['aurangabad', 2]];
+      const feb = await open('2027-02-10', so);
+      await p3.screenshot({ path: `${out}/${name}-4zh-bhimashankar.png`, fullPage: true });
+      const jan = await open('2027-01-10', so);
+      await p3.evaluate(() => SuzuTripPlanner.load('mh-bhimashankar')); await p3.waitForTimeout(900); const tpl = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.evaluate(() => SuzuTripPlanner.load('mh-jyotirlinga-trail')); await p3.waitForTimeout(900); const tpl2 = { days: await grab(), price: await p3.textContent('#price .big') };
+      const hi = await open('2027-02-10', so, 'hi'); hi.englishLeft = (hi.days.join(' ') + hi.warns.join(' ')).match(/[A-Za-z]{4,}/g) || [];
+      await p3.screenshot({ path: `${out}/${name}-4zh-bhimashankar-hi.png`, fullPage: true });
+      const m = feb.days.map(t => t.split('Also possible')[0]);
+      const checks = { len: feb.days.length === 7 && tpl.days.length === 2 && tpl2.days.length === 7, bhima: /Bhimashankar Jyotirlinga darshan/.test(m[0] + m[1]), tplBhima: /Bhimashankar Jyotirlinga darshan/.test(tpl.days.map(t => t.split('Also possible')[0]).join(' ')), trimbak: /Trimbakeshwar Jyotirlinga darshan/.test(m[1] + m[2]), grish: /Grishneshwar/.test(m.join(' ')), janShut: !/Trimbakeshwar Jyotirlinga darshan/.test(jan.days.map(t => t.split('Also possible')[0]).join(' ')), hi: !hi.englishLeft.length && !hi.overflow, overflow: !feb.overflow };
+      r.bhimashankar = { checks, feb, jan: jan.days, tpl, tpl2, hi, ok: Object.values(checks).every(Boolean) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v6.1: Ambaji Mata + Modhera Sun Temple (visit on the way), Ahmedabad round trips, Navratri note, ropeway note; HI
       const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1400)));
       const open = async (d, p, l) => { const st = { v: 1, s: 'ahmedabad', e: 'ahmedabad', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };

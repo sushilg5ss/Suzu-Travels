@@ -50,6 +50,8 @@
       "puri": {"label": "Puri beach-side hotel", "deluxe": 6500},
       "pondicherry": {"label": "Pondicherry town / beach hotel", "deluxe": 6500},
       "hampi": {"label": "Hampi / Badami heritage-town hotel", "deluxe": 5400},
+      "pune": {"label": "Pune city hotel", "deluxe": 6000},
+      "bhimashankar": {"label": "Bhimashankar lodge / jungle resort", "deluxe": 5000},
       "sou": {"label": "Statue of Unity / Ekta Nagar hotel", "deluxe": 6000}
     },
     "tiers": [
