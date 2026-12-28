@@ -1,0 +1,122 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/gorichen/",
+ "peak_id": "gorichen",
+ "title": "Gorichen Peak (6,488 m), Tawang: Route, Ascents & Access",
+ "seo_title": "Gorichen Peak (6,488 m), Tawang: Route, Ascents & Access",
+ "seo_desc": "Gorichen Peak (6,488 m) near Tawang: the height riddle, the sacred name Sa-Nga Phu, the 2024 civilian route camp by camp, each dated ascent and who can go.",
+ "focus": "gorichen peak",
+ "commercial": false,
+ "label": "Gorichen Peak",
+ "blurb": "6,488 m · Tawang's sacred snow peak, first climbed by a civilian team in October 2024",
+ "verified": "28 Dec 2026",
+ "kicker": "Tawang · Eastern Himalaya · 6,488 m",
+ "tag": "The guardian peak on the road to Tawang.",
+ "sub": "Gorichen, also written Gori Chen, is a 6,488 m glaciated peak in western Arunachal Pradesh, reached from Jang and Mago on the Tawang road. This guide untangles its three heights and its several summits, shows the camp-by-camp route of the first civilian ascent in October 2024, dates every documented climb, and says plainly who can and cannot go.",
+ "chips": [["6,488 m", "21,286 ft"], ["Sa-Nga Phu", "the local name"], ["21 Oct 2024", "first civilian ascent"], ["10 days", "Mago to summit, 2024"], ["Restricted", "near the LAC"]],
+ "hero_alt": "Generic Himalayan ranges, a glacier and a night-time ascent (stock footage, not Gorichen itself) with an altitude read-out rising through the 2024 route: Mago road-head 3,380 m, Merathang 4,270 m, base camp 4,920 m, Camp 1 5,324 m, summit camp 5,943 m and the 6,488 m summit of Gorichen",
+ "profile_alt": "Animated altitude profile of the October 2024 civilian route on Gorichen: Mago 3,380 m and Jithang 4,020 m on day 1, Merathang 4,270 m on day 2, Chokersam base camp 4,920 m on day 3, Camp 1 5,324 m on day 8, summit camp 5,943 m on day 9 and the summit, 6,488 m, on day 10",
+ "q": "How high is Gorichen Peak, and where is it?",
+ "answer": "<b>Gorichen Peak</b> is 6,488 m (21,286 ft) high, the highest summit of the Gorichen group in the Tawang area of western Arunachal Pradesh. Some sources give 6,530 m, and a 2024 GPS reading on top showed 6,468 m. It is climbed from Mago, near Jang, and the first civilian team reached the top on 21 October 2024. Compare it on our <a href=\"/mountains-of-india/6000m-peaks/\">list of India's 6,000 m peaks</a>.",
+ "facts": [
+  ["Height", "6,488 m / 21,286 ft (also given as 6,530 m; 6,468 m by GPS in 2024)"],
+  ["Location", "Tawang area, western Arunachal Pradesh, Eastern Himalaya"],
+  ["Also called", "Gori Chen; locally Sa-Nga Phu"],
+  ["Other summits", "Gorichen East 6,222 m · Gorichen South 6,247 m"],
+  ["Road-head", "Mago, reached from Jang on the Tawang road"],
+  ["First civilian ascent", "21 October 2024"],
+  ["Climbing season", "Late September and October (all documented ascents)"],
+  ["Status 2026", "Restricted border area; information only"]
+ ],
+ "intro": [
+  "<b>Status, checked December 2026: restricted, not a climb Suzu sells.</b> Gorichen stands close to the Line of Actual Control. Indian civilian teams have climbed it with IMF permission plus special clearance from the Ministry of Defence and Military Operations, and foreign climbers should treat it as closed. For big summits that guided teams can book, see the <a href=\"#difficulty\">Himachal alternatives below</a>.",
+  "<b>Three heights, one mountain.</b> Our dataset uses 6,488 m (21,286 ft) for Gorichen Main, which the American Alpine Journal calls Gorichen II, the highest in the group. Wikipedia's infobox gives 6,530 m (21,424 ft), reported as the IMF figure, and the 2024 summit team's GPS read 6,468 m (21,220 ft). The group also has <b>Gorichen East (6,222 m / 20,413 ft)</b> and <b>Gorichen South (6,247 m / 20,495 ft)</b>, and many news reports mix the summits up.",
+  "<b>A sacred mountain.</b> Locally the peak is called <i>Sa-Nga Phu</i>, the Abode of the Guardian Deity, and it is held sacred by local communities and Buddhist monasteries. It is visible from the Tawang region, which is why so many travellers search for its name. Our page on the <a href=\"/mountains-of-india/arunachal-pradesh/\">peaks of Arunachal Pradesh</a> covers the state's high summits, including <a href=\"/mountains-of-india/kangto/\">Kangto</a>, and the <a href=\"/mountains-of-india/\">Indian Himalaya guide</a> sets them in the wider picture."
+ ],
+ "route_h2": "Gorichen route, camps and altitudes (2024)",
+ "route_text": [
+  "<b>How one team did it.</b> There is no fixed itinerary for Gorichen. The only dated camp ladder comes from the Mountaineers' Association of Krishnanagar (MAK), the first civilian team on the main summit, in October 2024. They started at Mago, the road-head reached from Jang, about 40 km before Tawang. An army road runs about 5 km towards Jithang, the first transit camp, 11 km from Mago.",
+  "From Jithang the trail climbs to Merathang (another 11 km) and Chokersam base camp (another 10 km). After acclimatisation days at base, the team took about five hours to Camp 1 and five more to the summit camp, over crevassed ground. On summit day they left at 1 am and reached the top between 6.25 and 7 am. Some sources put Mago at about 3,500 m (11,500 ft)."
+ ],
+ "route": [
+  {"name": "Mago (road-head)", "m": 3380, "note": "Day 1 (12 Oct 2024), reached from Jang"},
+  {"name": "Jithang", "m": 4020, "note": "Day 1, transit camp 11 km from Mago"},
+  {"name": "Merathang", "m": 4270, "note": "Day 2, transit camp, 11 km further"},
+  {"name": "Chokersam (base camp)", "m": 4920, "note": "Day 3, 10 km further; acclimatisation days here"},
+  {"name": "Camp 1", "m": 5324, "note": "Day 8, about 5 hours from base"},
+  {"name": "Summit camp (Camp 2)", "m": 5943, "note": "Day 9, about 5 hours; crevassed, technical ground"},
+  {"name": "Gorichen summit", "m": 6488, "note": "Day 10 (21 Oct 2024): left at 1 am, on top 6.25–7 am"}
+ ],
+ "difficulty_h2": "How hard is Gorichen, and what can you climb instead?",
+ "difficulty": [
+  "Gorichen is a glaciated, technical expedition peak. The approach to the summit camp is crevassed: a crevasse below Camp 2 stopped the same Krishnanagar team in 2023, a year before their success. Higher up, the climbers described a steep section of about 80 degrees on the east ridge. Add the remoteness and the defence clearance, and this is a peak for experienced, well-organised teams.",
+  "Want a big Himalayan summit you can actually book? Start in Himachal. <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft) above Manali is the classic first snow summit, <a href=\"/mountains-of-india/yunam-peak/\">Yunam</a> in Lahaul is a natural first 6,000er, and <a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> (6,001 m / 19,688 ft) is the technical next stage. Our guide to your <a href=\"/mountains-of-india/first-6000m-peak/\">first 6,000 m peak</a> helps you choose."
+ ],
+ "skills": [
+  ["Experience", "Earlier climbs above 6,000 m on glaciated ground."],
+  ["Glacier travel", "Roped travel and crevasse rescue on the way to Camp 2."],
+  ["Steep snow and ice", "Front-pointing and fixed-rope work for a section of about 80 degrees."],
+  ["Paperwork", "IMF permission plus defence clearance, well before the season."]
+ ],
+ "months": {"Jan": "no", "Feb": "no", "Mar": "no", "Apr": "no", "May": "no", "Jun": "no", "Jul": "no", "Aug": "no", "Sep": "maybe", "Oct": "good", "Nov": "maybe", "Dec": "no"},
+ "season_h2": "Best months for Gorichen",
+ "season_text": [
+  "<b>Late September and October.</b> No official season is published, but every documented ascent falls in this window: the HMI climbs on 28 and 30 October, the NIMAS team on Gorichen East on 25 September 2025, and the first civilian ascent on 21 October 2024.",
+  "Our <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a> guide compares the climbing seasons region by region."
+ ],
+ "table": {
+  "ids": ["kangto", "nyegyi-kansang", "chiumo", "gorichen", "tsangyang-gyatso", "mount-yunam", "deo-tibba", "friendship-peak"],
+  "label": "Neighbours",
+  "h2": "Gorichen beside Arunachal's other high peaks, and what you can climb instead",
+  "text": [
+   "Gorichen is one of the high summits of Arunachal Pradesh, well below <b>Kangto (7,090 m)</b>, the state's highest. All of them lie in restricted border areas and are information here: Suzu arranges climbs in Himachal only.",
+   "For a Himalayan summit you can book, look west. <b>Yunam (6,111 m)</b>, <b>Deo Tibba (6,001 m)</b> and <b>Friendship Peak (5,289 m)</b> are guided climbs in Himachal; we pair you with a registered Himachal outfitter and certified guides."
+  ]
+ },
+ "permits_h2": "Can you climb Gorichen today? Permits and access",
+ "permits": [
+  "<b>Status first.</b> Gorichen lies near the Line of Actual Control. Civilian access needs special clearance from the Ministry of Defence and Military Operations, on top of IMF permission, which the 2023 and 2024 Krishnanagar teams used. Indian visitors also need Arunachal's usual entry permits; an Inner Line Permit alone is not enough to climb.",
+  "<b>Foreign nationals</b> should treat Gorichen as restricted and not open. For reference only, the IMF base fee for peaks between 6,001 m and 6,500 m is <b>US$500 for a team of two</b>, plus US$500 for liaison-officer equipment, and per-member charges apply (IMF peak-fee page, as of 1 Oct 2026). That fee band does not mean foreigners can get a permit here. Read our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a> and <a href=\"/mountains-of-india/mountaineering-in-india/\">mountaineering in India for foreign climbers</a>."
+ ],
+ "gear_h2": "What a peak like this demands",
+ "gear": [
+  "High-altitude double boots with crampons",
+  "Ice axe and a second technical tool for the steep ridge",
+  "Helmet, harness, ascender, descender and slings",
+  "Fixed rope, snow stakes and ice screws for the team",
+  "Crevasse-rescue kit: pulleys, prusiks and locking carabiners",
+  "Expedition down jacket and insulated trousers for a 1 am start",
+  "Glacier sunglasses and goggles (UV400), sunscreen and lip balm"
+ ],
+ "history_h2": "Climbing history of Gorichen",
+ "history": [
+  "<b>Early travellers.</b> The Bailey–Morshead exploration of 1913 and H. W. Tilman in 1939 passed near the Gorichen group.",
+  "<b>The 1980s: an army training peak.</b> The 19 Kumaon battalion trained on Gorichen before its deployment to the Siachen glacier.",
+  "<b>HMI Darjeeling, reported in the AAJ (1995).</b> A Himalayan Mountaineering Institute team, turned back from Kangto, made the first ascent of <b>Gorichen East</b> by its north face on 28 October (N. Norbu, C. Norbu and Lalit Negi, followed by P. M. Das and Nima Dorje on the 30th). On 30 October a second party climbed <b>Gorichen II</b>, the main summit, by a new route on the east ridge. The journal calls it a new route, so an earlier ascent had been made, but we found no date for the first ascent of the main summit.",
+  "<b>2016.</b> Pemba Tshering climbed Gorichen with an Arunachal government team.",
+  "<b>21 October 2024: the first civilian team.</b> The Mountaineers' Association of Krishnanagar, led by Basanta Singha Roy with Rumpa Das, Prasanta Singha, Subrata Ghosh and Partha Sarathi Layek and three Sherpa supporters, reached the main summit with IMF permission. Their GPS read 6,468 m on top.",
+  "<b>25 September 2025: Gorichen East.</b> A ten-member team from NIMAS Dirang, led by Col Ranveer Singh Jamwal (six NIMAS members and four civilians), reached the summit at 4.50 am after a 25-day expedition of about 205 km: the first civilian group on Gorichen East. More milestones are on our <a href=\"/mountains-of-india/records/\">Indian mountaineering records</a> page."
+ ],
+ "quote_h2": "Inspired by Gorichen? Climb a Himachal summit you can book",
+ "quote_text": "Suzu arranges climbs in Himachal only, and Gorichen lies in a restricted border area, so we do not sell it. If a glaciated Himalayan summit is your goal, Himachal has the steps: Friendship Peak first, then Yunam or Deo Tibba. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Gorichen Peak: questions people ask",
+ "faqs": [
+  ["How high is Gorichen Peak?", "6,488 m (21,286 ft) for the main summit. Some sources give 6,530 m, reported as the IMF figure, and the 2024 summit team's GPS read 6,468 m."],
+  ["Where is Gorichen Peak?", "In the Tawang area of western Arunachal Pradesh, in the Eastern Himalaya. Climbers start from Mago, reached from Jang on the Tawang road."],
+  ["Can I see Gorichen from Tawang?", "Yes, the peak is visible from the Tawang region, which is why many travellers ask which snow peak it is."],
+  ["What does Sa-Nga Phu mean?", "It is the local name of Gorichen and means Abode of the Guardian Deity. The mountain is held sacred by local communities and Buddhist monasteries."],
+  ["Has Gorichen been climbed?", "Yes. Army and HMI teams climbed in the group earlier, an Arunachal government team climbed it in 2016, and the first civilian team reached the top on 21 October 2024."],
+  ["Can civilians or foreigners climb Gorichen?", "Indian civilian teams have climbed it with IMF permission and special defence clearance, because it lies near the Line of Actual Control. Foreigners should treat it as restricted."],
+  ["How many days does a Gorichen climb take?", "The 2024 team took 10 days from Mago to the summit, with acclimatisation days at base camp. The 2025 NIMAS trip to Gorichen East lasted 25 days in all."],
+  ["What is the Gorichen trek?", "It is an operator name for trekking towards the Gorichen base area, not a summit climb. This page covers the peak only."]
+ ],
+ "sources": [
+  ["American Alpine Journal 1995 — Asia, India—Arunachal Pradesh, Gorichen II and Gorichen East (Ajit K. Dutt, HMI)", "https://publications.americanalpineclub.org/articles/12199522603/Asia-IndiaArunachal-Pradesh-Gorichen-II-and-Gorichen-East"],
+  ["The Telegraph t2, 10 Nov 2024 — Historic civilian ascent: MAK team conquers Mt Gorichen", "https://t2online.in/goodlife/travel/historic-civilian-ascent-mak-team-conquers-mt-gorichen/1211814"],
+  ["Oneindia, 7 Oct 2025 — First civilians summit Gorichen East Peak (6,222 m)", "https://www.oneindia.com/india/first-civilians-summit-gorichen-east-peak-6-222m-a-historic-feat-in-arunachal-s-sacred-himalayas-7882273.html"],
+  ["Goodreturns, 8 Oct 2025 — NIMAS team scales Gorichen East peak", "https://www.goodreturns.in/news/history-made-nimas-team-scales-gorichen-east-peak-first-ever-civilian-group-to-achieve-the-feat-1461963.html"],
+  ["Indian Mountaineering Foundation — peak fees for foreign expeditions", "https://www.indmount.org/IMF/peakfee"],
+  ["Wikipedia — Gori Chen", "https://en.wikipedia.org/wiki/Gori_Chen"]
+ ],
+ "sameAs": ["https://en.wikipedia.org/wiki/Gori_Chen"]
+}

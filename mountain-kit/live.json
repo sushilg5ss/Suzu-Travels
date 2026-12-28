@@ -848,5 +848,15 @@
   "added": "2026-12-27",
   "peak_id": "hathi-parbat",
   "commercial": false
+ },
+ "gorichen": {
+  "id": 40651,
+  "path": "/mountains-of-india/gorichen/",
+  "kind": "peak",
+  "label": "Gorichen Peak",
+  "blurb": "6,488 m · Tawang's sacred snow peak, first climbed by a civilian team in October 2024",
+  "added": "2026-12-28",
+  "peak_id": "gorichen",
+  "commercial": false
  }
 }
