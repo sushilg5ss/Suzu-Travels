@@ -1,0 +1,39 @@
+{
+ "hero": {
+  "arch": "gopuram",
+  "sky": "dusk",
+  "deva": "श्रीकालहस्ती",
+  "kicker": "Vayu Linga · Andhra Pradesh",
+  "beats": [
+   "A spider weaves a canopy for Shiva",
+   "A snake offers gems, an elephant water",
+   "Kannappa the hunter offers his own eye",
+   "Here Shiva is worshipped as air"
+  ]
+ },
+ "story": {
+  "title": "The legend of Srikalahasti",
+  "beats": [
+   {
+    "arch": "hills",
+    "sky": "night",
+    "line": "Tradition says a spider spun its web over the linga as a canopy"
+   },
+   {
+    "arch": "gopuram",
+    "sky": "dawn",
+    "line": "A snake laid gems before it, and an elephant bathed it with water"
+   },
+   {
+    "arch": "pillar",
+    "sky": "saffron",
+    "line": "The hunter Thinnan gave his own eye when the linga seemed to bleed"
+   },
+   {
+    "arch": "gopuram",
+    "sky": "dusk",
+    "line": "Remembered as Kannappa, he is honoured where Shiva is worshipped as air"
+   }
+  ]
+ }
+}

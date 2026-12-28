@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "ghats",
+  "sky": "saffron",
+  "deva": "ब्रह्मा मंदिर",
+  "kicker": "Jagatpita Brahma · Pushkar, Rajasthan",
+  "beats": [
+   "A lotus falls from Brahma's hand",
+   "A sacred lake rises in the desert",
+   "Brahma completes his yajna with Gayatri",
+   "Savitri watches from the hill above"
+  ]
+ },
+ "story": {
+  "title": "The legend of Pushkar",
+  "beats": [
+   {"arch": "pillar", "sky": "saffron", "line": "Tradition says a lotus slipped from Brahma's hand here"},
+   {"arch": "lake", "sky": "dawn", "line": "Where its petals touched the earth, water rose as a lake"},
+   {"arch": "ghats", "sky": "dusk", "line": "The hour was passing, so Brahma completed his yajna with Gayatri"},
+   {"arch": "hills", "sky": "dawn", "line": "Savitri is believed to have gone up the hill above the town"}
+  ]
+ }
+}

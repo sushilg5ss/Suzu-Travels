@@ -22,6 +22,12 @@ case "$COMP" in
   *)           python3 "$KIT/gen_media.py" "$COMP" >/dev/null;             D="$PK_HF_OUT/$COMP";       NAME="$COMP" ;;
 esac
 OUT="$KIT/media/$SLUG"; mkdir -p "$OUT" "$KIT/compositions/$SLUG-$NAME"
+# GSAP is served locally to the headless browser (28 Dec 2026): it often could not load the jsDelivr copy through the
+# cloud proxy, so the timeline never registered and snapshots/renders came out frozen (every frame identical, no beats).
+# The committed composition keeps the CDN URL.
+GS_CDN="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"; GS_LOCAL="$PK_HF_OUT/.gsap-3.14.2.min.js"
+[[ -s "$GS_LOCAL" ]] || curl -fsS --retry 3 -o "$GS_LOCAL" "$GS_CDN"
+mkdir -p "$D/assets"; cp "$GS_LOCAL" "$D/assets/gsap.min.js"; sed -i "s#$GS_CDN#assets/gsap.min.js#" "$D/index.html"
 if [[ "$KIND" == hero ]]; then AT="1.5,5,8.5,12"; else AT="3,7,11,12.5"; fi
 (cd "$D" && rm -rf snapshots && $HF snapshot --at "$AT" >/dev/null 2>&1) || echo "snapshot failed (render anyway)"
 echo "LOOK AT THIS before trusting the render: $D/snapshots/contact-sheet.jpg"
@@ -39,5 +45,5 @@ else
   ffmpeg -y -loglevel error -i "$M" -vf "scale=1280:-2" -c:v libvpx-vp9 -crf 37 -b:v 0 -row-mt 1 -an "$OUT/$NAME.webm"
   ffmpeg -y -loglevel error -ss "$PT" -i "$M" -vf "scale=1280:-2" -frames:v 1 -q:v 75 "$OUT/$NAME-poster.webp"
 fi
-cp "$D/index.html" "$KIT/compositions/$SLUG-$NAME/index.html"
+sed "s#assets/gsap.min.js#$GS_CDN#" "$D/index.html" > "$KIT/compositions/$SLUG-$NAME/index.html"
 ls -la "$OUT" | grep "$NAME"
