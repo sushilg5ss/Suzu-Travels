@@ -1262,5 +1262,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "mussoorie-to-dehradun-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@9fa91b4a45077411831e737b6422b239dd689a20/cab-kit/media/mussoorie-to-dehradun-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@9fa91b4a45077411831e737b6422b239dd689a20/cab-kit/media/mussoorie-to-dehradun-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@9fa91b4a45077411831e737b6422b239dd689a20/cab-kit/media/mussoorie-to-dehradun-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
