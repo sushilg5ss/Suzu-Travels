@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-28-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v6.2 Pune hub + Bhimashankar Jyotirlinga + 2 Pune templates (Maharashtra Jyotirlinga trail); homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "a2d4b4d02ef3dde066ecac686d6d7c0899a6e2c428173247cbfd77321c3849eb",
+   "base_sha256": "64cfc36007d3224eb87271d8b759300d4ea5007949f7e68c35d8b10ecc4668bc",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "e4befd6fc54720339878e32f5d46305bafb22459fdcc1b53d5133b018dab8458",
+   "base_sha256": "2c2b40225021b570e7d19a3b7ed9c9e42467f014fdedfb6429defb5fb480b76c",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "483807ee21c05d48b5848465ce765984aef561ac60b4430696a1d69faf9ed8c2",
+   "base_sha256": "1867e693e52abdfcac9a97d34e110d0c869b8fdb68adedd6870f11e6d5989645",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-28T06:56:49Z",
+ "status": "deployed"
+}
