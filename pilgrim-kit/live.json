@@ -76,5 +76,6 @@
  "mookambika": {"id": 36491, "path": "/pilgrimage-tours/mookambika/", "kind": "temple", "label": "Kollur Mookambika, Karnataka", "blurb": "The Mother of speech below Kodachadri hill", "added": "2026-12-24"},
  "arunachaleswarar-temple": {"id": 37235, "path": "/pilgrimage-tours/arunachaleswarar-temple/", "kind": "temple", "label": "Arunachaleswarar, Tiruvannamalai", "blurb": "Shiva as fire, below Arunachala hill", "added": "2026-12-25"},
  "chilkur-balaji": {"id": 38514, "path": "/pilgrimage-tours/chilkur-balaji/", "kind": "temple", "label": "Chilkur Balaji, Hyderabad", "blurb": "The 'Visa Balaji' by Osman Sagar lake", "added": "2026-12-26"},
- "simhachalam": {"id": 39577, "path": "/pilgrimage-tours/simhachalam/", "kind": "temple", "label": "Simhachalam, Visakhapatnam", "blurb": "Varaha Narasimha under sandal paste on the lion's hill", "added": "2026-12-27"}
+ "simhachalam": {"id": 39577, "path": "/pilgrimage-tours/simhachalam/", "kind": "temple", "label": "Simhachalam, Visakhapatnam", "blurb": "Varaha Narasimha under sandal paste on the lion's hill", "added": "2026-12-27"},
+ "kanaka-durga-temple": {"id": 40717, "path": "/pilgrimage-tours/kanaka-durga-temple/", "kind": "temple", "label": "Kanaka Durga, Vijayawada", "blurb": "The golden Goddess on Indrakeeladri above the Krishna", "added": "2026-12-28"}
 }
