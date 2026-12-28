@@ -61,3 +61,10 @@ How early / how long / which type / cost / official site / land entry / Ladakh-S
 
 ## Sources to list on the page
 indianvisaonline.gov.in e-Visa page; e-Tourist fee table PDF (08 Sep 2026); Embassy of India, Washington DC fee press release; e-Arrival card notice (Embassy of India, Manila); CDC Travelers' Health India page.
+
+## Research update 28 Dec 2026 — fee table re-verified (closes Reviewer FIX NEEDED of 25 Dec)
+- Official e-Tourist fee table "Country/Territory Wise e-Tourist Visa Fee (in US $)", dated **08-September-2026** — https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf (read 28 Dec 2026). Columns: 30 days (Apr–Jun) / 30 days (Jul–Mar) / 1 year / 5 years. "Bank charge of 3% will be charged additional on applicable e-Visa fees."
+- USA 10 / 25 / 40 / 160 · UK 10 / 25 / 40 / 484 · Australia, Canada, Germany, Israel, Netherlands, France 10 / 25 / 40 / 200.
+- The off-kit table added to the live page on 24 Dec (US 30d US$25 / 5y US$160, UK 5y US$484, "official table 8 Sep 2026 + 3% bank charge") **matches the official table** — no fix needed. (UK 484 read from text extraction; Gibraltar row adjacent was garbled — Reviewer may eyeball the PDF once.)
+- The other PDF eTV_revised_fee_final.pdf (15-April-2026) covers e-Business/e-Medical/e-Conference only — not tourist fees.
+- Visitor Visa reform (PIB 11 Nov 2026): still not live as of 28 Dec 2026 — Onmanorama 20 Nov: "full rollout scheduled for late 2026"; e-Visa "will continue to serve citizens from 172 countries". No page change yet.
