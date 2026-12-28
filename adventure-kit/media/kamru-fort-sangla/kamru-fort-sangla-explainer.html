@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1600, height=900" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1600px; height: 900px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; color: #fff; background: #0b1f33; }
+      .k { position: absolute; left: 70px; top: 48px; color: #d4a24c; font-weight: 800; font-size: 26px; letter-spacing: 0.16em; white-space: nowrap; }
+      .h { position: absolute; left: 70px; top: 88px; font-weight: 800; font-size: 60px; letter-spacing: -0.02em; white-space: nowrap; }
+      svg.strip { position: absolute; left: 70px; top: 190px; width: 1460px; height: 110px; overflow: visible; }
+      .nl { font-family: "PJS", sans-serif; font-weight: 800; font-size: 28px; fill: #fff; }
+      .gl { font-family: "PJS", sans-serif; font-weight: 800; font-size: 28px; fill: #d4a24c; }
+      .sl { font-family: "PJS", sans-serif; font-weight: 500; font-size: 20px; fill: rgba(255,255,255,0.78); }
+      .box { position: absolute; left: 70px; top: 340px; width: 640px; height: 470px; border-radius: 24px; background: rgba(255,255,255,0.06); }
+      .bl { position: absolute; left: 36px; top: 30px; font-weight: 800; font-size: 24px; color: rgba(255,255,255,0.88); letter-spacing: 0.08em; white-space: nowrap; }
+      .bv { position: absolute; left: 36px; top: 66px; font-weight: 800; font-size: 96px; letter-spacing: -0.02em; color: #fff; white-space: nowrap; }
+      svg.st { position: absolute; left: 36px; top: 200px; width: 568px; height: 190px; overflow: visible; }
+      .bn { position: absolute; left: 36px; top: 404px; width: 568px; font-weight: 500; font-size: 24px; color: rgba(255,255,255,0.9); white-space: nowrap; }
+      .rules { position: absolute; left: 760px; top: 340px; width: 770px; height: 470px; }
+      .rt { position: absolute; left: 0; top: 0; font-weight: 800; font-size: 24px; color: rgba(255,255,255,0.88); letter-spacing: 0.08em; white-space: nowrap; }
+      .rule { position: absolute; left: 0; width: 770px; height: 104px; border-radius: 20px; background: rgba(255,255,255,0.08); }
+      .rule svg { position: absolute; left: 22px; top: 17px; width: 70px; height: 70px; }
+      .rule .rx { position: absolute; left: 116px; top: 0; line-height: 104px; font-weight: 800; font-size: 38px; white-space: nowrap; }
+      .note { position: absolute; left: 0; top: 410px; width: 770px; font-weight: 500; font-size: 24px; color: rgba(255,255,255,0.86); white-space: nowrap; }
+      .end { position: absolute; inset: 0; background: #0b1f33; }
+      .eh { position: absolute; left: 70px; top: 230px; width: 1460px; font-weight: 800; font-size: 72px; line-height: 1.1; letter-spacing: -0.02em; }
+      .btn { position: absolute; left: 70px; top: 520px; height: 96px; line-height: 96px; padding: 0 54px; border-radius: 48px; background: #d4a24c; color: #0b1f33; font-weight: 800; font-size: 46px; }
+      .es { position: absolute; left: 70px; top: 668px; width: 1460px; font-weight: 500; font-size: 30px; color: rgba(255,255,255,0.88); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1600" data-height="900">
+      <div id="ov" class="clip" data-start="0" data-duration="9.8" data-track-index="0" data-layout-allow-overflow style="position:absolute;inset:0">
+        <div class="k">KAMRU FORT · THE CLIMB AND THE GATE</div>
+        <div class="h">About 300 steps, three gate rules</div>
+        <svg class="strip" viewBox="0 0 1460 110">
+          <line x1="20" y1="40" x2="1440" y2="40" stroke="rgba(255,255,255,0.25)" stroke-width="6" stroke-linecap="round" />
+          <line id="rl" x1="20" y1="40" x2="1440" y2="40" stroke="#d4a24c" stroke-width="8" stroke-linecap="round" />
+          <g id="s1"><circle cx="20" cy="40" r="12" fill="#fff" /><text class="nl" x="20" y="92">Shimla</text></g>
+          <g id="s2"><circle cx="420" cy="40" r="12" fill="#fff" /><text class="nl" x="420" y="92" text-anchor="middle">Rampur</text></g>
+          <g id="s3"><circle cx="780" cy="40" r="12" fill="#fff" /><text class="nl" x="780" y="92" text-anchor="middle">Karcham</text></g>
+          <g id="s4"><circle cx="1120" cy="40" r="14" fill="#fff" /><text class="nl" x="1120" y="92" text-anchor="middle">Sangla</text></g>
+          <g id="s5"><circle cx="1440" cy="40" r="18" fill="#d4a24c" /><text class="gl" x="1440" y="92" text-anchor="end">Kamru</text><text class="sl" x="1280" y="24" text-anchor="middle">~2 km uphill</text></g>
+        </svg>
+        <div class="box">
+          <div class="bl">THE CLIMB FROM THE VILLAGE FOOT</div>
+          <div class="bv" id="bv">0 steps</div>
+          <svg class="st" viewBox="0 0 568 190">
+            <path id="sp" d="M 10 180 H 60 V 160 H 110 V 140 H 160 V 120 H 210 V 100 H 260 V 80 H 310 V 60 H 360 V 40 H 410 V 20 H 520" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+            <path id="sg" d="M 10 180 H 60 V 160 H 110 V 140 H 160 V 120 H 210 V 100 H 260 V 80 H 310 V 60 H 360 V 40 H 410 V 20 H 520" fill="none" stroke="#d4a24c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+            <rect x="500" y="-14" width="34" height="34" fill="#d4a24c" /><path d="M 492 -12 L 517 -32 L 542 -12 Z" fill="#d4a24c" />
+          </svg>
+          <div class="bn" id="bn">20–30 min up · around 2,600 m · 1–1.5 hrs in all</div>
+        </div>
+        <div class="rules">
+          <div class="rt">AT THE GATE</div>
+          <div class="rule" id="r1" style="top:44px">
+            <svg viewBox="0 0 70 70"><path d="M 10 44 L 10 22 L 26 22 L 30 34 L 58 40 Q 62 41 62 46 L 62 50 L 10 50 Z" fill="#fff" /><line x1="8" y1="8" x2="62" y2="62" stroke="#d4a24c" stroke-width="7" stroke-linecap="round" /></svg>
+            <div class="rx">Shoes, belts + leather off</div>
+          </div>
+          <div class="rule" id="r2" style="top:164px">
+            <svg viewBox="0 0 70 70"><path d="M 12 42 Q 12 20 35 18 Q 58 20 58 42 Z" fill="#fff" /><rect x="8" y="40" width="54" height="9" rx="4" fill="#d4a24c" /><rect x="14" y="56" width="42" height="6" rx="3" fill="#d4a24c" /></svg>
+            <div class="rx">Kinnauri cap + waist sash on</div>
+          </div>
+          <div class="rule" id="r3" style="top:284px">
+            <svg viewBox="0 0 70 70"><rect x="10" y="22" width="50" height="34" rx="6" fill="#fff" /><rect x="24" y="14" width="20" height="10" rx="3" fill="#fff" /><circle cx="35" cy="39" r="10" fill="#0b1f33" /><line x1="8" y1="8" x2="62" y2="62" stroke="#d4a24c" stroke-width="7" stroke-linecap="round" /></svg>
+            <div class="rx">No photos inside the shrine</div>
+          </div>
+          <div class="note" id="note">The tower is usually closed: you visit the courtyard.</div>
+        </div>
+      </div>
+      <div id="end" class="clip" data-start="9.6" data-duration="2.4" data-track-index="1" style="position:absolute;inset:0">
+        <div class="end" id="endbg">
+          <div class="eh" id="eh">Sangla stay, cab and the best hour to climb, <span style="color:#d4a24c">planned for your date</span></div>
+          <div class="btn" id="btn">Get Quote</div>
+          <div class="es" id="es">Free entry (donation welcome) · daylight only · icy steps Dec–Feb</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#rl", { attr: { x2: 20 } }, { attr: { x2: 1440 }, duration: 2.4, ease: "power1.inOut" }, 0.4);
+      [["#s1", 0.3], ["#s2", 0.9], ["#s3", 1.5], ["#s4", 2.1], ["#s5", 2.7]].forEach(([s, t]) => tl.from(s, { opacity: 0, duration: 0.4 }, t));
+      const sp = document.getElementById("sp"), sg = document.getElementById("sg");
+      const L = sp.getTotalLength();
+      sg.setAttribute("stroke-dasharray", L + " " + L);
+      const bv = document.getElementById("bv");
+      const c = { p: 0 };
+      tl.fromTo(c, { p: 0 }, { p: 1, duration: 3.2, ease: "power1.inOut", onUpdate: () => {
+        sg.setAttribute("stroke-dashoffset", (L * (1 - c.p)).toFixed(1));
+        bv.textContent = (c.p >= 0.999 ? "~300" : String(Math.round(c.p * 300))) + " steps";
+      } }, 1.0);
+      tl.from("#bn", { opacity: 0, y: 14, duration: 0.45 }, 4.2);
+      tl.from("#r1", { opacity: 0, x: 40, duration: 0.5, ease: "power2.out" }, 4.6);
+      tl.from("#r2", { opacity: 0, x: 40, duration: 0.5, ease: "power2.out" }, 5.5);
+      tl.from("#r3", { opacity: 0, x: 40, duration: 0.5, ease: "power2.out" }, 6.4);
+      tl.from("#note", { opacity: 0, duration: 0.5 }, 7.4);
+      tl.fromTo("#endbg", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, 9.6);
+      tl.from("#eh", { opacity: 0, y: 30, duration: 0.5, ease: "power3.out" }, 9.8);
+      tl.from("#btn", { opacity: 0, scale: 0.9, duration: 0.45, ease: "back.out(2)" }, 10.2);
+      tl.from("#es", { opacity: 0, y: 16, duration: 0.45, ease: "power2.out" }, 10.4);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+      bv.textContent = "0 steps";
+    </script>
+  </body>
+</html>

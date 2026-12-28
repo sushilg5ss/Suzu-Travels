@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; object-fit: cover; }
+      .scene img.narrow { width: 1380px; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,51,0) 0%, rgba(11,31,51,0.08) 40%, rgba(11,31,51,0.82) 56%, rgba(11,31,51,0.94) 100%); }
+      .panel { position: absolute; left: 1040px; top: 0; width: 820px; height: 1080px; }
+      .kicker { position: absolute; left: 0; top: 92px; color: #d4a24c; font-weight: 800; font-size: 32px; letter-spacing: 0.16em; white-space: nowrap; }
+      .t1 { position: absolute; left: 0; top: 150px; color: #fff; font-weight: 800; font-size: 120px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t2 { position: absolute; left: 0; top: 280px; color: #d4a24c; font-weight: 800; font-size: 96px; line-height: 1.02; letter-spacing: -0.02em; white-space: nowrap; }
+      .t3 { position: absolute; left: 0; top: 396px; color: #fff; font-weight: 500; font-size: 40px; white-space: nowrap; }
+      svg.steps { position: absolute; left: 0; top: 478px; width: 820px; height: 230px; overflow: visible; }
+      .pl { font-family: "PJS", sans-serif; font-weight: 800; font-size: 28px; fill: #fff; }
+      .pk { font-family: "PJS", sans-serif; font-weight: 500; font-size: 24px; fill: rgba(255,255,255,0.88); }
+      .pc { font-family: "PJS", sans-serif; font-weight: 800; font-size: 44px; fill: #d4a24c; }
+      .bigs { position: absolute; left: 0; top: 712px; width: 820px; height: 180px; }
+      .bg { position: absolute; left: 0; top: 0; width: 820px; }
+      .bn { color: #fff; font-weight: 800; font-size: 96px; letter-spacing: -0.02em; white-space: nowrap; line-height: 1.05; }
+      .bl { color: rgba(255,255,255,0.92); font-weight: 800; font-size: 38px; white-space: nowrap; margin-top: 6px; }
+      .bar { position: absolute; left: 0; top: 896px; width: 120px; height: 8px; background: #d4a24c; border-radius: 4px; }
+      .facts { position: absolute; left: 0; top: 918px; width: 820px; height: 70px; }
+      .fact { position: absolute; left: 0; top: 0; width: 820px; color: #d4a24c; font-weight: 800; font-size: 44px; white-space: nowrap; }
+      .credit { position: absolute; left: 0; top: 1016px; color: rgba(255,255,255,0.78); font-weight: 500; font-size: 20px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.8" data-track-index="0"><div style="position:absolute;inset:0"><img id="im1" class="narrow" src="assets/tower.jpg" alt="" style="object-position:72% 40%" /></div></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="3" data-duration="3.8" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" class="narrow" src="assets/house.jpg" alt="" style="object-position:40% 45%" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="6" data-duration="3.8" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/valley.jpg" alt="" style="object-position:30% 50%" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="9" data-duration="3" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" class="narrow" src="assets/temple.jpg" alt="" style="object-position:35% 55%" /></div></div>
+      <div id="sc5" class="scene clip" data-layout-allow-overflow data-start="10.8" data-duration="1.2" data-track-index="4"><div id="fd5" style="position:absolute;inset:0"><img id="im5" class="narrow" src="assets/tower.jpg" alt="" style="object-position:72% 40%" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12" data-track-index="5" data-layout-allow-overflow style="position:absolute;inset:0">
+        <div class="shade"></div>
+        <div class="panel">
+          <div class="kicker">HERITAGE CLIMB · KINNAUR</div>
+          <div class="t1">Kamru Fort</div>
+          <div class="t2">above Sangla</div>
+          <div class="t3">old seat of the Bushahr kings</div>
+          <svg class="steps" viewBox="0 0 820 230">
+            <path id="stair" d="M 14 214 H 74 V 196 H 134 V 178 H 194 V 160 H 254 V 142 H 314 V 124 H 374 V 106 H 434 V 88 H 494 V 70 H 554 V 52 H 614 V 34 H 700" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+            <path id="stairg" d="M 14 214 H 74 V 196 H 134 V 178 H 194 V 160 H 254 V 142 H 314 V 124 H 374 V 106 H 434 V 88 H 494 V 70 H 554 V 52 H 614 V 34 H 700" fill="none" stroke="#d4a24c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="14" cy="214" r="10" fill="#fff" />
+            <rect x="684" y="4" width="32" height="30" fill="#d4a24c" />
+            <path d="M 678 6 L 700 -10 L 722 6 Z" fill="#d4a24c" />
+            <text class="pl" x="14" y="180">Sangla</text>
+            <text class="pk" x="806" y="40" text-anchor="end">Kamru</text>
+            <text class="pk" x="806" y="70" text-anchor="end">~2,600 m</text>
+            <text id="cnt" class="pc" x="440" y="214">0 steps</text>
+            <circle id="dot" cx="14" cy="214" r="15" fill="#fff" stroke="#d4a24c" stroke-width="5" />
+          </svg>
+          <div class="bigs">
+            <div class="bg" id="b1"><div class="bn">~300 steps</div><div class="bl">stone stairs up through Kamru village</div></div>
+            <div class="bg" id="b2"><div class="bn">~2 km</div><div class="bl">uphill from Sangla, Baspa valley</div></div>
+            <div class="bg" id="b3"><div class="bn">Cap + sash</div><div class="bl">Kinnauri cap and sash at the gate</div></div>
+            <div class="bg" id="b4"><div class="bn">1–1.5 hrs</div><div class="bl">for the climb and courtyard visit</div></div>
+          </div>
+          <div class="bar"></div>
+          <div class="facts">
+            <div class="fact" id="f1">Free entry · go in daylight</div>
+            <div class="fact" id="f2">Shoes + leather off at the gate</div>
+            <div class="fact" id="f3">Winter: icy steps, go midday</div>
+            <div class="fact" id="f4">Sangla stay + cab · Get Quote</div>
+          </div>
+          <div class="credit">Photos: Kamru Fort and the Sangla valley, Kinnaur (Suzu library)</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const D = 12;
+      tl.fromTo("#im1", { scale: 1, x: 0 }, { scale: 1.07, x: -24, duration: 3.8, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.08, x: 20 }, { scale: 1, x: -20, duration: 3.8, ease: "none" }, 3);
+      tl.fromTo("#im3", { scale: 1, y: 0 }, { scale: 1.06, y: -20, duration: 3.8, ease: "none" }, 6);
+      tl.fromTo("#im4", { scale: 1.07, x: 10 }, { scale: 1, x: -10, duration: 3, ease: "none" }, 9);
+      tl.fromTo("#im5", { scale: 1.0175, x: -6 }, { scale: 1, x: 0, duration: 1.2, ease: "none" }, 10.8);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 3);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 6);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 9);
+      tl.fromTo("#fd5", { opacity: 0 }, { opacity: 1, duration: 1.15, ease: "sine.inOut" }, 10.8);
+      const sp = document.getElementById("stair");
+      const sg = document.getElementById("stairg");
+      const L = sp.getTotalLength();
+      sg.setAttribute("stroke-dasharray", L + " " + L);
+      const dot = document.getElementById("dot");
+      const cnt = document.getElementById("cnt");
+      const st = { t: 0 };
+      const upd = () => {
+        const t = st.t;
+        const K = [[0, 0], [0.4, 0], [3.6, 1], [10.6, 1], [11.8, 0], [12, 0]];
+        let p = 0;
+        for (let i = 0; i < K.length - 1; i++) {
+          const [t0, a] = K[i], [t1, b] = K[i + 1];
+          if (t >= t0 && t <= t1) { let k = (t - t0) / (t1 - t0); k = k * k * (3 - 2 * k); p = a + (b - a) * k; break; }
+        }
+        sg.setAttribute("stroke-dashoffset", (L * (1 - p)).toFixed(1));
+        const pt = sp.getPointAtLength(L * p);
+        dot.setAttribute("cx", pt.x.toFixed(1)); dot.setAttribute("cy", pt.y.toFixed(1));
+        const n = Math.round(p * 300);
+        cnt.textContent = (p >= 0.999 ? "~300" : String(n)) + " steps";
+      };
+      tl.fromTo(st, { t: 0 }, { t: D, duration: D, ease: "none", onUpdate: upd }, 0);
+      tl.set(["#f2", "#f3", "#f4", "#b2", "#b3", "#b4"], { opacity: 0 }, 0);
+      const seq = [[2.6, 1, 2], [5.4, 2, 3], [8.2, 3, 4], [11.0, 4, 1]];
+      seq.forEach(([t, a, b]) => {
+        tl.to(["#f" + a, "#b" + a], { opacity: 0, y: -20, duration: 0.35, ease: "power2.in" }, t);
+        tl.fromTo(["#f" + b, "#b" + b], { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.35);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+      upd();
+    </script>
+  </body>
+</html>
