@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-29-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v6.3 Hubballi hub + Gokarna (Mahabaleshwar Atmalinga & beaches) + 2 templates; homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "dff9c2eb052ecc551ac4de098e29bacb0b20569ff6c5da5ae3923c353acb0ff8",
+   "base_sha256": "a2d4b4d02ef3dde066ecac686d6d7c0899a6e2c428173247cbfd77321c3849eb",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 834732
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "5c0b9b2e2baf974853b3e5e3fbfb5bcfc36172e27149738450926075f7301c1b",
+   "base_sha256": "e4befd6fc54720339878e32f5d46305bafb22459fdcc1b53d5133b018dab8458",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 828090
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "c485628d2aad512efe3084e7c0141f792577881960cfb9c0ddcfa7b9a53d5fb8",
+   "base_sha256": "e0678c6d3f8f66e8f80b6827b085056965fd2564adc855bb1747d6ab5a16af12",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 917935
+  }
+ ]
+}
