@@ -1,0 +1,1467 @@
+{
+ "tag": "live119",
+ "devices": {
+  "desktop": {
+   "ver": "1.19",
+   "errors": [],
+   "overflow": false,
+   "small": [],
+   "lead": {
+    "badMsg": "Please enter a valid 10-digit WhatsApp number (outside India: start with + and your country code).",
+    "beaconsAfterBad": 0,
+    "beacons": [
+     {
+      "u": "/wp-admin/admin-ajax.php",
+      "action": "suzu_submit_landing_form",
+      "dest": "SUZU ASSISTANT 🤖 Himachal / Friends / adventure  •  Source: DR  •  Ref: SZ-849645",
+      "td": "December",
+      "cabline": "Cab route asked: haridwar to dehradun (/cabs/haridwar-taxi-service/)",
+      "ver": "v1.19"
+     }
+    ],
+    "ajaxFetches": 0
+   },
+   "res": [
+    {
+     "ph": "दिसंबर में मनाली 5 दिन फैमिली 25 हज़ार",
+     "note": "",
+     "text": "समझ गई 👍 हिमाचल फैमिली दिसंबर 5 दिन बजट ₹25,000 तक | आपके लिए ये 3 trips सबसे सही लगती हैं: | क्या मैं आपकी पूरी itinerary और आज का best rate WhatsApp पर भिजवा दूँ? (फ्री, कोई बाध्यता नहीं)",
+     "cards": [
+      "Manali Tour Package from Delhi",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20Suzu%20Travels%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AA%20%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%9A%E0%A4%B2%2C%20%E0%A4%AB%E0%A5%88%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A5%80%2C%20%E0%A4%A6%E0%A4%BF%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%B0%2C%205%20%E0%A4%A6%E0%A4%BF%E0%A4%A8%2C%20%E0%A4%AC%E0%A4%9C%E0%A4%9F%20%E2%82%B925%2C000%20%E0%A4%A4%E0%A4%95%20%7C%20Manali%20Tour%20Package%20from%20Delhi%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ हाँ, भेजिए",
+      "और विकल्प दिखाएँ"
+     ]
+    },
+    {
+     "ph": "Kashmir honeymoon May",
+     "note": "",
+     "text": "Got it 👍 Kashmir Couple / honeymoon May | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Stunning Kashmir",
+      "Luxury Kashmir",
+      "Kashmir 6 Nights 7 Days"
+     ],
+     "links": [],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "char dham yatra 10 din",
+     "note": "",
+     "text": "📖 Our full guide — Char Dham Yatra guide (season, timings, what to expect). | Got it 👍 Uttarakhand Pilgrimage May 10 days | These 3 trips fit you best: | I kept the month from before: May — tap to change it:",
+     "cards": [
+      "Char Dham Yatra from Haridwar",
+      "Do Dham: Gangotri & Kedarnath",
+      "Do Dham: Gangotri & Badrinath"
+     ],
+     "links": [
+      "/pilgrimage-tours/char-dham-yatra/"
+     ],
+     "chips": [
+      "✓ May",
+      "December",
+      "January",
+      "February"
+     ]
+    },
+    {
+     "ph": "Goa trip under 30k",
+     "note": "",
+     "text": "Got it 👍 Goa May Budget ₹30,000 | These 3 trips fit you best: | I kept the month from before: May — tap to change it:",
+     "cards": [
+      "Goa Week: North & South",
+      "Goa Honeymoon, 4N/5D",
+      "4 Days Romantic Goa"
+     ],
+     "links": [],
+     "chips": [
+      "✓ May",
+      "December",
+      "January",
+      "February"
+     ]
+    },
+    {
+     "ph": "taxi delhi to shimla",
+     "note": "",
+     "text": "🚕 Delhi → Shimla taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/delhi-to-shimla-taxi/",
+      "/cabs/delhi-to-shimla-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Goa%2C%20May%2C%20Budget%20%E2%82%B930%2C000%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Char%20Dham%20Yatra%20guide%20%7C%20Goa%20Week%3A%20North%20%26%20South%20%2F%20Goa%20Honeymoon%2C%204N%2F5D%20%2F%204%20Days%20Romantic%20Goa%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "payment kaise karein",
+     "note": "",
+     "text": "How booking works: • a small token advance locks your rate • the balance is paid before the trip • the advance is non-refundable, but you can change the date once within 6 months • pay online via Razorpay, or bank / UPI — Payment page · Cancellation policy",
+     "cards": [],
+     "links": [
+      "/payment/",
+      "/cancellation-and-refund-policy/"
+     ],
+     "chips": [
+      "Find a trip",
+      "Talk to team"
+     ]
+    },
+    {
+     "ph": "is suzu registered",
+     "note": "",
+     "text": "Suzu Travels is an HP Tourism registered travel agent · Reg. No. DTO-MND-11-243/2022 — see the certificate. Planning trips in Himachal and across India since 2019.",
+     "cards": [],
+     "links": [
+      "/certificates/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "talk to human",
+     "note": "",
+     "text": "Of course! 🙂 Talk to our team directly — or leave your number and we’ll call / WhatsApp you.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Goa%2C%20May%2C%20Budget%20%E2%82%B930%2C000%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Char%20Dham%20Yatra%20guide%20%7C%20Goa%20Week%3A%20North%20%26%20South%20%2F%20Goa%20Honeymoon%2C%204N%2F5D%20%2F%204%20Days%20Romantic%20Goa%20(Suzu%20Assistant)",
+      "tel:+917087488961"
+     ],
+     "chips": [
+      "Call me back"
+     ]
+    },
+    {
+     "ph": "asdkjh qwe zzz",
+     "note": "",
+     "text": "Sorry, I didn’t quite get that. 🙏 Tell me a place, month, days or budget — or talk to our team directly.",
+     "cards": [],
+     "links": [],
+     "chips": [
+      "🏔 Himachal",
+      "Kashmir",
+      "Goa",
+      "Char Dham",
+      "📞 Talk to team"
+     ]
+    },
+    {
+     "ph": "lohri trip january manali",
+     "note": "",
+     "text": "Got it 👍 Himachal January | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "republic day long weekend trip",
+     "note": "",
+     "text": "📖 Our full guide — Long weekends 2027 and where to go (season, timings, what to expect). | Where would you like to go for it? Pick a place and I’ll show trips.",
+     "cards": [],
+     "links": [
+      "/long-weekends-2027/"
+     ],
+     "chips": [
+      "🏔 Himachal",
+      "Kashmir",
+      "Rajasthan",
+      "Goa",
+      "Ask the team"
+     ]
+    },
+    {
+     "ph": "rohtang pass open hai kya",
+     "note": "",
+     "text": "Rohtang Pass stays closed by snow in winter. Latest road status, usual opening time and permit rules: Rohtang status. For snow in winter, see Atal Tunnel – Sissu.",
+     "cards": [],
+     "links": [
+      "/rohtang-pass-permit-himachal-road-status/",
+      "/adventure/atal-tunnel-sissu-snow-trip/",
+      "/rohtang-pass-permit-himachal-road-status/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Question%3A%20Rohtang%20status%20%7C%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🧳 Himachal trips",
+      "Ask the team"
+     ]
+    },
+    {
+     "ph": "atal tunnel sissu snow",
+     "note": "",
+     "text": "📖 Our full guide — Atal Tunnel – Sissu snow trip (season, timings, what to expect). | Got it 👍 Himachal Snow January 3 days | These 3 trips fit you best:",
+     "cards": [
+      "Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Manali Tour Package from Delhi"
+     ],
+     "links": [
+      "/adventure/atal-tunnel-sissu-snow-trip/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "jispa lahaul",
+     "note": "",
+     "text": "📖 Our full guide — Lahaul Valley guide (season, timings, what to expect). | Got it 👍 Himachal Snow January 3 days | The trips above still fit you best. | Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation)",
+     "cards": [],
+     "links": [
+      "/lahaul-valley/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Snow%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Lahaul%20Valley%20guide%20%7C%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20%2F%20Manali%20Tour%20Package%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "kamru fort sangla",
+     "note": "",
+     "text": "📖 Our full guide — Kamru Fort, Sangla (season, timings, what to expect). | Got it 👍 Himachal Snow January 3 days | These 3 trips fit you best — Kamru Fort, Sangla is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Manali Package from Chandigarh",
+      "Shimla Trip from Chandigarh",
+      "Kullu Manali Honeymoon"
+     ],
+     "links": [
+      "/adventure/kamru-fort-sangla/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "baralacha la suraj tal",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | Got it 👍 Himachal Snow January 3 days | These 3 trips fit you best: | Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation)",
+     "cards": [
+      "Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Manali Tour Package from Delhi"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Snow%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Kamru%20Fort%2C%20Sangla%20%7C%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Trip%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20(Suzu%20Assistant)",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Snow%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Lahaul%20Valley%20guide%20%7C%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20%2F%20Manali%20Tour%20Package%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options",
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "haripurdhar",
+     "note": "",
+     "text": "📖 Our full guide — Haripurdhar, Sirmaur (season, timings, what to expect). | Got it 👍 Himachal Snow January 3 days | These 3 trips fit you best — Haripurdhar, Sirmaur is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Shimla Trip from Chandigarh",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/adventure/haripurdhar-sirmaur/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "bir billing paragliding",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Paragliding in Bir Billing (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure January 3 days | These 3 trips fit you best — Paragliding in Bir Billing is not a fixed package ",
+     "cards": [
+      "Dharamshala Dalhousie from Pathankot",
+      "Dharamshala Dalhousie from Delhi",
+      "Dharamshala Dalhousie from Chandigarh"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Snow%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Haripurdhar%2C%20Sirmaur%20%7C%20Shimla%20Trip%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)",
+      "/adventure/paragliding-in-bir-billing/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "cancellation refund policy",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | How booking works: • a small token advance locks your rate • the balance is paid before the trip • the advance is non-refundable, but you can change the date once within 6 months • pay online via Razorpay, or bank / UPI",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Paragliding%20in%20Bir%20Billing%20%7C%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20%2F%20Dharamshala%20Dalhousie%20from%20Chandigarh%20(Suzu%20Assistant)",
+      "/payment/",
+      "/cancellation-and-refund-policy/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options",
+      "Find a trip",
+      "Talk to team"
+     ]
+    },
+    {
+     "ph": "EMI available?",
+     "note": "",
+     "text": "EMI isn’t listed as an option on our website, so I can’t promise it — please check with our team. Today it works like this: a small token advance locks your rate and the balance is paid before the trip, by Razorpay, bank or UPI — Payment page.",
+     "cards": [],
+     "links": [
+      "/payment/",
+      "/payment/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Question%3A%20EMI%20%7C%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20%2F%20Dharamshala%20Dalhousie%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🧳 Himachal trips",
+      "Ask the team"
+     ]
+    },
+    {
+     "ph": "only hotel booking chahiye",
+     "note": "",
+     "text": "We mainly plan complete trips (stay + cab + sightseeing) and outstation cabs. For hotel-only bookings, flight / train tickets or visas, please ask our team directly — they’ll tell you honestly whether they can arrange it.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Asked%20about%3A%20hotel%2Fflight%2Fvisa%20%7C%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20%2F%20Dharamshala%20Dalhousie%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 See full trips"
+     ]
+    },
+    {
+     "ph": "flight tickets bhi book karoge",
+     "note": "",
+     "text": "We mainly plan complete trips (stay + cab + sightseeing) and outstation cabs. For hotel-only bookings, flight / train tickets or visas, please ask our team directly — they’ll tell you honestly whether they can arrange it.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Asked%20about%3A%20hotel%2Fflight%2Fvisa%20%7C%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20%2F%20Dharamshala%20Dalhousie%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 See full trips"
+     ]
+    },
+    {
+     "ph": "senior citizen trip haridwar",
+     "note": "",
+     "text": "📖 Our full guide — India trips with seniors (season, timings, what to expect). | Got it 👍 Uttarakhand Family With seniors January | These 3 trips fit you best: | I kept the month from before: January — tap to change it:",
+     "cards": [
+      "Mussoorie, Queen of Hills",
+      "Majestic Nainital",
+      "Bhimtal & Jim Corbett"
+     ],
+     "links": [
+      "/india-for-seniors/"
+     ],
+     "chips": [
+      "✓ January",
+      "December",
+      "February",
+      "March"
+     ]
+    },
+    {
+     "ph": "solo female trip",
+     "note": "",
+     "text": "📖 Our full guide — Solo female travel guide (season, timings, what to expect). | Got it 👍 Uttarakhand Women / ladies trip January | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Rishikesh Rafting & Camping",
+      "Mussoorie, Queen of Hills",
+      "Majestic Nainital"
+     ],
+     "links": [
+      "/india-tours/is-india-safe-for-solo-female-travellers/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "new year 2027 manali",
+     "note": "",
+     "text": "📖 Our full guide — Manali Christmas & New Year (season, timings, what to expect). | Got it 👍 Himachal December | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/christmas-new-year-manali-packages/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "andaman 6 days",
+     "note": "",
+     "text": "🧭 Yes, we plan Andaman trips too — see our Andaman page. The rate depends on dates, hotels and transport, so our team will build your itinerary and WhatsApp it to you.",
+     "cards": [],
+     "links": [
+      "/andaman-tour-package/",
+      "/andaman-tour-package/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20December%2C%206%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Andaman%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Send itinerary + rate"
+     ]
+    },
+    {
+     "ph": "vietnam tour package",
+     "note": "",
+     "text": "🌏 Yes, we plan Vietnam trips too — see our Vietnam page. The rate depends on dates, hotels and flights, so our team will build your itinerary and WhatsApp it to you.",
+     "cards": [],
+     "links": [
+      "/vietnam-tour-packages/",
+      "/vietnam-tour-packages/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20December%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Vietnam%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Send itinerary + rate"
+     ]
+    },
+    {
+     "ph": "things to do in solan",
+     "note": "",
+     "text": "📖 Our full guide — Things to do in Solan (season, timings, what to expect). | Got it 👍 Himachal December | These 3 trips fit you best: | Who is travelling?",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi",
+      "Romantic Shimla Manali from Chandigarh"
+     ],
+     "links": [
+      "/adventure/things-to-do-in-solan/"
+     ],
+     "chips": [
+      "Family",
+      "Couple",
+      "Friends",
+      "Pilgrimage"
+     ]
+    },
+    {
+     "ph": "tempo traveller 26 seater",
+     "note": "",
+     "text": "🚕 Tempo Traveller taxi — cars, route and fares are here: see this page. Which date do you travel? — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/tempo-traveller-26-seater/",
+      "/cabs/tempo-traveller-26-seater/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20December%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Things%20to%20do%20in%20Solan%20%7C%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20%2F%20Romantic%20Shimla%20Manali%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "📅 Today",
+      "📅 Tomorrow",
+      "📅 This weekend",
+      "📅 Next week",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "hampta pass trek",
+     "note": "",
+     "text": "📖 Our full guide — Hampta Pass trek (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | These 3 trips fit you best — Hampta Pass trek is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/adventure/hampta-pass-trek/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "trekking in manali",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Treks in Manali (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20December%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Hampta%20Pass%20trek%20%7C%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)",
+      "/adventure/trekking-in-manali/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "rafting in tattapani",
+     "note": "",
+     "text": "📖 Our full guide — Rafting at Tattapani, Shimla (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | These 3 trips fit you best — Rafting at Tattapani, Shimla is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/adventure/rafting-in-shimla-tattapani/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "tattapani",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Tattapani hot springs (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20December%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Rafting%20at%20Tattapani%2C%20Shimla%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)",
+      "/adventure/tattapani-hot-springs-shimla/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "camping in kasol",
+     "note": "",
+     "text": "📖 Our full guide — Camping in Kasol (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | These 3 trips fit you best — Camping in Kasol is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/adventure/camping-in-kasol/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "things to do in kullu",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Things to do in Kullu (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | These 3 trips fit you best:",
+     "cards": [
+      "Kullu Manali Honeymoon",
+      "Manali Tour Package from Delhi",
+      "Manali Package from Chandigarh"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20December%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Camping%20in%20Kasol%20%7C%20Kullu%20Manali%20Honeymoon%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)",
+      "/adventure/things-to-do-in-kullu/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "parents ke saath shimla 4 din",
+     "note": "",
+     "text": "Got it 👍 Himachal Family December 4 days | These 3 trips fit you best: | Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation)",
+     "cards": [
+      "Shimla Trip from Chandigarh",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Family%2C%20December%2C%204%20days%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Things%20to%20do%20in%20Kullu%20%7C%20Shimla%20Trip%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "kasauli weekend",
+     "note": "",
+     "text": "📖 Our full guide — Things to do in Kasauli (season, timings, what to expect). | Got it 👍 Himachal Family December 3 days | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "/adventure/things-to-do-in-kasauli/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "chamba dalhousie trip",
+     "note": "",
+     "text": "📖 Our full guide — Places to visit in Chamba (season, timings, what to expect). | Got it 👍 Himachal Family December 3 days | These 3 trips fit you best:",
+     "cards": [
+      "Dharamshala Dalhousie from Pathankot",
+      "Dharamshala Dalhousie from Delhi",
+      "Dharamshala Dalhousie from Chandigarh"
+     ],
+     "links": [
+      "/chamba-tourist-places/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "solo trip",
+     "note": "",
+     "text": "📖 Our full guide — Solo travel in India (season, timings, what to expect). Want it in your trip? Tell me when and for how many days — or leave your number and our team will send the rate.",
+     "cards": [],
+     "links": [
+      "/india-tours/india-solo-travel/",
+      "/india-tours/india-solo-travel/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Family%2C%20December%2C%203%20days%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Solo%20travel%20in%20India%20%7C%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20%2F%20Dharamshala%20Dalhousie%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Send me the rate"
+     ]
+    },
+    {
+     "ph": "jaisalmer fort",
+     "note": "",
+     "text": "Got it 👍 Rajasthan Beach & heritage December | These 3 trips fit you best: | I kept the month from before: December — tap to change it:",
+     "cards": [
+      "Padharo Rajasthan: Desert Circuit",
+      "Royal Rajasthan",
+      "Udaipur & Mount Abu"
+     ],
+     "links": [],
+     "chips": [
+      "✓ December",
+      "January",
+      "February",
+      "March"
+     ]
+    },
+    {
+     "ph": "jakhu ropeway shimla",
+     "note": "",
+     "text": "📖 Our full guide — Jakhu ropeway, Shimla (season, timings, what to expect). | Got it 👍 Himachal December | These 3 trips fit you best — Jakhu ropeway, Shimla is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi",
+      "Romantic Shimla Manali from Chandigarh"
+     ],
+     "links": [
+      "/adventure/jakhu-ropeway-shimla/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "dharamshala ropeway",
+     "note": "",
+     "text": "📖 Our full guide — Dharamshala Skyway (season, timings, what to expect). | Got it 👍 Himachal December | These 3 trips fit you best — Dharamshala Skyway is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day: | How many days?",
+     "cards": [
+      "Dharamshala Dalhousie from Pathankot",
+      "Dharamshala Dalhousie from Delhi",
+      "Dharamshala Dalhousie from Chandigarh"
+     ],
+     "links": [
+      "/adventure/dharamshala-skyway/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "koksar",
+     "note": "",
+     "text": "📖 Our full guide — Koksar, Lahaul (season, timings, what to expect). | Got it 👍 Himachal December | These 3 trips fit you best — Koksar, Lahaul is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day: | Who is travelling?",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/adventure/koksar-lahaul/"
+     ],
+     "chips": [
+      "Family",
+      "Couple",
+      "Friends",
+      "Pilgrimage"
+     ]
+    },
+    {
+     "ph": "churdhar trek",
+     "note": "",
+     "text": "📖 Our full guide — Churdhar trek (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | These 3 trips fit you best — Churdhar trek is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/adventure/churdhar-trek/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "haridwar se dehradun taxi",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 🚕 Haridwar → Dehradun taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20December%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Churdhar%20trek%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)",
+      "/cabs/haridwar-taxi-service/",
+      "/cabs/haridwar-taxi-service/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20December%20%7C%20Cab%3A%20haridwar%20to%20dehradun%20%7C%20Churdhar%20trek%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options",
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo"
+     ]
+    }
+   ]
+  },
+  "pixel7": {
+   "ver": "1.19",
+   "errors": [],
+   "overflow": false,
+   "small": [],
+   "lead": {
+    "badMsg": "Please enter a valid 10-digit WhatsApp number (outside India: start with + and your country code).",
+    "beaconsAfterBad": 0,
+    "beacons": [
+     {
+      "u": "/wp-admin/admin-ajax.php",
+      "action": "suzu_submit_landing_form",
+      "dest": "SUZU ASSISTANT 🤖 Himachal / Friends / adventure  •  Source: DR  •  Ref: SZ-998991",
+      "td": "December",
+      "cabline": "Cab route asked: haridwar to dehradun (/cabs/haridwar-taxi-service/)",
+      "ver": "v1.19"
+     }
+    ],
+    "ajaxFetches": 0
+   },
+   "res": [
+    {
+     "ph": "दिसंबर में मनाली 5 दिन फैमिली 25 हज़ार",
+     "note": "",
+     "text": "समझ गई 👍 हिमाचल फैमिली दिसंबर 5 दिन बजट ₹25,000 तक | आपके लिए ये 3 trips सबसे सही लगती हैं: | क्या मैं आपकी पूरी itinerary और आज का best rate WhatsApp पर भिजवा दूँ? (फ्री, कोई बाध्यता नहीं)",
+     "cards": [
+      "Manali Tour Package from Delhi",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20Suzu%20Travels%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AA%20%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%9A%E0%A4%B2%2C%20%E0%A4%AB%E0%A5%88%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A5%80%2C%20%E0%A4%A6%E0%A4%BF%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%B0%2C%205%20%E0%A4%A6%E0%A4%BF%E0%A4%A8%2C%20%E0%A4%AC%E0%A4%9C%E0%A4%9F%20%E2%82%B925%2C000%20%E0%A4%A4%E0%A4%95%20%7C%20Manali%20Tour%20Package%20from%20Delhi%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ हाँ, भेजिए",
+      "और विकल्प दिखाएँ"
+     ]
+    },
+    {
+     "ph": "Kashmir honeymoon May",
+     "note": "",
+     "text": "Got it 👍 Kashmir Couple / honeymoon May | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Stunning Kashmir",
+      "Luxury Kashmir",
+      "Kashmir 6 Nights 7 Days"
+     ],
+     "links": [],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "char dham yatra 10 din",
+     "note": "",
+     "text": "📖 Our full guide — Char Dham Yatra guide (season, timings, what to expect). | Got it 👍 Uttarakhand Pilgrimage May 10 days | These 3 trips fit you best: | I kept the month from before: May — tap to change it:",
+     "cards": [
+      "Char Dham Yatra from Haridwar",
+      "Do Dham: Gangotri & Kedarnath",
+      "Do Dham: Gangotri & Badrinath"
+     ],
+     "links": [
+      "/pilgrimage-tours/char-dham-yatra/"
+     ],
+     "chips": [
+      "✓ May",
+      "December",
+      "January",
+      "February"
+     ]
+    },
+    {
+     "ph": "Goa trip under 30k",
+     "note": "",
+     "text": "Got it 👍 Goa May Budget ₹30,000 | These 3 trips fit you best: | I kept the month from before: May — tap to change it:",
+     "cards": [
+      "Goa Week: North & South",
+      "Goa Honeymoon, 4N/5D",
+      "4 Days Romantic Goa"
+     ],
+     "links": [],
+     "chips": [
+      "✓ May",
+      "December",
+      "January",
+      "February"
+     ]
+    },
+    {
+     "ph": "taxi delhi to shimla",
+     "note": "",
+     "text": "🚕 Delhi → Shimla taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/delhi-to-shimla-taxi/",
+      "/cabs/delhi-to-shimla-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Goa%2C%20May%2C%20Budget%20%E2%82%B930%2C000%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Char%20Dham%20Yatra%20guide%20%7C%20Goa%20Week%3A%20North%20%26%20South%20%2F%20Goa%20Honeymoon%2C%204N%2F5D%20%2F%204%20Days%20Romantic%20Goa%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "payment kaise karein",
+     "note": "",
+     "text": "How booking works: • a small token advance locks your rate • the balance is paid before the trip • the advance is non-refundable, but you can change the date once within 6 months • pay online via Razorpay, or bank / UPI — Payment page · Cancellation policy",
+     "cards": [],
+     "links": [
+      "/payment/",
+      "/cancellation-and-refund-policy/"
+     ],
+     "chips": [
+      "Find a trip",
+      "Talk to team"
+     ]
+    },
+    {
+     "ph": "is suzu registered",
+     "note": "",
+     "text": "Suzu Travels is an HP Tourism registered travel agent · Reg. No. DTO-MND-11-243/2022 — see the certificate. Planning trips in Himachal and across India since 2019.",
+     "cards": [],
+     "links": [
+      "/certificates/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "talk to human",
+     "note": "",
+     "text": "Of course! 🙂 Talk to our team directly — or leave your number and we’ll call / WhatsApp you.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Goa%2C%20May%2C%20Budget%20%E2%82%B930%2C000%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Char%20Dham%20Yatra%20guide%20%7C%20Goa%20Week%3A%20North%20%26%20South%20%2F%20Goa%20Honeymoon%2C%204N%2F5D%20%2F%204%20Days%20Romantic%20Goa%20(Suzu%20Assistant)",
+      "tel:+917087488961"
+     ],
+     "chips": [
+      "Call me back"
+     ]
+    },
+    {
+     "ph": "asdkjh qwe zzz",
+     "note": "",
+     "text": "Sorry, I didn’t quite get that. 🙏 Tell me a place, month, days or budget — or talk to our team directly.",
+     "cards": [],
+     "links": [],
+     "chips": [
+      "🏔 Himachal",
+      "Kashmir",
+      "Goa",
+      "Char Dham",
+      "📞 Talk to team"
+     ]
+    },
+    {
+     "ph": "lohri trip january manali",
+     "note": "",
+     "text": "Got it 👍 Himachal January | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "republic day long weekend trip",
+     "note": "",
+     "text": "📖 Our full guide — Long weekends 2027 and where to go (season, timings, what to expect). | Where would you like to go for it? Pick a place and I’ll show trips.",
+     "cards": [],
+     "links": [
+      "/long-weekends-2027/"
+     ],
+     "chips": [
+      "🏔 Himachal",
+      "Kashmir",
+      "Rajasthan",
+      "Goa",
+      "Ask the team"
+     ]
+    },
+    {
+     "ph": "rohtang pass open hai kya",
+     "note": "",
+     "text": "Rohtang Pass stays closed by snow in winter. Latest road status, usual opening time and permit rules: Rohtang status. For snow in winter, see Atal Tunnel – Sissu.",
+     "cards": [],
+     "links": [
+      "/rohtang-pass-permit-himachal-road-status/",
+      "/adventure/atal-tunnel-sissu-snow-trip/",
+      "/rohtang-pass-permit-himachal-road-status/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Question%3A%20Rohtang%20status%20%7C%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🧳 Himachal trips",
+      "Ask the team"
+     ]
+    },
+    {
+     "ph": "atal tunnel sissu snow",
+     "note": "",
+     "text": "📖 Our full guide — Atal Tunnel – Sissu snow trip (season, timings, what to expect). | Got it 👍 Himachal Snow January 3 days | These 3 trips fit you best:",
+     "cards": [
+      "Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Manali Tour Package from Delhi"
+     ],
+     "links": [
+      "/adventure/atal-tunnel-sissu-snow-trip/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "jispa lahaul",
+     "note": "",
+     "text": "📖 Our full guide — Lahaul Valley guide (season, timings, what to expect). | Got it 👍 Himachal Snow January 3 days | The trips above still fit you best. | Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation)",
+     "cards": [],
+     "links": [
+      "/lahaul-valley/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Snow%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Lahaul%20Valley%20guide%20%7C%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20%2F%20Manali%20Tour%20Package%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "kamru fort sangla",
+     "note": "",
+     "text": "📖 Our full guide — Kamru Fort, Sangla (season, timings, what to expect). | Got it 👍 Himachal Snow January 3 days | These 3 trips fit you best — Kamru Fort, Sangla is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Manali Package from Chandigarh",
+      "Shimla Trip from Chandigarh",
+      "Kullu Manali Honeymoon"
+     ],
+     "links": [
+      "/adventure/kamru-fort-sangla/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "baralacha la suraj tal",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | Got it 👍 Himachal Snow January 3 days | These 3 trips fit you best: | Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation)",
+     "cards": [
+      "Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Manali Tour Package from Delhi"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Snow%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Kamru%20Fort%2C%20Sangla%20%7C%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Trip%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20(Suzu%20Assistant)",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Snow%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Lahaul%20Valley%20guide%20%7C%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20%2F%20Manali%20Tour%20Package%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options",
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "haripurdhar",
+     "note": "",
+     "text": "📖 Our full guide — Haripurdhar, Sirmaur (season, timings, what to expect). | Got it 👍 Himachal Snow January 3 days | These 3 trips fit you best — Haripurdhar, Sirmaur is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Shimla Trip from Chandigarh",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/adventure/haripurdhar-sirmaur/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "bir billing paragliding",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Paragliding in Bir Billing (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure January 3 days | These 3 trips fit you best — Paragliding in Bir Billing is not a fixed package ",
+     "cards": [
+      "Dharamshala Dalhousie from Pathankot",
+      "Dharamshala Dalhousie from Delhi",
+      "Dharamshala Dalhousie from Chandigarh"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Snow%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Haripurdhar%2C%20Sirmaur%20%7C%20Shimla%20Trip%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)",
+      "/adventure/paragliding-in-bir-billing/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "cancellation refund policy",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | How booking works: • a small token advance locks your rate • the balance is paid before the trip • the advance is non-refundable, but you can change the date once within 6 months • pay online via Razorpay, or bank / UPI",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Paragliding%20in%20Bir%20Billing%20%7C%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20%2F%20Dharamshala%20Dalhousie%20from%20Chandigarh%20(Suzu%20Assistant)",
+      "/payment/",
+      "/cancellation-and-refund-policy/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options",
+      "Find a trip",
+      "Talk to team"
+     ]
+    },
+    {
+     "ph": "EMI available?",
+     "note": "",
+     "text": "EMI isn’t listed as an option on our website, so I can’t promise it — please check with our team. Today it works like this: a small token advance locks your rate and the balance is paid before the trip, by Razorpay, bank or UPI — Payment page.",
+     "cards": [],
+     "links": [
+      "/payment/",
+      "/payment/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Question%3A%20EMI%20%7C%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20%2F%20Dharamshala%20Dalhousie%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🧳 Himachal trips",
+      "Ask the team"
+     ]
+    },
+    {
+     "ph": "only hotel booking chahiye",
+     "note": "",
+     "text": "We mainly plan complete trips (stay + cab + sightseeing) and outstation cabs. For hotel-only bookings, flight / train tickets or visas, please ask our team directly — they’ll tell you honestly whether they can arrange it.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Asked%20about%3A%20hotel%2Fflight%2Fvisa%20%7C%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20%2F%20Dharamshala%20Dalhousie%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 See full trips"
+     ]
+    },
+    {
+     "ph": "flight tickets bhi book karoge",
+     "note": "",
+     "text": "We mainly plan complete trips (stay + cab + sightseeing) and outstation cabs. For hotel-only bookings, flight / train tickets or visas, please ask our team directly — they’ll tell you honestly whether they can arrange it.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20January%2C%203%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Asked%20about%3A%20hotel%2Fflight%2Fvisa%20%7C%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20%2F%20Dharamshala%20Dalhousie%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 See full trips"
+     ]
+    },
+    {
+     "ph": "senior citizen trip haridwar",
+     "note": "",
+     "text": "📖 Our full guide — India trips with seniors (season, timings, what to expect). | Got it 👍 Uttarakhand Family With seniors January | These 3 trips fit you best: | I kept the month from before: January — tap to change it:",
+     "cards": [
+      "Mussoorie, Queen of Hills",
+      "Majestic Nainital",
+      "Bhimtal & Jim Corbett"
+     ],
+     "links": [
+      "/india-for-seniors/"
+     ],
+     "chips": [
+      "✓ January",
+      "December",
+      "February",
+      "March"
+     ]
+    },
+    {
+     "ph": "solo female trip",
+     "note": "",
+     "text": "📖 Our full guide — Solo female travel guide (season, timings, what to expect). | Got it 👍 Uttarakhand Women / ladies trip January | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Rishikesh Rafting & Camping",
+      "Mussoorie, Queen of Hills",
+      "Majestic Nainital"
+     ],
+     "links": [
+      "/india-tours/is-india-safe-for-solo-female-travellers/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "new year 2027 manali",
+     "note": "",
+     "text": "📖 Our full guide — Manali Christmas & New Year (season, timings, what to expect). | Got it 👍 Himachal December | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/christmas-new-year-manali-packages/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "andaman 6 days",
+     "note": "",
+     "text": "🧭 Yes, we plan Andaman trips too — see our Andaman page. The rate depends on dates, hotels and transport, so our team will build your itinerary and WhatsApp it to you.",
+     "cards": [],
+     "links": [
+      "/andaman-tour-package/",
+      "/andaman-tour-package/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20December%2C%206%20days%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Andaman%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Send itinerary + rate"
+     ]
+    },
+    {
+     "ph": "vietnam tour package",
+     "note": "",
+     "text": "🌏 Yes, we plan Vietnam trips too — see our Vietnam page. The rate depends on dates, hotels and flights, so our team will build your itinerary and WhatsApp it to you.",
+     "cards": [],
+     "links": [
+      "/vietnam-tour-packages/",
+      "/vietnam-tour-packages/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20December%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Vietnam%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Send itinerary + rate"
+     ]
+    },
+    {
+     "ph": "things to do in solan",
+     "note": "",
+     "text": "📖 Our full guide — Things to do in Solan (season, timings, what to expect). | Got it 👍 Himachal December | These 3 trips fit you best: | Who is travelling?",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi",
+      "Romantic Shimla Manali from Chandigarh"
+     ],
+     "links": [
+      "/adventure/things-to-do-in-solan/"
+     ],
+     "chips": [
+      "Family",
+      "Couple",
+      "Friends",
+      "Pilgrimage"
+     ]
+    },
+    {
+     "ph": "tempo traveller 26 seater",
+     "note": "",
+     "text": "🚕 Tempo Traveller taxi — cars, route and fares are here: see this page. Which date do you travel? — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/tempo-traveller-26-seater/",
+      "/cabs/tempo-traveller-26-seater/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20December%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Things%20to%20do%20in%20Solan%20%7C%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20%2F%20Romantic%20Shimla%20Manali%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "📅 Today",
+      "📅 Tomorrow",
+      "📅 This weekend",
+      "📅 Next week",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "hampta pass trek",
+     "note": "",
+     "text": "📖 Our full guide — Hampta Pass trek (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | These 3 trips fit you best — Hampta Pass trek is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/adventure/hampta-pass-trek/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "trekking in manali",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Treks in Manali (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20December%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Hampta%20Pass%20trek%20%7C%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)",
+      "/adventure/trekking-in-manali/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "rafting in tattapani",
+     "note": "",
+     "text": "📖 Our full guide — Rafting at Tattapani, Shimla (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | These 3 trips fit you best — Rafting at Tattapani, Shimla is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/adventure/rafting-in-shimla-tattapani/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "tattapani",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Tattapani hot springs (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20December%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Rafting%20at%20Tattapani%2C%20Shimla%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)",
+      "/adventure/tattapani-hot-springs-shimla/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "camping in kasol",
+     "note": "",
+     "text": "📖 Our full guide — Camping in Kasol (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | These 3 trips fit you best — Camping in Kasol is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/adventure/camping-in-kasol/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "things to do in kullu",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Things to do in Kullu (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | These 3 trips fit you best:",
+     "cards": [
+      "Kullu Manali Honeymoon",
+      "Manali Tour Package from Delhi",
+      "Manali Package from Chandigarh"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20December%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Camping%20in%20Kasol%20%7C%20Kullu%20Manali%20Honeymoon%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)",
+      "/adventure/things-to-do-in-kullu/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "parents ke saath shimla 4 din",
+     "note": "",
+     "text": "Got it 👍 Himachal Family December 4 days | These 3 trips fit you best: | Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation)",
+     "cards": [
+      "Shimla Trip from Chandigarh",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Family%2C%20December%2C%204%20days%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Things%20to%20do%20in%20Kullu%20%7C%20Shimla%20Trip%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "kasauli weekend",
+     "note": "",
+     "text": "📖 Our full guide — Things to do in Kasauli (season, timings, what to expect). | Got it 👍 Himachal Family December 3 days | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "/adventure/things-to-do-in-kasauli/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "chamba dalhousie trip",
+     "note": "",
+     "text": "📖 Our full guide — Places to visit in Chamba (season, timings, what to expect). | Got it 👍 Himachal Family December 3 days | These 3 trips fit you best:",
+     "cards": [
+      "Dharamshala Dalhousie from Pathankot",
+      "Dharamshala Dalhousie from Delhi",
+      "Dharamshala Dalhousie from Chandigarh"
+     ],
+     "links": [
+      "/chamba-tourist-places/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "solo trip",
+     "note": "",
+     "text": "📖 Our full guide — Solo travel in India (season, timings, what to expect). Want it in your trip? Tell me when and for how many days — or leave your number and our team will send the rate.",
+     "cards": [],
+     "links": [
+      "/india-tours/india-solo-travel/",
+      "/india-tours/india-solo-travel/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Family%2C%20December%2C%203%20days%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Solo%20travel%20in%20India%20%7C%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20%2F%20Dharamshala%20Dalhousie%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Send me the rate"
+     ]
+    },
+    {
+     "ph": "jaisalmer fort",
+     "note": "",
+     "text": "Got it 👍 Rajasthan Beach & heritage December | These 3 trips fit you best: | I kept the month from before: December — tap to change it:",
+     "cards": [
+      "Padharo Rajasthan: Desert Circuit",
+      "Royal Rajasthan",
+      "Udaipur & Mount Abu"
+     ],
+     "links": [],
+     "chips": [
+      "✓ December",
+      "January",
+      "February",
+      "March"
+     ]
+    },
+    {
+     "ph": "jakhu ropeway shimla",
+     "note": "",
+     "text": "📖 Our full guide — Jakhu ropeway, Shimla (season, timings, what to expect). | Got it 👍 Himachal December | These 3 trips fit you best — Jakhu ropeway, Shimla is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi",
+      "Romantic Shimla Manali from Chandigarh"
+     ],
+     "links": [
+      "/adventure/jakhu-ropeway-shimla/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "dharamshala ropeway",
+     "note": "",
+     "text": "📖 Our full guide — Dharamshala Skyway (season, timings, what to expect). | Got it 👍 Himachal December | These 3 trips fit you best — Dharamshala Skyway is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day: | How many days?",
+     "cards": [
+      "Dharamshala Dalhousie from Pathankot",
+      "Dharamshala Dalhousie from Delhi",
+      "Dharamshala Dalhousie from Chandigarh"
+     ],
+     "links": [
+      "/adventure/dharamshala-skyway/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "koksar",
+     "note": "",
+     "text": "📖 Our full guide — Koksar, Lahaul (season, timings, what to expect). | Got it 👍 Himachal December | These 3 trips fit you best — Koksar, Lahaul is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day: | Who is travelling?",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/adventure/koksar-lahaul/"
+     ],
+     "chips": [
+      "Family",
+      "Couple",
+      "Friends",
+      "Pilgrimage"
+     ]
+    },
+    {
+     "ph": "churdhar trek",
+     "note": "",
+     "text": "📖 Our full guide — Churdhar trek (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure December | These 3 trips fit you best — Churdhar trek is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/adventure/churdhar-trek/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "haridwar se dehradun taxi",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 🚕 Haridwar → Dehradun taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20December%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Churdhar%20trek%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)",
+      "/cabs/haridwar-taxi-service/",
+      "/cabs/haridwar-taxi-service/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20December%20%7C%20Cab%3A%20haridwar%20to%20dehradun%20%7C%20Churdhar%20trek%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options",
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo"
+     ]
+    }
+   ]
+  }
+ }
+}
