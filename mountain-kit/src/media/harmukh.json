@@ -1,0 +1,113 @@
+{
+ "hero": {
+  "kicker": "HARMUKH · KASHMIR",
+  "steps": [
+   [
+    2128,
+    "NARANAG ROAD-HEAD"
+   ],
+   [
+    3505,
+    "NUNDKOL LAKE"
+   ],
+   [
+    3570,
+    "GANGABAL LAKE"
+   ],
+   [
+    4698,
+    "STATION PEAK"
+   ],
+   [
+    5142,
+    "HARMUKH SUMMIT"
+   ]
+  ],
+  "scenes": [
+   {
+    "img": "px-14100743.jpg",
+    "kind": "tilt",
+    "h": 2560,
+    "t": [
+     0,
+     4.1
+    ],
+    "from": {
+     "y": 700
+    },
+    "to": {
+     "y": 1050
+    }
+   },
+   {
+    "img": "px-35905430.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     3.5,
+     7.6
+    ],
+    "from": {
+     "y": 0
+    },
+    "to": {
+     "y": 450
+    }
+   },
+   {
+    "img": "px-37016841.jpg",
+    "kind": "tilt",
+    "h": 2880,
+    "t": [
+     7.0,
+     10.9
+    ],
+    "from": {
+     "y": 600
+    },
+    "to": {
+     "y": 900,
+     "scale": 1.04
+    }
+   },
+   {
+    "img": "px-15148510.jpg",
+    "kind": "land",
+    "h": 1408,
+    "t": [
+     10.3,
+     14.0
+    ],
+    "from": {
+     "scale": 1.02,
+     "x": 40
+    },
+    "to": {
+     "scale": 1.1,
+     "x": -30
+    }
+   }
+  ]
+ },
+ "profile": {
+  "title": "Harmukh from the Erin side",
+  "sub": "Camps of the 2023 ascent from Bandipora · not an itinerary",
+  "camps": [
+   {
+    "name": "Sarbal Lake base camp",
+    "m": 3520,
+    "day": "2023 team"
+   },
+   {
+    "name": "Advanced base camp",
+    "m": 4750,
+    "day": "Harmukh Glacier snowfield"
+   },
+   {
+    "name": "Summit (east)",
+    "m": 5142,
+    "day": "First climbed 1899"
+   }
+  ]
+ }
+}

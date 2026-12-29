@@ -1,0 +1,20 @@
+{
+ "hero": {
+  "kicker": "GLACIERS OF INDIA",
+  "size": 110,
+  "words": [["LONGEST:", "SIACHEN."], ["SOURCE OF", "THE GANGA."], ["HIMACHAL:", "BARA SHIGRI."], ["WATCHED BY", "ISRO."]],
+  "scenes": [
+   {"img": "px-2857081.jpg", "kind": "tilt", "h": 2880, "t": [0, 3.8], "from": {"y": 500}, "to": {"y": 1000}},
+   {"img": "px-10925566.jpg", "kind": "land", "h": 1408, "t": [3.2, 7.0], "from": {"scale": 1.02, "x": 40}, "to": {"scale": 1.1, "x": -30}},
+   {"img": "px-39295806.jpg", "kind": "tilt", "h": 2560, "t": [6.4, 10.2], "from": {"y": 300}, "to": {"y": 750}},
+   {"img": "px-8985163.jpg", "kind": "tilt", "h": 2880, "t": [9.6, 13.0], "from": {"y": 300}, "to": {"y": 700, "scale": 1.05}}
+  ]
+ },
+ "ladder": {
+  "kicker": "GLACIERS OF INDIA",
+  "title": "Peaks above India's big glaciers",
+  "peaks": ["teram-kangri-i", "chaukhamba-i", "kangchenjunga", "nanda-kot", "hardeol", "cb-13"],
+  "subs": {"teram-kangri-i": "Siachen", "chaukhamba-i": "Gangotri", "kangchenjunga": "Zemu", "nanda-kot": "Pindari", "hardeol": "Milam", "cb-13": "Lahaul, Chandra valley"},
+  "end": "Every big glacier lies under a high peak"
+ }
+}
