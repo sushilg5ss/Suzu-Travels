@@ -1271,5 +1271,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "leh-to-manali-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@4dda2ac3d465c64299129108402199deadeb0a93/cab-kit/media/leh-to-manali-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@4dda2ac3d465c64299129108402199deadeb0a93/cab-kit/media/leh-to-manali-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@4dda2ac3d465c64299129108402199deadeb0a93/cab-kit/media/leh-to-manali-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
