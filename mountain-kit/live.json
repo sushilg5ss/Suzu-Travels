@@ -858,5 +858,14 @@
   "added": "2026-12-28",
   "peak_id": "gorichen",
   "commercial": false
+ },
+ "glaciers-in-india": {
+  "id": 41769,
+  "path": "/mountains-of-india/glaciers-in-india/",
+  "kind": "guide",
+  "label": "Glaciers in India",
+  "blurb": "Siachen to Pindari: lengths, rivers and which you can visit",
+  "added": "2026-12-29",
+  "commercial": false
  }
 }
