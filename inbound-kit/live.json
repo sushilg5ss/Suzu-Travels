@@ -336,12 +336,14 @@
  },
  "tours-to-india-from-uk": {
   "id": 20054,
-  "path": "/india-tours/tours-to-india-from-uk/",
+  "path": "/india-tour-packages-from-uk/",
   "kind": "product",
   "label": "Tours to India from the UK",
   "blurb": "For British travellers: flights, entry rules, ATOL in plain English, the time difference and paying by UK card — booked direct with a local team",
   "added": "2026-11-09",
-  "focus": "tours to india from uk"
+  "focus": "tours to india from uk",
+  "hand_built": true,
+  "redirected": "2026-12-28: another lane 301s /india-tours/tours-to-india-from-uk/ to post /india-tour-packages-from-uk/, page 20054 noindex; kept here so links resolve to the final URL"
  },
  "india-trip-cost": {
   "id": 20694,
@@ -738,5 +740,14 @@
   "blurb": "For American travellers: flights from New York, entry rules, State Department advice and paying by US card — booked direct with a local team",
   "added": "2026-12-28",
   "focus": "tours to india from usa"
+ },
+ "tours-to-india-from-australia": {
+  "id": 41731,
+  "path": "/india-tours/tours-to-india-from-australia/",
+  "kind": "product",
+  "label": "Tours to India from Australia",
+  "blurb": "For Australian travellers: flights and the 2027 Qantas pause, e-Visa and arrival card, Smartraveller advice and paying by card — booked direct with a local team",
+  "added": "2026-12-29",
+  "focus": "tours to india from australia"
  }
 }
