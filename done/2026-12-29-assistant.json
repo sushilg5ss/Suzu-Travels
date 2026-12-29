@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-29-assistant",
+ "agent": "Suzu Assistant",
+ "summary": "Suzu v1.19: 85 live guide pages linked (Lahaul, Sirmaur, Solan, treks, waterfalls, ropeways), senior-citizen + solo-female understanding, hill fort no longer read as beach",
+ "files": [
+  {
+   "target": "suzu-assistant.js",
+   "sha256": "564d35aa6d094571e54fc4b477da71fb14eccc7f7b181ad93b6be732d26ef938",
+   "base_sha256": "4609920bdbbc885be5e2e5bd9c6110a95cb0deac45fd5d441b99833c12598854",
+   "url": "https://suzutravels.com/suzu-assistant.js"
+  },
+  {
+   "target": "index.html",
+   "sha256": "8192f61cbde025f54edc0d1517df2caa95839df2439892c9cab39cb9c76f521d",
+   "base_sha256": "c485628d2aad512efe3084e7c0141f792577881960cfb9c0ddcfa7b9a53d5fb8",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-29T10:37:21Z",
+ "status": "deployed"
+}
