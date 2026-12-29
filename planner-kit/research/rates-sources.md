@@ -205,3 +205,7 @@ SlickTrip (Google Hotels data), 15–16 Jan 2027, 2 adults, room only:
 ## Pune + Bhimashankar (28 Dec 2026, v6.2) — SlickTrip public listings, 15–16 Jan 2027, 2 adults, room only
 - Pune 3★+: St Laurn Koregaon Park 4★ ₹2,888 · Sorina Hillside 3★ ₹3,168 · Lemon Tree Viman Nagar 4★ ₹6,242 · Lemon Tree Premier 5★ ₹6,615 · Corinthians 5★ ₹7,733 → new class **pune 6,000** (higher side; MAP included in our rate).
 - Bhimashankar: Yug Lodging ₹3,168 · NS Dosti Farm ₹3,447 · Blue Mormon Jungle Resort ₹5,031 · Nirvana Jungle Resort ₹5,404 · Mountain Majesty ₹5,963 · Eshi ₹9,223 → new class **bhimashankar 5,000** (pilgrim 3,480 would be below market).
+
+## Hubballi + Gokarna (29 Dec 2026, v6.3) — SlickTrip public listings, 15–16 Jan 2027, 2 adults, room only, 3★+
+- Gokarna (private rooms): Hotel Om International 3★ ₹3,657 · Arthigamya Spa & Resort 3★ ₹5,532 · Kudle Beach View Resort 3★ ₹6,282 · Stone Wood Premier 4★ ₹9,001 (hostel dorm prices ignored) → new class **gokarna 6,800** (MAP, higher side).
+- Hubballi: The Bliss 3★ ₹2,344 · Hans 3★ ₹2,813 · Aashray Inn 3★ ₹3,282 · President 4★ ₹4,032 · Naveen 4★ ₹4,219 · Denissons 5★ ₹6,751 → stays in class **metro 3,500** (MAP on top of room-only medians ≈ at market).

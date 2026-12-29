@@ -1869,6 +1869,52 @@
   ]
  },
  {
+  "id": "kar-gokarna",
+  "cat": "pilgrim",
+  "name": "Gokarna — Mahabaleshwar darshan & beaches, Hubballi round trip",
+  "hi": "गोकर्ण — महाबलेश्वर दर्शन और समुद्र तट, हुबली राउंड ट्रिप",
+  "start": "hubballi",
+  "end": "hubballi",
+  "stops": [
+   [
+    "gokarna",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "couple",
+   "beach"
+  ]
+ },
+ {
+  "id": "kar-hampi-badami-gokarna",
+  "cat": "pilgrim",
+  "name": "Hampi – Badami – Gokarna, Bengaluru → Hubballi",
+  "hi": "हम्पी – बादामी – गोकर्ण, बेंगलुरु → हुबली",
+  "start": "bengaluru",
+  "end": "hubballi",
+  "stops": [
+   [
+    "hampi",
+    2
+   ],
+   [
+    "badami",
+    2
+   ],
+   [
+    "gokarna",
+    2
+   ]
+  ],
+  "tags": [
+   "heritage",
+   "beach",
+   "family"
+  ]
+ },
+ {
   "id": "tn-pondy-tiruvannamalai",
   "cat": "pilgrim",
   "name": "Mahabalipuram – Pondicherry – Tiruvannamalai (Arunachala), Chennai round trip",

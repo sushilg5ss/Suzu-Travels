@@ -7,7 +7,7 @@ months (open months, None = all year), sights [(name, extra_km_round_trip, note[
 kind:  hub   = arrival / departure city (airport / railhead)
        stay  = overnight destination
        temple= shrine town (pilgrim circuits)
-cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad, pune, bhimashankar, chennai, tirupati, mahabalipuram, bhubaneswar, puri, pondicherry
+cls (hotel class, see rates.json):  metro, hill_premium, hill, remote, pilgrim, pilgrim_city, kashmir, kashmir_resort, ladakh, rajasthan, kerala, houseboat, goa, kerala_beach, kodai (Kodaikanal / Ooty), mysuru, coorg, mp_heritage (Maheshwar), gujarat (Dwarka / Somnath), gir (Sasan Gir), mumbai, shirdi, nashik, aurangabad, pune, bhimashankar, gokarna, chennai, tirupati, mahabalipuram, bhubaneswar, puri, pondicherry
 """
 
 P = []
@@ -668,6 +668,21 @@ add("badami", "Badami (Aihole & Pattadakal)", "बादामी (ऐहोल�
      ("Bhutanatha temples & Badami Fort", 4, "Lake-side temples below the north fort; the fort climb is short but steep"),
      ("Archaeological Museum, Badami (closed Fridays)", 3, "Open about 9 AM to 5 PM")],
     tip="Badami is about 3 hours from Hampi; Aihole and Pattadakal are seen in one day from Badami. Bengaluru is about 8 hours away — the return day is long, so start right after breakfast", local_km=40)
+
+# v6.3 (29 Dec 2026): Hubballi hub (airport/rail for North Karnataka) + Gokarna (Mahabaleshwar Atmalinga temple + beaches). Sources research/festivals.md (karnatakatourism.org Mahabaleshwar temple + Gokarna pages, reviewed 14 Dec 2026) + rates-sources.md
+add("hubballi", "Hubballi (Hubli)", "हुबली (हुब्बल्ली)", 15.3647, 75.1240, "karnataka", "hub", "metro",
+    [("Unkal Lake & Siddharoodha Math", 12, "Lake garden on the Dharwad road and the old monastery of Siddharoodha Swami in the city")],
+    tip="Hubballi airport and railway station pickup; Gokarna is about 3 to 3½ hours, Badami about 2½ hours and Hampi about 3½ hours away", local_km=30)
+
+add("gokarna", "Gokarna (Mahabaleshwar & beaches)", "गोकर्ण (महाबलेश्वर और समुद्र तट)", 14.5479, 74.3188, "karnataka", "stay", "gokarna",
+    [("Mahabaleshwar Temple (Atmalinga) & Maha Ganapati", 2, "Temple of the Atmalinga, open about 6 AM to 12:30 PM and 5 to 8 PM, closed in the afternoon; traditional dress only — men in dhoti, usually bare-chested in the inner sanctum, women in sari or salwar suit, no jeans or shorts; non-Hindus may be kept out of the inner sanctum; no photos inside"),
+     ("Kudle beach", 4, "Long quiet beach about 10 minutes' walk south of the town; good for a sunset walk"),
+     ("Om beach", 12, "Om-shaped bay about 6 km from the town; the curve of the bay gives calmer water near the shore"),
+     ("Half Moon & Paradise beaches by boat or coastal trek", 14, "Reached only by a boat from the Om bay, paid on the spot, or by a cliffside trek of 2 to 4 hours — good shoes and water; avoid it in the rains"),
+     ("Murudeshwar Shiva statue & temple", 160, "Giant seaside Shiva statue and temple tower about 80 km south; the temple closes in the afternoon like Gokarna"),
+     ("Yana rocks", 104, "Two huge black limestone rock towers in the forest about 52 km inland, with a short walk from the parking; slippery in the monsoon"),
+     ("Mirjan Fort", 50, "Laterite fort with moats near Kumta, about 25 km away")],
+    tip="Gokarna is about 3 to 3½ hours from Hubballi and about 3 hours from Goa. Strong currents make the main town beach unsafe for swimming, and from June to September the beaches are closed for swimming and the beach treks are risky — October to February is the best time. Gokarna is a temple town: dress modestly in the town", local_km=30)
 
 # v5.9 (25 Dec 2026): Statue of Unity, Ekta Nagar (Kevadia), Gujarat. Monday closure: incredibleindia.gov.in/en/gujarat/vadodara/statue-of-unity + theunitytourism.com (research/festivals.md); hotels SlickTrip 15 Jan 2027 (rates-sources.md)
 add("ektanagar", "Statue of Unity (Ekta Nagar)", "स्टैच्यू ऑफ़ यूनिटी (एकता नगर)", 21.8380, 73.7191, "gujarat", "stay", "sou",
