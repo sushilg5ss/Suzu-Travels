@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-30c-homepage",
+ "agent": "Trip Planner",
+ "summary": "v6.4 homepage data re-sync (Chikmagalur template name)",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "73a2a264d73d7874b06e18ffe08b024e32de9d099b1fef18501985de42bc5643",
+   "base_sha256": "419d6315db1b46a5b529759781dc2a71db7d3b89b7db07cdc6b173c74ce58776",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 918303
+  }
+ ]
+}
