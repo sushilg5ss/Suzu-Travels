@@ -42,7 +42,7 @@ researched: 2026-12-25 · status: researched
 | Zemu — retreat | ~27 m/yr in 1967–1984 (WP) → dated, historic only | Zemu (WP) | 2026-12-25 |
 | Milam — where | Pithoragarh district (Kumaon), Uttarakhand; named after Milam village ~3 km away; **source of the Gori Ganga**; glacier at **about 4,250 m** (district site) | https://pithoragarh.nic.in/glaciar/ | 2026-12-25 |
 | Milam — size | District basin table gives glacier area ~**39.5 km²** (catchment 212 km²) — table flattened in extraction → use "about 40 km²" only with "according to the Pithoragarh district administration"; **no length** sourced | pithoragarh.nic.in/glaciar | 2026-12-25 |
-| Pindari — where | Kumaon Himalaya, Uttarakhand (Bageshwar district per the Kumaon govt page context), south-east of Nanda Devi and **Nanda Kot**; source of the **Pindar** river → Alaknanda at Karnaprayag | https://en.wikipedia.org/wiki/Pindari_Glacier ; https://kumaon.gov.in/pages/display/77-pindari-glacier | 2026-12-25 |
+| Pindari — where | Kumaon Himalaya, Uttarakhand (Bageshwar district per the Kumaon govt page context), south-east of Nanda Devi and **Nanda Kot**; source of the **Pindar** river → Alaknanda at Karnaprayag | https://en.wikipedia.org/wiki/Pindari_Glacier ; https://kumaon.gov.in/places-centres/pindari-glacier/ | 2026-12-25 |
 | Pindari — size | **Sources disagree**: Kumaon govt "3 km long and 250 m wide"; Wikipedia "about 9 km" → page: no length in the table cell ("3–9 km quoted"), or omit | Kumaon govt ; WP | 2026-12-25 |
 | Pindari — access | "the most accessible glacier in Kumaon" (Kumaon govt); trail from Loharkhet via Dhakuri, Khati (last village), Dwali, Phurkia to **Zero Point**; WP: ~90 km round trip, ~6 days | Kumaon govt ; WP | 2026-12-25 |
 | Pindari — retreat | 1906–1958: 1,040 m; 1976–2014: further ~1,569 m (WP) | Pindari (WP) | 2026-12-25 |
@@ -91,7 +91,7 @@ researched: 2026-12-25 · status: researched
 4. Wikipedia — Bara Shigri Glacier: https://en.wikipedia.org/wiki/Bara_Shigri_Glacier
 5. Wikipedia — Zemu Glacier: https://en.wikipedia.org/wiki/Zemu_Glacier
 6. District Pithoragarh (Govt of Uttarakhand) — Glaciers: https://pithoragarh.nic.in/glaciar/
-7. Kumaon (Govt of Uttarakhand) — Pindari Glacier: https://kumaon.gov.in/pages/display/77-pindari-glacier
+7. Kumaon Mandal (Govt of Uttarakhand) — Pindari Glacier: https://kumaon.gov.in/places-centres/pindari-glacier/ (replaces dead …/pages/display/77-pindari-glacier, QA 404 29 Dec; re-read 30 Dec, page 'Last Updated 13.05.2025': '3 kms. long and 250 m. wide', 'the most accessible glacier in Kumaon', roadhead Loharkhet → Dhakuri → Khati → Dwali → Phurkia → zero point, 'Ice-melt from the glacier gives birth to Pindari river' — all pack facts unchanged)
 8. Wikipedia — Pindari Glacier: https://en.wikipedia.org/wiki/Pindari_Glacier
 9. PIB, Ministry of Jal Shakti, 31 Jul 2025 (Lok Sabha reply on glacier monitoring): https://pib.gov.in/PressReleasePage.aspx?PRID=2150721
 10. PIB, MoEFCC, 31 May 2025 (Dushanbe glacier conference): https://pib.gov.in/PressReleasePage.aspx?PRID=2132964

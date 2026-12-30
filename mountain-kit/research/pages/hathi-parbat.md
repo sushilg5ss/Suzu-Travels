@@ -21,7 +21,8 @@ Slug note: URL uses the dataset id `hathi-parbat`; page copy should lead with th
 | Prominence / coords | ~1,673 m · 30°41′06″N 79°42′21″E | [1] | 2026-11-23 |
 | Location | Chamoli district, Garhwal Himalaya, Uttarakhand; near Bhyundar, Jelam, Shyama, Juma; Kakbhushundi Tal and Gauri Parvat nearby; Dhauliganga flows nearby | [1] [5] | 2026-11-23 |
 | Name | "Elephant Peak / Elephant Mountain" | [1] [6] | 2026-11-23 |
-| Seen from | "Best view from Joshimath" | [5] | 2026-11-23 |
+| Feet figure | 22,070 ft is a conversion (Wikipedia); neither euttaranchal page prints feet | [1] | 2026-12-30 |
+| Seen from | ~~"Best view from Joshimath"~~ — **source dead (410), no live replacement found 30 Dec → do not claim; say "in Chamoli district, reached from Vishnuprayag or from Ghangaria near the Valley of Flowers"** | [5] old URL | 2026-12-30 |
 | Neighbours (straight-line) | Dunagiri 7,066 m ~21 km · Nanda Ghunti 6,309 m ~24 km · Nilkantha ~29 km · Kamet 7,756 m ~30 km | [4] | 2026-11-23 |
 | Access | from Vishnuprayag or from Ghangaria (Valley of Flowers side); Govindghat → Ghangaria = 18 km bridle path through the Bhyundar valley; the Ghangaria side is "a little easier but longer" | [1] [5] | 2026-11-23 |
 | First ascent | **6–7 Jun 1963**, Indian team: Sonam Gyatso, Lt Kaushal, H. C. Rawat, Thondup Tsering, Lakpa Tensing, D. S. Sisodia, Dawa Norbu, Sonam Wangyal | [2] AAJ 1965; [1] | 2026-11-23 |
@@ -62,6 +63,7 @@ Altitudes of Joshimath/Govindghat/Ghangaria are **not** sourced in this pack →
 - Photos: px-38930225 (range under cloud), px-15148510 (aerial snowfield), px-28409954 (roped glacier crossing). **No verified Hathi Parvat photo**; never caption a generic peak as Hathi Parvat.
 
 ## Do not say
+- (30 Dec) "Best seen from Joshimath" / "watches over Joshimath" / Joshimath as "best viewpoint" — its only source (euttaranchal tourism/hathi-parvat.php) is dead (410) and no live source names it. Keep ONLY if an archived copy of that page (web.archive.org) can be cited; otherwise drop.
 - 27,070 ft (AAJ misprint); "Lt Sisodia" (the rank belongs to Lt Kaushal).
 - An expedition leader's name, route, camps or glacier — not in readable sources.
 - "Visible from Auli/Hemkund" — only Joshimath is sourced.
@@ -73,7 +75,8 @@ Altitudes of Joshimath/Govindghat/Ghangaria are **not** sourced in this pack →
 2. American Alpine Journal 1965, "Asia, India, Tharkot, Kumaon and Hathi Parbat, Garhwal" — https://publications.americanalpineclub.org/articles/12196547002
 3. Himalayan Journal 45, "Central Garhwal and Kumaon" — https://www.himalayanclub.org/hj/45/12/central-garhwal-and-kumaon/ (bot wall this run; re-check)
 4. Mountain-Forecast, Haathi Parvat (height, neighbours) — https://mountain-forecast.com/peaks/Haathi-Parvat
-5. eUttaranchal, Hathi Parvat (view from Joshimath, access, legend) — https://www.euttaranchal.com/tourism/hathi-parvat.php
+5. eUttaranchal, Hathi Parbat Peak (height 6,727 m, access, Govindghat 18 km, legend) — https://www.euttaranchal.com/uttarakhand/hathi-parbat-peak.php (replaces dead …/tourism/hathi-parvat.php, QA 410 ×2; re-read 30 Dec: 'an elevation of 6,727 metres'; 'can be reached from Vishnuprayag or Ghangaria, which is close to Valley of Flowers'; 'From Govindghat, there is an 18 km bridle path which runs through the Bhyundar valley up to Ghangaria'; crow (Kakabhushundi) + eagle (Garuda) rocks). **It does NOT say 'best view from Joshimath'** — that line was only on the dead page (WebFetch stored copy still: 'Best view from Joshimath').
+   - 30 Dec check for a live Joshimath-view source: Wikipedia Hathi Parbat, CPREEC, chamoli.gov.in Auli, Wikipedia Auli → none name Hathi Parbat as seen from Joshimath/Auli. Incredible India Auli page may list 'Hathi Parbat' among peaks seen from Auli (summary only, not verified verbatim) → not usable yet.
 6. CPREEC Eco-Heritage (Ministry of Environment ENVIS centre), Haathi Parvat, Jul 2024 — https://ecoheritage.cpreec.org/haathi-parvat/
 7. IMF peak fees — https://www.indmount.org/IMF/peakfee
 8. Uttarakhand 83 peaks (Feb 2026) — see research/rules-records.md §1.5
