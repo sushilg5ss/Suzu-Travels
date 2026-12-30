@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-30n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "+168 Explore links (24-30 Dec pages) + India basics fold; Spiti card from \u20b922,499; pop rates checked 30 Dec",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "ba785379cf8108bf17152160ab7d6a08b0c3aded2fca33de8dea590a10ca7680",
+   "base_sha256": "73a2a264d73d7874b06e18ffe08b024e32de9d099b1fef18501985de42bc5643",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 934094
+  }
+ ]
+}
