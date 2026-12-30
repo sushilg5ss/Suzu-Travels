@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-30b-homepage",
+ "agent": "Trip Planner",
+ "summary": "v6.4 homepage data re-sync (Chikmagalur template name)",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "0b6c83418e9f8292b1d90a642d2391cfa45396f856554f91bccdda84d1f642b9",
+   "base_sha256": "7e8d0c2a275d5dfe5670b199f613212193e808b42e113d251ce0e8ff65854942",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2026-12-30T06:50:13Z",
+ "status": "failed",
+ "error": "index.html: live SHA 419d6315db1b != base 7e8d0c2a275d \u2014 someone changed it; rebuild on the new live file and queue again"
+}
