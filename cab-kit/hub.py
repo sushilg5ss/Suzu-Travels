@@ -150,6 +150,7 @@ def build():
              ("chandigarh-taxi-service", "Chandigarh taxi service", "IXC airport & Tricity pickups; drops to Shimla, Kasauli, Manali, Amritsar, Delhi."),
              ("chandigarh-airport-taxi", "Chandigarh airport taxi", "IXC arrivals pickup with flight tracking; drops to Shimla, Kasauli, Manali, Dharamshala, Amritsar & Delhi."),
              ("kalka-taxi-service", "Kalka taxi service", "Kalka station & bus stand pickups; drops to Shimla, Kasauli, Solan, Chail, Chandigarh airport, Manali & Delhi."),
+             ("kasauli-taxi-service", "Kasauli taxi service", "Hotel pickups for Monkey Point, Sanawar & Timber Trail; drops to Kalka, Solan, Chail, Shimla, IXC & Delhi."),
              ("ambala-taxi-service", "Ambala taxi service", "Ambala Cantt & City station pickups; drops to Chandigarh airport, Kasauli, Shimla, Manali, Haridwar & Delhi."),
              ("uttarakhand-taxi-service", "Uttarakhand taxi service", "Dehradun, Haridwar, Rishikesh or Kathgodam start: drops, full days and Garhwal–Kumaon tours in one car."),
              ("dehradun-taxi-service", "Dehradun taxi service", "Jolly Grant airport pickups, Mussoorie & Dhanaulti day trips; drops to Rishikesh, Haridwar, Delhi."),
