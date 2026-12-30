@@ -1280,5 +1280,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "kasauli-taxi-service": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@11b52f7ce80134713eb591b2aaeb1462b0c6843f/cab-kit/media/kasauli-taxi-service/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@11b52f7ce80134713eb591b2aaeb1462b0c6843f/cab-kit/media/kasauli-taxi-service/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@11b52f7ce80134713eb591b2aaeb1462b0c6843f/cab-kit/media/kasauli-taxi-service/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
