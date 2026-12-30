@@ -1,0 +1,128 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/harmukh/",
+ "peak_id": "harmukh",
+ "title": "Harmukh Mountain (5,142 m): Kashmir's Sacred Peak above Gangabal",
+ "seo_title": "Harmukh Mountain (5,142 m): Height, History & Gangabal Lake",
+ "seo_desc": "Harmukh Mountain (5,142 m) in Kashmir: why its heights differ, the 1899 first ascent, Gangabal and Nundkol lakes, the yatra and the 2026 trail status.",
+ "focus": "harmukh mountain",
+ "commercial": false,
+ "label": "Harmukh",
+ "blurb": "5,142 m · the sacred 'Kailash of Kashmir' above Gangabal Lake, first climbed in 1899",
+ "verified": "30 Dec 2026",
+ "kicker": "Ganderbal · Kashmir Himalaya · 5,142 m",
+ "tag": "The Kailash of Kashmir, mirrored in Gangabal.",
+ "sub": "Harmukh, also written Haramukh, is the sacred mountain that rises about 35 km north of Srinagar, above the twin lakes of Gangabal and Nundkol. This guide settles its height, explains its several summits, tells the story of the 1899 first ascent and the survey station that first sighted K2, and gives the dated access status of the trails after April 2025.",
+ "chips": [["5,142 m", "16,870 ft"], ["Haramukh", "diadem of Shiva"], ["1899", "first ascent of the highest top"], ["3,570 m", "Gangabal Lake below"], ["Trails closed", "since April 2025"]],
+ "hero_alt": "Generic Himalayan lake, ridge and summit scenes (stock footage, not Harmukh itself) with an altitude read-out rising from the Naranag road-head at 2,128 m past Nundkol Lake 3,505 m, Gangabal Lake 3,570 m and Station Peak 4,698 m to the 5,142 m summit of Harmukh",
+ "profile_alt": "Animated altitude profile of the 2023 ascent of Harmukh from the Erin side in Bandipora: Sarbal Lake base camp about 3,520 m, advanced base camp on the Harmukh Glacier snowfield 4,750 m and the eastern summit, 5,142 m, first climbed in 1899",
+ "q": "How high is Harmukh Mountain, and where is it?",
+ "answer": "<b>Harmukh Mountain</b> is about 5,142 m (16,870 ft) at its highest, eastern summit. Wikipedia's infobox says 5,300 m, but that figure is unsourced; Britannica gives 5,143 m. It stands in Ganderbal district, about 35 km north of Srinagar, above Gangabal Lake. See where it ranks among <a href=\"/mountains-of-india/jammu-kashmir/\">Jammu &amp; Kashmir's highest peaks</a>.",
+ "facts": [
+  ["Height", "About 5,142 m / 16,870 ft (highest, eastern summit; Britannica 5,143 m)"],
+  ["Location", "Ganderbal district, Kashmir, about 35 km north of Srinagar"],
+  ["Between", "The Sind valley (south) and the Kishanganga valley (north)"],
+  ["Also called", "Haramukh, from Haramukuta, 'diadem of Hara (Shiva)'"],
+  ["Range", "Great Himalaya (Britannica)"],
+  ["First ascent, highest top", "1899, Geoffrey Millais and Ernest Neve"],
+  ["Lakes at its foot", "Gangabal 3,570 m · Nundkol 3,505 m"],
+  ["Status 2026", "Trekking routes closed since April 2025; information only"]
+ ],
+ "intro": [
+  "<b>Status, checked December 2026: the trails are closed.</b> After the Pahalgam attack in April 2025, the Jammu &amp; Kashmir authorities shut most high-altitude trekking routes for a security audit. Reports in June 2026 listed the Gangabal route among those still closed, and in September 2026 the trails were still described as shut. The Naranag temple site reopened on 20 June 2026, but we found no source saying Gangabal or Harmukh is open to trekkers or climbers. Check with J&amp;K Tourism or the Ganderbal district administration before you plan. Suzu does not sell this climb; see the Himachal alternatives in the <a href=\"#difficulty\">difficulty section</a>.",
+  "<b>One mountain, several heights.</b> Harmukh has several summits. Its highest, the eastern peak, is about <b>5,142 m (16,870 ft)</b>; Britannica gives 16,872 ft (5,143 m), and Ernest Neve, who climbed it, wrote 16,900 ft. Other published figures for single tops run from about 5,008 m to 5,380 m, and Wikipedia's 5,300 m comes with no source, so we use 5,142 m. The lowest summit, <b>Station Peak (4,698 m / 15,413 ft)</b>, is the one with a place in survey history.",
+  "<b>Where it stands.</b> The massif rises between the Sind valley to the south and the Kishanganga to the north. Approaches come from Naranag in Ganderbal district and from the Erin (Arin) valley around Kudara in Bandipora. Britannica places it in the Great Himalayas and notes a Precambrian core more than 540 million years old. Kolahoi (5,425 m) is higher in the Kashmir Valley; compare them on our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India's highest peaks</a>, or start with the wider <a href=\"/mountains-of-india/\">mountains of India</a> guide."
+ ],
+ "route_h2": "Harmukh routes: the Erin side and the Gangabal side",
+ "route_text": [
+  "<b>Two ways up, no fixed itinerary.</b> Harmukh has been climbed both from the Erin valley in Bandipora and from the Gangabal side in Ganderbal. Wikipedia calls the Erin route the easiest, while the climber Holdsworth, quoted in the Himalayan Journal of 1969, said the summit could be reached in one day by the easiest route from Gangabal Lake. Sources disagree, so we give no grade.",
+  "<b>The Gangabal side.</b> From Srinagar it is about 45 km by road via Ganderbal to Naranag (2,128 m), then about 15 km uphill past the shepherd huts of Trunkhal to Nundkol and Gangabal. <b>The Erin side.</b> Srinagar to Erin is about 47 km by road, then about 18 km on foot to the base. The 2023 team camped at Sarbal Lake and on the Harmukh Glacier snowfield; the animated profile shows their camps. These altitudes come from news reports and are not an itinerary."
+ ],
+ "route": [
+  {"name": "Naranag (road-head)", "m": 2128, "note": "Gangabal side · ancient temple complex, about 45 km from Srinagar"},
+  {"name": "Nundkol Lake", "m": 3505, "note": "Gangabal side · directly under Harmukh's glaciers"},
+  {"name": "Gangabal Lake", "m": 3570, "note": "Gangabal side · about 15 km from Naranag; end of the yatra"},
+  {"name": "Sarbal Lake (base camp)", "m": 3520, "note": "Erin side · 2023 base camp"},
+  {"name": "1899 bivouac, western arête", "m": 4570, "note": "Erin side · Neve and Millais' camp, about 15,000 ft"},
+  {"name": "Advanced base camp", "m": 4750, "note": "Harmukh Glacier snowfield (4,700–4,750 m in reports)"},
+  {"name": "Harmukh summit (east)", "m": 5142, "note": "Highest top; first reached in 1899"}
+ ],
+ "difficulty_h2": "How hard is Harmukh, and what can you climb instead?",
+ "difficulty": [
+  "Harmukh is a snow-and-rock mountain with glaciers on its flanks, and the people who have climbed it disagree on how hard it is. Neve wrote that Bruce found the eastern peak 'an interesting climb without any special difficulty', yet the 2023 and 2025 teams treated it as a full expedition with a base camp and an advanced camp on the glacier. Because the accounts differ, we give no grade, and the trails are closed for now.",
+  "Want a 5,000 m summit you can actually book? Start in Himachal. <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m / 17,352 ft) above Manali is a little higher than Harmukh and the classic first snow summit, <a href=\"/mountains-of-india/yunam-peak/\">Yunam</a> in Lahaul is a natural first 6,000er, and <a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> (6,001 m / 19,688 ft) is the technical next stage."
+ ],
+ "skills": [
+  ["Fitness", "Long uphill days from about 2,100 m to above 5,000 m."],
+  ["Snow travel", "Crampons and ice axe on the glacier snowfield."],
+  ["Acclimatisation", "Camps by the lakes or at Sarbal before the high camp."],
+  ["Paperwork", "Trek permission from J&K Tourism and IMF permission for the peak."]
+ ],
+ "months": {"Jan": "no", "Feb": "no", "Mar": "no", "Apr": "no", "May": "no", "Jun": "maybe", "Jul": "good", "Aug": "good", "Sep": "good", "Oct": "maybe", "Nov": "no", "Dec": "no"},
+ "season_h2": "Best months for Harmukh and Gangabal",
+ "season_text": [
+  "<b>Summer, roughly July to September.</b> Gangabal stays frozen from November to April, and J&amp;K Tourism gives July to September as the best time for the lake. The recent recorded ascents, in 2023 and 2025, were made in September. In June expect a lot of snow on the higher ground.",
+  "Our <a href=\"/mountains-of-india/best-time-for-mountaineering-in-india/\">best time for mountaineering in India</a> guide compares the seasons region by region."
+ ],
+ "permits_h2": "Can you climb Harmukh today? Permits and access",
+ "permits": [
+  "<b>Access first.</b> The trekking routes to Gangabal were closed after April 2025 and were reported still shut in mid-2026. A permit does not open a closed trail, so check the current advisory before you plan. Before the closure, the Ganderbal district administration ruled in October 2024 that Great Lakes trek permissions come only from the Tourism Department, with details shared with the Police and Army, who guard the higher reaches.",
+  "<b>Mountaineering permission.</b> The J&amp;K tourism corporation says climbing in Kashmir needs Government of India permission through the Indian Mountaineering Foundation (IMF), and foreign expeditions need IMF permission. Harmukh is <b>not</b> on the 2021 list of Jammu &amp; Kashmir peaks opened to foreign climbers, so foreigners should confirm with the IMF and J&amp;K Tourism before any plan. More in our <a href=\"/mountains-of-india/mountaineering-in-india/\">mountaineering in India for foreign climbers</a> guide."
+ ],
+ "gear_h2": "What a 5,000 m Kashmir peak demands",
+ "gear": [
+  "Mountaineering boots that take crampons",
+  "Ice axe and crampons for the glacier snowfield",
+  "Helmet and harness for the rock and snow above base",
+  "A four-season tent and a sleeping bag for nights below freezing",
+  "Down jacket, shell layers, warm gloves and a spare pair",
+  "Glacier sunglasses (UV400), sunscreen and lip balm",
+  "Water purification for lake and stream water"
+ ],
+ "history_h2": "History of Harmukh: K2, the Neve brothers and the 1899 ascent",
+ "history": [
+  "<b>The 1850s: where K2 got its name.</b> The Great Trigonometrical Survey under T. G. Montgomerie set up a station on Station Peak (4,698 m), Harmukh's lowest summit, and from there labelled the far Karakoram summits K1 and K2. Wikipedia dates this to 1856; Neve, writing in 1940, says 1858.",
+  "<b>1887: the western peak.</b> Ernest Neve and his brother Arthur climbed Harmukh's western peak.",
+  "<b>1899: the highest summit.</b> Geoffrey Millais and Dr Ernest Neve came up from the Erin valley through a side valley above Kodura, camped at about 15,000 ft on the western arête and stood on the eastern peak, about 16,900 ft, before midday. Neve told the story himself in the Himalayan Journal of 1940. Some years later C. G. Bruce climbed the eastern peak from the east.",
+  "<b>Modern ascents.</b> A local team from Alpine Adventurers led by Aadil Shah summited in 2015, which Kashmir media called the first successful attempt in 35 years. The same club climbed again in September 2023, and a 15-member Indian Army team reached the top between 26 and 30 September 2023. Another local team reached the summit from Kudara on 11 September 2025. More milestones are on our <a href=\"/mountains-of-india/records/\">Indian mountaineering records</a> page."
+ ],
+ "extra_sections": [
+  {
+   "id": "gangabal",
+   "label": "Gangabal",
+   "kicker": "Lakes and pilgrimage",
+   "h2": "Gangabal Lake, Nundkol and the Harmukh–Gangabal Yatra",
+   "html": "<div class=\"szm-cols\"><div><h3>Gangabal Lake</h3><p>Gangabal lies at about <b>3,570 m (11,700 ft)</b> at the foot of Harmukh's north-east face. It is up to about 2.5 km long and 1 km wide, a cold mountain lake with brown trout, and it stays frozen from November to April. Hindus count it among the abodes of Shiva, and Kashmiri Hindus once carried the ashes of their dead here. It is reached from Naranag, about 15 km below, and is also a stop on the multi-lake trek from Sonamarg.</p></div><div><h3>Nundkol Lake</h3><p>Nundkol, also called Nandi Kund or Kalodaka, sits at <b>3,505 m</b> about 1.5 km south of Gangabal, right under Harmukh. It is about 1.2 km long and 0.5 km wide and is fed by Gangabal and by Harmukh's glaciers; its water drains by the Wangath stream to the Sind river.</p></div></div><div class=\"szm-call\"><p><b>The yatra.</b> Every year Kashmiri Pandits walk from the Naranag temple to Gangabal on the three-day Harmukh–Gangabal Yatra, organised by the Harmukh Ganga Gangabal Trust and revived in 2009. It went ahead under escort in both closure years: on 30 August 2025, and in September 2026, when the Lieutenant Governor flagged it off in Ganderbal. That escorted pilgrimage does not mean the trek is open to tourists.</p></div>"
+  }
+ ],
+ "quote_h2": "Dreaming of peaks like Harmukh? Climb in Himachal",
+ "quote_text": "Suzu arranges climbs in Himachal only, and the trails to Harmukh are closed, so we do not sell it. If a first 5,000 m summit is your goal, Friendship Peak above Manali is about the same height and has a summer season, and Yunam is the natural next step. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Harmukh Mountain: questions people ask",
+ "faqs": [
+  ["How high is Harmukh Mountain?", "About 5,142 m (16,870 ft) for the highest, eastern summit; Britannica gives 5,143 m. Wikipedia's infobox figure of 5,300 m is unsourced, and published heights for the other tops vary."],
+  ["Where is Harmukh?", "In Ganderbal district, Kashmir, about 35 km north of Srinagar, between the Sind and Kishanganga valleys. The western approach starts in the Erin valley of Bandipora district."],
+  ["Why is Harmukh sacred?", "Hindus regard it as an abode of Shiva and call it the Kailash of Kashmir. Kashmiri Pandits make the annual Harmukh–Gangabal Yatra to the lake at its foot."],
+  ["Who first climbed Harmukh?", "Ernest Neve and his brother Arthur climbed the western peak in 1887. The highest, eastern peak was first climbed in 1899 by Geoffrey Millais and Ernest Neve, from the Erin valley."],
+  ["What is the link between Harmukh and K2?", "In the 1850s the Great Trigonometrical Survey under T. G. Montgomerie worked from Station Peak, Harmukh's lowest summit, and from there labelled the Karakoram peaks K1 and K2."],
+  ["Can you climb or trek to Harmukh now?", "Not for now. The trekking routes to Gangabal were closed after April 2025 and were still reported shut in 2026. Climbing also needs IMF permission, and Harmukh is not on the list of J&K peaks open to foreigners."],
+  ["How high is Gangabal Lake, and how do you reach it?", "About 3,570 m (11,700 ft). The usual approach is about 45 km by road from Srinagar to Naranag, then about 15 km uphill on foot. The trek was reported closed in 2026."],
+  ["What is the best time to visit Gangabal and Harmukh?", "July to September. The lakes stay frozen from November to April, and the recent ascents were made in September."]
+ ],
+ "sources": [
+  ["Britannica — Haramukh", "https://www.britannica.com/place/Haramukh"],
+  ["Ernest Neve, 'Memories of Early Kashmir Climbing', Himalayan Journal 12 (1940)", "https://www.himalayanclub.org/hj/12/10/memories-of-early-kashmir-climbing/"],
+  ["H. Steyskal, 'Trekking in Kashmir', Himalayan Journal 29 (1969)", "https://himalayanclub.org/hj/29/16/trekking-in-kashmir/"],
+  ["J&K Tourism Development Corporation — About Gangabal Lake", "https://www.jktdc.co.in/info.aspx?id=35"],
+  ["J&K Tourism Development Corporation — Mountaineering in Kashmir", "https://www.jktdc.co.in/info.aspx?id=78"],
+  ["Ministry of Tourism, Rajya Sabha USQ 2386 (16 Mar 2021) — J&K peaks opened to foreigners", "https://sansad.in/getFile/annex/253/AU2386.pdf?source=pqars"],
+  ["Kashmir Life, 4 Jun 2026 — 'Reopen Great Lakes Routes': trekking community raises livelihood concerns", "https://kashmirlife.net/reopen-great-lakes-routes-trekking-community-raises-livelihood-concerns-438790/"],
+  ["ThePrint / PTI, 20 Jun 2026 — Naranag tourist spot in Ganderbal reopened after 14 months", "https://theprint.in/india/naranag-tourist-spot-in-j-ks-ganderbal-reopened-after-14-months/2965544/"],
+  ["ThePrint / PTI, 30 Aug 2025 — Three-day Gangbal yatra commences in Ganderbal", "https://theprint.in/india/three-day-gangbal-yatra-commences-in-j-ks-ganderbal/2732386"],
+  ["Kashmir Images, 17 Oct 2024 — DC Ganderbal reviews Great Lakes trek permissions", "https://thekashmirimages.com/2024/10/17/dc-ganderbal-reviews-great-lakes-trek-permissions-maintenance/"],
+  ["Kashmir Life, 9 Sep 2023 — Harmukh: Tale of A Trek", "https://kashmirlife.net/harmukh-tale-of-a-trek-327453/"],
+  ["Rising Kashmir, 3 Oct 2023 — Army team of 15 mountaineers scale Mount Harmukh", "https://risingkashmir.com/armys-team-of-15-mountaineers-scale-mount-harmukh-at-16870-feet"],
+  ["Wikipedia — Harmukh", "https://en.wikipedia.org/wiki/Harmukh"],
+  ["Wikipedia — Gangabal Lake", "https://en.wikipedia.org/wiki/Gangabal_Lake"]
+ ],
+ "sameAs": ["https://en.wikipedia.org/wiki/Harmukh"]
+}
