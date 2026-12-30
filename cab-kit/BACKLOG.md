@@ -102,7 +102,7 @@ Re-ranked 2026-10-01 by Cab SEO/QA (Keyword Planner IN/English, 1 Oct; head-term
 | 84 | [x] rishikesh-to-mussoorie-taxi — LIVE 2026-12-27 https://suzutravels.com/cabs/rishikesh-to-mussoorie-taxi/ (ID 39336) | rishikesh to mussoorie taxi | 390 (MEDIUM) | NEW 18 Dec. Via Dehradun; link rishikesh- and mussoorie-taxi-service; mention Haridwar to Mussoorie (320 MEDIUM) as a row |
 | 85 | [x] mussoorie-to-dehradun-taxi — LIVE 2026-12-28 https://suzutravels.com/cabs/mussoorie-to-dehradun-taxi/ (ID 40593) | mussoorie to dehradun taxi | 390 (MEDIUM) | NEW 18 Dec. Reverse of dehradun-to-mussoorie (same km/f); Jolly Grant airport + station drops |
 | 86 | [x] leh-to-manali-taxi — LIVE 2026-12-29 https://suzutravels.com/cabs/leh-to-manali-taxi/ (ID 41710) | leh to manali taxi | 320 (MEDIUM) | NEW 18 Dec. Reverse of manali-to-leh; road shut in winter, so build by April |
-| 87 | [ ] kasauli-taxi-service | kasauli taxi service | 260 (LOW) | NEW 18 Dec. Local sights + Kalka/Chandigarh drops; links chandigarh-to-kasauli |
+| 87 | [x] kasauli-taxi-service — LIVE 2026-12-30 https://suzutravels.com/cabs/kasauli-taxi-service/ (ID 42505) | kasauli taxi service | 260 (LOW) | NEW 18 Dec. Local sights + Kalka/Chandigarh drops; links chandigarh-to-kasauli |
 | 88 | [ ] srinagar-to-jammu-taxi | srinagar to jammu taxi | 260 (MEDIUM) | NEW 18 Dec. Reverse of jammu-to-srinagar (same km/f); NH-44 winter closures |
 | 89 | [ ] amritsar-to-chandigarh-taxi | amritsar to chandigarh taxi | 260 (MEDIUM) | NEW 18 Dec. Reverse of chandigarh-to-amritsar (same km/f) |
 | 90 | [ ] bir-billing-taxi | bir billing taxi | 210 (LOW) | NEW 18 Dec. Kangra airport, Pathankot, Dharamshala starts; link /adventure/ only if a page exists |
