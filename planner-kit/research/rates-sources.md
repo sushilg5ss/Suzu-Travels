@@ -209,3 +209,6 @@ SlickTrip (Google Hotels data), 15–16 Jan 2027, 2 adults, room only:
 ## Hubballi + Gokarna (29 Dec 2026, v6.3) — SlickTrip public listings, 15–16 Jan 2027, 2 adults, room only, 3★+
 - Gokarna (private rooms): Hotel Om International 3★ ₹3,657 · Arthigamya Spa & Resort 3★ ₹5,532 · Kudle Beach View Resort 3★ ₹6,282 · Stone Wood Premier 4★ ₹9,001 (hostel dorm prices ignored) → new class **gokarna 6,800** (MAP, higher side).
 - Hubballi: The Bliss 3★ ₹2,344 · Hans 3★ ₹2,813 · Aashray Inn 3★ ₹3,282 · President 4★ ₹4,032 · Naveen 4★ ₹4,219 · Denissons 5★ ₹6,751 → stays in class **metro 3,500** (MAP on top of room-only medians ≈ at market).
+
+## Chikmagalur (30 Dec 2026, v6.4) — SlickTrip public listings, 15–16 Jan 2027, 2 adults, room only, 3★+
+- Silver Suite 3★ ₹1,684 · Tresca 3★ ₹2,619 · Rangi Taranga 3★ ₹3,181 · Chirooss Homestay 3★ ₹4,023 · Hotel Aadrika 3★ ₹4,210 · Punam Paravasha Resort 3★ ₹4,490 · Gateway Chikmagalur 4★ ₹18,804 → reuse class **coorg 6,200** (MAP, deluxe) — above the 3★ spread, below the one 4★ resort = higher side. No new class.

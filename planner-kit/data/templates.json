@@ -2072,5 +2072,51 @@
    "pilgrimage",
    "family"
   ]
+ },
+ {
+  "id": "kar-chikmagalur",
+  "cat": "honeymoon",
+  "name": "Chikmagalur coffee hills & Mullayanagiri, Bengaluru round trip",
+  "hi": "चिकमगलूर कॉफ़ी हिल्स और मुल्लयनगिरी, बेंगलुरु राउंड ट्रिप",
+  "start": "bengaluru",
+  "end": "bengaluru",
+  "stops": [
+   [
+    "chikmagalur",
+    2
+   ]
+  ],
+  "tags": [
+   "couple",
+   "family",
+   "friends"
+  ]
+ },
+ {
+  "id": "goa-gokarna",
+  "cat": "honeymoon",
+  "name": "Goa & Gokarna — North Goa, South Goa and Gokarna beaches, Goa round trip",
+  "hi": "गोवा और गोकर्ण — उत्तर गोवा, दक्षिण गोवा और गोकर्ण के समुद्र तट, गोवा राउंड ट्रिप",
+  "start": "goa",
+  "end": "goa",
+  "stops": [
+   [
+    "goa",
+    2
+   ],
+   [
+    "southgoa",
+    1
+   ],
+   [
+    "gokarna",
+    2
+   ]
+  ],
+  "tags": [
+   "couple",
+   "friends",
+   "beach"
+  ]
  }
 ]

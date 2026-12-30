@@ -684,6 +684,16 @@ add("gokarna", "Gokarna (Mahabaleshwar & beaches)", "गोकर्ण (मह�
      ("Mirjan Fort", 50, "Laterite fort with moats near Kumta, about 25 km away")],
     tip="Gokarna is about 3 to 3½ hours from Hubballi and about 3 hours from Goa. Strong currents make the main town beach unsafe for swimming, and from June to September the beaches are closed for swimming and the beach treks are risky — October to February is the best time. Gokarna is a temple town: dress modestly in the town", local_km=30)
 
+# v6.4 (30 Dec 2026): Chikmagalur (Chikkamagaluru) coffee hills, Karnataka, class coorg. Sources research/festivals.md (karnatakatourism.org Chennakeshava temple page, reviewed 14 Dec 2026; Deccan Herald 30 Aug 2025 + PTI/ThePrint 16 Jul 2025 on the Mullayanagiri online car booking) + rates-sources.md
+add("chikmagalur", "Chikmagalur (coffee hills)", "चिकमगलूर (कॉफ़ी की पहाड़ियाँ)", 13.3161, 75.7720, "karnataka", "stay", "coorg",
+    [("Mullayanagiri peak", 40, "Karnataka's highest peak, about 1,930 m, about 20 km from the town, with a short climb of steps to the small temple at the top. Cars go up the Mullayanagiri – Baba Budangiri hill road only with an online booking on the Chikkamagaluru district website, in two slots, about 6 AM to 12 noon and 1 to 6 PM; the road is shut on red-alert weather days"),
+     ("Baba Budangiri & Manikyadhara falls", 70, "Hill shrine of Sri Guru Dattatreya Bababudan Swamy about 35 km away on the same booked hill road, with the small Manikyadhara falls close by"),
+     ("Belur Chennakeshava temple", 50, "12th-century Hoysala temple, part of the UNESCO Sacred Ensembles of the Hoysalas, about 25 km away; open about 7:30 AM to 7:30 PM"),
+     ("Halebidu Hoysaleswara temple", 64, "Twin Hoysala temple with very fine stone carving, about 30 km away; usually seen together with Belur in one half day"),
+     ("Coffee estate walk & Hirekolale lake", 20, "Guided walk on a coffee estate, booked through your homestay or resort, and a quiet lake with the hills behind it about 10 km from the town"),
+     ("Hebbe falls, Kemmangundi", 110, "Waterfall about 55 km away; the last stretch is by a local jeep through an estate, paid on the spot, and it may be shut by the forest department after heavy rain")],
+    tip="Chikmagalur is about 5 hours, 245 km, from Bengaluru and about 40 minutes from Belur. Weekend traffic on the Mullayanagiri hill road is heavy — book the car slot online early and take the morning slot for clear views. October to March is the best time; June to September brings heavy rain and leeches on the trails", local_km=40)
+
 # v5.9 (25 Dec 2026): Statue of Unity, Ekta Nagar (Kevadia), Gujarat. Monday closure: incredibleindia.gov.in/en/gujarat/vadodara/statue-of-unity + theunitytourism.com (research/festivals.md); hotels SlickTrip 15 Jan 2027 (rates-sources.md)
 add("ektanagar", "Statue of Unity (Ekta Nagar)", "स्टैच्यू ऑफ़ यूनिटी (एकता नगर)", 21.8380, 73.7191, "gujarat", "stay", "sou",
     [("Statue of Unity & viewing gallery (closed Mondays)", 4, "The world's tallest statue of Sardar Vallabhbhai Patel, 182 m high; the viewing gallery at about 153 m looks over the Sardar Sarovar Dam; open about 8 AM to 6 PM — book the gallery ticket online in advance, weekend slots sell out"),
