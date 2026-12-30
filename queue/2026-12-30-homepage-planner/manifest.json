@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-30-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v6.4 Chikmagalur (Mullayanagiri, Belur & Halebidu) + Goa & Gokarna template + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "7e92a374af5c914c7fe01cdcb41744a3c71a08e5ac8fc876e01dd10fd9f8fb22",
+   "base_sha256": "dff9c2eb052ecc551ac4de098e29bacb0b20569ff6c5da5ae3923c353acb0ff8",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 846099
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "e2feb7c3bf290e88162d06eb493370c4d36b68437c89db0485de5c79ec031eff",
+   "base_sha256": "5c0b9b2e2baf974853b3e5e3fbfb5bcfc36172e27149738450926075f7301c1b",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 835923
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "7e8d0c2a275d5dfe5670b199f613212193e808b42e113d251ce0e8ff65854942",
+   "base_sha256": "8192f61cbde025f54edc0d1517df2caa95839df2439892c9cab39cb9c76f521d",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 918309
+  }
+ ]
+}
