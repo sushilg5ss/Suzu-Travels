@@ -79,5 +79,6 @@
  "simhachalam": {"id": 39577, "path": "/pilgrimage-tours/simhachalam/", "kind": "temple", "label": "Simhachalam, Visakhapatnam", "blurb": "Varaha Narasimha under sandal paste on the lion's hill", "added": "2026-12-27"},
  "kanaka-durga-temple": {"id": 40717, "path": "/pilgrimage-tours/kanaka-durga-temple/", "kind": "temple", "label": "Kanaka Durga, Vijayawada", "blurb": "The golden Goddess on Indrakeeladri above the Krishna", "added": "2026-12-28"},
  "udupi-krishna-temple": {"id": 41828, "path": "/pilgrimage-tours/udupi-krishna-temple/", "kind": "temple", "label": "Udupi Sri Krishna, Karnataka", "blurb": "Child Krishna seen through a silver window", "added": "2026-12-29"},
- "pushkar-brahma-temple": {"id": 42626, "path": "/pilgrimage-tours/pushkar-brahma-temple/", "kind": "temple", "label": "Brahma Temple, Pushkar", "blurb": "Brahma's own temple beside a sacred desert lake", "added": "2026-12-30"}
+ "pushkar-brahma-temple": {"id": 42626, "path": "/pilgrimage-tours/pushkar-brahma-temple/", "kind": "temple", "label": "Brahma Temple, Pushkar", "blurb": "Brahma's own temple beside a sacred desert lake", "added": "2026-12-30"},
+ "srikalahasti": {"id": 43796, "path": "/pilgrimage-tours/srikalahasti/", "kind": "temple", "label": "Srikalahasti, Andhra Pradesh", "blurb": "Shiva as air, near Tirupati", "added": "2026-12-31"}
 }
