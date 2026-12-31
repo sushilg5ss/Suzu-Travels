@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-31-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v6.5 Murudeshwar + Kollur Mookambika, Gokarna\u2013Murudeshwar Hubballi round trip + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "340a3ba522e331bd6f0352087411e6397aed77a9449d9c8a00eb71798ae41ca6",
+   "base_sha256": "7e92a374af5c914c7fe01cdcb41744a3c71a08e5ac8fc876e01dd10fd9f8fb22",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 857279
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "80b91fc0343aef9b313f10512d537ad1fd0eeaef87fbc391467ceb8a647b6dc4",
+   "base_sha256": "e2feb7c3bf290e88162d06eb493370c4d36b68437c89db0485de5c79ec031eff",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 842587
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "10a2b03a8fe781f52f71463494c2d40a805577dad70e8df13e0cb68068b10619",
+   "base_sha256": "400320c986220628d731c60a74da89ed515c864f2eee3a684890dfe5b2246a6c",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 934377
+  }
+ ]
+}
