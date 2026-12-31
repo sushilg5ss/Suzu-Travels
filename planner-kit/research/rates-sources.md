@@ -212,3 +212,4 @@ SlickTrip (Google Hotels data), 15–16 Jan 2027, 2 adults, room only:
 
 ## Chikmagalur (30 Dec 2026, v6.4) — SlickTrip public listings, 15–16 Jan 2027, 2 adults, room only, 3★+
 - Silver Suite 3★ ₹1,684 · Tresca 3★ ₹2,619 · Rangi Taranga 3★ ₹3,181 · Chirooss Homestay 3★ ₹4,023 · Hotel Aadrika 3★ ₹4,210 · Punam Paravasha Resort 3★ ₹4,490 · Gateway Chikmagalur 4★ ₹18,804 → reuse class **coorg 6,200** (MAP, deluxe) — above the 3★ spread, below the one 4★ resort = higher side. No new class.
+| 2026-12-31 | Murudeshwar (class gokarna 6,800 reused) | SlickTrip 15–16 Jan 2027, 2 adults: guest houses/3★-type ₹2,251–3,845, RNS Residency 4★ ₹5,720 (room, breakfast at some) | slicktrip.com hotels search "Murudeshwar, Karnataka" | gokarna 6,800 stays above market ✓ |

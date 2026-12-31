@@ -2093,6 +2093,29 @@
   ]
  },
  {
+  "id": "kar-gokarna-murudeshwar",
+  "cat": "pilgrim",
+  "name": "Gokarna – Murudeshwar – Kollur Mookambika, Hubballi round trip",
+  "hi": "गोकर्ण – मुरुडेश्वर – कोल्लूर मूकाम्बिका, हुबली राउंड ट्रिप",
+  "start": "hubballi",
+  "end": "hubballi",
+  "stops": [
+   [
+    "gokarna",
+    2
+   ],
+   [
+    "murudeshwar",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family",
+   "beach"
+  ]
+ },
+ {
   "id": "goa-gokarna",
   "cat": "honeymoon",
   "name": "Goa & Gokarna — North Goa, South Goa and Gokarna beaches, Goa round trip",

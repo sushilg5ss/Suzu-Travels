@@ -500,6 +500,21 @@ const { chromium, devices } = require('playwright');
       r.chikmagalur = { checks, jan, tpl, tpl2, hi, ok: Object.values(checks).every(Boolean) };
       await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
     }
+    { // v6.5: Murudeshwar (temple, Raja Gopura, Kollur Mookambika day), Hubballi round trip; HI
+      const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
+      const open = async (d, p, l) => { const st = { v: 1, s: 'hubballi', e: 'hubballi', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
+      const mu = [['murudeshwar', 2]];
+      const jan = await open('2027-01-14', mu);
+      await p3.screenshot({ path: `${out}/${name}-4zk-murudeshwar.png`, fullPage: true });
+      await p3.evaluate(() => SuzuTripPlanner.load('kar-gokarna-murudeshwar')); await p3.waitForTimeout(900); const tpl = { days: await grab(), price: await p3.textContent('#price .big') };
+      await p3.screenshot({ path: `${out}/${name}-4zk-murudeshwar-trail.png`, fullPage: true });
+      const hi = await open('2027-01-14', mu, 'hi'); hi.englishLeft = (hi.days.join(' ') + hi.warns.join(' ')).match(/[A-Za-z]{4,}/g) || [];
+      await p3.screenshot({ path: `${out}/${name}-4zk-murudeshwar-hi.png`, fullPage: true });
+      const m = jan.days.map(t => t.split('Also possible')[0]); const m2 = tpl.days.map(t => t.split('Also possible')[0]);
+      const checks = { len: jan.days.length === 3 && tpl.days.length === 5, temple: /Murudeshwar Temple/.test(m.join(' ')), kollur: /Kollur Mookambika/.test(jan.days.join(' ')), trail: /Mahabaleshwar Temple/.test(m2.join(' ')) && /Murudeshwar Temple/.test(m2.join(' ')), hi: !hi.englishLeft.length && !hi.overflow, overflow: !jan.overflow };
+      r.murudeshwar = { checks, jan, tpl, hi, ok: Object.values(checks).every(Boolean) };
+      await p3.evaluate(() => { try { localStorage.removeItem('suzuTpLang'); } catch (e) {} });
+    }
     { // v5.8: Hampi + Badami (Aihole, Pattadakal), Bengaluru round trips; Kamalapura museum never on Friday; HI
       const grab = () => p3.$$eval('.tl-day', x => x.map(y => y.textContent.replace(/\s+/g, ' ').slice(0, 1100)));
       const open = async (d, p, l) => { const st = { v: 1, s: 'bengaluru', e: 'bengaluru', d, a: 2, c: 0, i: 0, r: 1, t: 'deluxe', m: 'MAP', k: 'auto', p, x: [] }; if (l) st.l = l; await p3.goto('about:blank'); await p3.goto(base + '#t=' + v1(st), { waitUntil: 'load' }); await p3.waitForTimeout(1000); return { days: await grab(), warns: await p3.$$eval('#warns .warn', x => x.map(y => y.textContent)), price: await p3.textContent('#price .big'), overflow: await p3.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1) }; };
