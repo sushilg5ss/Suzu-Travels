@@ -1,0 +1,16 @@
+{
+ "id": "2027-01-01-homepage-ui",
+ "agent": "CEO Desk",
+ "summary": "Homepage UI: brand bottom bar, single planner, season guides folded, chat bubble off on phones",
+ "files": [
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "92648dfa6457b424d290c67cff7a3e308f17f51040f5e6f9e9e4313992f291f6",
+   "base_sha256": "10a2b03a8fe781f52f71463494c2d40a805577dad70e8df13e0cb68068b10619",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 936938
+  }
+ ]
+}
