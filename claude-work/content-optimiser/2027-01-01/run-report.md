@@ -1,0 +1,4 @@
+# Existing-Content Optimiser — 1 Jan 2027 (track 1 GEO + monthly entity check)
+Changed: 16403 /delhi-to-kalpa/ (winter bullet, Not-Kalap bullet, reverse distance, Trekgo/Rome2rio credits removed, FAQ 6→8; undo 49663bc07393622f95aa041fb6692ac9 … ecd7f24088d5febaa5f516d13fd6de8e) · 16232 /kalpa-in-winter/ (28–29 Dec spell, Updated 1 Jan; undo 64f94c9dc96f26787f506d8fd9547bd1 … 42c2c5b78244cb52f9aa447f1ed97336). Verified purge + plain + ?v; FAQPage parses.
+Entity: robots allow-all + Content-Signal; llms.txt OK; homepage aggregateRating removed; phone consistent; street address 4 variants (homepage "NH-103, Shimla Dharamshala Highway", pages "NH-103 Roadside", certificates "NH103 Roadside, Kulahru, Tehsil Ghumarwin", about "NH-103 Roadside, Kulahru").
+Source: Amar Ujala 29 Dec 2026 https://www.amarujala.com/himachal-pradesh/rampur-bushahar/kinnaur-heavy-snowfall-kaza-connectivity-cut-maling-nh05-roads-closed-2026-12-29
