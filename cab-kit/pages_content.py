@@ -3855,3 +3855,213 @@ dict(slug="innova-crysta-on-rent", kind="vehicle", vehicle="crysta", route=None,
  related=[L("/tours/innova-crysta/","Innova Crysta (vehicle page)"),L("/tours/innova-crysta-71/","Innova Crysta 7+1"),L("/cabs/delhi-to-manali-taxi/","Delhi to Manali taxi"),L("/himachal-tour-packages/","Himachal tour packages")],
  wa="Hi Suzu Travels, I want an Innova Crysta with driver. Trip: ___ , dates: ___ , people: ___"),
 ]
+
+
+# 31 Dec 2026 (Cab SEO/QA): Rank Math titles/descriptions + WP page titles (= H1) of these 40 pages were changed
+# OUTSIDE the kit on 30 Dec 2026 ~22:36-22:42 IST (all fares checked = engine/page). Ported here so the kit = live.
+# 'wp_title' is the WordPress page title (H1) only; the kit 'title' (used inside the page body) is unchanged.
+_LIVE_SNIPPETS_20261230 = {
+ "amritsar-to-dalhousie-taxi": {
+  "seo_title": "Amritsar to Dalhousie Taxi Fare 2027: ₹2,999, 195 km",
+  "seo_desc": "Amritsar to Dalhousie taxi fare: sedan from ₹2,999, Innova Crysta from ₹5,099 one way. 195 km, 4.5–5 hours by Pathankot. Airport pickup, Khajjiar can be added.",
+  "wp_title": "Amritsar to Dalhousie Taxi Fare"
+ },
+ "amritsar-to-dharamshala-taxi": {
+  "seo_title": "Amritsar to Dharamshala Taxi Fare 2027: ₹2,999, 200 km",
+  "seo_desc": "Amritsar to Dharamshala and McLeod Ganj taxi fare: sedan from ₹2,999, Innova Crysta from ₹5,199 one way. 200 km, 4–5 hours by Pathankot. Airport pickup.",
+  "wp_title": "Amritsar to Dharamshala Taxi Fare"
+ },
+ "chandigarh-to-dharamshala-taxi": {
+  "seo_title": "Chandigarh to Dharamshala Taxi Fare 2027: ₹3,999, 240 km",
+  "seo_desc": "Chandigarh to Dharamshala taxi fare: sedan from ₹3,999, Innova Crysta from ₹6,899 one way. 240 km, 5.5–6.5 hours. Airport pickup, McLeod Ganj drop.",
+  "wp_title": "Chandigarh to Dharamshala Taxi Fare"
+ },
+ "chandigarh-to-kasauli-taxi": {
+  "seo_title": "Chandigarh to Kasauli Taxi Fare 2027: ₹2,499, 60 km",
+  "seo_desc": "Chandigarh to Kasauli taxi fare: sedan from ₹2,499, Innova Crysta from ₹4,499 one way. Distance 60 km, 1.5–2 hours by Parwanoo. Airport and hotel pickup.",
+  "wp_title": "Chandigarh to Kasauli Taxi Fare"
+ },
+ "chandigarh-to-kasol-taxi": {
+  "seo_title": "Chandigarh to Kasol Taxi Fare 2027: ₹4,699, 280 km",
+  "seo_desc": "Chandigarh to Kasol taxi fare: sedan from ₹4,699, Innova Crysta from ₹8,099 one way. 280 km, 7–8 hours by Mandi and Bhuntar. Airport and station pickup.",
+  "wp_title": "Chandigarh to Kasol Taxi Fare"
+ },
+ "chandigarh-to-manali-taxi": {
+  "seo_title": "Chandigarh to Manali Taxi Fare 2027: ₹4,199 Sedan, 290 km",
+  "seo_desc": "Chandigarh to Manali taxi fare: sedan from ₹4,199, Innova Crysta from ₹7,199 one way. 290 km, 7–8 hours by the Kiratpur–Mandi road. Airport and station pickup.",
+  "wp_title": "Chandigarh to Manali Taxi Fare"
+ },
+ "chandigarh-to-shimla-taxi": {
+  "seo_title": "Chandigarh to Shimla Taxi Fare 2027: ₹2,499, 115 km",
+  "seo_desc": "Chandigarh to Shimla taxi fare: sedan from ₹2,499, Innova Crysta from ₹4,499 one way. 115 km, 3–3.5 hours by Solan. Airport, station and hotel pickup.",
+  "wp_title": "Chandigarh to Shimla Taxi Fare"
+ },
+ "dalhousie-taxi-service": {
+  "seo_title": "Dalhousie Taxi Fare List 2027: Khajjiar, Chamba, Pathankot",
+  "seo_desc": "Dalhousie taxi fare list: Khajjiar, Chamba and Pathankot from ₹2,499 one way, Khajjiar full day ₹3,000, Dharamshala ₹2,499, Amritsar ₹2,999. Hotel pickup.",
+  "wp_title": "Dalhousie Taxi Service and Fare List"
+ },
+ "dehradun-to-mussoorie-taxi": {
+  "seo_title": "Dehradun to Mussoorie Taxi Fare 2027: ₹2,499, 35 km",
+  "seo_desc": "Dehradun to Mussoorie taxi fare: sedan from ₹2,499, Innova Crysta from ₹4,499 one way. 35 km, 1–1.5 hours. Railway station, airport and hotel pickup.",
+  "wp_title": "Dehradun to Mussoorie Taxi Fare"
+ },
+ "dehradun-to-rishikesh-taxi": {
+  "seo_title": "Dehradun to Rishikesh Taxi Fare 2027: ₹2,499, 45 km",
+  "seo_desc": "Dehradun to Rishikesh taxi fare: sedan from ₹2,499, Innova Crysta from ₹4,499 one way. 45 km, 1–1.5 hours. Railway station, hotel and airport pickup.",
+  "wp_title": "Dehradun to Rishikesh Taxi Fare"
+ },
+ "delhi-to-dharamshala-taxi": {
+  "seo_title": "Delhi to Dharamshala Taxi Fare 2027: ₹7,199, 475 km",
+  "seo_desc": "Delhi to Dharamshala taxi fare: sedan from ₹7,199, Innova Crysta from ₹12,399 one way. 475 km, 9–10 hours. Pickup in Delhi NCR, drop in McLeod Ganj.",
+  "wp_title": "Delhi to Dharamshala Taxi Fare"
+ },
+ "delhi-to-katra-taxi": {
+  "seo_title": "Delhi to Katra Taxi Fare 2027: ₹8,199 Sedan, 640 km",
+  "seo_desc": "Delhi to Katra taxi fare for Vaishno Devi: sedan from ₹8,199, Innova Crysta from ₹14,199 one way. 640 km, 11–12 hours. Pickup anywhere in Delhi NCR.",
+  "wp_title": "Delhi to Katra Taxi Fare"
+ },
+ "delhi-to-manali-taxi": {
+  "seo_title": "Delhi to Manali Taxi Fare 2027: ₹6,899 Sedan, 540 km",
+  "seo_desc": "Delhi to Manali taxi fare: sedan from ₹6,899, Innova Crysta from ₹11,999 one way. 540 km, 11–13 hours by Kiratpur and Mandi. Pickup anywhere in Delhi NCR.",
+  "wp_title": "Delhi to Manali Taxi Fare"
+ },
+ "delhi-to-mussoorie-taxi": {
+  "seo_title": "Delhi to Mussoorie Taxi Fare 2027: ₹3,999, 280 km",
+  "seo_desc": "Delhi to Mussoorie taxi fare: sedan from ₹3,999, Innova Crysta from ₹6,999 one way. 280 km, 5–6 hours by the Delhi–Dehradun Expressway. Delhi NCR pickup.",
+  "wp_title": "Delhi to Mussoorie Taxi Fare"
+ },
+ "delhi-to-shimla-taxi": {
+  "seo_title": "Delhi to Shimla Taxi Fare 2027: ₹5,199 Sedan, 345 km",
+  "seo_desc": "Delhi to Shimla taxi fare: sedan from ₹5,199, Innova Crysta from ₹8,999 one way. 345 km, 7–8 hours by Chandigarh and Solan. Pickup anywhere in Delhi NCR.",
+  "wp_title": "Delhi to Shimla Taxi Fare"
+ },
+ "haridwar-to-badrinath-taxi": {
+  "seo_title": "Haridwar to Badrinath Taxi Fare 2027: ₹5,299, 320 km",
+  "seo_desc": "Haridwar to Badrinath taxi fare: sedan from ₹5,299, Innova Crysta from ₹9,199 one way. 320 km, 9–11 hours by Joshimath. Pickup at the station or your hotel.",
+  "wp_title": "Haridwar to Badrinath Taxi Fare"
+ },
+ "haridwar-to-kedarnath-taxi": {
+  "seo_title": "Haridwar to Kedarnath Taxi Fare 2027: ₹3,899, 235 km",
+  "seo_desc": "Haridwar to Kedarnath taxi fare (drop at Sonprayag): sedan from ₹3,899, Innova Crysta from ₹6,799 one way. 235 km, 7–9 hours. Station and hotel pickup.",
+  "wp_title": "Haridwar to Kedarnath Taxi Fare"
+ },
+ "jammu-airport-taxi": {
+  "seo_title": "Jammu Airport to Katra Taxi Fare 2027: ₹2,499 One Way",
+  "seo_desc": "Jammu airport to Katra taxi fare: sedan from ₹2,499, Innova Crysta from ₹4,499 one way, 50 km. Pickup timed to your flight. Srinagar ₹6,399, Patnitop ₹2,499.",
+  "wp_title": "Jammu Airport Taxi"
+ },
+ "jammu-taxi-service": {
+  "seo_title": "Jammu Taxi Fare List 2027: Katra, Shiv Khori, Patnitop",
+  "seo_desc": "Jammu taxi fare list: Katra, Shiv Khori and Patnitop from ₹2,499 one way, full day ₹3,000, Srinagar ₹6,399. Jammu Tawi station and airport pickup.",
+  "wp_title": "Jammu Taxi Service and Fare List"
+ },
+ "jammu-to-delhi-taxi": {
+  "seo_title": "Jammu to Delhi Taxi Fare 2027: ₹7,599 Sedan, 590 km",
+  "seo_desc": "Jammu to Delhi taxi fare: sedan from ₹7,599, Innova Crysta from ₹13,099 one way. 590 km, 10–11 hours. Pickup in Jammu, drop anywhere in Delhi NCR.",
+  "wp_title": "Jammu to Delhi Taxi Fare"
+ },
+ "jammu-to-katra-taxi": {
+  "seo_title": "Jammu to Katra Taxi Fare 2027: ₹2,499 Sedan, 48 km",
+  "seo_desc": "Jammu to Katra taxi fare: hatchback ₹2,199, sedan ₹2,499, Innova Crysta ₹4,499 one way. 48 km, 1–1.5 hours. Pickup at Jammu Tawi, airport or hotel.",
+  "wp_title": "Jammu to Katra Taxi Fare"
+ },
+ "jammu-to-srinagar-taxi": {
+  "seo_title": "Jammu to Srinagar Taxi Fare 2027: ₹6,399 Sedan, 250 km",
+  "seo_desc": "Jammu to Srinagar taxi fare: sedan from ₹6,399, Innova Crysta from ₹11,099 one way. 250 km, 6–8 hours by the Banihal tunnels. Jammu Tawi and airport pickup.",
+  "wp_title": "Jammu to Srinagar Taxi Fare"
+ },
+ "kalka-to-shimla-taxi": {
+  "seo_title": "Kalka to Shimla Taxi Fare 2027: ₹2,499 Sedan, 85 km",
+  "seo_desc": "Kalka to Shimla taxi fare: sedan from ₹2,499, Innova Crysta from ₹4,499 one way. 85 km, 2.5–3 hours. Station pickup, useful while the toy train is cut short.",
+  "wp_title": "Kalka to Shimla Taxi Fare"
+ },
+ "kathgodam-to-nainital-taxi": {
+  "seo_title": "Kathgodam to Nainital Taxi Fare 2027: ₹2,499, 35 km",
+  "seo_desc": "Kathgodam to Nainital taxi fare for a private car: sedan from ₹2,499, Innova Crysta from ₹4,499 one way. 35 km, 1–1.5 hours. Station pickup, hotel drop.",
+  "wp_title": "Kathgodam to Nainital Taxi Fare"
+ },
+ "katra-taxi-service": {
+  "seo_title": "Katra Taxi Fare List 2027: Shiv Khori, Patnitop, Jammu",
+  "seo_desc": "Katra taxi fare list: Shiv Khori, Patnitop and Jammu from ₹2,499 one way, full day ₹3,000, Srinagar ₹5,899. Sedan, Ertiga and Innova Crysta rates in one table.",
+  "wp_title": "Katra Taxi Service and Fare List"
+ },
+ "katra-to-srinagar-taxi": {
+  "seo_title": "Katra to Srinagar Taxi Fare 2027: ₹5,899 Sedan, 230 km",
+  "seo_desc": "Katra to Srinagar taxi fare: sedan from ₹5,899, Innova Crysta from ₹10,199 one way. 230 km, 6–8 hours by the Banihal tunnels. Hotel and SVDK station pickup.",
+  "wp_title": "Katra to Srinagar Taxi Fare"
+ },
+ "manali-to-chandigarh-taxi": {
+  "seo_title": "Manali to Chandigarh Taxi Fare 2027: ₹4,199, 290 km",
+  "seo_desc": "Manali to Chandigarh taxi fare: sedan from ₹4,199, Innova Crysta from ₹7,199 one way. 290 km, 7–8 hours by Mandi and Kiratpur. Airport and station drop.",
+  "wp_title": "Manali to Chandigarh Taxi Fare"
+ },
+ "manali-to-delhi-taxi": {
+  "seo_title": "Manali to Delhi Taxi Fare 2027: ₹6,899 Sedan, 540 km",
+  "seo_desc": "Manali to Delhi taxi fare: sedan from ₹6,899, Innova Crysta from ₹11,999 one way. 540 km, 11–13 hours by Mandi and Kiratpur. Delhi NCR and airport drop.",
+  "wp_title": "Manali to Delhi Taxi Fare"
+ },
+ "manali-to-leh-taxi": {
+  "seo_title": "Manali to Leh Taxi Fare 2027: ₹10,399 Sedan, 430 km",
+  "seo_desc": "Manali to Leh taxi fare: sedan from ₹10,399, Innova Crysta from ₹17,899 one way. 430 km over two days by Jispa and Sarchu. Season June to October.",
+  "wp_title": "Manali to Leh Taxi Fare"
+ },
+ "mussoorie-taxi-service": {
+  "seo_title": "Mussoorie Taxi Fare List 2027: Surkanda Devi, Dhanaulti",
+  "seo_desc": "Mussoorie taxi fare list: Kempty, Dhanaulti and Surkanda Devi full day ₹3,000, Dehradun and Rishikesh from ₹2,499, Delhi ₹3,999. Hotel and station pickup.",
+  "wp_title": "Mussoorie Taxi Service and Fare List"
+ },
+ "nainital-taxi-service": {
+  "seo_title": "Nainital Taxi Fare List 2027: Kathgodam, Kainchi Dham",
+  "seo_desc": "Nainital taxi fare list: Kathgodam ₹2,499, Kainchi Dham with Bhimtal and Sattal full day ₹3,000, Mukteshwar and Ranikhet ₹2,499, Delhi ₹4,199. Hotel pickup.",
+  "wp_title": "Nainital Taxi Service and Fare List"
+ },
+ "pathankot-taxi-service": {
+  "seo_title": "Pathankot Taxi Fare List 2027: Dalhousie, McLeod Ganj",
+  "seo_desc": "Pathankot taxi fare list: Dalhousie, Khajjiar, Dharamshala, Amritsar and Katra from ₹2,499 one way, full day ₹3,000. Pickup at Cantt and Junction stations.",
+  "wp_title": "Pathankot Taxi Service"
+ },
+ "pathankot-to-dalhousie-taxi": {
+  "seo_title": "Pathankot to Dalhousie Taxi Fare 2027: ₹2,499, 80 km",
+  "seo_desc": "Pathankot to Dalhousie taxi fare: sedan from ₹2,499, Innova Crysta from ₹4,499 one way. 80 km, 2.5–3 hours by Banikhet. Station pickup, Khajjiar can be added.",
+  "wp_title": "Pathankot to Dalhousie Taxi Fare"
+ },
+ "pathankot-to-dharamshala-taxi": {
+  "seo_title": "Pathankot to Dharamshala Taxi Fare 2027: ₹2,499, 90 km",
+  "seo_desc": "Pathankot to Dharamshala and McLeod Ganj taxi fare: sedan from ₹2,499, Innova Crysta from ₹4,499 one way. 90 km, 2.5–3 hours. Station pickup, hotel drop.",
+  "wp_title": "Pathankot to Dharamshala Taxi Fare"
+ },
+ "shimla-taxi-service": {
+  "seo_title": "Shimla Taxi Fare List 2027: Kufri, Narkanda, Chail, Kalka",
+  "seo_desc": "Shimla taxi fare list: Kufri and Mashobra full day ₹2,500, Chail or Narkanda ₹3,000, Kalka station ₹2,299, Manali ₹4,899. Sedan, Ertiga and Innova rates.",
+  "wp_title": "Shimla Taxi Service and Fare List"
+ },
+ "shimla-to-manali-taxi": {
+  "seo_title": "Shimla to Manali Taxi Fare 2027: ₹4,899 Sedan, 250 km",
+  "seo_desc": "Shimla to Manali taxi fare: sedan from ₹4,899, Innova Crysta from ₹8,499 one way. 250 km, 7–8 hours by Bilaspur, Mandi and Kullu. Hotel to hotel.",
+  "wp_title": "Shimla to Manali Taxi Fare"
+ },
+ "srinagar-taxi-service": {
+  "seo_title": "Srinagar Taxi Fare List 2027: Gulmarg, Pahalgam, Sonmarg",
+  "seo_desc": "Srinagar taxi fare list: Gulmarg, Pahalgam and Sonmarg day trips from ₹3,000, one way from ₹2,499, Jammu ₹6,399. Airport, houseboat and hotel pickup.",
+  "wp_title": "Srinagar Taxi Service and Fare List"
+ },
+ "srinagar-to-gulmarg-taxi": {
+  "seo_title": "Srinagar to Gulmarg Taxi Fare 2027: ₹2,499, Day Trip ₹3,000",
+  "seo_desc": "Srinagar to Gulmarg taxi fare: sedan from ₹2,499 one way, day trip from ₹3,000, Innova Crysta from ₹4,499. 50 km, 1.5–2 hours by Tangmarg. Airport pickup.",
+  "wp_title": "Srinagar to Gulmarg Taxi Fare"
+ },
+ "srinagar-to-leh-taxi": {
+  "seo_title": "Srinagar to Leh Taxi Fare 2027: ₹10,799 Sedan, 420 km",
+  "seo_desc": "Srinagar to Leh taxi fare: sedan from ₹10,799, Innova Crysta from ₹18,599 one way. 420 km over two days by Sonamarg, Zojila and Kargil. Season Apr–Nov.",
+  "wp_title": "Srinagar to Leh Taxi Fare"
+ },
+ "srinagar-to-pahalgam-taxi": {
+  "seo_title": "Srinagar to Pahalgam Taxi Fare 2027: ₹2,499, 95 km",
+  "seo_desc": "Srinagar to Pahalgam taxi fare: sedan from ₹2,499, Innova Crysta from ₹4,499 one way. 95 km, 2.5–3 hours. Airport, houseboat and hotel pickup, day trips too.",
+  "wp_title": "Srinagar to Pahalgam Taxi Fare"
+ }
+}
+for _p in PAGES:
+    if _p['slug'] in _LIVE_SNIPPETS_20261230:
+        _p.update(_LIVE_SNIPPETS_20261230[_p['slug']])
