@@ -877,5 +877,15 @@
   "added": "2026-12-30",
   "peak_id": "harmukh",
   "commercial": false
+ },
+ "pauhunri": {
+  "id": 43726,
+  "path": "/mountains-of-india/pauhunri/",
+  "kind": "peak",
+  "label": "Pauhunri",
+  "blurb": "7,128 m · Sikkim border peak where Kellas set an unknown world height record in 1911",
+  "added": "2026-12-31",
+  "peak_id": "pauhunri",
+  "commercial": false
  }
 }

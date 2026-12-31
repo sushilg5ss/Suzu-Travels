@@ -1,0 +1,246 @@
+{
+ "kind": "peak",
+ "path": "/mountains-of-india/pauhunri/",
+ "peak_id": "pauhunri",
+ "title": "Pauhunri (7,128 m), Sikkim: Kellas's 1911 Record Peak",
+ "seo_title": "Pauhunri (7,128 m): Kellas's 1911 Record Peak in Sikkim",
+ "seo_desc": "Pauhunri (7,128 m) in North Sikkim: Kellas's 1911 climb, the world height record nobody knew of, its five known ascents and why no one climbs it now.",
+ "focus": "pauhunri",
+ "commercial": false,
+ "label": "Pauhunri",
+ "blurb": "7,128 m · Sikkim border peak where Kellas set an unknown world height record in 1911",
+ "verified": "31 Dec 2026",
+ "kicker": "North Sikkim · India–Tibet border · 7,128 m · restricted",
+ "tag": "The 1911 record nobody knew about.",
+ "sub": "Pauhunri is a 7,128 m peak on the border of North Sikkim and Tibet, above the glaciers where the Teesta river begins. In June 1911 the Scottish chemist Alexander Kellas and two Sherpas reached its top, the highest summit anyone had climbed, though no one realised it for decades. This guide gives the height, the five known ascents, the old routes and why nobody has climbed it since 1989.",
+ "chips": [
+  [
+   "7,128 m",
+   "23,386 ft"
+  ],
+  [
+   "1911",
+   "Kellas's first ascent"
+  ],
+  [
+   "1911–1928",
+   "highest summit climbed"
+  ],
+  [
+   "Teesta",
+   "rises below it"
+  ],
+  [
+   "Restricted",
+   "no ascent since 1989"
+  ]
+ ],
+ "hero_alt": "Generic Himalayan snow and glacier scenes (stock footage, not Pauhunri itself) with an altitude read-out rising from the 1989 base camp at 5,100 m and Camp 2 at 6,210 m to the 7,128 m summit of Pauhunri",
+ "ladder_alt": "Animated chart of the highest summits reached, in order: Trisul (7,120 m, first climbed 1907), Pauhunri (7,128 m, 1911) and Kamet (7,756 m, 1931), drawn at their true heights; Pauhunri held the height record from 1911 to 1928",
+ "q": "How high is Pauhunri, and where is it?",
+ "answer": "<b>Pauhunri is 7,128 m (23,386 ft) high</b> in most sources; a newer survey gives 7,107 m. It stands on the India–Tibet border in North Sikkim, about 75 km north-east of Kangchenjunga, and the Teesta river rises from the glaciers below it. Alexander Kellas first climbed it on 14 June 1911. See it among <a href=\"/mountains-of-india/sikkim/\">Sikkim's highest peaks</a>.",
+ "facts": [
+  [
+   "Height",
+   "7,128 m / 23,386 ft (also 7,125 m; 7,107 m in a newer survey)"
+  ],
+  [
+   "Location",
+   "North Sikkim, on the India–Tibet border, about 75 km NE of Kangchenjunga"
+  ],
+  [
+   "Range",
+   "Sikkim Himalaya (Dongkya)"
+  ],
+  [
+   "First ascent",
+   "14 June 1911, Alexander Kellas with two Sherpas"
+  ],
+  [
+   "Record",
+   "Highest summit climbed on Earth, 1911 to 1928"
+  ],
+  [
+   "River",
+   "The Teesta rises from the glaciers below it"
+  ],
+  [
+   "Known ascents",
+   "About five: 1911, 1945, 1949, an Army team c. 1986–88, 1989"
+  ],
+  [
+   "Status 2026",
+   "Restricted border area; no ascent recorded since 1 November 1989"
+  ]
+ ],
+ "intro": [
+  "<b>Status, checked December 2026: restricted, information only.</b> Pauhunri stands in a restricted border area of North Sikkim, and no ascent has been recorded since a Sikkim team climbed it on 1 November 1989. Climbing here needs state and defence clearances; confirm with the IMF and Sikkim Tourism before any plan. Suzu does not sell this climb; see the <a href=\"#list\">Himachal alternatives</a> below.",
+  "<b>One peak, three heights.</b> Most sources, and our dataset, give <b>7,128 m (23,386 ft)</b>. Some give 7,125 m, and Eberhard Jurgalski's updated survey puts it at <b>7,107 m</b>, with a prominence of 2,014 m. Wilfrid Noyce, who climbed it in 1945, wrote 23,385 ft.",
+  "<b>Where it stands.</b> Pauhunri rises on the Sikkim–Tibet border at about 27°57′N 88°50′E, some 75 km north-east of Kangchenjunga. The Teesta Khangtse glacier lies below it and the Teesta river begins here; Cholamo (Tso Lhamo) lake, at about 5,099 m, is close by and is not open to tourists. Compare it with India's other giants on our <a href=\"/mountains-of-india/highest-peaks-in-india/\">list of India's highest peaks</a>, or start with the wider <a href=\"/mountains-of-india/\">mountains of India</a> guide."
+ ],
+ "route_h2": "Pauhunri routes: the old lines from Lachen",
+ "route_text": [
+  "<b>History, not an itinerary.</b> Every known approach starts at Lachen in North Sikkim, and only the northern routes are known. In 1911 Kellas went via Lhonak lake and the upper Lhonak glacier, up a steep, loose section to a north-west col, then along the north-east ridge. Noyce came up the north-east (Tibetan) flank in 1945, and the 1989 Sikkim team climbed from the Chholamo glacier.",
+  "The table gives the two dated camp ladders that were published. The 1945 heights were recorded in feet and are converted here. Kellas left no camp heights for 1911."
+ ],
+ "route": [
+  {
+   "name": "Base camp, 1945",
+   "m": 5182,
+   "note": "Noyce, NE (Tibetan) flank · 17,000 ft"
+  },
+  {
+   "name": "Base camp, 1989",
+   "m": 5100,
+   "note": "Chholamo glacier · Sonam Gyatso Mountaineering Institute"
+  },
+  {
+   "name": "Camp 1, 1945",
+   "m": 5944,
+   "note": "Noyce · 19,500 ft"
+  },
+  {
+   "name": "Camp 2, 1989",
+   "m": 6210,
+   "note": "7.5-hour summit push from here"
+  },
+  {
+   "name": "Camp 2, 1945",
+   "m": 6401,
+   "note": "Noyce · 21,000 ft"
+  },
+  {
+   "name": "Pauhunri summit",
+   "m": 7128,
+   "note": "Reached 1 Nov 1989 (last recorded ascent)"
+  }
+ ],
+ "difficulty_h2": "How hard is Pauhunri, and what can you climb instead?",
+ "difficulty": [
+  "Pauhunri is a glaciated 7,000 m peak of snow, ice and rock. Its known northern routes are graded about <b>PD+ to AD</b> on the Alpine scale, not extreme by Himalayan standards, but the altitude, the long approach from Lachen and the border location make it a full expedition, and it is closed to ordinary climbers for now.",
+  "Want a Himalayan summit you can actually book? Look west to Himachal: <a href=\"/mountains-of-india/friendship-peak/\">Friendship Peak</a> (5,289 m) above Manali is the classic first snow summit, <a href=\"/mountains-of-india/yunam-peak/\">Yunam</a> (6,111 m) in Lahaul is a natural first 6,000er, and <a href=\"/mountains-of-india/deo-tibba/\">Deo Tibba</a> (6,001 m) is the technical next step."
+ ],
+ "skills": [
+  [
+   "Altitude",
+   "Camps above 5,000 m and a summit above 7,000 m."
+  ],
+  [
+   "Glacier travel",
+   "Rope, crampons and ice axe on the Lhonak or Chholamo glaciers."
+  ],
+  [
+   "Mixed ground",
+   "Steep, loose sections like the one Kellas met below the north-west col."
+  ],
+  [
+   "Paperwork",
+   "State and defence clearances plus IMF permission for a border peak."
+  ]
+ ],
+ "table": {
+  "ids": [
+   "trisul-i",
+   "pauhunri",
+   "jongsong-peak",
+   "kamet",
+   "mount-yunam",
+   "deo-tibba",
+   "friendship-peak"
+  ],
+  "label": "Record peaks",
+  "h2": "Pauhunri among the record summits, and what you can climb instead",
+  "text": [
+   "<b>A record that changed hands.</b> <a href=\"/mountains-of-india/trisul/\">Trisul (7,120 m)</a> became the highest summit ever climbed in 1907. Kellas topped it by 8 m on Pauhunri in 1911, and that record stood until Lenin Peak in September 1928. In Sikkim, Jongsong Peak (7,462 m) took the record in June 1930, and <a href=\"/mountains-of-india/kamet/\">Kamet (7,756 m)</a> in 1931. The full timeline is on our <a href=\"/mountains-of-india/records/\">Indian mountaineering records</a> page.",
+   "The last three rows are Himachal climbs you can book today. Suzu arranges climbs in Himachal only; we pair you with a registered Himachal outfitter and certified guides."
+  ]
+ },
+ "permits_h2": "Can you climb Pauhunri today? Permits and access",
+ "permits": [
+  "<b>Restricted border peak.</b> Pauhunri lies in a restricted border area of North Sikkim, and no ascent is recorded after 1989. Climbing here needs state and defence clearances as well as permission from the Indian Mountaineering Foundation (IMF); confirm the current position with the IMF and Sikkim Tourism before any plan.",
+  "<b>Who issues Sikkim permits is still open.</b> In November 2025 the IMF asked to become the single-window permit authority for expeditions in Sikkim; Sikkim tourism and mountaineering bodies opposed the idea in January 2026, and we found no decision. For how permits work on India's open peaks, read our <a href=\"/mountains-of-india/imf-permit-fees/\">IMF permit and peak fees guide</a> and <a href=\"/mountains-of-india/mountaineering-in-india/\">mountaineering in India for foreign climbers</a>."
+ ],
+ "gear_h2": "What a 7,000 m glacier peak demands",
+ "gear": [
+  "Double or high-altitude mountaineering boots that take crampons",
+  "Ice axe, crampons, harness, helmet and glacier rope",
+  "A four-season tent and a sleeping bag for nights well below freezing",
+  "Down suit or heavy down jacket, shell layers and expedition mitts",
+  "Glacier sunglasses (UV400), goggles, sunscreen and lip balm",
+  "Stove and fuel to melt snow for water at high camps"
+ ],
+ "history_h2": "History of Pauhunri: Kellas, Noyce and the last ascent",
+ "history": [
+  "<b>14 June 1911: an unknown record.</b> Alexander Kellas, a Scottish chemist born in Aberdeen in 1868, reached the top with two Sherpas recorded as 'Sony' and 'Tuny's brother', without supplementary oxygen. Maps of the day under-estimated Pauhunri's height, so nobody knew it was the highest summit ever climbed until much later. The same year he also climbed Chomiomo. Kellas made at least ten first ascents above 6,100 m and died in 1921 on his way to the Everest reconnaissance.",
+  "<b>1934: an attempt.</b> Gourlay and Auden tried roughly the same route in late October; no summit is recorded.",
+  "<b>September 1945: the second ascent.</b> Wilfrid Noyce, with Angtharkay and Namgar, climbed the north-east (Tibetan) flank from a base camp at 17,000 ft and reached the top at 1.15 pm, 16½ days after leaving Delhi, on a 28-day leave trip with Tilly, who climbed Chomiomo. Noyce wrote it up in the Himalayan Journal.",
+  "<b>June 1949 and the Army years.</b> Robert Walter, a French headmaster from Pondicherry, made the third ascent in June 1949. An Indian Army team climbed it from the Chholamo glacier by the north col around 1986–88; records disagree on the exact year.",
+  "<b>1 November 1989: the last recorded ascent.</b> Nawang Kalden, Nima Wangchu and Pasang Lhakpa of the Sonam Gyatso Mountaineering Institute reached the top from a base camp at 5,100 m and Camp 2 at 6,210 m. In all, about ten people have stood on Pauhunri in five known ascents, and there is no evidence of any since."
+ ],
+ "quote_h2": "Inspired by Pauhunri? Climb a Himalayan peak in Himachal",
+ "quote_text": "Suzu arranges climbs in Himachal only, and Pauhunri is a restricted Sikkim border peak, so we do not sell it. If you want your own Himalayan summit, Friendship Peak, Yunam and Deo Tibba have real seasons and permits. Tell us your dates, team size and experience, and we pair you with a registered Himachal outfitter and certified guides. Price: Get Quote.",
+ "faq_h2": "Pauhunri: questions people ask",
+ "faqs": [
+  [
+   "How high is Pauhunri?",
+   "7,128 m (23,386 ft) in most sources and in our dataset. Some sources give 7,125 m, and a newer survey by Eberhard Jurgalski gives 7,107 m."
+  ],
+  [
+   "Who first climbed Pauhunri?",
+   "Alexander Kellas, with two Sherpas recorded as 'Sony' and 'Tuny's brother', on 14 June 1911, from the Lhonak glacier via a north-west col and the north-east ridge."
+  ],
+  [
+   "Why is Pauhunri famous?",
+   "From 1911 until Lenin Peak in 1928 it was the highest summit anyone had climbed. Nobody knew it at the time, because maps under-estimated its height."
+  ],
+  [
+   "Is the Teesta river from Pauhunri?",
+   "Yes. The Teesta rises from the glaciers below Pauhunri, including the Teesta Khangtse glacier, close to Cholamo (Tso Lhamo) lake."
+  ],
+  [
+   "Where is Pauhunri?",
+   "In North Sikkim, on the border with Tibet, about 75 km north-east of Kangchenjunga. Every known approach starts at Lachen."
+  ],
+  [
+   "Can you climb Pauhunri today?",
+   "Not as an ordinary expedition. It is in a restricted border area, it needs state and defence clearances plus IMF permission, and no ascent is recorded after 1989."
+  ],
+  [
+   "How many times has Pauhunri been climbed?",
+   "About five recorded ascents by roughly ten people: 1911, 1945, 1949, an Indian Army team around 1986–88, and 1 November 1989."
+  ],
+  [
+   "Which peak broke Trisul's height record?",
+   "Pauhunri. Trisul (7,120 m) was the highest summit climbed from 1907; Kellas's 1911 ascent of Pauhunri (7,128 m) beat it."
+  ]
+ ],
+ "sources": [
+  [
+   "Wikipedia — Pauhunri",
+   "https://en.wikipedia.org/wiki/Pauhunri"
+  ],
+  [
+   "Explorersweb — Forgotten 7,000ers: Pauhunri",
+   "https://explorersweb.com/forgotten-7000ers-pauhunri/"
+  ],
+  [
+   "W. Noyce & D. Tilly, 'Chomiomo and Pauhunri', Himalayan Journal 13",
+   "https://www.himalayanclub.org/hj/13/6/chomiomo-and-pauhunri/"
+  ],
+  [
+   "Wikipedia — Alexander Kellas",
+   "https://en.wikipedia.org/wiki/Alexander_Kellas"
+  ],
+  [
+   "Wikipedia — Trisul (1907 height record)",
+   "https://en.wikipedia.org/wiki/Trisul"
+  ],
+  [
+   "Sikkim Express, 11 Jan 2026 — Sikkim tourism stakeholders oppose IMF proposal to be single-window authority",
+   "https://sikkimexpress.com/news-details/sikkim-tourism-stakeholders-oppose-imf-proposal-to-be-single-window-authority-on-mountaineering-permits"
+  ]
+ ],
+ "sameAs": [
+  "https://en.wikipedia.org/wiki/Pauhunri"
+ ]
+}
