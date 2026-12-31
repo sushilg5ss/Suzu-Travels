@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "ghats",
+  "sky": "dawn",
+  "deva": "लिंगराज",
+  "kicker": "Ekamra Kshetra · Bhubaneswar, Odisha",
+  "beats": [
+   "Shiva rests in a mango grove",
+   "Parvati walks here as Gopalini",
+   "Kritti and Vasa fall beneath her feet",
+   "Shiva stays as Harihara, Lord Lingaraj"
+  ]
+ },
+ "story": {
+  "title": "The legend of Lingaraj",
+  "beats": [
+   {"arch": "hills", "sky": "dawn", "line": "Tradition says Shiva loved a quiet mango grove called Ekamra"},
+   {"arch": "devi", "sky": "dusk", "line": "Parvati came here in the form of Gopalini, a cowherd woman"},
+   {"arch": "lake", "sky": "night", "line": "She brought the demons Kritti and Vasa down beneath her feet"},
+   {"arch": "ghats", "sky": "saffron", "line": "Shiva is believed to stay here as Lingaraj, Shiva and Vishnu in one"}
+  ]
+ }
+}

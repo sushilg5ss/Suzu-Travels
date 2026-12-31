@@ -1,0 +1,23 @@
+{
+ "hero": {
+  "arch": "gopuram-sea",
+  "sky": "dusk",
+  "deva": "तिरुचेंदूर",
+  "kicker": "Murugan by the sea · Tamil Nadu",
+  "beats": [
+   "Surapadman troubles the gods",
+   "Murugan camps by the sea",
+   "His vel splits the mango tree",
+   "A peacock and a rooster are born"
+  ]
+ },
+ "story": {
+  "title": "The legend of Tiruchendur",
+  "beats": [
+   {"arch": "pillar", "sky": "night", "line": "Tradition says the asura Surapadman won great boons and troubled the gods"},
+   {"arch": "gopuram-sea", "sky": "dusk", "line": "Murugan took up his vel and camped with his army on this shore"},
+   {"arch": "gopuram-sea", "sky": "night", "line": "Surapadman hid in the sea as a mango tree, and the vel split it in two"},
+   {"arch": "gopuram-sea", "sky": "dawn", "line": "One half became his peacock, the other the rooster on his flag"}
+  ]
+ }
+}
