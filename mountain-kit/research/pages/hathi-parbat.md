@@ -1,4 +1,4 @@
-# Hathi Parvat (6,727 m): The Elephant Peak above Joshimath — fact pack
+# Hathi Parvat (6,727 m): The Elephant Peak near the Valley of Flowers — fact pack
 slug: hathi-parbat · kind: peak · path: /mountains-of-india/hathi-parbat/ · peak_id: hathi-parbat
 researched: 2026-11-23 · status: researched
 Suggested H1: "Hathi Parvat (6,727 m): The Elephant Peak of Garhwal" · SEO title (≤60): "Hathi Parvat (6,727 m): Elephant Peak History & Legend" (54)
@@ -33,7 +33,7 @@ Slug note: URL uses the dataset id `hathi-parbat`; page copy should lead with th
 No published camp ladder found (HJ 45 "Central Garhwal and Kumaon" was behind a bot wall this run). **The page must not show a camp table or a route-profile video.** Approach points only:
 | Point | Altitude (m) | Note | Source |
 |---|---|---|---|
-| Joshimath (viewpoint) | ~1,875 (dataset/known town height — verify before use; else omit) | best view of the peak | [5] |
+| ~~Joshimath (viewpoint)~~ | — | struck 1 Jan 2027 (Joshimath-view source dead; see Do not say) | — |
 | Govindghat (road-head) | ~1,800 (omit if unverified) | 18 km bridle path to Ghangaria | [1] |
 | Ghangaria | ~3,050 (omit if unverified) | Valley of Flowers / Hemkund base; approach side | [1] |
 | Summit | 6,727 | 6–7 Jun 1963 | [1] [2] |
@@ -51,7 +51,7 @@ Altitudes of Joshimath/Govindghat/Ghangaria are **not** sourced in this pack →
 ## Questions people ask
 1. **How high is Hathi Parvat?** 6,727 m (22,070 ft).
 2. **Why is it called Hathi Parvat?** "Hathi" means elephant — its outline is likened to an elephant; it is also called Elephant Peak.
-3. **Where can I see Hathi Parvat?** Best from Joshimath; it rises in Chamoli district near the Bhyundar valley.
+3. **Where is Hathi Parvat?** In Chamoli district near the Bhyundar valley and the Valley of Flowers; it is reached from Vishnuprayag or Ghangaria. (1 Jan 2027: Joshimath-view answer struck.)
 4. **What is the legend of Hathi Parvat?** Two rocks on its spur are said to be the crow Kakbhushundi and the eagle Garuda, talking about the universe (Ramayana tradition).
 5. **Who first climbed Hathi Parvat?** An eight-member Indian team including Sonam Gyatso and Sonam Wangyal, on 6–7 June 1963.
 6. **Is Hathi Parvat near the Valley of Flowers?** Yes, one approach starts from Ghangaria, the base for the Valley of Flowers.
@@ -59,14 +59,14 @@ Altitudes of Joshimath/Govindghat/Ghangaria are **not** sourced in this pack →
 8. **Is Kakbhushundi Tal below Hathi Parvat?** Yes, the lake lies in its vicinity.
 
 ## Media notes for the Visual Studio
-- No camp data → **hero "words"** instead of steps: "6,727 m / Elephant Peak" · "Seen from / Joshimath" · "First climbed / June 1963" · "Crow & Garuda / the legend". Or a **ladder** (preferred explainer, no profile): nilkantha → hathi-parbat → dunagiri → kamet (heights from dataset; label "Peaks around Joshimath").
+- No camp data → **hero "words"** instead of steps: "6,727 m / Elephant Peak" · "Near the / Valley of Flowers" (1 Jan 2027: was "Seen from / Joshimath" — struck) · "First climbed / June 1963" · "Crow & Garuda / the legend". Or a **ladder** (preferred explainer, no profile): nilkantha → hathi-parbat → dunagiri → kamet (heights from dataset; label "Peaks around Joshimath").
 - Photos: px-38930225 (range under cloud), px-15148510 (aerial snowfield), px-28409954 (roped glacier crossing). **No verified Hathi Parvat photo**; never caption a generic peak as Hathi Parvat.
 
 ## Do not say
 - (30 Dec) "Best seen from Joshimath" / "watches over Joshimath" / Joshimath as "best viewpoint" — its only source (euttaranchal tourism/hathi-parvat.php) is dead (410) and no live source names it. Keep ONLY if an archived copy of that page (web.archive.org) can be cited; otherwise drop.
 - 27,070 ft (AAJ misprint); "Lt Sisodia" (the rank belongs to Lt Kaushal).
 - An expedition leader's name, route, camps or glacier — not in readable sources.
-- "Visible from Auli/Hemkund" — only Joshimath is sourced.
+- "Visible from Auli/Hemkund/Joshimath" — no live source names any viewpoint (30 Dec / 1 Jan).
 - "On the 83-peak open list" — unconfirmed.
 - "Part of the Kamet group" (old dataset wording, removed 23 Nov).
 
