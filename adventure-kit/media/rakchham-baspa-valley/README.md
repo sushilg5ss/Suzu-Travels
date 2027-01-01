@@ -1,0 +1,17 @@
+# rakchham-baspa-valley media (Visual Studio, 1 Jan 2027)
+
+HyperFrames 0.8.85. Compositions: rakchham-baspa-valley-{hero,explainer,reel}.html (fonts in assets/fonts/ and photos in assets/ not committed; photo files listed below). Media commit: see the Media block on the board / the commit that added this folder.
+
+- hero.mp4 (1.49 MB) / hero.webm (1.72 MB) / poster.webp (118 KB): 12 s seamless loop (seam 1.0/255). Baspa river over boulders at Chitkul → the valley between Sangla and Chitkul → snow ridges of the upper Baspa → back to the river. Right half: "Rakchham / on the Baspa river / Meadows & camps, Sangla to Chitkul", gold route line Sangla → Rakchham → Chitkul with a moving dot and altitude counter (~2,620 → ~3,000 → ~3,450 m); rotating ~3,000 m / ~12–15 km above Sangla / Camps Apr–Oct / Winter: Sangla; facts Indians: no permit, carry ID / BSNL only, often no signal / Road often blocked after snow / Stay + cab · Get Quote. On-frame credit: Baspa valley near Chitkul · CC BY-SA 4.0 Sukanya Ray, Marsmux, Shivendujha.
+- explainer.mp4 (222 KB) / explainer.webm (273 KB) / explainer-poster.webp (58 KB, last frame): 12 s 1920×1080 "Up the Baspa to Rakchham": schematic altitude line Karcham (NH-5) → Sangla ~2,620 m → Batseri → Rakchham ~3,000 m → Chitkul ~3,450 m with hedged km labels (~17 / ~12–15 / ~10–14); month strip (camps Apr–Oct gold, Dec–Mar snow); snow box "Dec – Mar: road above Sangla often blocked after snow → Sangla base, go up on clear days"; chips Indians: no permit · carry ID / BSNL only, often none / No ATM · carry cash / Stay + cab · Get Quote.
+- reel-web.mp4 (437 KB) / reel-web.webm (568 KB) / reel-web-poster.webp (33 KB): 15 s 9:16: Baspa river "Rakchham, about 3,000 m on the Baspa" → Kinnauri wood-and-stone house "easy village and meadow walks" → view from a tent door over a river "Riverside camps, about Apr–Oct" (representative) → Sangla under snow "Winter: Sangla base" → end card (Get Quote, suzutravels.com/adventure/rakchham-baspa-valley, HP Tourism reg. no.). Gold altitude bar Sangla → Rakchham ~2,620 → ~3,000 m.
+- reel-section.html: ready one-line #reel section for the Page Builder (just before <section class="sza-quote">; second button → #season).
+
+Photos (existing WP library items — none shows Rakchham village itself; neutral alt, never caption as Rakchham):
+- hero / river slot: 24324 Baspa river over boulders at Chitkul (Sukanya Ray, CC BY-SA 4.0) — https://suzutravels.com/wp-content/uploads/2026/11/suzu-chitkul-g-5.webp
+- valley slot: 24326 the valley between Sangla and Chitkul after snow (Marsmux, CC BY-SA 4.0) — https://suzutravels.com/wp-content/uploads/2026/11/suzu-chitkul-g-7.webp (same file as 20289)
+- snow-ridges slot: 24320 snow on the ridges of the upper Baspa (Shivendujha, CC BY-SA 4.0, 1280 px) — https://suzutravels.com/wp-content/uploads/2026/11/suzu-chitkul-g-1.webp
+- village slot: 20284 traditional Kinnauri house in Sangla (UnpetitproleX, CC BY-SA 4.0) — https://suzutravels.com/wp-content/uploads/2026/11/suzu-sangla-weather-g-2.webp
+- winter slot: 20280 Baspa valley at Sangla under snow (UnpetitproleX, CC BY-SA 4.0) — https://suzutravels.com/wp-content/uploads/2026/11/suzu-sangla-weather-fig-1.webp
+- camp slot: 13525 view from a tent door over a mountain river (generic, Pexels) — https://suzutravels.com/wp-content/uploads/2026/10/tent-door-view-mountain-river-pine-forest-scaled.webp ; alt camp-at-dusk 13336.
+- cross-link card: 20286 Kamru Fort tower (brief).

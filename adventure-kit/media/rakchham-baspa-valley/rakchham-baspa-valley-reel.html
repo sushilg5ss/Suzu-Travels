@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/fonts/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/fonts/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; }
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .scene img { position: absolute; left: -54px; top: -96px; width: 1188px; height: 2112px; object-fit: cover; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,31,51,0.9) 0%, rgba(11,31,51,0.72) 11%, rgba(11,31,51,0) 22%, rgba(11,31,51,0) 48%, rgba(11,31,51,0.88) 72%, rgba(11,31,51,0.96) 100%); }
+      .cap { position: absolute; left: 90px; top: 1290px; width: 900px; }
+      .ch { color: #fff; font-weight: 800; font-size: 92px; line-height: 1.04; letter-spacing: -0.02em; }
+      .cs { color: #d4a24c; font-weight: 800; font-size: 46px; line-height: 1.2; margin-top: 22px; }
+      .kick { position: absolute; left: 90px; top: 150px; color: #d4a24c; font-weight: 800; font-size: 36px; letter-spacing: 0.14em; white-space: nowrap; }
+      .alt { position: absolute; left: 90px; top: 1660px; width: 900px; height: 120px; }
+      .alt svg { width: 900px; height: 120px; overflow: visible; }
+      .an { font-family: "PJS", sans-serif; font-weight: 800; font-size: 44px; fill: #fff; }
+      .end { position: absolute; inset: 0; background: #0b1f33; }
+      .eh { position: absolute; left: 90px; top: 560px; color: #fff; font-weight: 800; font-size: 150px; letter-spacing: -0.02em; white-space: nowrap; }
+      .eb { position: absolute; left: 90px; top: 760px; width: 900px; color: #d4a24c; font-weight: 800; font-size: 50px; line-height: 1.2; }
+      .eu { position: absolute; left: 90px; top: 960px; width: 900px; color: #fff; font-weight: 800; font-size: 46px; line-height: 1.25; }
+      .er { position: absolute; left: 90px; top: 1180px; width: 900px; color: rgba(255,255,255,0.85); font-weight: 500; font-size: 36px; line-height: 1.35; }
+      .ebar { position: absolute; left: 90px; top: 1120px; width: 160px; height: 10px; border-radius: 5px; background: #d4a24c; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+      <div id="sc1" class="scene clip" data-layout-allow-overflow data-start="0" data-duration="3.6" data-track-index="0"><div style="position:absolute;inset:0"><img id="im1" src="assets/river.jpg" alt="" style="object-position:30% 50%" /></div></div>
+      <div id="sc2" class="scene clip" data-layout-allow-overflow data-start="3.2" data-duration="3.8" data-track-index="1"><div id="fd2" style="position:absolute;inset:0"><img id="im2" src="assets/house.jpg" alt="" style="object-position:35% 50%" /></div></div>
+      <div id="sc3" class="scene clip" data-layout-allow-overflow data-start="6.6" data-duration="3.8" data-track-index="2"><div id="fd3" style="position:absolute;inset:0"><img id="im3" src="assets/tent.jpg" alt="" style="object-position:50% 40%" /></div></div>
+      <div id="sc4" class="scene clip" data-layout-allow-overflow data-start="10" data-duration="3" data-track-index="3"><div id="fd4" style="position:absolute;inset:0"><img id="im4" src="assets/snow.jpg" alt="" style="object-position:62% 50%" /></div></div>
+      <div id="ov" class="clip" data-start="0" data-duration="12.8" data-track-index="4" data-layout-allow-overflow style="position:absolute;inset:0">
+        <div class="shade"></div>
+        <div class="kick">KINNAUR · BASPA VALLEY</div><div style="position:absolute;left:90px;top:206px;color:rgba(255,255,255,0.82);font-weight:500;font-size:26px;white-space:nowrap">Baspa valley (Chitkul, Sangla) · camp photo representative</div><div style="position:absolute;left:90px;top:244px;color:rgba(255,255,255,0.82);font-weight:500;font-size:22px;white-space:nowrap">CC BY-SA 4.0: Sukanya Ray, UnpetitproleX (Wikimedia Commons)</div>
+        <div class="cap" id="k1"><div class="ch">Rakchham</div><div class="cs">about 3,000 m on the Baspa, between Sangla and Chitkul</div></div>
+        <div class="cap" id="k2"><div class="ch">Wood-and-stone Kinnauri villages</div><div class="cs">easy village and meadow walks</div></div>
+        <div class="cap" id="k3"><div class="ch">Riverside camps, about Apr–Oct</div><div class="cs">cold nights, even in June</div></div>
+        <div class="cap" id="k4"><div class="ch">Winter: Sangla base</div><div class="cs">snow often blocks the road above Sangla</div></div>
+        <div class="alt" id="altw">
+          <svg viewBox="0 0 900 120">
+            <line x1="0" y1="96" x2="900" y2="96" stroke="rgba(255,255,255,0.25)" stroke-width="6" stroke-linecap="round" />
+            <line id="ag" x1="0" y1="96" x2="900" y2="96" stroke="#d4a24c" stroke-width="10" stroke-linecap="round" />
+            <circle id="ad" cx="0" cy="96" r="16" fill="#fff" stroke="#d4a24c" stroke-width="6" />
+            <text id="acnt" class="an" x="0" y="56">~2,620 m</text><text class="an" x="900" y="160" text-anchor="end" style="font-size:32px;fill:rgba(255,255,255,0.85)">Sangla → Rakchham</text>
+          </svg>
+        </div>
+      </div>
+      <div id="sc5" class="end clip" data-start="12.6" data-duration="2.4" data-track-index="5">
+        <div class="eh" id="e1">Get Quote</div>
+        <div class="eb" id="e2">Rakchham &amp; Kinnaur trip: stay, cab and the Chitkul day</div>
+        <div class="ebar"></div>
+        <div class="eu" id="e3">suzutravels.com/adventure/<br />rakchham-baspa-valley</div>
+        <div class="er" id="e4">HP Tourism registered travel agent<br />Reg. No. DTO-MND-11-243/2022</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#im1", { scale: 1, y: 0 }, { scale: 1.07, y: -30, duration: 3.6, ease: "none" }, 0);
+      tl.fromTo("#im2", { scale: 1.08, x: 20 }, { scale: 1, x: -20, duration: 3.8, ease: "none" }, 3.2);
+      tl.fromTo("#im3", { scale: 1, y: 0 }, { scale: 1.07, y: -24, duration: 3.8, ease: "none" }, 6.6);
+      tl.fromTo("#im4", { scale: 1.07, y: 0 }, { scale: 1, y: -20, duration: 3, ease: "none" }, 10);
+      tl.fromTo("#fd2", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, 3.2);
+      tl.fromTo("#fd3", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, 6.6);
+      tl.fromTo("#fd4", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "sine.inOut" }, 10);
+      tl.set(["#k2", "#k3", "#k4"], { opacity: 0 }, 0);
+      tl.fromTo("#k1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.2);
+      [[3.2, 1, 2], [6.6, 2, 3], [10, 3, 4]].forEach(([t, a, b]) => {
+        tl.to("#k" + a, { opacity: 0, y: -24, duration: 0.3, ease: "power2.in" }, t);
+        tl.fromTo("#k" + b, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, t + 0.3);
+      });
+      const ag = document.getElementById("ag"), ad = document.getElementById("ad"), ac = document.getElementById("acnt");
+      const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+      const st = { p: 0 };
+      const upd = () => {
+        const p = st.p; const x = 900 * p;
+        ag.setAttribute("x2", x.toFixed(1)); ad.setAttribute("cx", x.toFixed(1));
+        ac.setAttribute("x", Math.min(x, 680).toFixed(1));
+        const m = Math.round((2620 + (3000 - 2620) * p) / 10) * 10;
+        ac.textContent = "~" + fmt(m) + " m";
+      };
+      tl.fromTo(st, { p: 0 }, { p: 1, duration: 6.4, ease: "sine.inOut", onUpdate: upd }, 0.4);
+      tl.to("#altw", { opacity: 0, duration: 0.3, ease: "power2.in" }, 9.8);
+      tl.fromTo(["#e1", "#e2", "#e3", "#e4"], { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.12, ease: "power2.out" }, 12.7);
+      tl.to({}, { duration: 0.01 }, 14.98);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+      upd();
+    </script>
+  </body>
+</html>
