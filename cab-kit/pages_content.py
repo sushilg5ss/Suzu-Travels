@@ -4098,6 +4098,13 @@ _LIVE_SNIPPETS_20261230 = {
   "wp_title": "Srinagar to Pahalgam Taxi Fare"
  }
 }
+# 1 Jan 2027 (Cab SEO/QA): live Rank Math title/focus + WP title of tempo-traveller-hire-delhi changed out of lane on 31 Dec ~02:00 IST;
+# fare (₹26/km) = engine hire rate, so ported (desc set back to the kit desc, it quoted hand-typed trip totals).
+_LIVE_SNIPPETS_20261230["tempo-traveller-hire-delhi"] = {
+  "seo_title": "Tempo Traveller on Rent in Delhi: ₹26/km, 12 & 17 Seater",
+  "focus": "tempo traveller on rent in delhi",
+  "wp_title": "Tempo Traveller on Rent in Delhi"
+}
 for _p in PAGES:
     if _p['slug'] in _LIVE_SNIPPETS_20261230:
         _p.update(_LIVE_SNIPPETS_20261230[_p['slug']])
