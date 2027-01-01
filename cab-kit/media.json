@@ -1298,5 +1298,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "amritsar-to-chandigarh-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@402ae0939909808b8295bcaa0393b6fdba45d960/cab-kit/media/amritsar-to-chandigarh-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@402ae0939909808b8295bcaa0393b6fdba45d960/cab-kit/media/amritsar-to-chandigarh-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@402ae0939909808b8295bcaa0393b6fdba45d960/cab-kit/media/amritsar-to-chandigarh-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
