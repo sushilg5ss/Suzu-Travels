@@ -887,5 +887,15 @@
   "added": "2026-12-31",
   "peak_id": "pauhunri",
   "commercial": false
+ },
+ "shahi-kangri": {
+  "id": 44524,
+  "path": "/mountains-of-india/shahi-kangri/",
+  "kind": "peak",
+  "label": "Shahi Kangri",
+  "blurb": "6,934 m · Ladakh border peak near the Depsang plains, unclimbed until an Army team reached it in 2022",
+  "added": "2027-01-01",
+  "peak_id": "shahi-kangri",
+  "commercial": false
  }
 }
