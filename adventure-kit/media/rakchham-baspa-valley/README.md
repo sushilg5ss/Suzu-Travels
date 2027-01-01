@@ -15,3 +15,5 @@ Photos (existing WP library items — none shows Rakchham village itself; neutra
 - winter slot: 20280 Baspa valley at Sangla under snow (UnpetitproleX, CC BY-SA 4.0) — https://suzutravels.com/wp-content/uploads/2026/11/suzu-sangla-weather-fig-1.webp
 - camp slot: 13525 view from a tent door over a mountain river (generic, Pexels) — https://suzutravels.com/wp-content/uploads/2026/10/tent-door-view-mountain-river-pine-forest-scaled.webp ; alt camp-at-dusk 13336.
 - cross-link card: 20286 Kamru Fort tower (brief).
+
+Also placed (1 Jan 2027): explainer as figure#rakchham-baspa-valley at the end of #season on https://suzutravels.com/adventure/kamru-fort-sangla/#rakchham-baspa-valley (page 41703; patch note adventure-kit/pages/patches/kamru-fort-sangla--rakchham-baspa-valley.html). Once /adventure/rakchham-baspa-valley/ is live, link its caption to it.
