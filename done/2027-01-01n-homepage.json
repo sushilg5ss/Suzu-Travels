@@ -1,0 +1,16 @@
+{
+ "id": "2027-01-01n-homepage",
+ "agent": "Homepage Enhancement",
+ "summary": "Phone CLS fix: szui27-css (brand bottom bar) moved byte-identical from end of body into head; lab CLS 0.118->0.0013",
+ "files": [
+  {
+   "target": "index.html",
+   "sha256": "5d22f1c82a4a251aa3afa8770d9ae86ff58e73d2ea5f8ebfa98ddb91fa3f8a54",
+   "base_sha256": "08bc78c3c50ca59e9cd449491a9bf84c829dfb904b7fbc474332ded8e07e417a",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2027-01-01T18:01:56Z",
+ "status": "deployed"
+}
