@@ -12,7 +12,7 @@
  "kicker": "Shakti Peeth · Banaskantha, Gujarat",
  "deva": "अम्बाजी",
  "tag": "Where the Mother has no idol.",
- "sub": "Ambaji is Gujarat's best-loved Devi temple, in the Arasur hills near the Rajasthan border. Here is the legend of Sati's heart, the yantra worshipped in place of an idol, this winter's darshan and aarti timings, the climb to Gabbar hill now that its ropeway is closing for works, and the easiest way to get here.",
+ "sub": "Ambaji is Gujarat's best-loved Devi temple, in the Arasur hills near the Rajasthan border. Here is the legend of Sati's heart, the yantra worshipped in place of an idol, this winter's darshan and aarti timings, the climb to Gabbar hill while its ropeway is closed for works, and the easiest way to get here.",
  "chips": [
   ["8–11:30 am", "morning darshan, winter schedule"],
   ["~999 steps", "to the Gabbar hill shrine"],
@@ -56,7 +56,7 @@
    "label": "Gabbar hill",
    "kicker": "The original seat",
    "h2": "Gabbar hill: steps and the ropeway closure",
-   "html": "<p><b>Gabbar</b> (गब्बर) rises about 4.5 km south-west of the town. Devotees honour it as the Goddess's first seat. A small cave shrine on top keeps footprints held to be hers and a lamp that is never allowed to go out. The climb is about <b>999 steps</b>.</p><p><b>The ropeway stops on 1 January 2027.</b> The district administration has announced a temporary closure for the Shakti Corridor project, which will move the terminal and bring a new ropeway with eight-seat cabins (Gujarat Samachar and DeshGujarat, 2 December 2026). <b>No reopening date has been announced.</b> Until 31 December, confirm the running hours at the base.</p><p><b>With elders or small children?</b> From January, plan darshan at the main temple in town and treat Gabbar as optional. The trust also offers a live darshan of Gabbar on its website. The evening light and sound show at Gabbar is on hold too, with no date given.</p>"
+   "html": "<p><b>Gabbar</b> (गब्बर) rises about 4.5 km south-west of the town. Devotees honour it as the Goddess's first seat. A small cave shrine on top keeps footprints held to be hers and a lamp that is never allowed to go out. The climb is about <b>999 steps</b>.</p><p><b>The ropeway has been closed since 1 January 2027.</b> The district administration has announced a temporary closure for the Shakti Corridor project, which will move the terminal and bring a new ropeway with eight-seat cabins (Gujarat Samachar and DeshGujarat, 2 December 2026). <b>No reopening date has been announced.</b> Until it reopens, the way up is by the steps.</p><p><b>With elders or small children?</b> For now, plan darshan at the main temple in town and treat Gabbar as optional. The trust also offers a live darshan of Gabbar on its website. The evening light and sound show at Gabbar is on hold too, with no date given.</p>"
   }
  ],
  "darshan": {
@@ -75,7 +75,7 @@
  "dates": {
   "h2": "Bhadarvi Poonam and other Ambaji festivals",
   "rows": [
-   ["Gabbar ropeway closes", "1 Jan 2027", "Temporary, for construction; reopening not announced"],
+   ["Gabbar ropeway closed", "Since 1 Jan 2027", "Temporary, for construction; reopening not announced"],
    ["Chaitra Navratri 2027", "From 7 Apr 2027", "Busy days; the trust may change the timings"],
    ["Bhadarvi Poonam mela 2027", "Not announced yet", "Held for about 5–7 days up to the Bhadrapada full moon, usually in September"],
    ["Sharad Navratri", "Every year, Sep–Oct", "Nights of garba in Chachar Chowk, the temple's open square"]
@@ -119,7 +119,7 @@
  "place": {"type": "HinduTemple", "name": "Arasuri Ambaji Mata Temple", "alt": "अरासुरी अम्बाजी मंदिर", "town": "Ambaji", "state": "Gujarat", "lat": 24.33, "lon": 72.85, "sameAs": ["https://en.wikipedia.org/wiki/Ambaji_Mata_Temple"]},
  "faqs": [
   ["What are the Ambaji temple timings?", "In the winter schedule from 15 November 2026, aarti is at 7:30 am and 6:30 pm. Darshan is from 8 to 11:30 am, 12:30 to 4:15 pm and 7 to 9 pm. The trust changes the times by season, so check its website or app."],
-  ["Is the Gabbar ropeway open?", "It is due to close temporarily from 1 January 2027 for the Shakti Corridor works, and no reopening date has been announced. After that the way up is by the steps."],
+  ["Is the Gabbar ropeway open?", "No. It closed temporarily on 1 January 2027 for the Shakti Corridor works, and no reopening date has been announced. Until then the way up is by the steps."],
   ["How many steps are there to Gabbar hill?", "About 999. Start early, carry water and take rests; the hill is about 4.5 km from the main temple."],
   ["Is there an idol in Ambaji temple?", "No. The Goddess is worshipped as a sacred yantra. The daily shringar gives it the appearance of a Devi, and priests cover their eyes when they consecrate it."],
   ["Is Ambaji one of the 51 Shakti Peeths?", "Yes, the compiled lists name it as the place where Sati's heart fell. Traditions differ between texts, and devotees link the event with Gabbar hill."],
@@ -136,7 +136,7 @@
   ["DeshGujarat — official Ambaji app launched (11 Mar 2026)", "https://deshgujarat.com/2026/03/11/ambaji-temple-trust-launches-mobile-app"],
   ["Wikipedia — Ambaji Mata Temple", "https://en.wikipedia.org/wiki/Ambaji_Mata_Temple"]
  ],
- "verified": "17 Dec 2026",
+ "verified": "1 Jan 2027",
  "published": "2026-12-17",
- "modified": "2026-12-17"
+ "modified": "2027-01-01"
 }
