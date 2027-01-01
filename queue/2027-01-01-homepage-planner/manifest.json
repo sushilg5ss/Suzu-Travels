@@ -1,0 +1,34 @@
+{
+ "id": "2027-01-01-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v6.6 Mangaluru hub + Udupi Sri Krishna Matha, Udupi\u2013Murudeshwar Mangaluru round trip, Karnataka coast Mangaluru\u2192Goa + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "source": "plan-your-trip__index.html",
+   "sha256": "0c2a76f926c38661649529bd130f0e58104eb00756be87dca45f5f70bccf01bf",
+   "base_sha256": "340a3ba522e331bd6f0352087411e6397aed77a9449d9c8a00eb71798ae41ca6",
+   "backup": "plan-your-trip/index-previous.html",
+   "url": "https://suzutravels.com/plan-your-trip/",
+   "bytes": 874849
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "source": "plan-your-trip__roads-geo.json",
+   "sha256": "7925a9b82a87208123ab561856565325f4ec0abec54a1ae60f6741d5f265f95a",
+   "base_sha256": "80b91fc0343aef9b313f10512d537ad1fd0eeaef87fbc391467ceb8a647b6dc4",
+   "backup": null,
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json",
+   "bytes": 849421
+  },
+  {
+   "target": "index.html",
+   "source": "index.html",
+   "sha256": "c79c10c1c892bc40b22b21ea8bf045c357ae83007597989214e22c431ee726ea",
+   "base_sha256": "92648dfa6457b424d290c67cff7a3e308f17f51040f5e6f9e9e4313992f291f6",
+   "backup": "index-nz-previous.html",
+   "url": "https://suzutravels.com/",
+   "bytes": 937431
+  }
+ ]
+}
