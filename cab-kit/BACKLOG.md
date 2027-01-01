@@ -104,7 +104,7 @@ Re-ranked 2026-10-01 by Cab SEO/QA (Keyword Planner IN/English, 1 Oct; head-term
 | 86 | [x] leh-to-manali-taxi — LIVE 2026-12-29 https://suzutravels.com/cabs/leh-to-manali-taxi/ (ID 41710) | leh to manali taxi | 320 (MEDIUM) | NEW 18 Dec. Reverse of manali-to-leh; road shut in winter, so build by April |
 | 87 | [x] kasauli-taxi-service — LIVE 2026-12-30 https://suzutravels.com/cabs/kasauli-taxi-service/ (ID 42505) | kasauli taxi service | 260 (LOW) | NEW 18 Dec. Local sights + Kalka/Chandigarh drops; links chandigarh-to-kasauli |
 | 88 | [x] srinagar-to-jammu-taxi — LIVE 2026-12-31 https://suzutravels.com/cabs/srinagar-to-jammu-taxi/ (ID 43671) | srinagar to jammu taxi | 260 (MEDIUM) | NEW 18 Dec. Reverse of jammu-to-srinagar (same km/f); NH-44 winter closures |
-| 89 | [ ] amritsar-to-chandigarh-taxi | amritsar to chandigarh taxi | 260 (MEDIUM) | NEW 18 Dec. Reverse of chandigarh-to-amritsar (same km/f) |
+| 89 | [x] amritsar-to-chandigarh-taxi — LIVE 2027-01-01 https://suzutravels.com/cabs/amritsar-to-chandigarh-taxi/ (ID 44424) | amritsar to chandigarh taxi | 260 (MEDIUM) | NEW 18 Dec. Reverse of chandigarh-to-amritsar (same km/f) |
 | 90 | [ ] bir-billing-taxi | bir billing taxi | 210 (LOW) | NEW 18 Dec. Kangra airport, Pathankot, Dharamshala starts; link /adventure/ only if a page exists |
 | 91 | [ ] palampur-taxi-service | palampur taxi service | 210 (LOW) | NEW 18 Dec. Kangra valley drops; links dharamshala-taxi-service |
 | 92 | [ ] haridwar-to-dehradun-taxi | haridwar to dehradun taxi | 210 (MEDIUM) + dehradun to haridwar taxi 260 (LOW) | NEW 9 Dec. Short transfer ~55 km; links haridwar-taxi-service, dehradun-taxi-service |
