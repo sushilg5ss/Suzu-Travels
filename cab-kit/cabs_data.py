@@ -263,6 +263,7 @@ ROUTES = [
     dict(slug="mussoorie-to-dehradun-taxi", a="Mussoorie", b="Dehradun", km=35, t="1–1.5 hrs", f=1.1),   # 28 Dec 2026: page live; reverse of dehradun-to-mussoorie (same km/f so fares agree); Kincraig–Kolhukhet–Kuthal Gate–Rajpur Road (Triveni upd. 26 Nov 2026 35 km 1–1.5 h, oneway.cab ~34 km 1 h 17 min, EMT 30 km); every class at its minimum fare
     dict(slug="leh-to-manali-taxi", a="Leh", b="Manali", km=430, t="2 days (Jun–Oct)", f=1.6),   # 29 Dec 2026: page live; reverse of manali-to-leh (same km/f so fares agree); Karu–Upshi–Tanglang La–Pang–Sarchu–Baralacha La–Darcha–Jispa–Keylong–Atal Tunnel (Triveni upd. 26 Nov 2026 475 km old Rohtang figure, CabBazar 427 km 10.5 h); same km/f as the leh-taxi-service Manali row
     dict(slug="srinagar-to-jammu-taxi", a="Srinagar", b="Jammu", km=250, t="6–8 hrs", f=1.7),   # 31 Dec 2026: page live; reverse of jammu-to-srinagar (same km/f so fares agree); NH44 Pampore–Awantipora–Anantnag–Qazigund, Navyug tunnel, Banihal–Ramban, Chenani–Nashri tunnel, Udhampur–Nagrota (CabBazar 247 km 5.7 h, Goibibo 244 km 5.5 h)
+    dict(slug="amritsar-to-chandigarh-taxi", a="Amritsar", b="Chandigarh", km=230, t="4–5 hrs", f=0.85),   # 1 Jan 2027: page live; reverse of chandigarh-to-amritsar (same km/f so fares agree); NH44 Beas–Jalandhar–Phagwara–Ludhiana, then Samrala–Morinda–Kharar (Triveni upd. 26 Nov 2026 230 km 4–5 h, TaxiBazaar ~230 km, Uber avg 228 km)
 ]
 ROUTE_BY_SLUG = {r["slug"]: r for r in ROUTES if r["slug"]}
 
