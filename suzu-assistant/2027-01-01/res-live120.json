@@ -1,0 +1,1819 @@
+{
+ "tag": "live120",
+ "devices": {
+  "desktop": {
+   "ver": "1.20",
+   "errors": [],
+   "overflow": false,
+   "small": [],
+   "lead": {
+    "badMsg": "Please enter a valid 10-digit WhatsApp number (outside India: start with + and your country code).",
+    "beaconsAfterBad": 0,
+    "beacons": [
+     {
+      "u": "/wp-admin/admin-ajax.php",
+      "action": "suzu_submit_landing_form",
+      "dest": "SUZU ASSISTANT 🤖 Himachal / Friends / adventure  •  Source: DR  •  Ref: SZ-188376",
+      "td": "January",
+      "cabline": "Cab route asked: haridwar to dehradun (/cabs/haridwar-taxi-service/)",
+      "ver": "v1.20"
+     }
+    ],
+    "ajaxFetches": 0
+   },
+   "res": [
+    {
+     "ph": "दिसंबर में मनाली 5 दिन फैमिली 25 हज़ार",
+     "note": "",
+     "text": "समझ गई 👍 हिमाचल फैमिली दिसंबर 5 दिन बजट ₹25,000 तक | आपके लिए ये 3 trips सबसे सही लगती हैं: | क्या मैं आपकी पूरी itinerary और आज का best rate WhatsApp पर भिजवा दूँ? (फ्री, कोई बाध्यता नहीं)",
+     "cards": [
+      "Manali Tour Package from Delhi",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20Suzu%20Travels%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AA%20%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%9A%E0%A4%B2%2C%20%E0%A4%AB%E0%A5%88%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A5%80%2C%20%E0%A4%A6%E0%A4%BF%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%B0%2C%205%20%E0%A4%A6%E0%A4%BF%E0%A4%A8%2C%20%E0%A4%AC%E0%A4%9C%E0%A4%9F%20%E2%82%B925%2C000%20%E0%A4%A4%E0%A4%95%20%7C%20Manali%20Tour%20Package%20from%20Delhi%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ हाँ, भेजिए",
+      "और विकल्प दिखाएँ"
+     ]
+    },
+    {
+     "ph": "Kashmir honeymoon May",
+     "note": "",
+     "text": "Got it 👍 Kashmir Couple / honeymoon May | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Stunning Kashmir",
+      "Luxury Kashmir",
+      "Kashmir 6 Nights 7 Days"
+     ],
+     "links": [],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "char dham yatra 10 din",
+     "note": "",
+     "text": "📖 Our full guide — Char Dham Yatra guide (season, timings, what to expect). | Got it 👍 Uttarakhand Pilgrimage May 10 days | These 3 trips fit you best: | I kept the month from before: May — tap to change it:",
+     "cards": [
+      "Char Dham Yatra from Haridwar",
+      "Do Dham: Gangotri & Kedarnath",
+      "Do Dham: Gangotri & Badrinath"
+     ],
+     "links": [
+      "/pilgrimage-tours/char-dham-yatra/"
+     ],
+     "chips": [
+      "✓ May",
+      "January",
+      "February",
+      "March"
+     ]
+    },
+    {
+     "ph": "Goa trip under 30k",
+     "note": "",
+     "text": "Got it 👍 Goa May Budget ₹30,000 | These 3 trips fit you best: | I kept the month from before: May — tap to change it:",
+     "cards": [
+      "Goa Week: North & South",
+      "Goa Honeymoon, 4N/5D",
+      "4 Days Romantic Goa"
+     ],
+     "links": [],
+     "chips": [
+      "✓ May",
+      "January",
+      "February",
+      "March"
+     ]
+    },
+    {
+     "ph": "taxi delhi to shimla",
+     "note": "",
+     "text": "🚕 Delhi → Shimla taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/delhi-to-shimla-taxi/",
+      "/cabs/delhi-to-shimla-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Goa%2C%20May%2C%20Budget%20%E2%82%B930%2C000%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Char%20Dham%20Yatra%20guide%20%7C%20Goa%20Week%3A%20North%20%26%20South%20%2F%20Goa%20Honeymoon%2C%204N%2F5D%20%2F%204%20Days%20Romantic%20Goa%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "payment kaise karein",
+     "note": "",
+     "text": "How booking works: • a small token advance locks your rate • the balance is paid before the trip • the advance is non-refundable, but you can change the date once within 6 months • pay online via Razorpay, or bank / UPI — Payment page · Cancellation policy",
+     "cards": [],
+     "links": [
+      "/payment/",
+      "/cancellation-and-refund-policy/"
+     ],
+     "chips": [
+      "Find a trip",
+      "Talk to team"
+     ]
+    },
+    {
+     "ph": "is suzu registered",
+     "note": "",
+     "text": "Suzu Travels is an HP Tourism registered travel agent · Reg. No. DTO-MND-11-243/2022 — see the certificate. Planning trips in Himachal and across India since 2019.",
+     "cards": [],
+     "links": [
+      "/certificates/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "talk to human",
+     "note": "",
+     "text": "Of course! 🙂 Talk to our team directly — or leave your number and we’ll call / WhatsApp you.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Goa%2C%20May%2C%20Budget%20%E2%82%B930%2C000%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Char%20Dham%20Yatra%20guide%20%7C%20Goa%20Week%3A%20North%20%26%20South%20%2F%20Goa%20Honeymoon%2C%204N%2F5D%20%2F%204%20Days%20Romantic%20Goa%20(Suzu%20Assistant)",
+      "tel:+917087488961"
+     ],
+     "chips": [
+      "Call me back"
+     ]
+    },
+    {
+     "ph": "qwpoi zzxv",
+     "note": "",
+     "text": "Sorry, I didn’t quite get that. 🙏 Tell me a place, month, days or budget — or talk to our team directly.",
+     "cards": [],
+     "links": [],
+     "chips": [
+      "🏔 Himachal",
+      "Kashmir",
+      "Goa",
+      "Char Dham",
+      "📞 Talk to team"
+     ]
+    },
+    {
+     "ph": "khatu shyam darshan",
+     "note": "",
+     "text": "We don’t have a ready-made khatu shyam trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Khatu Shyam Ji.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/khatu-shyam/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20May%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Khatu%20Shyam%20Ji%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/khatu-shyam/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "kainchi dham trip from delhi",
+     "note": "",
+     "text": "📖 Our full guide — Kainchi Dham (season, timings, what to expect). | Got it 👍 Uttarakhand Pilgrimage May | These 3 trips fit you best — Kainchi Dham is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Majestic Nainital",
+      "Char Dham Yatra from Haridwar",
+      "Do Dham: Gangotri & Kedarnath"
+     ],
+     "links": [
+      "/pilgrimage-tours/kainchi-dham/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "hemkund sahib yatra june",
+     "note": "",
+     "text": "We don’t have a ready-made hemkund trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Hemkund Sahib.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/hemkund-sahib/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Hemkund%20Sahib%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/hemkund-sahib/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "ayodhya ram mandir tour",
+     "note": "",
+     "text": "📖 Our full guide — Ayodhya Ram Mandir (season, timings, what to expect). | Got it 👍 Spiritual India Pilgrimage June | These 2 trips fit you best:",
+     "cards": [
+      "Varanasi, Ayodhya & Prayagraj",
+      "12 Jyotirlinga Yatra"
+     ],
+     "links": [
+      "/pilgrimage-tours/ayodhya-ram-mandir/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "manimahesh yatra 2027",
+     "note": "",
+     "text": "📖 Our full guide — Manimahesh Yatra (season, timings, what to expect). | Got it 👍 Himachal Pilgrimage June | These 3 trips fit you best — Manimahesh Yatra is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "5 Shakti Peeth Yatra, Himachal",
+      "Himachal with Amritsar",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/pilgrimage-tours/manimahesh-yatra/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "kailash mansarovar yatra",
+     "note": "",
+     "text": "We don’t have a ready-made mansarovar trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Kailash Mansarovar Yatra.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/kailash-mansarovar-yatra/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Kailash%20Mansarovar%20Yatra%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/kailash-mansarovar-yatra/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "mehandipur balaji",
+     "note": "",
+     "text": "We don’t have a ready-made mehandipur trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Mehandipur Balaji.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/mehandipur-balaji/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Mehandipur%20Balaji%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/mehandipur-balaji/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "vrindavan banke bihari prem mandir",
+     "note": "",
+     "text": "We don’t have a ready-made vrindavan trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Banke Bihari temple.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/banke-bihari/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Banke%20Bihari%20temple%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/banke-bihari/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "शिरडी साईं बाबा दर्शन",
+     "note": "",
+     "text": "शिरडी की कोई तैयार trip अभी हमारी list में नहीं है 🙏 — पर हमारी टीम custom plan बनाकर बता सकती है कि हम इसे कर सकते हैं या नहीं। नंबर दीजिए, टीम WhatsApp पर जवाब देगी। तब तक हमारी गाइड पढ़िए: 📖 शिरडी साईं बाबा।",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/shirdi-sai-baba/",
+      "https://wa.me/919816746566?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20Suzu%20Travels%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AA%20%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%A4%E0%A5%80%E0%A4%B0%E0%A5%8D%E0%A4%A5%20%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%2C%20%E0%A4%9C%E0%A5%82%E0%A4%A8%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Shirdi%20Sai%20Baba%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/shirdi-sai-baba/"
+     ],
+     "chips": [
+      "टीम से पूछें",
+      "🏔 हिमाचल",
+      "कश्मीर"
+     ]
+    },
+    {
+     "ph": "haridwar kumbh 2027",
+     "note": "",
+     "text": "📖 Our full guide — Haridwar Kumbh 2027 (season, timings, what to expect). | Got it 👍 Uttarakhand Pilgrimage June | These 3 trips fit you best — Haridwar Kumbh 2027 is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Char Dham Yatra from Haridwar",
+      "Do Dham: Gangotri & Kedarnath",
+      "Do Dham: Gangotri & Badrinath"
+     ],
+     "links": [
+      "/pilgrimage-tours/haridwar-kumbh-2027/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "baba balak nath",
+     "note": "",
+     "text": "📖 Our full guide — Baba Balak Nath (season, timings, what to expect). | Got it 👍 Himachal Pilgrimage June | These 3 trips fit you best — Baba Balak Nath is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "5 Shakti Peeth Yatra, Himachal",
+      "Himachal with Amritsar",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/pilgrimage-tours/baba-balak-nath/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "tirupati balaji",
+     "note": "",
+     "text": "We don’t have a ready-made tirupati trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Tirupati Balaji.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/tirupati-balaji/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Tirupati%20Balaji%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/tirupati-balaji/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "sabarimala",
+     "note": "",
+     "text": "We don’t have a ready-made sabarimala trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Sabarimala.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/sabarimala/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Sabarimala%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/sabarimala/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "jyotirlinga yatra",
+     "note": "",
+     "text": "📖 Our full guide — 12 Jyotirlinga (season, timings, what to expect). | Got it 👍 Pilgrimage June | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "5 Shakti Peeth Yatra, Himachal",
+      "Char Dham Yatra from Haridwar",
+      "Varanasi, Ayodhya & Prayagraj"
+     ],
+     "links": [
+      "/pilgrimage-tours/12-jyotirlinga/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "sammed shikharji",
+     "note": "",
+     "text": "We don’t have a ready-made sammed shikharji trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Sammed Shikharji Yatra.",
+     "cards": [],
+     "links": [
+      "/jain-tour-packages/sammed-shikharji-yatra/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Sammed%20Shikharji%20Yatra%20(Suzu%20Assistant)",
+      "/jain-tour-packages/sammed-shikharji-yatra/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "jispa lahaul",
+     "note": "",
+     "text": "📖 Our full guide — Jispa, Lahaul (season, timings, what to expect). | Got it 👍 Himachal Pilgrimage June | These 3 trips fit you best — Jispa, Lahaul is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Himachal with Amritsar",
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon"
+     ],
+     "links": [
+      "/adventure/jispa-lahaul/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "sach pass pangi",
+     "note": "",
+     "text": "📖 Our full guide — Sach Pass & Pangi Valley (season, timings, what to expect). | Got it 👍 Himachal Pilgrimage June | These 3 trips fit you best — Sach Pass & Pangi Valley is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Himachal with Amritsar",
+      "Dharamshala Dalhousie from Pathankot",
+      "Dharamshala Dalhousie from Delhi"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Jispa%2C%20Lahaul%20%7C%20Himachal%20with%20Amritsar%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20(Suzu%20Assistant)",
+      "/adventure/sach-pass-pangi-valley/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "treks near kasol",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Treks near Kasol (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure June | These 3 trips fit you best — Treks near Kasol is not a fixed package of ours; these trips go closes",
+     "cards": [
+      "Kullu Manali Honeymoon",
+      "Spiti Short Circuit from Manali",
+      "Kinnaur, Kaza & Chandratal"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Sach%20Pass%20%26%20Pangi%20Valley%20%7C%20Himachal%20with%20Amritsar%20%2F%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20(Suzu%20Assistant)",
+      "/adventure/treks-near-kasol/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "vashisht hot springs",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Vashisht hot springs, Manali (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure June | These 3 trips fit you best — Vashisht hot springs, Manali is not a fixed package of our",
+     "cards": [
+      "Spiti Short Circuit from Manali",
+      "Kinnaur, Kaza & Chandratal",
+      "Spiti Full Circuit, Bike or SUV"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Treks%20near%20Kasol%20%7C%20Kullu%20Manali%20Honeymoon%20%2F%20Spiti%20Short%20Circuit%20from%20Manali%20%2F%20Kinnaur%2C%20Kaza%20%26%20Chandratal%20(Suzu%20Assistant)",
+      "/adventure/vashisht-hot-springs-manali/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "zorbing in manali",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Zorbing & ATV in Manali (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure June | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Vashisht%20hot%20springs%2C%20Manali%20%7C%20Spiti%20Short%20Circuit%20from%20Manali%20%2F%20Kinnaur%2C%20Kaza%20%26%20Chandratal%20%2F%20Spiti%20Full%20Circuit%2C%20Bike%20or%20SUV%20(Suzu%20Assistant)",
+      "/adventure/zorbing-and-atv-in-manali/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "winter treks himachal",
+     "note": "",
+     "text": "📖 Our full guide — Winter treks in Himachal (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | These 3 trips fit you best — Winter treks in Himachal is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/adventure/winter-treks-in-himachal/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "amritsar to chandigarh taxi",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 🚕 Amritsar → Chandigarh taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)",
+      "/cabs/amritsar-to-chandigarh-taxi/",
+      "/cabs/amritsar-to-chandigarh-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20amritsar%20to%20chandigarh%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options",
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo"
+     ]
+    },
+    {
+     "ph": "kasauli taxi",
+     "note": "",
+     "text": "🚕 Kasauli taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/kasauli-taxi-service/",
+      "/cabs/kasauli-taxi-service/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20kasauli%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "katra to srinagar cab",
+     "note": "",
+     "text": "🚕 Katra (Vaishno Devi) → Srinagar taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/katra-to-srinagar-taxi/",
+      "/cabs/katra-to-srinagar-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20katra%20to%20srinagar%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "leh to manali taxi",
+     "note": "",
+     "text": "🚕 Leh → Manali taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/leh-to-manali-taxi/",
+      "/cabs/leh-to-manali-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20leh%20to%20manali%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "mussoorie to dehradun cab",
+     "note": "",
+     "text": "🚕 Mussoorie → Dehradun taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/mussoorie-to-dehradun-taxi/",
+      "/cabs/mussoorie-to-dehradun-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20mussoorie%20to%20dehradun%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "rishikesh to mussoorie taxi",
+     "note": "",
+     "text": "🚕 Rishikesh → Mussoorie taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/rishikesh-to-mussoorie-taxi/",
+      "/cabs/rishikesh-to-mussoorie-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20rishikesh%20to%20mussoorie%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "srinagar to jammu taxi",
+     "note": "",
+     "text": "🚕 Srinagar → Jammu taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/srinagar-to-jammu-taxi/",
+      "/cabs/srinagar-to-jammu-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20srinagar%20to%20jammu%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "जयपुर से खाटू श्याम 2 दिन",
+     "note": "",
+     "text": "समझ गई 👍 राजस्थान सर्दी 2 दिन | आपके लिए ये 3 trips सबसे सही लगती हैं: | कौन-कौन जा रहा है?",
+     "cards": [
+      "Royal Rajasthan",
+      "Padharo Rajasthan: Desert Circuit",
+      "Udaipur, City of Lakes"
+     ],
+     "links": [],
+     "chips": [
+      "फैमिली",
+      "कपल",
+      "दोस्त",
+      "तीर्थ यात्रा"
+     ]
+    },
+    {
+     "ph": "jakhu ropeway shimla",
+     "note": "",
+     "text": "📖 Our full guide — Jakhu ropeway, Shimla (season, timings, what to expect). | Got it 👍 Himachal Winter | These 3 trips fit you best — Jakhu ropeway, Shimla is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day: | How many days?",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi",
+      "Romantic Shimla Manali from Chandigarh"
+     ],
+     "links": [
+      "/adventure/jakhu-ropeway-shimla/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "kheerganga trek from kasol",
+     "note": "",
+     "text": "📖 Our full guide — Kheerganga trek (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | These 3 trips fit you best — Kheerganga trek is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/adventure/kheerganga-trek/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "camping in kasol",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Camping in Kasol (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20srinagar%20to%20jammu%20%7C%20Kheerganga%20trek%20%7C%20Kullu%20Manali%20Honeymoon%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)",
+      "/adventure/camping-in-kasol/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "hot springs himachal",
+     "note": "",
+     "text": "📖 Our full guide — Hot springs in Himachal (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | These 3 trips fit you best — Hot springs in Himachal is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/adventure/hot-springs-in-himachal/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "kumbhalgarh fort",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | Got it 👍 Rajasthan Beach & heritage Winter | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Royal Rajasthan",
+      "Padharo Rajasthan: Desert Circuit",
+      "Udaipur & Mount Abu"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20srinagar%20to%20jammu%20%7C%20Hot%20springs%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options",
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "prayagraj kumbh",
+     "note": "",
+     "text": "Got it 👍 Spiritual India Pilgrimage Winter | These 2 trips fit you best: | How many days?",
+     "cards": [
+      "Varanasi, Ayodhya & Prayagraj",
+      "12 Jyotirlinga Yatra"
+     ],
+     "links": [],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "do dham gangotri kedarnath",
+     "note": "",
+     "text": "📖 Our full guide — Kedarnath yatra guide (season, timings, what to expect). | Got it 👍 Uttarakhand Pilgrimage Winter | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Char Dham Yatra from Haridwar",
+      "Do Dham: Gangotri & Kedarnath",
+      "Do Dham: Gangotri & Badrinath"
+     ],
+     "links": [
+      "/pilgrimage-tours/kedarnath/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "chintpurni",
+     "note": "",
+     "text": "📖 Our full guide — Chintpurni (season, timings, what to expect). Want it in your trip? Tell me when and for how many days — or leave your number and our team will send the rate.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/chintpurni/",
+      "/pilgrimage-tours/chintpurni/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Uttarakhand%2C%20Pilgrimage%2C%20Winter%20%7C%20Cab%3A%20srinagar%20to%20jammu%20%7C%20Chintpurni%20%7C%20Char%20Dham%20Yatra%20from%20Haridwar%20%2F%20Do%20Dham%3A%20Gangotri%20%26%20Kedarnath%20%2F%20Do%20Dham%3A%20Gangotri%20%26%20Badrinath%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Send me the rate"
+     ]
+    },
+    {
+     "ph": "kinner kailash trek",
+     "note": "",
+     "text": "📖 Our full guide — Himachal adventure guide (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Kinnaur: Sangla, Chitkul & Kalpa",
+      "Kinnaur, Kaza & Chandratal",
+      "Unexplored Kinnaur from Shimla"
+     ],
+     "links": [
+      "/adventure/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "tempo traveller 26 seater",
+     "note": "",
+     "text": "🚕 Tempo Traveller taxi — cars, route and fares are here: see this page. Which date do you travel? — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/tempo-traveller-26-seater/",
+      "/cabs/tempo-traveller-26-seater/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Himachal%20adventure%20guide%20%7C%20Kinnaur%3A%20Sangla%2C%20Chitkul%20%26%20Kalpa%20%2F%20Kinnaur%2C%20Kaza%20%26%20Chandratal%20%2F%20Unexplored%20Kinnaur%20from%20Shimla%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "📅 Today",
+      "📅 Tomorrow",
+      "📅 This weekend",
+      "📅 Next week",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "rohtang pass open hai kya",
+     "note": "",
+     "text": "Rohtang Pass stays closed by snow in winter. Latest road status, usual opening time and permit rules: Rohtang status. For snow in winter, see Atal Tunnel – Sissu.",
+     "cards": [],
+     "links": [
+      "/rohtang-pass-permit-himachal-road-status/",
+      "/adventure/atal-tunnel-sissu-snow-trip/",
+      "/rohtang-pass-permit-himachal-road-status/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Question%3A%20Rohtang%20status%20%7C%20Kinnaur%3A%20Sangla%2C%20Chitkul%20%26%20Kalpa%20%2F%20Kinnaur%2C%20Kaza%20%26%20Chandratal%20%2F%20Unexplored%20Kinnaur%20from%20Shimla%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🧳 Himachal trips",
+      "Ask the team"
+     ]
+    },
+    {
+     "ph": "haridwar se dehradun taxi",
+     "note": "",
+     "text": "🚕 Haridwar → Dehradun taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/haridwar-taxi-service/",
+      "/cabs/haridwar-taxi-service/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20haridwar%20to%20dehradun%20%7C%20Question%3A%20Rohtang%20status%20%7C%20Kinnaur%3A%20Sangla%2C%20Chitkul%20%26%20Kalpa%20%2F%20Kinnaur%2C%20Kaza%20%26%20Chandratal%20%2F%20Unexplored%20Kinnaur%20from%20Shimla%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "solo female trip",
+     "note": "",
+     "text": "📖 Our full guide — Solo female travel guide (season, timings, what to expect). | Got it 👍 Himachal Women / ladies trip Winter | These 3 trips fit you best:",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/india-tours/is-india-safe-for-solo-female-travellers/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "EMI available?",
+     "note": "",
+     "text": "EMI isn’t listed as an option on our website, so I can’t promise it — please check with our team. Today it works like this: a small token advance locks your rate and the balance is paid before the trip, by Razorpay, bank or UPI — Payment page.",
+     "cards": [],
+     "links": [
+      "/payment/",
+      "/payment/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Women%20%2F%20ladies%20trip%2C%20Winter%20%7C%20Cab%3A%20haridwar%20to%20dehradun%20%7C%20Question%3A%20EMI%20%7C%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🧳 Himachal trips",
+      "Ask the team"
+     ]
+    },
+    {
+     "ph": "trekking in manali",
+     "note": "",
+     "text": "📖 Our full guide — Treks in Manali (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "/adventure/trekking-in-manali/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "january me trek",
+     "note": "",
+     "text": "Got it 👍 Himachal Friends / adventure January | These 3 trips fit you best — Winter treks in Himachal is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day: | Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20January%20%7C%20Cab%3A%20haridwar%20to%20dehradun%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "kasauli weekend",
+     "note": "",
+     "text": "📖 Our full guide — Things to do in Kasauli (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure January 3 days | These 3 trips fit you best:",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Trip from Chandigarh"
+     ],
+     "links": [
+      "/adventure/things-to-do-in-kasauli/"
+     ],
+     "chips": []
+    }
+   ]
+  },
+  "pixel7": {
+   "ver": "1.20",
+   "errors": [],
+   "overflow": false,
+   "small": [],
+   "lead": {
+    "badMsg": "Please enter a valid 10-digit WhatsApp number (outside India: start with + and your country code).",
+    "beaconsAfterBad": 0,
+    "beacons": [
+     {
+      "u": "/wp-admin/admin-ajax.php",
+      "action": "suzu_submit_landing_form",
+      "dest": "SUZU ASSISTANT 🤖 Himachal / Friends / adventure  •  Source: DR  •  Ref: SZ-371082",
+      "td": "January",
+      "cabline": "Cab route asked: haridwar to dehradun (/cabs/haridwar-taxi-service/)",
+      "ver": "v1.20"
+     }
+    ],
+    "ajaxFetches": 0
+   },
+   "res": [
+    {
+     "ph": "दिसंबर में मनाली 5 दिन फैमिली 25 हज़ार",
+     "note": "",
+     "text": "समझ गई 👍 हिमाचल फैमिली दिसंबर 5 दिन बजट ₹25,000 तक | आपके लिए ये 3 trips सबसे सही लगती हैं: | क्या मैं आपकी पूरी itinerary और आज का best rate WhatsApp पर भिजवा दूँ? (फ्री, कोई बाध्यता नहीं)",
+     "cards": [
+      "Manali Tour Package from Delhi",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20Suzu%20Travels%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AA%20%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%9A%E0%A4%B2%2C%20%E0%A4%AB%E0%A5%88%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A5%80%2C%20%E0%A4%A6%E0%A4%BF%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%B0%2C%205%20%E0%A4%A6%E0%A4%BF%E0%A4%A8%2C%20%E0%A4%AC%E0%A4%9C%E0%A4%9F%20%E2%82%B925%2C000%20%E0%A4%A4%E0%A4%95%20%7C%20Manali%20Tour%20Package%20from%20Delhi%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ हाँ, भेजिए",
+      "और विकल्प दिखाएँ"
+     ]
+    },
+    {
+     "ph": "Kashmir honeymoon May",
+     "note": "",
+     "text": "Got it 👍 Kashmir Couple / honeymoon May | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Stunning Kashmir",
+      "Luxury Kashmir",
+      "Kashmir 6 Nights 7 Days"
+     ],
+     "links": [],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "char dham yatra 10 din",
+     "note": "",
+     "text": "📖 Our full guide — Char Dham Yatra guide (season, timings, what to expect). | Got it 👍 Uttarakhand Pilgrimage May 10 days | These 3 trips fit you best: | I kept the month from before: May — tap to change it:",
+     "cards": [
+      "Char Dham Yatra from Haridwar",
+      "Do Dham: Gangotri & Kedarnath",
+      "Do Dham: Gangotri & Badrinath"
+     ],
+     "links": [
+      "/pilgrimage-tours/char-dham-yatra/"
+     ],
+     "chips": [
+      "✓ May",
+      "January",
+      "February",
+      "March"
+     ]
+    },
+    {
+     "ph": "Goa trip under 30k",
+     "note": "",
+     "text": "Got it 👍 Goa May Budget ₹30,000 | These 3 trips fit you best: | I kept the month from before: May — tap to change it:",
+     "cards": [
+      "Goa Week: North & South",
+      "Goa Honeymoon, 4N/5D",
+      "4 Days Romantic Goa"
+     ],
+     "links": [],
+     "chips": [
+      "✓ May",
+      "January",
+      "February",
+      "March"
+     ]
+    },
+    {
+     "ph": "taxi delhi to shimla",
+     "note": "",
+     "text": "🚕 Delhi → Shimla taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/delhi-to-shimla-taxi/",
+      "/cabs/delhi-to-shimla-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Goa%2C%20May%2C%20Budget%20%E2%82%B930%2C000%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Char%20Dham%20Yatra%20guide%20%7C%20Goa%20Week%3A%20North%20%26%20South%20%2F%20Goa%20Honeymoon%2C%204N%2F5D%20%2F%204%20Days%20Romantic%20Goa%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "payment kaise karein",
+     "note": "",
+     "text": "How booking works: • a small token advance locks your rate • the balance is paid before the trip • the advance is non-refundable, but you can change the date once within 6 months • pay online via Razorpay, or bank / UPI — Payment page · Cancellation policy",
+     "cards": [],
+     "links": [
+      "/payment/",
+      "/cancellation-and-refund-policy/"
+     ],
+     "chips": [
+      "Find a trip",
+      "Talk to team"
+     ]
+    },
+    {
+     "ph": "is suzu registered",
+     "note": "",
+     "text": "Suzu Travels is an HP Tourism registered travel agent · Reg. No. DTO-MND-11-243/2022 — see the certificate. Planning trips in Himachal and across India since 2019.",
+     "cards": [],
+     "links": [
+      "/certificates/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "talk to human",
+     "note": "",
+     "text": "Of course! 🙂 Talk to our team directly — or leave your number and we’ll call / WhatsApp you.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Goa%2C%20May%2C%20Budget%20%E2%82%B930%2C000%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Char%20Dham%20Yatra%20guide%20%7C%20Goa%20Week%3A%20North%20%26%20South%20%2F%20Goa%20Honeymoon%2C%204N%2F5D%20%2F%204%20Days%20Romantic%20Goa%20(Suzu%20Assistant)",
+      "tel:+917087488961"
+     ],
+     "chips": [
+      "Call me back"
+     ]
+    },
+    {
+     "ph": "qwpoi zzxv",
+     "note": "",
+     "text": "Sorry, I didn’t quite get that. 🙏 Tell me a place, month, days or budget — or talk to our team directly.",
+     "cards": [],
+     "links": [],
+     "chips": [
+      "🏔 Himachal",
+      "Kashmir",
+      "Goa",
+      "Char Dham",
+      "📞 Talk to team"
+     ]
+    },
+    {
+     "ph": "khatu shyam darshan",
+     "note": "",
+     "text": "We don’t have a ready-made khatu shyam trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Khatu Shyam Ji.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/khatu-shyam/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20May%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Khatu%20Shyam%20Ji%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/khatu-shyam/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "kainchi dham trip from delhi",
+     "note": "",
+     "text": "📖 Our full guide — Kainchi Dham (season, timings, what to expect). | Got it 👍 Uttarakhand Pilgrimage May | These 3 trips fit you best — Kainchi Dham is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Majestic Nainital",
+      "Char Dham Yatra from Haridwar",
+      "Do Dham: Gangotri & Kedarnath"
+     ],
+     "links": [
+      "/pilgrimage-tours/kainchi-dham/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "hemkund sahib yatra june",
+     "note": "",
+     "text": "We don’t have a ready-made hemkund trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Hemkund Sahib.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/hemkund-sahib/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Hemkund%20Sahib%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/hemkund-sahib/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "ayodhya ram mandir tour",
+     "note": "",
+     "text": "📖 Our full guide — Ayodhya Ram Mandir (season, timings, what to expect). | Got it 👍 Spiritual India Pilgrimage June | These 2 trips fit you best:",
+     "cards": [
+      "Varanasi, Ayodhya & Prayagraj",
+      "12 Jyotirlinga Yatra"
+     ],
+     "links": [
+      "/pilgrimage-tours/ayodhya-ram-mandir/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "manimahesh yatra 2027",
+     "note": "",
+     "text": "📖 Our full guide — Manimahesh Yatra (season, timings, what to expect). | Got it 👍 Himachal Pilgrimage June | These 3 trips fit you best — Manimahesh Yatra is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "5 Shakti Peeth Yatra, Himachal",
+      "Himachal with Amritsar",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/pilgrimage-tours/manimahesh-yatra/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "kailash mansarovar yatra",
+     "note": "",
+     "text": "We don’t have a ready-made mansarovar trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Kailash Mansarovar Yatra.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/kailash-mansarovar-yatra/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Kailash%20Mansarovar%20Yatra%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/kailash-mansarovar-yatra/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "mehandipur balaji",
+     "note": "",
+     "text": "We don’t have a ready-made mehandipur trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Mehandipur Balaji.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/mehandipur-balaji/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Mehandipur%20Balaji%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/mehandipur-balaji/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "vrindavan banke bihari prem mandir",
+     "note": "",
+     "text": "We don’t have a ready-made vrindavan trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Banke Bihari temple.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/banke-bihari/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Banke%20Bihari%20temple%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/banke-bihari/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "शिरडी साईं बाबा दर्शन",
+     "note": "",
+     "text": "शिरडी की कोई तैयार trip अभी हमारी list में नहीं है 🙏 — पर हमारी टीम custom plan बनाकर बता सकती है कि हम इसे कर सकते हैं या नहीं। नंबर दीजिए, टीम WhatsApp पर जवाब देगी। तब तक हमारी गाइड पढ़िए: 📖 शिरडी साईं बाबा।",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/shirdi-sai-baba/",
+      "https://wa.me/919816746566?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20Suzu%20Travels%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AA%20%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%A4%E0%A5%80%E0%A4%B0%E0%A5%8D%E0%A4%A5%20%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%2C%20%E0%A4%9C%E0%A5%82%E0%A4%A8%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Shirdi%20Sai%20Baba%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/shirdi-sai-baba/"
+     ],
+     "chips": [
+      "टीम से पूछें",
+      "🏔 हिमाचल",
+      "कश्मीर"
+     ]
+    },
+    {
+     "ph": "haridwar kumbh 2027",
+     "note": "",
+     "text": "📖 Our full guide — Haridwar Kumbh 2027 (season, timings, what to expect). | Got it 👍 Uttarakhand Pilgrimage June | These 3 trips fit you best — Haridwar Kumbh 2027 is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Char Dham Yatra from Haridwar",
+      "Do Dham: Gangotri & Kedarnath",
+      "Do Dham: Gangotri & Badrinath"
+     ],
+     "links": [
+      "/pilgrimage-tours/haridwar-kumbh-2027/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "baba balak nath",
+     "note": "",
+     "text": "📖 Our full guide — Baba Balak Nath (season, timings, what to expect). | Got it 👍 Himachal Pilgrimage June | These 3 trips fit you best — Baba Balak Nath is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "5 Shakti Peeth Yatra, Himachal",
+      "Himachal with Amritsar",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/pilgrimage-tours/baba-balak-nath/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "tirupati balaji",
+     "note": "",
+     "text": "We don’t have a ready-made tirupati trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Tirupati Balaji.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/tirupati-balaji/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Tirupati%20Balaji%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/tirupati-balaji/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "sabarimala",
+     "note": "",
+     "text": "We don’t have a ready-made sabarimala trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Sabarimala.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/sabarimala/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Sabarimala%20(Suzu%20Assistant)",
+      "/pilgrimage-tours/sabarimala/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "jyotirlinga yatra",
+     "note": "",
+     "text": "📖 Our full guide — 12 Jyotirlinga (season, timings, what to expect). | Got it 👍 Pilgrimage June | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "5 Shakti Peeth Yatra, Himachal",
+      "Char Dham Yatra from Haridwar",
+      "Varanasi, Ayodhya & Prayagraj"
+     ],
+     "links": [
+      "/pilgrimage-tours/12-jyotirlinga/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "sammed shikharji",
+     "note": "",
+     "text": "We don’t have a ready-made sammed shikharji trip listed yet 🙏 — but our team can check and suggest a custom plan. Leave your number and they’ll reply on WhatsApp. Meanwhile, read our guide: 📖 Sammed Shikharji Yatra.",
+     "cards": [],
+     "links": [
+      "/jain-tour-packages/sammed-shikharji-yatra/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Sammed%20Shikharji%20Yatra%20(Suzu%20Assistant)",
+      "/jain-tour-packages/sammed-shikharji-yatra/"
+     ],
+     "chips": [
+      "Ask the team",
+      "🏔 Himachal",
+      "Kashmir"
+     ]
+    },
+    {
+     "ph": "jispa lahaul",
+     "note": "",
+     "text": "📖 Our full guide — Jispa, Lahaul (season, timings, what to expect). | Got it 👍 Himachal Pilgrimage June | These 3 trips fit you best — Jispa, Lahaul is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Himachal with Amritsar",
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon"
+     ],
+     "links": [
+      "/adventure/jispa-lahaul/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "sach pass pangi",
+     "note": "",
+     "text": "📖 Our full guide — Sach Pass & Pangi Valley (season, timings, what to expect). | Got it 👍 Himachal Pilgrimage June | These 3 trips fit you best — Sach Pass & Pangi Valley is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Himachal with Amritsar",
+      "Dharamshala Dalhousie from Pathankot",
+      "Dharamshala Dalhousie from Delhi"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Jispa%2C%20Lahaul%20%7C%20Himachal%20with%20Amritsar%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20(Suzu%20Assistant)",
+      "/adventure/sach-pass-pangi-valley/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "treks near kasol",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Treks near Kasol (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure June | These 3 trips fit you best — Treks near Kasol is not a fixed package of ours; these trips go closes",
+     "cards": [
+      "Kullu Manali Honeymoon",
+      "Spiti Short Circuit from Manali",
+      "Kinnaur, Kaza & Chandratal"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Pilgrimage%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Sach%20Pass%20%26%20Pangi%20Valley%20%7C%20Himachal%20with%20Amritsar%20%2F%20Dharamshala%20Dalhousie%20from%20Pathankot%20%2F%20Dharamshala%20Dalhousie%20from%20Delhi%20(Suzu%20Assistant)",
+      "/adventure/treks-near-kasol/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "vashisht hot springs",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Vashisht hot springs, Manali (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure June | These 3 trips fit you best — Vashisht hot springs, Manali is not a fixed package of our",
+     "cards": [
+      "Spiti Short Circuit from Manali",
+      "Kinnaur, Kaza & Chandratal",
+      "Spiti Full Circuit, Bike or SUV"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Treks%20near%20Kasol%20%7C%20Kullu%20Manali%20Honeymoon%20%2F%20Spiti%20Short%20Circuit%20from%20Manali%20%2F%20Kinnaur%2C%20Kaza%20%26%20Chandratal%20(Suzu%20Assistant)",
+      "/adventure/vashisht-hot-springs-manali/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "zorbing in manali",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Zorbing & ATV in Manali (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure June | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20June%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Vashisht%20hot%20springs%2C%20Manali%20%7C%20Spiti%20Short%20Circuit%20from%20Manali%20%2F%20Kinnaur%2C%20Kaza%20%26%20Chandratal%20%2F%20Spiti%20Full%20Circuit%2C%20Bike%20or%20SUV%20(Suzu%20Assistant)",
+      "/adventure/zorbing-and-atv-in-manali/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "winter treks himachal",
+     "note": "",
+     "text": "📖 Our full guide — Winter treks in Himachal (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | These 3 trips fit you best — Winter treks in Himachal is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/adventure/winter-treks-in-himachal/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "amritsar to chandigarh taxi",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 🚕 Amritsar → Chandigarh taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20delhi%20to%20shimla%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)",
+      "/cabs/amritsar-to-chandigarh-taxi/",
+      "/cabs/amritsar-to-chandigarh-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20amritsar%20to%20chandigarh%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options",
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo"
+     ]
+    },
+    {
+     "ph": "kasauli taxi",
+     "note": "",
+     "text": "🚕 Kasauli taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/kasauli-taxi-service/",
+      "/cabs/kasauli-taxi-service/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20kasauli%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "katra to srinagar cab",
+     "note": "",
+     "text": "🚕 Katra (Vaishno Devi) → Srinagar taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/katra-to-srinagar-taxi/",
+      "/cabs/katra-to-srinagar-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20katra%20to%20srinagar%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "leh to manali taxi",
+     "note": "",
+     "text": "🚕 Leh → Manali taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/leh-to-manali-taxi/",
+      "/cabs/leh-to-manali-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20leh%20to%20manali%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "mussoorie to dehradun cab",
+     "note": "",
+     "text": "🚕 Mussoorie → Dehradun taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/mussoorie-to-dehradun-taxi/",
+      "/cabs/mussoorie-to-dehradun-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20mussoorie%20to%20dehradun%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "rishikesh to mussoorie taxi",
+     "note": "",
+     "text": "🚕 Rishikesh → Mussoorie taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/rishikesh-to-mussoorie-taxi/",
+      "/cabs/rishikesh-to-mussoorie-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20rishikesh%20to%20mussoorie%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "srinagar to jammu taxi",
+     "note": "",
+     "text": "🚕 Srinagar → Jammu taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/srinagar-to-jammu-taxi/",
+      "/cabs/srinagar-to-jammu-taxi/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20srinagar%20to%20jammu%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "जयपुर से खाटू श्याम 2 दिन",
+     "note": "",
+     "text": "समझ गई 👍 राजस्थान सर्दी 2 दिन | आपके लिए ये 3 trips सबसे सही लगती हैं: | कौन-कौन जा रहा है?",
+     "cards": [
+      "Royal Rajasthan",
+      "Padharo Rajasthan: Desert Circuit",
+      "Udaipur, City of Lakes"
+     ],
+     "links": [],
+     "chips": [
+      "फैमिली",
+      "कपल",
+      "दोस्त",
+      "तीर्थ यात्रा"
+     ]
+    },
+    {
+     "ph": "jakhu ropeway shimla",
+     "note": "",
+     "text": "📖 Our full guide — Jakhu ropeway, Shimla (season, timings, what to expect). | Got it 👍 Himachal Winter | These 3 trips fit you best — Jakhu ropeway, Shimla is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day: | How many days?",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi",
+      "Romantic Shimla Manali from Chandigarh"
+     ],
+     "links": [
+      "/adventure/jakhu-ropeway-shimla/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "kheerganga trek from kasol",
+     "note": "",
+     "text": "📖 Our full guide — Kheerganga trek (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | These 3 trips fit you best — Kheerganga trek is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Package from Chandigarh",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/adventure/kheerganga-trek/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "camping in kasol",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | 📖 Our full guide — Camping in Kasol (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20srinagar%20to%20jammu%20%7C%20Kheerganga%20trek%20%7C%20Kullu%20Manali%20Honeymoon%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)",
+      "/adventure/camping-in-kasol/"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "hot springs himachal",
+     "note": "",
+     "text": "📖 Our full guide — Hot springs in Himachal (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | These 3 trips fit you best — Hot springs in Himachal is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day:",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "/adventure/hot-springs-in-himachal/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "kumbhalgarh fort",
+     "note": "",
+     "text": "Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation) | Got it 👍 Rajasthan Beach & heritage Winter | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Royal Rajasthan",
+      "Padharo Rajasthan: Desert Circuit",
+      "Udaipur & Mount Abu"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20srinagar%20to%20jammu%20%7C%20Hot%20springs%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options",
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "prayagraj kumbh",
+     "note": "",
+     "text": "Got it 👍 Spiritual India Pilgrimage Winter | These 2 trips fit you best: | How many days?",
+     "cards": [
+      "Varanasi, Ayodhya & Prayagraj",
+      "12 Jyotirlinga Yatra"
+     ],
+     "links": [],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "do dham gangotri kedarnath",
+     "note": "",
+     "text": "📖 Our full guide — Kedarnath yatra guide (season, timings, what to expect). | Got it 👍 Uttarakhand Pilgrimage Winter | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Char Dham Yatra from Haridwar",
+      "Do Dham: Gangotri & Kedarnath",
+      "Do Dham: Gangotri & Badrinath"
+     ],
+     "links": [
+      "/pilgrimage-tours/kedarnath/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "chintpurni",
+     "note": "",
+     "text": "📖 Our full guide — Chintpurni (season, timings, what to expect). Want it in your trip? Tell me when and for how many days — or leave your number and our team will send the rate.",
+     "cards": [],
+     "links": [
+      "/pilgrimage-tours/chintpurni/",
+      "/pilgrimage-tours/chintpurni/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Uttarakhand%2C%20Pilgrimage%2C%20Winter%20%7C%20Cab%3A%20srinagar%20to%20jammu%20%7C%20Chintpurni%20%7C%20Char%20Dham%20Yatra%20from%20Haridwar%20%2F%20Do%20Dham%3A%20Gangotri%20%26%20Kedarnath%20%2F%20Do%20Dham%3A%20Gangotri%20%26%20Badrinath%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "Send me the rate"
+     ]
+    },
+    {
+     "ph": "kinner kailash trek",
+     "note": "",
+     "text": "📖 Our full guide — Himachal adventure guide (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | These 3 trips fit you best: | How many days?",
+     "cards": [
+      "Kinnaur: Sangla, Chitkul & Kalpa",
+      "Kinnaur, Kaza & Chandratal",
+      "Unexplored Kinnaur from Shimla"
+     ],
+     "links": [
+      "/adventure/"
+     ],
+     "chips": [
+      "3–4 days",
+      "5–6 days",
+      "7–9 days",
+      "10+ days"
+     ]
+    },
+    {
+     "ph": "tempo traveller 26 seater",
+     "note": "",
+     "text": "🚕 Tempo Traveller taxi — cars, route and fares are here: see this page. Which date do you travel? — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/tempo-traveller-26-seater/",
+      "/cabs/tempo-traveller-26-seater/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Himachal%20adventure%20guide%20%7C%20Kinnaur%3A%20Sangla%2C%20Chitkul%20%26%20Kalpa%20%2F%20Kinnaur%2C%20Kaza%20%26%20Chandratal%20%2F%20Unexplored%20Kinnaur%20from%20Shimla%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "📅 Today",
+      "📅 Tomorrow",
+      "📅 This weekend",
+      "📅 Next week",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "rohtang pass open hai kya",
+     "note": "",
+     "text": "Rohtang Pass stays closed by snow in winter. Latest road status, usual opening time and permit rules: Rohtang status. For snow in winter, see Atal Tunnel – Sissu.",
+     "cards": [],
+     "links": [
+      "/rohtang-pass-permit-himachal-road-status/",
+      "/adventure/atal-tunnel-sissu-snow-trip/",
+      "/rohtang-pass-permit-himachal-road-status/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20tempo%20%C2%B7%20Tempo%20Traveller%20%7C%20Question%3A%20Rohtang%20status%20%7C%20Kinnaur%3A%20Sangla%2C%20Chitkul%20%26%20Kalpa%20%2F%20Kinnaur%2C%20Kaza%20%26%20Chandratal%20%2F%20Unexplored%20Kinnaur%20from%20Shimla%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🧳 Himachal trips",
+      "Ask the team"
+     ]
+    },
+    {
+     "ph": "haridwar se dehradun taxi",
+     "note": "",
+     "text": "🚕 Haridwar → Dehradun taxi — cars, route and fares are here: see this page. Tell me your date and car (sedan / SUV / Innova / Tempo) — or leave your number and our team will WhatsApp today’s fare.",
+     "cards": [],
+     "links": [
+      "/cabs/haridwar-taxi-service/",
+      "/cabs/haridwar-taxi-service/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20Winter%20%7C%20Cab%3A%20haridwar%20to%20dehradun%20%7C%20Question%3A%20Rohtang%20status%20%7C%20Kinnaur%3A%20Sangla%2C%20Chitkul%20%26%20Kalpa%20%2F%20Kinnaur%2C%20Kaza%20%26%20Chandratal%20%2F%20Unexplored%20Kinnaur%20from%20Shimla%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🚗 Sedan",
+      "🚗 SUV",
+      "🚗 Innova",
+      "🚗 Tempo",
+      "Send me a fare"
+     ]
+    },
+    {
+     "ph": "solo female trip",
+     "note": "",
+     "text": "📖 Our full guide — Solo female travel guide (season, timings, what to expect). | Got it 👍 Himachal Women / ladies trip Winter | These 3 trips fit you best:",
+     "cards": [
+      "Shimla Manali Package from Chandigarh",
+      "Kullu Manali Honeymoon",
+      "Shimla Manali Tour from Delhi"
+     ],
+     "links": [
+      "/india-tours/is-india-safe-for-solo-female-travellers/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "EMI available?",
+     "note": "",
+     "text": "EMI isn’t listed as an option on our website, so I can’t promise it — please check with our team. Today it works like this: a small token advance locks your rate and the balance is paid before the trip, by Razorpay, bank or UPI — Payment page.",
+     "cards": [],
+     "links": [
+      "/payment/",
+      "/payment/",
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Women%20%2F%20ladies%20trip%2C%20Winter%20%7C%20Cab%3A%20haridwar%20to%20dehradun%20%7C%20Question%3A%20EMI%20%7C%20Shimla%20Manali%20Package%20from%20Chandigarh%20%2F%20Kullu%20Manali%20Honeymoon%20%2F%20Shimla%20Manali%20Tour%20from%20Delhi%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "🧳 Himachal trips",
+      "Ask the team"
+     ]
+    },
+    {
+     "ph": "trekking in manali",
+     "note": "",
+     "text": "📖 Our full guide — Treks in Manali (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure Winter | The trips above still fit you best.",
+     "cards": [],
+     "links": [
+      "/adventure/trekking-in-manali/"
+     ],
+     "chips": []
+    },
+    {
+     "ph": "january me trek",
+     "note": "",
+     "text": "Got it 👍 Himachal Friends / adventure January | These 3 trips fit you best — Winter treks in Himachal is not a fixed package of ours; these trips go closest, and our team can tell you if it can be added as an extra day: | Shall I get our team to send you the full itinerary and today’s best rate on WhatsApp? (free, no obligation",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Manali Package from Chandigarh"
+     ],
+     "links": [
+      "https://wa.me/919816746566?text=Hi%20Suzu%20Travels%2C%20I%20want%20to%20plan%20a%20trip.%20Himachal%2C%20Friends%20%2F%20adventure%2C%20January%20%7C%20Cab%3A%20haridwar%20to%20dehradun%20%7C%20Winter%20treks%20in%20Himachal%20%7C%20Winter%20Spiti%20Expedition%20%2F%204x4%20Winter%20Spiti%20Expedition%20%2F%20Shimla%20Manali%20Package%20from%20Chandigarh%20(Suzu%20Assistant)"
+     ],
+     "chips": [
+      "✅ Yes, send it",
+      "Show more options"
+     ]
+    },
+    {
+     "ph": "kasauli weekend",
+     "note": "",
+     "text": "📖 Our full guide — Things to do in Kasauli (season, timings, what to expect). | Got it 👍 Himachal Friends / adventure January 3 days | These 3 trips fit you best:",
+     "cards": [
+      "Winter Spiti Expedition",
+      "4x4 Winter Spiti Expedition",
+      "Shimla Trip from Chandigarh"
+     ],
+     "links": [
+      "/adventure/things-to-do-in-kasauli/"
+     ],
+     "chips": []
+    }
+   ]
+  }
+ }
+}
