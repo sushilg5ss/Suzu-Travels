@@ -419,12 +419,14 @@
  },
  "spiti-valley-trip-guide": {
   "id": 22250,
-  "path": "/india-tours/spiti-valley-trip-guide/",
+  "path": "/spiti-valley-for-international-travellers/",
   "kind": "guide",
   "label": "Spiti Valley trip guide",
   "blurb": "Routes, the foreigners' permit, seasons and altitude for Himachal's high desert",
   "added": "2026-11-14",
-  "focus": "spiti valley trip"
+  "focus": "spiti valley trip",
+  "hand_built": true,
+  "redirected": "2026-12-31: another lane 301s /india-tours/spiti-valley-trip-guide/ to /spiti-valley-for-international-travellers/, page 22250 noindex; kept here so links resolve to the final URL"
  },
  "ladakh-trip-guide": {
   "id": 22425,
