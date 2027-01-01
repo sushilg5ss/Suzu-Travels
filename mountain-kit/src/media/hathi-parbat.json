@@ -2,7 +2,7 @@
  "hero": {
   "kicker": "HATHI PARVAT · GARHWAL",
   "size": 130,
-  "words": [["6,727 m", "ELEPHANT."], ["SEEN FROM", "JOSHIMATH."], ["CLIMBED", "JUNE 1963."], ["CROW AND", "GARUDA."]],
+  "words": [["6,727 m", "ELEPHANT."], ["NEAR VALLEY", "OF FLOWERS."], ["CLIMBED", "JUNE 1963."], ["CROW AND", "GARUDA."]],
   "scenes": [
    {"img": "px-15148510.jpg", "kind": "land", "h": 1408, "t": [0, 3.8], "from": {"scale": 1.02}, "to": {"scale": 1.1, "x": -40}},
    {"img": "px-92081.jpg", "kind": "land", "h": 1408, "t": [3.2, 7.0], "from": {"scale": 1.08, "x": -120}, "to": {"scale": 1.12, "x": -170}},

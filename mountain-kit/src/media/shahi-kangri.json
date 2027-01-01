@@ -1,0 +1,20 @@
+{
+ "hero": {
+  "kicker": "SHAHI KANGRI · LADAKH",
+  "size": 110,
+  "words": [["HEIGHT:", "6,934 M."], ["UNCLIMBED", "UNTIL 2022."], ["NEIGHBOUR:", "SILVER PEAK."], ["2025: GALWAN", "TRIBUTE."]],
+  "scenes": [
+   {"img": "px-38930225.jpg", "kind": "land", "h": 1188, "t": [0, 3.8], "from": {"scale": 1.02, "x": 30}, "to": {"scale": 1.1, "x": -40}},
+   {"img": "px-10254837.jpg", "kind": "land", "h": 1408, "t": [3.2, 7.0], "from": {"scale": 1.02, "x": 40}, "to": {"scale": 1.1, "x": -20}},
+   {"img": "px-9683997.jpg", "kind": "land", "h": 1408, "t": [6.4, 10.2], "from": {"scale": 1.04, "x": 20}, "to": {"scale": 1.1, "x": -40}},
+   {"img": "px-32109154.jpg", "kind": "tilt", "h": 2560, "t": [9.6, 13.0], "from": {"y": 560}, "to": {"y": 860}}
+  ]
+ },
+ "ladder": {
+  "kicker": "SHAHI KANGRI IN CONTEXT",
+  "title": "How Shahi Kangri compares",
+  "peaks": ["reo-purgyil", "shahi-kangri", "mamostong-kangri", "saser-kangri-i"],
+  "subs": {"shahi-kangri": "First climbed 2022"},
+  "end": "Heights from our 168-peak list"
+ }
+}
