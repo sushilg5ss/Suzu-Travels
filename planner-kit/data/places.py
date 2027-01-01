@@ -704,6 +704,21 @@ add("murudeshwar", "Murudeshwar (Shiva statue & temple)", "मुरुडेश
      ("Idagunji Maha Ganapati temple", 50, "Old Ganapati temple about 25 km north near Honnavar, often seen on the way to or from Gokarna")],
     tip="Murudeshwar is about 1½ to 2 hours south of Gokarna and about 3½ to 4 hours from Mangaluru; Bhatkal railway station is about 15 km away. October to March is the best time; from June to September the sea is rough, swimming and island boats stop. The temple has a strict traditional dress rule, so carry a dhoti or sari for the darshan", local_km=30)
 
+# v6.6 (1 Jan 2027): Mangaluru hub (airport/rail for coastal Karnataka) + Udupi (Sri Krishna Matha, Malpe, St Mary's Island), class udupi. Sources research/festivals.md (karnatakatourism.org Udupi Sri Krishna temple page + Udupi page, last updated 14 Dec 2026) + rates-sources.md (SlickTrip 15 Jan 2027)
+add("mangaluru", "Mangaluru (Mangalore)", "मंगलुरु (मैंगलोर)", 12.9141, 74.8560, "karnataka", "hub", "udupi",
+    [("Kadri Manjunatha temple & Mangaladevi temple", 10, "Two old temples of the city — Kadri Manjunatha on a hill with its sacred water tanks, and Mangaladevi, the goddess the city is named after"),
+     ("Panambur beach sunset", 24, "Wide city beach about 12 km north; swim only where the lifeguards allow")],
+    tip="Mangaluru airport and railway station pickup; Udupi is about 1½ hours, Murudeshwar about 3½ to 4 hours and Chikmagalur about 4 hours away. The coast is hot and humid — October to March is the best time, and June to September brings very heavy rain", local_km=30)
+
+add("udupi", "Udupi (Sri Krishna Matha & Malpe)", "उडुपी (श्री कृष्ण मठ और मालपे)", 13.3409, 74.7421, "karnataka", "stay", "udupi",
+    [("Udupi Sri Krishna Matha & Kanakana Kindi", 2, "Krishna is seen only through the nine-holed silver window, the Kanakana Kindi; the temple is open from early morning, about 5 AM, to about 9 PM, and the queue stops for short breaks during the pujas; dress modestly — men may be asked to take off their shirts for the inner shrine, women in full-length clothes; shoes stay outside, no photos in the main shrine; the free meal, anna prasada, is served every day"),
+     ("Malpe beach", 12, "Busy beach about 6 km from the temple, with the fishing harbour and the boats for St Mary's Island"),
+     ("St Mary's Island — basalt columns", 20, "Small island of six-sided basalt rock columns, a National Geological Monument, reached by boat from Malpe; the boats run in fair weather and stop in the monsoon, roughly June to September"),
+     ("Kapu beach & lighthouse", 32, "Quiet beach about 16 km south with an old lighthouse of 1901; good in the late afternoon"),
+     ("Hasta Shilpa Heritage Village, Manipal", 12, "Old coastal houses and temples rebuilt as a heritage village about 5 km away; entry by ticket, best booked ahead"),
+     ("Kollur Mookambika Devi temple", 150, "Famous Shakti temple of Mookambika Devi below Kodachadri hill, about 75 km north-east; open about 5 AM to 9 PM with short breaks for pujas around midday; men in dhoti or formal trousers, women in sari or other traditional dress, no shoes inside")],
+    tip="Udupi is about 1½ hours from Mangaluru airport and about 2½ hours from Murudeshwar. October to March is the best time; from June to September the sea is rough and the island boats stop. Udupi is a vegetarian temple town, famous for its Udupi food", local_km=30)
+
 # v5.9 (25 Dec 2026): Statue of Unity, Ekta Nagar (Kevadia), Gujarat. Monday closure: incredibleindia.gov.in/en/gujarat/vadodara/statue-of-unity + theunitytourism.com (research/festivals.md); hotels SlickTrip 15 Jan 2027 (rates-sources.md)
 add("ektanagar", "Statue of Unity (Ekta Nagar)", "स्टैच्यू ऑफ़ यूनिटी (एकता नगर)", 21.8380, 73.7191, "gujarat", "stay", "sou",
     [("Statue of Unity & viewing gallery (closed Mondays)", 4, "The world's tallest statue of Sardar Vallabhbhai Patel, 182 m high; the viewing gallery at about 153 m looks over the Sardar Sarovar Dam; open about 8 AM to 6 PM — book the gallery ticket online in advance, weekend slots sell out"),

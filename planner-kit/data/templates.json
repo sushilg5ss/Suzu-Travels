@@ -2141,5 +2141,56 @@
    "friends",
    "beach"
   ]
+ },
+ {
+  "id": "kar-udupi-kollur-murudeshwar",
+  "cat": "pilgrim",
+  "name": "Udupi Sri Krishna Matha & Murudeshwar, Mangaluru round trip",
+  "hi": "उडुपी श्री कृष्ण मठ और मुरुडेश्वर, मंगलुरु राउंड ट्रिप",
+  "start": "mangaluru",
+  "end": "mangaluru",
+  "stops": [
+   [
+    "udupi",
+    2
+   ],
+   [
+    "murudeshwar",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family",
+   "beach"
+  ]
+ },
+ {
+  "id": "kar-coast-to-goa",
+  "cat": "pilgrim",
+  "name": "Karnataka coast — Udupi, Murudeshwar & Gokarna, Mangaluru to Goa",
+  "hi": "कर्नाटक तट — उडुपी, मुरुडेश्वर और गोकर्ण, मंगलुरु से गोवा",
+  "start": "mangaluru",
+  "end": "goa",
+  "stops": [
+   [
+    "udupi",
+    2
+   ],
+   [
+    "murudeshwar",
+    1
+   ],
+   [
+    "gokarna",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "beach",
+   "couple",
+   "family"
+  ]
  }
 ]

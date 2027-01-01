@@ -213,3 +213,9 @@ SlickTrip (Google Hotels data), 15–16 Jan 2027, 2 adults, room only:
 ## Chikmagalur (30 Dec 2026, v6.4) — SlickTrip public listings, 15–16 Jan 2027, 2 adults, room only, 3★+
 - Silver Suite 3★ ₹1,684 · Tresca 3★ ₹2,619 · Rangi Taranga 3★ ₹3,181 · Chirooss Homestay 3★ ₹4,023 · Hotel Aadrika 3★ ₹4,210 · Punam Paravasha Resort 3★ ₹4,490 · Gateway Chikmagalur 4★ ₹18,804 → reuse class **coorg 6,200** (MAP, deluxe) — above the 3★ spread, below the one 4★ resort = higher side. No new class.
 | 2026-12-31 | Murudeshwar (class gokarna 6,800 reused) | SlickTrip 15–16 Jan 2027, 2 adults: guest houses/3★-type ₹2,251–3,845, RNS Residency 4★ ₹5,720 (room, breakfast at some) | slicktrip.com hotels search "Murudeshwar, Karnataka" | gokarna 6,800 stays above market ✓ |
+
+## Udupi / Mangaluru (v6.6, 1 Jan 2027) — SlickTrip, 15–16 Jan 2027, 2 adults, 1 night, 3★+, INR
+- Udupi/Manipal: 3★ ₹2,432 (Sri Krishna Residency), ₹2,900, ₹3,555, ₹3,929 ×3, ₹7,672 (Udupi Inn); 4★ ₹6,081 (Fortune Valley View), ₹7,391 (Paradise Isle Beach, Malpe), ₹8,888 (Country Inn Manipal).
+- Mangaluru: 3★ ₹2,058, ₹3,087, ₹3,555, ₹5,894 (Summer Sands beach); 4★ ₹4,771 (The Sea View), ₹4,865, ₹5,146 (Avatar).
+- Search URL: https://slicktrip.com/hotels?key=Udupi,-Karnataka%3B2027-01-15%3B2027-01-16%3B2%3B0&hotel_class=3,4,5
+- New class `udupi` 5,400 (deluxe, MAP, double) — above the 3★ median (~₹3,600 room+breakfast) + MAP, on the higher side. Mangaluru uses the same class (metro 3,500 would be below Mangaluru 3★ with dinner).
