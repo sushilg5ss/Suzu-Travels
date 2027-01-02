@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "PJS"; src: url("assets/fonts/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "PJS"; src: url("assets/fonts/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1f33; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "PJS", sans-serif; background: radial-gradient(ellipse at 50% 0%, #15304d 0%, #0b1f33 60%, #07162a 100%); }
+      svg.stars { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+      .kick { position: absolute; left: 110px; top: 70px; color: #d4a24c; font-weight: 800; font-size: 30px; letter-spacing: 0.16em; white-space: nowrap; }
+      .ttl { position: absolute; left: 110px; top: 116px; color: #fff; font-weight: 800; font-size: 76px; letter-spacing: -0.02em; white-space: nowrap; }
+      .mo { position: absolute; top: 250px; width: 130px; text-align: center; }
+      .mn { color: rgba(255,255,255,0.9); font-weight: 800; font-size: 30px; letter-spacing: 0.06em; }
+      .md { color: #d4a24c; font-weight: 800; font-size: 32px; margin-top: 64px; white-space: nowrap; }
+      .note { position: absolute; left: 110px; top: 510px; color: rgba(255,255,255,0.8); font-weight: 500; font-size: 28px; white-space: nowrap; }
+      .mwl { position: absolute; left: 0; top: 448px; width: 1920px; text-align: center; color: #fff; font-weight: 800; font-size: 28px; white-space: nowrap; }
+      .lt { position: absolute; left: 110px; top: 576px; color: #fff; font-weight: 800; font-size: 44px; white-space: nowrap; }
+      .step { position: absolute; bottom: 150px; width: 330px; }
+      .sb { position: absolute; left: 0; bottom: 0; width: 330px; background: linear-gradient(180deg, #d4a24c, #a87a2c); border-radius: 14px 14px 0 0; transform-origin: 50% 100%; }
+      .sn { position: absolute; left: 24px; color: #0b1f33; font-weight: 800; font-size: 40px; white-space: nowrap; }
+      .sa { position: absolute; left: 24px; color: #0b1f33; font-weight: 800; font-size: 30px; white-space: nowrap; }
+      .sk { position: absolute; left: 0; width: 330px; color: #fff; font-weight: 500; font-size: 26px; white-space: nowrap; }
+      .end { position: absolute; left: 110px; top: 950px; width: 1700px; height: 90px; border-radius: 45px; background: #fff; }
+      .et { position: absolute; left: 0; top: 0; width: 1700px; line-height: 90px; text-align: center; color: #0b1f33; font-weight: 800; font-size: 40px; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div id="bg" class="clip" data-start="0" data-duration="12" data-track-index="0" data-layout-allow-overflow style="position:absolute;inset:0">
+        <svg class="stars" id="stars" viewBox="0 0 1920 1080"></svg>
+        <div class="kick" id="kk">2027 DARK-SKY CALENDAR · SPITI</div>
+        <div class="ttl" id="tt">Time your trip to a new moon</div>
+        <svg id="mwsvg" width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;left:0;top:0">
+          <rect id="mwband" x="535" y="440" width="850" height="50" rx="25" fill="rgba(212,162,76,0.22)" stroke="#d4a24c" stroke-width="3" />
+          <g id="dots"></g>
+        </svg>
+        <div class="mwl" id="mwl">Milky Way core in the evening sky · Apr – Sep</div>
+        <div id="months"></div>
+        <div class="note" id="nt">Dots = new moon (approx., IST). Best nights: about 3 either side.</div>
+        <div class="lt" id="lt">Where to watch: drive up from Kaza on a clear night</div>
+        <div class="step" id="s1" style="left:110px;height:120px"><div class="sb" id="sb1" style="height:120px"></div><div class="sn" style="top:20px">Kaza</div><div class="sa" style="top:70px">~3,800 m · base</div><div class="sk" style="top:-44px">warm room, fuel, health centre</div></div>
+        <div class="step" id="s2" style="left:530px;height:165px"><div class="sb" id="sb2" style="height:165px"></div><div class="sn" style="top:20px">Kibber</div><div class="sa" style="top:70px">~4,270 m</div><div class="sk" style="top:-44px">16–18 km from Kaza</div></div>
+        <div class="step" id="s3" style="left:950px;height:180px"><div class="sb" id="sb3" style="height:180px"></div><div class="sn" style="top:20px">Langza</div><div class="sa" style="top:70px">~4,400 m</div><div class="sk" style="top:-44px">16 km · Buddha statue</div></div>
+        <div class="step" id="s4" style="left:1370px;height:192px"><div class="sb" id="sb4" style="height:192px"></div><div class="sn" style="top:20px">Komic</div><div class="sa" style="top:70px">about 4,500 m</div><div class="sk" style="top:-44px">18 km · weather-dependent</div></div>
+        <div class="end" id="en"><div class="et">Winter via Kinnaur · Summer via Kunzum · Get Quote</div></div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const NS = "http://www.w3.org/2000/svg";
+      let seed = 777;
+      const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
+      const sv = document.getElementById("stars");
+      for (let i = 0; i < 140; i++) { const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", (rnd() * 1920).toFixed(1)); c.setAttribute("cy", (rnd() * 1080).toFixed(1)); c.setAttribute("r", (0.6 + rnd() * 1.6).toFixed(2)); c.setAttribute("fill", "#fff"); c.setAttribute("opacity", (0.15 + rnd() * 0.4).toFixed(2)); sv.appendChild(c); }
+      const M = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+      const NM = [[8],[6],[8],[7],[6],[5],[4],[2,31],[30],[29],[28],[28]];
+      const DIM = [31,28,31,30,31,30,31,31,30,31,30,31];
+      const box = document.getElementById("months"), dots = document.getElementById("dots");
+      const x0 = 110, w = 141.6;
+      M.forEach((m, i) => {
+        const d = document.createElement("div"); d.className = "mo"; d.id = "m" + i; d.style.left = (x0 + i * w + 6) + "px";
+        d.innerHTML = '<div class="mn">' + m + '</div><div class="md">' + NM[i].join(" · ") + '</div>';
+        box.appendChild(d);
+        const g = document.createElementNS(NS, "g"); g.setAttribute("id", "g" + i);
+        const line = document.createElementNS(NS, "rect"); line.setAttribute("x", x0 + i * w + 10); line.setAttribute("y", 318); line.setAttribute("width", w - 8); line.setAttribute("height", 6); line.setAttribute("rx", 3); line.setAttribute("fill", "rgba(255,255,255,0.25)"); g.appendChild(line);
+        NM[i].forEach((day) => {
+          const cx = x0 + i * w + 10 + (w - 8) * (day - 0.5) / DIM[i];
+          const bw = (w - 8) * 7 / DIM[i];
+          const band = document.createElementNS(NS, "rect");
+          band.setAttribute("x", Math.max(x0 + i * w + 10, cx - bw / 2)); band.setAttribute("y", 313); band.setAttribute("width", bw); band.setAttribute("height", 16); band.setAttribute("rx", 8); band.setAttribute("fill", "rgba(212,162,76,0.55)"); g.appendChild(band);
+          const glow = document.createElementNS(NS, "circle"); glow.setAttribute("cx", cx); glow.setAttribute("cy", 321); glow.setAttribute("r", 20); glow.setAttribute("fill", "rgba(212,162,76,0.25)"); g.appendChild(glow);
+          const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", cx); c.setAttribute("cy", 321); c.setAttribute("r", 11); c.setAttribute("fill", "#0b1f33"); c.setAttribute("stroke", "#d4a24c"); c.setAttribute("stroke-width", 4); g.appendChild(c);
+        });
+        dots.appendChild(g);
+      });
+      tl.fromTo(["#kk", "#tt"], { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.12, ease: "power2.out" }, 0.1);
+      for (let i = 0; i < 12; i++) {
+        tl.fromTo(["#m" + i, "#g" + i], { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 0.7 + i * 0.22);
+      }
+      tl.fromTo("#nt", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 3.4);
+      tl.fromTo("#mwband", { opacity: 0, scaleX: 0, transformOrigin: "50% 50%" }, { opacity: 1, scaleX: 1, duration: 0.6, ease: "power2.out" }, 3.8);
+      tl.fromTo("#mwl", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 4.2);
+      tl.fromTo("#lt", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 5.0);
+      [1, 2, 3, 4].forEach((n, i) => {
+        tl.fromTo("#sb" + n, { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "power3.out" }, 5.4 + i * 0.45);
+        tl.fromTo("#s" + n + " .sn, #s" + n + " .sa, #s" + n + " .sk", { opacity: 0 }, { opacity: 1, duration: 0.35 }, 5.75 + i * 0.45);
+      });
+      tl.fromTo("#en", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 8.6);
+      tl.to({}, { duration: 0.01 }, 11.98);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
