@@ -1,0 +1,28 @@
+{
+ "id": "2027-01-02-homepage-planner",
+ "agent": "Trip Planner",
+ "summary": "v6.7 Dharmasthala + Kukke Subramanya (Mangaluru temple circuit) + homepage data sync",
+ "files": [
+  {
+   "target": "plan-your-trip/index.html",
+   "sha256": "dfd84305ef425174c2cf55f460ff8f32f291daccc3e40b41850f04800fc335ea",
+   "base_sha256": "0c2a76f926c38661649529bd130f0e58104eb00756be87dca45f5f70bccf01bf",
+   "url": "https://suzutravels.com/plan-your-trip/"
+  },
+  {
+   "target": "plan-your-trip/roads-geo.json",
+   "sha256": "0b8bc0fae13d431cfc8b34e597d2e6dc299382fcd1d7b1e9ab71a71e3f36ab0a",
+   "base_sha256": "7925a9b82a87208123ab561856565325f4ec0abec54a1ae60f6741d5f265f95a",
+   "url": "https://suzutravels.com/plan-your-trip/roads-geo.json"
+  },
+  {
+   "target": "index.html",
+   "sha256": "7ab70c396935ef578286e64eb2f68982cf561c15318ee96eee42801b317d0dd2",
+   "base_sha256": "14772c4c43b7b4528ad04d2ac09fba0b752917ac8433563a96e6167377b04a0d",
+   "url": "https://suzutravels.com/"
+  }
+ ],
+ "attempts": 1,
+ "finished_at": "2027-01-02T06:42:11Z",
+ "status": "deployed"
+}
