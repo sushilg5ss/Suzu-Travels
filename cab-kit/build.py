@@ -81,7 +81,7 @@ def video_tag(m, cls="", eager=False):
 # ---------------------------------------------------------------- blocks
 def hero(p, chips):
     trust = (f'<div class="szc-trust"><span><a href="/certificates/">{REG}</a></span><span>GST registered</span>'
-             f'<span>{RATING}</span><span>24×7 WhatsApp {PHONE_TXT}</span></div>')
+             f'<span>{RATING}</span><span>WhatsApp {PHONE_TXT}</span></div>')
     chip_html = "".join(f"<li>{c}</li>" for c in chips)
     film = MEDIA.get("film") or MEDIA.get(p["slug"], {}).get("hero") or MEDIA.get("hero")   # 17 Oct 2026: one cinematic real-footage film on every cab page (Sushil: the drawn car loop looked cheap)
     return (f'<section class="szc-hero">{video_tag(film, eager=True)}<div class="szc-hero-in">'
@@ -430,7 +430,7 @@ def outstation_table(outs, slug):
 def build_city(p):
     town = p.get("town") or p["map"]["hub"]   # 26 Oct 2026: city/tour pages may use a path map (e.g. char-dham-yatra-taxi) and set town
     outs = p["outstation"]
-    chips = p.get("chips") or [f"Local sightseeing", f"Outstation drops", f'To {outs[0][1]} from <b>{inr(oneway("sedan", outs[0][2], outs[0][3]))}</b>', "Hatchback → Tempo Traveller", "24×7 WhatsApp"]
+    chips = p.get("chips") or [f"Local sightseeing", f"Outstation drops", f'To {outs[0][1]} from <b>{inr(oneway("sedan", outs[0][2], outs[0][3]))}</b>', "Hatchback → Tempo Traveller", "WhatsApp"]
     dests = [dict(l=f"{a} → {b}", km=km, f=f) for a, b, km, f in outs]
     cp = city_planner(p, town, outs)
     body = hero(p, chips) + nav([("overview", "Overview"), ("fares", "Rates")] + ([("live", "Live map")] if cp else []) + [("route", "Trips"), ("cars", "Cars"), ("tips", "Tips"), ("faq", "FAQ")])

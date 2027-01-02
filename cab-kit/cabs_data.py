@@ -17,7 +17,7 @@ RATING = "★ 4.7 · 377 Google reviews"   # same phrase the Suzu Live Reviews p
 # Customer-facing names chosen over A/B/C. mult applies to the final one-way / round-trip amount (rounded up to ...99).
 TIERS = [
     dict(id="prime", name="Prime", sub="2023 & newer · under 3 years old", mult=1.15, badge="Latest models"),
-    dict(id="standard", name="Standard", sub="3–5 years old · well maintained", mult=1.0, badge="Most booked"),
+    dict(id="standard", name="Standard", sub="3–5 years old · well maintained", mult=1.0, badge="Good value"),
     dict(id="saver", name="Saver", sub="5–10 years old · budget friendly", mult=0.92, badge="Best price"),
 ]
 TIER_BY_ID = {t["id"]: t for t in TIERS}
@@ -42,7 +42,7 @@ FLEET = [
          photo_alt="Kia Carens 6-seater MPV with captain seats"),
     dict(id="crysta", name="Toyota Innova Crysta", model="6+1 / 7-seater SUV", type="muv", seats=7, bags="5 bags", fuel="Diesel",
          ow=26, hire=19, min=4499, night=400, best="Hill circuits, senior citizens, groups of 6–7", page="innova-crysta-on-rent",
-         photo_alt="Toyota Innova Crysta, the most booked 7-seater for Himachal hill roads"),
+         photo_alt="Toyota Innova Crysta, a roomy 7-seater for Himachal hill roads"),
     dict(id="hycross", name="Toyota Innova Hycross", model="7-seater premium MPV", type="muv", seats=7, bags="5 bags", fuel="Petrol hybrid",
          ow=30, hire=22, min=4999, night=400, best="Premium family trips, quieter and roomier than the Crysta", page=None,
          photo_alt="Toyota Innova Hycross premium 7-seater MPV"),
