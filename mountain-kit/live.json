@@ -897,5 +897,15 @@
   "added": "2027-01-01",
   "peak_id": "shahi-kangri",
   "commercial": false
+ },
+ "nanda-ghunti": {
+  "id": 45906,
+  "path": "/mountains-of-india/nanda-ghunti/",
+  "kind": "peak",
+  "label": "Nanda Ghunti",
+  "blurb": "6,309 m · the Garhwal peak above Hom Kund, first climbed by a Swiss team in 1947",
+  "added": "2027-01-02",
+  "peak_id": "nanda-ghunti",
+  "commercial": false
  }
 }
