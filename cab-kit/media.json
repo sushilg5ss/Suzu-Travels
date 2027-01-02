@@ -1307,5 +1307,14 @@
    "w": 1280,
    "h": 720
   }
+ },
+ "haridwar-to-dehradun-taxi": {
+  "route": {
+   "mp4": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@a2a7202422be04f37f8675651cdc7a4163c6d52c/cab-kit/media/haridwar-to-dehradun-taxi/route.mp4",
+   "webm": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@a2a7202422be04f37f8675651cdc7a4163c6d52c/cab-kit/media/haridwar-to-dehradun-taxi/route.webm",
+   "poster": "https://cdn.jsdelivr.net/gh/sushilg5ss/suzu-travels@a2a7202422be04f37f8675651cdc7a4163c6d52c/cab-kit/media/haridwar-to-dehradun-taxi/route-poster.webp",
+   "w": 1280,
+   "h": 720
+  }
  }
 }
