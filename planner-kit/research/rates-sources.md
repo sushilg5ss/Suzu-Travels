@@ -219,3 +219,8 @@ SlickTrip (Google Hotels data), 15–16 Jan 2027, 2 adults, room only:
 - Mangaluru: 3★ ₹2,058, ₹3,087, ₹3,555, ₹5,894 (Summer Sands beach); 4★ ₹4,771 (The Sea View), ₹4,865, ₹5,146 (Avatar).
 - Search URL: https://slicktrip.com/hotels?key=Udupi,-Karnataka%3B2027-01-15%3B2027-01-16%3B2%3B0&hotel_class=3,4,5
 - New class `udupi` 5,400 (deluxe, MAP, double) — above the 3★ median (~₹3,600 room+breakfast) + MAP, on the higher side. Mangaluru uses the same class (metro 3,500 would be below Mangaluru 3★ with dinner).
+
+## Dharmasthala / Kukke Subramanya (v6.7, 2 Jan 2027) — SlickTrip, 15–16 Jan 2027, 2 adults, 1 night, INR
+- Dharmasthala/Ujire: ₹2,337 (Aananda 4★), ₹3,179, ₹3,272, ₹3,553 (Ocean Pearl Ujire), ₹4,955, ₹5,516.
+- Kukke: ₹2,150, ₹2,244, ₹2,337, ₹2,898, ₹3,085 (Dwara 3★), ₹4,674, ₹5,609 (Aurum 4★).
+- Both use class `udupi` 5,400 (deluxe, MAP, double) — above the ~₹3,000 medians incl. dinner → higher side.

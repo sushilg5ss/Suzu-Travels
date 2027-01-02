@@ -2192,5 +2192,54 @@
    "couple",
    "family"
   ]
+ },
+ {
+  "id": "kar-dharmasthala-kukke",
+  "cat": "pilgrim",
+  "name": "Dharmasthala Manjunatha & Kukke Subramanya, Mangaluru round trip",
+  "hi": "धर्मस्थल मंजुनाथ और कुक्के सुब्रमण्य, मंगलुरु राउंड ट्रिप",
+  "start": "mangaluru",
+  "end": "mangaluru",
+  "stops": [
+   [
+    "dharmasthala",
+    1
+   ],
+   [
+    "kukke",
+    1
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family"
+  ]
+ },
+ {
+  "id": "kar-coastal-temples",
+  "cat": "pilgrim",
+  "name": "Coastal Karnataka temples — Kukke, Dharmasthala & Udupi, Mangaluru round trip",
+  "hi": "तटीय कर्नाटक के मंदिर — कुक्के, धर्मस्थल और उडुपी, मंगलुरु राउंड ट्रिप",
+  "start": "mangaluru",
+  "end": "mangaluru",
+  "stops": [
+   [
+    "kukke",
+    1
+   ],
+   [
+    "dharmasthala",
+    1
+   ],
+   [
+    "udupi",
+    2
+   ]
+  ],
+  "tags": [
+   "pilgrimage",
+   "family",
+   "beach"
+  ]
  }
 ]
